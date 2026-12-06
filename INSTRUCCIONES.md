@@ -17,11 +17,13 @@ programada (o «ninguno»).
 
 ## Pasos
 
+Si la ejecución recibe mensajes adicionales después de terminar, no repitas el proceso: responde con el resumen ya dado.
+
 1. **Preparar.** En la carpeta del repositorio: `git pull -q`. Siguiente variante: `python3 scripts/utilidades.py variante` (rotar 1→2→3→4 entre publicaciones).
 
 2. **Elegir K noticias nuevas.** Temas: Estados Unidos, inmigración, economía y acontecimientos virales verificables, de las últimas 24–48 horas.
    - Usa WebSearch (y WebFetch solo si hace falta un dato). Prefiere AP, Reuters, NBC, CBS, ABC, CNN, NPR, The Washington Post, The New York Times, Univision, Telemundo y fuentes oficiales (BLS, AAA, Reserva Federal, DHS, tribunales, Registro Federal).
-   - Cada noticia necesita **2 fuentes confiables independientes** o **1 fuente oficial primaria**.
+   - Cada noticia necesita **2 fuentes confiables independientes** o **1 fuente oficial primaria**. Las copias de un mismo despacho (AP o Reuters reproducido por Yahoo, MSN o canales locales) cuentan como **una sola** fuente: cita el medio original (AP, Reuters) y busca otro medio con reportería propia o el documento oficial (fallo, comunicado, informe).
    - Antes de aceptarla: `python3 scripts/utilidades.py revisar "titular" url1 url2`. Si dice DUPLICADA, elige otra.
    - Equilibra temas: no más de 2 noticias del mismo tema por lote.
 
