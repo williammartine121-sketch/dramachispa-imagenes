@@ -1,0 +1,33 @@
+name: Descargar fotos autorizadas
+
+on:
+  push:
+    paths:
+      - "solicitudes/pendientes.json"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: descargar-fotos
+  cancel-in-progress: false
+
+jobs:
+  descargar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Descargar y verificar licencias
+        run: python scripts/descargar_fotos.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "dramachispa-bot"
+          git config user.email "dramachispa-bot@users.noreply.github.com"
+          git add fotos solicitudes
+          git diff --cached --quiet || git commit -m "Fotos descargadas [skip ci]"
+          git push

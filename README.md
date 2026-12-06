@@ -1,0 +1,20 @@
+# Dramachispa · imágenes
+
+Sistema de producción de imágenes de noticias para la página de Facebook Dramachispa.
+
+## Carpetas
+
+- `fotos/` — fotos con licencia comercial verificada, con `indice.json` (autor, licencia, enlace) para reutilizarlas.
+- `solicitudes/` — fotos pendientes de descargar (`pendientes.json`) y resultado de cada intento (`resultados.json`).
+- `publicaciones/` — imágenes terminadas (1080 × 1350) y su texto para Facebook.
+- `plantillas/` — diseño de las imágenes.
+- `historial/noticias.json` — noticias ya publicadas, para evitar duplicados.
+- `config/fuentes.json` — proveedores de fotos, pausas entre descargas y licencias permitidas.
+
+## Licencias
+
+Solo se usan fotos de dominio público, CC0 o CC BY. Se rechazan las licencias NC, ND y SA. Cada imagen lleva el crédito del autor.
+
+## Descarga de fotos
+
+Al actualizar `solicitudes/pendientes.json`, GitHub Actions ejecuta `scripts/descargar_fotos.py`, verifica la licencia con la API de cada proveedor, respeta sus límites y guarda las fotos en `fotos/`.
