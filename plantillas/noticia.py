@@ -1,5 +1,6 @@
 import json, pathlib, subprocess, sys
-L = pathlib.Path('/home/claude/lib/node_modules'); OUT = pathlib.Path('/home/claude/v2')
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+L = RAIZ / 'node_modules'; OUT = RAIZ / 'publicaciones'
 F = lambda p: f"file://{L}/@fontsource/{p}"
 CSS = f"""
 @font-face{{font-family:'OswaldW';font-weight:700;src:url({F('oswald/files/oswald-latin-700-normal.woff2')})}}
