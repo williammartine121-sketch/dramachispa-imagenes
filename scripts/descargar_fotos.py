@@ -101,6 +101,14 @@ def openverse(ref):
 FUENTES = {"wikimedia": wikimedia, "flickr": flickr, "openverse": openverse}
 
 
+def buscar_wikimedia(texto, n):
+    """Devuelve hasta n títulos de archivos de Commons (la licencia se verifica después, al descargar)."""
+    q = urllib.parse.urlencode({"action": "query", "list": "search", "srsearch": texto + " filetype:bitmap",
+                                "srnamespace": "6", "srlimit": max(n * 3, 10), "format": "json"})
+    d = pedir("https://commons.wikimedia.org/w/api.php?" + q, "wikimedia")
+    return [r["title"] for r in d["query"]["search"]][: n * 2]
+
+
 def buscar_openverse(texto, n):
     """Devuelve hasta n identificadores de Openverse con licencia comercial (CC BY, CC0, PDM)."""
     q = urllib.parse.urlencode({"q": texto, "license": "by,cc0,pdm", "page_size": max(n * 3, 10),
@@ -117,13 +125,18 @@ def main():
     quedan = []
     expandidas = []
     for s in pendientes:
-        if s["proveedor"] == "openverse_busqueda":
+        if s["proveedor"] in ("openverse_busqueda", "wikimedia_busqueda"):
+            prov = s["proveedor"].split("_")[0]
+            buscar = buscar_openverse if prov == "openverse" else buscar_wikimedia
             try:
-                for k, oid in enumerate(buscar_openverse(s["ref"], s.get("n", 3)), 1):
-                    expandidas.append({"id": f"{s['id']}-{k}", "proveedor": "openverse", "ref": oid,
+                encontrados = buscar(s["ref"], s.get("n", 3))
+                resultados.append({"id": s["id"], "estado": "busqueda", "encontrados": len(encontrados)})
+                for k, ref in enumerate(encontrados, 1):
+                    expandidas.append({"id": f"{s['id']}-{k}", "proveedor": prov, "ref": ref,
                                        "etiquetas": s.get("etiquetas", [])})
             except Exception as e:
                 print(f"{s['id']}: búsqueda fallida: {e}")
+                resultados.append({"id": s["id"], "estado": "error_busqueda", "motivo": str(e)[:200]})
         else:
             expandidas.append(s)
     for s in expandidas:
