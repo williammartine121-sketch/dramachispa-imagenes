@@ -1,1 +1,39 @@
-[]
+[
+ {
+  "fecha": "2026-12-06T16:50-06:00",
+  "titular": "Chuck Schumer se retira: no buscará la reelección en 2028",
+  "fuentes": [
+   "https://www.nbcnews.com/now/video/new-york-sen-chuck-schumer-announces-he-will-retire-in-2028-274741829637"
+  ],
+  "foto": "fotos/schumer-oficial-2017.jpg",
+  "variante": 1,
+  "buffer_id": null,
+  "programada": null,
+  "nota": "prueba"
+ },
+ {
+  "fecha": "2026-12-06T16:50-06:00",
+  "titular": "La gasolina baja a $3.50: 91 centavos menos desde octubre",
+  "fuentes": [
+   "https://stockanalysis.com/news/us-gas-prices-record-november-2026/"
+  ],
+  "foto": "fotos/gasolina-wm2-6.jpg",
+  "variante": 1,
+  "buffer_id": "6b15e6b668318216fab145dc",
+  "programada": null,
+  "nota": "prueba (borrador)"
+ },
+ {
+  "fecha": "2026-12-06T16:50-06:00",
+  "titular": "Testigos: agente de ICE disparó a un hondureño mientras huía en San Antonio",
+  "fuentes": [
+   "https://www.washingtonpost.com/immigration/2026/12/05/ice-officer-san-antonio-fired-immigrant-fleeing-foot-witnesses-say/",
+   "https://texastribune.org/2026/12/04/san-antonio-ice-immigration-shooting"
+  ],
+  "foto": "fotos/ice-arresto-archivo.jpg",
+  "variante": 1,
+  "buffer_id": null,
+  "programada": null,
+  "nota": "prueba"
+ }
+]

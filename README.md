@@ -10,6 +10,14 @@ Sistema de producción de imágenes de noticias para la página de Facebook Dram
 - `plantillas/` — diseño de las imágenes.
 - `historial/noticias.json` — noticias ya publicadas, para evitar duplicados.
 - `config/fuentes.json` — proveedores de fotos, pausas entre descargas y licencias permitidas.
+- `config/modo.json` — datos fijos del canal y de la cola.
+- `lotes/` — diseño y texto de cada lote de publicaciones.
+- `assets/fonts/` — fuentes con licencia OFL.
+- `INSTRUCCIONES.md` — pasos que sigue la tarea programada.
+
+## Variantes de diseño
+
+1. Clásica · 2. Banda · 3. Titular arriba · 4. Marco. Se rotan en orden.
 
 ## Licencias
 

@@ -1,0 +1,105 @@
+#!/usr/bin/env python3
+"""Genera las imágenes de Dramachispa (1080 × 1350) a partir de un lote JSON.
+
+Uso: python3 scripts/renderizar.py lotes/AAAA-MM-DD-HHMM.json
+
+Cada elemento del lote:
+  slug, variante (1-4), foto (ruta en fotos/), pos (encuadre CSS), kick, h (titular,
+  <em>palabra</em> en amarillo), credito, fuente, fecha, breaking (bool), archivo (bool)
+
+Las fuentes están en assets/fonts (licencia OFL). El titular se reduce solo hasta caber.
+"""
+import json, sys, html, pathlib, subprocess, tempfile
+
+RAIZ = pathlib.Path(__file__).resolve().parent.parent
+FONTS = RAIZ / "assets" / "fonts"
+
+
+def ff(nombre, archivo, peso=400):
+    return f"@font-face{{font-family:'{nombre}';font-weight:{peso};src:url('file://{FONTS / archivo}')}}"
+
+
+BASE = "".join([
+    ff("Osw", "oswald-latin-700-normal.woff2", 700), ff("Osw", "oswald-latin-ext-700-normal.woff2", 700),
+    ff("Arch", "archivo-black-latin-400-normal.woff2"),
+    ff("Int", "inter-latin-400-normal.woff2", 400), ff("Int", "inter-latin-600-normal.woff2", 600),
+    ff("Int", "inter-latin-700-normal.woff2", 700), ff("Int", "inter-latin-800-normal.woff2", 800),
+]) + """
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden;background:#05070d}
+body{font-family:'Int',sans-serif;color:#fff;position:relative;-webkit-font-smoothing:antialiased}
+.photo{position:absolute;left:0;width:1080px;background:#1a1d24 center/cover no-repeat}
+.brand{position:absolute;top:40px;left:44px;display:flex;align-items:center;gap:12px;font-family:'Arch';font-size:30px;letter-spacing:1px;text-shadow:0 2px 10px rgba(0,0,0,.7);z-index:5}
+.brand i{width:16px;height:16px;border-radius:50%;background:#ffd400;box-shadow:0 0 0 6px rgba(255,212,0,.25)}
+.arch{position:absolute;top:44px;right:44px;background:rgba(0,0,0,.6);border:1px solid rgba(255,255,255,.35);font-weight:700;font-size:20px;letter-spacing:3px;padding:8px 14px;border-radius:6px;z-index:5}
+.credit{position:absolute;right:30px;top:100px;font-size:17px;color:rgba(255,255,255,.8);text-shadow:0 1px 4px #000;z-index:5;max-width:900px;text-align:right}
+.breaking{display:inline-flex;align-items:center;gap:14px;background:#e10600;font-family:'Arch';font-size:34px;letter-spacing:2px;padding:10px 22px 10px 18px;margin-bottom:22px;box-shadow:0 8px 24px rgba(225,6,0,.35)}
+.breaking b{width:14px;height:14px;border-radius:50%;background:#fff}
+.kick{color:#ffd400;font-weight:800;font-size:28px;letter-spacing:3px;margin-bottom:16px;text-transform:uppercase}
+h1{font-family:'Osw';font-weight:700;line-height:1.02;text-transform:uppercase;letter-spacing:-.5px;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+h1 em{font-style:normal;color:#ffd400}
+.foot{position:absolute;left:52px;right:52px;bottom:44px;display:flex;align-items:center;gap:16px;font-size:24px;color:#c9ced8;border-top:1px solid rgba(255,255,255,.18);padding-top:20px;z-index:5}
+.foot b{color:#fff} .foot span{margin-left:auto}
+"""
+
+VARIANTES = {
+ # 1 · Clásica: foto arriba (74 %), degradado y titular abajo.
+ 1: """.photo{top:0;height:1000px}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.55) 0%,rgba(5,7,13,0) 14%,rgba(5,7,13,0) 42%,rgba(5,7,13,.75) 62%,#05070d 76%)}
+.txt{position:absolute;left:52px;right:52px;bottom:118px}""",
+ # 2 · Banda: foto arriba (70 %), etiqueta amarilla y panel negro con barra lateral.
+ 2: """.photo{top:0;height:950px}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.5) 0%,rgba(5,7,13,0) 15%,rgba(5,7,13,0) 58%,#05070d 71%)}
+.txt{position:absolute;left:52px;right:52px;bottom:118px;padding-left:30px;border-left:12px solid #ffd400}
+.kick{display:inline-block;background:#ffd400;color:#05070d;padding:8px 16px;letter-spacing:2px}""",
+ # 3 · Titular arriba: titular sobre fondo oscuro y foto abajo (72 %).
+ 3: """.photo{top:380px;height:970px}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,#05070d 0%,#05070d 26%,rgba(5,7,13,.2) 42%,rgba(5,7,13,0) 60%,rgba(5,7,13,.85) 94%)}
+.txt{position:absolute;left:52px;right:52px;top:118px}
+.credit{top:auto;bottom:118px}""",
+ # 4 · Marco: foto a sangre (100 %) y titular en recuadro con borde amarillo.
+ 4: """.photo{top:0;height:1350px}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(5,7,13,.55) 0%,rgba(5,7,13,0) 16%,rgba(5,7,13,0) 50%,rgba(5,7,13,.6) 100%)}
+.txt{position:absolute;left:40px;right:40px;bottom:130px;background:rgba(5,7,13,.82);border-top:8px solid #ffd400;padding:30px 34px 34px}
+.foot{background:transparent}""",
+}
+
+AJUSTE = """<script>
+const h=document.querySelector('h1'), lim=%d; let fs=%d;
+h.style.fontSize=fs+'px';
+document.fonts.ready.then(()=>{while(h.offsetHeight>lim && fs>56){fs-=3;h.style.fontSize=fs+'px';}});
+</script>"""
+
+
+def pagina(p):
+    v = int(p.get("variante", 1))
+    foto = (RAIZ / p["foto"]).resolve()
+    br = '<div class=breaking><b></b>ÚLTIMA HORA</div><br>' if p.get("breaking") else ""
+    ar = '<div class=arch>FOTO DE ARCHIVO</div>' if p.get("archivo") else ""
+    limite = {1: 420, 2: 420, 3: 320, 4: 330}[v]
+    return f"""<!doctype html><meta charset=utf-8><style>{BASE}{VARIANTES[v]}
+.photo{{background-image:url('file://{foto}');background-position:{p.get('pos','center')}}}</style>
+<div class=photo></div><div class=fade></div><div class=brand><i></i>DRAMACHISPA</div>{ar}
+<div class=credit>{html.escape(p['credito'])}</div>
+<div class=txt>{br}<div class=kick>{html.escape(p['kick'])}</div><h1>{p['h']}</h1></div>
+<div class=foot><b>Fuente:</b> {html.escape(p['fuente'])}<span>{html.escape(p.get('fecha',''))}</span></div>
+{AJUSTE % (limite, int(p.get('fs', 100)))}"""
+
+
+def main(lote):
+    datos = json.loads(pathlib.Path(lote).read_text(encoding="utf-8"))
+    salida_dir = RAIZ / "publicaciones" / pathlib.Path(lote).stem
+    salida_dir.mkdir(parents=True, exist_ok=True)
+    for p in datos:
+        with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as f:
+            f.write(pagina(p))
+        png = salida_dir / f"{p['slug']}.png"
+        subprocess.run(["google-chrome", "--headless=new", "--no-sandbox", "--disable-gpu", "--hide-scrollbars",
+                        "--allow-file-access-from-files", "--force-device-scale-factor=1", "--window-size=1080,1350",
+                        "--virtual-time-budget=5000", f"--screenshot={png}", f"file://{f.name}"],
+                       capture_output=True, timeout=120)
+        print(png.relative_to(RAIZ), "OK" if png.exists() else "ERROR")
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])

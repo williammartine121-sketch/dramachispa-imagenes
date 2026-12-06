@@ -1,0 +1,9 @@
+{
+ "modo": "prueba",
+ "explicacion": "prueba = crea 1 borrador en Buffer y no programa nada. activo = rellena la cola real hasta 10 publicaciones.",
+ "canal_facebook_id": "6b15dae25ead0a865d392eb4",
+ "organizacion_buffer_id": "6b0d9e945d43d04532766505",
+ "umbral_relleno": 5,
+ "cola_maxima": 10,
+ "intervalo_minutos": 48
+}
