@@ -23,5 +23,30 @@
   "id": "ice-arresto-archivo",
   "estado": "descargada",
   "licencia": "Public domain"
+ },
+ {
+  "id": "gasolina-wm",
+  "estado": "busqueda",
+  "encontrados": 2
+ },
+ {
+  "id": "gasolina-ov",
+  "estado": "busqueda",
+  "encontrados": 0
+ },
+ {
+  "id": "gasolina-wm-1",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Fueling Car.jpg",
+  "etiquetas": [
+   "gasolina"
+  ]
+ },
+ {
+  "id": "gasolina-wm-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
  }
 ]
