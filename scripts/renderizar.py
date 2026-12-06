@@ -5,7 +5,8 @@ Uso: python3 scripts/renderizar.py lotes/AAAA-MM-DD-HHMM.json
 
 Cada elemento del lote:
   slug, variante (1-4), foto (ruta en fotos/), pos (encuadre CSS), kick, h (titular,
-  <em>palabra</em> en amarillo), credito, fuente, fecha, breaking (bool), archivo (bool)
+  <em>palabra</em> en amarillo), fuente, fecha, breaking (bool), archivo (bool)
+  El crédito de la foto NO va en la imagen: va en el texto de Facebook.
 
 Las fuentes están en assets/fonts (licencia OFL). El titular se reduce solo hasta caber.
 """
@@ -80,7 +81,6 @@ def pagina(p):
     return f"""<!doctype html><meta charset=utf-8><style>{BASE}{VARIANTES[v]}
 .photo{{background-image:url('file://{foto}');background-position:{p.get('pos','center')}}}</style>
 <div class=photo></div><div class=fade></div><div class=brand><i></i>DRAMACHISPA</div>{ar}
-<div class=credit>{html.escape(p['credito'])}</div>
 <div class=txt>{br}<div class=kick>{html.escape(p['kick'])}</div><h1>{p['h']}</h1></div>
 <div class=foot><b>Fuente:</b> {html.escape(p['fuente'])}<span>{html.escape(p.get('fecha',''))}</span></div>
 {AJUSTE % (limite, int(p.get('fs', 100)))}"""

@@ -6,6 +6,9 @@
   hoja SALIDA.jpg img1 img2 ...  -> hoja de contacto para revisar varias imágenes de un vistazo
   historial LOTE.json            -> añade al historial las noticias de un lote publicado
   variante                       -> siguiente variante de diseño (rota 1, 2, 3, 4)
+  bloquear / liberar             -> evita dos ejecuciones a la vez (bloqueo de 55 min en estado/bloqueo.json)
+  fotos palabra1 palabra2 ...    -> busca en fotos/indice.json sin leerlo entero
+  credito ID_FOTO [archivo]      -> línea de crédito lista para el texto de Facebook
 """
 import json, re, sys, pathlib, unicodedata
 from datetime import datetime, timedelta, timezone
@@ -83,7 +86,47 @@ def variante():
     print(ultima % 4 + 1)
 
 
+BLOQ = RAIZ / "estado" / "bloqueo.json"
+NOMBRES = {"wikimedia": "Wikimedia Commons", "flickr": "Flickr", "openverse": "Openverse"}
+
+
+def bloquear():
+    if BLOQ.exists():
+        inicio = datetime.fromisoformat(json.loads(BLOQ.read_text())["inicio"])
+        if datetime.now(TZ) - inicio < timedelta(minutes=55):
+            print(f"OCUPADO desde {inicio.isoformat(timespec='minutes')}"); sys.exit(3)
+    BLOQ.parent.mkdir(exist_ok=True)
+    BLOQ.write_text(json.dumps({"inicio": datetime.now(TZ).isoformat(timespec="seconds")}))
+    print("LIBRE: bloqueo creado (haz commit y push ya; si el push falla, otra ejecución ganó: termina)")
+
+
+def liberar():
+    if BLOQ.exists():
+        BLOQ.unlink()
+    print("bloqueo liberado")
+
+
+def fotos(palabras):
+    idx = json.loads((RAIZ / "fotos" / "indice.json").read_text(encoding="utf-8"))
+    ps = [normalizar(w) for w in palabras]
+    for k, v in idx.items():
+        texto = normalizar(" ".join([k, v.get("titulo", ""), " ".join(v.get("etiquetas", []))]))
+        if all(p & texto for p in ps if p):
+            print(f"{k} | {v['archivo']} | {v['licencia']} | {v.get('titulo','')[:60]}")
+
+
+def credito(fid, archivo="si"):
+    v = json.loads((RAIZ / "fotos" / "indice.json").read_text(encoding="utf-8"))[fid]
+    pref = "📷 Foto de archivo" if archivo in ("si", "true", "1") else "📷 Foto"
+    lic = v["licencia"]
+    if re.search(r"public domain|dominio|pdm|cc0|government work", lic, re.I):
+        print(f"{pref}: {v['autor']} / {NOMBRES.get(v['proveedor'], v['proveedor'])} (dominio público). {v.get('pagina','')}")
+    else:
+        print(f"{pref}: {v['autor']} / {NOMBRES.get(v['proveedor'], v['proveedor'])}, licencia {lic} ({v.get('url_licencia','')}). Original: {v.get('pagina','')}")
+
+
 if __name__ == "__main__":
     c, a = sys.argv[1], sys.argv[2:]
     {"horarios": lambda: horarios(a[0], a[1]), "revisar": lambda: revisar(a[0], a[1:]),
-     "hoja": lambda: hoja(a[0], a[1:]), "historial": lambda: historial(a[0]), "variante": variante}[c]()
+     "hoja": lambda: hoja(a[0], a[1:]), "historial": lambda: historial(a[0]), "variante": variante,
+     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"]))}[c]()
