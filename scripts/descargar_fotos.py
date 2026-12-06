@@ -53,7 +53,9 @@ def licencia_permitida(nombre):
 
 
 def limpiar_html(s):
-    return re.sub(r"<[^>]+>", "", s or "").strip()
+    t = re.sub(r"<[^>]+>", "", s or "")
+    t = next((l.strip() for l in t.splitlines() if l.strip()), "")
+    return t[:90]
 
 
 def wikimedia(ref):
@@ -114,7 +116,7 @@ def buscar_openverse(texto, n):
     q = urllib.parse.urlencode({"q": texto, "license": "by,cc0,pdm", "page_size": max(n * 3, 10),
                                 "mature": "false"})
     d = pedir("https://api.openverse.org/v1/images/?" + q, "openverse")
-    ids = [r["id"] for r in d.get("results", []) if (r.get("width") or 0) >= 1200]
+    ids = [r["id"] for r in d.get("results", []) if not r.get("width") or r["width"] >= 1200]
     return ids[:n]
 
 
@@ -149,6 +151,7 @@ def main():
             if not licencia_permitida(meta["licencia"]):
                 resultados.append({"id": fid, "estado": "rechazada", "motivo": f"licencia {meta['licencia']}", **s})
                 print(f"  rechazada: {meta['licencia']}"); continue
+            meta["autor"] = limpiar_html(meta.get("autor", "")) or CFG["proveedores"][prov]["nombre"]
             datos = pedir(meta["url_imagen"], prov, binario=True)
             if not datos[:3] == b"\xff\xd8\xff" and not datos[:8] == b"\x89PNG\r\n\x1a\n":
                 raise ValueError("la respuesta no es una imagen")
