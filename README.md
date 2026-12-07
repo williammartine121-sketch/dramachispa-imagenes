@@ -13,6 +13,8 @@ Sistema de producción de imágenes de noticias para la página de Facebook Dram
 - `config/modo.json` — datos fijos del canal y de la cola.
 - `lotes/` — diseño y texto de cada lote de publicaciones.
 - `assets/fonts/` — fuentes con licencia OFL.
+- `noticias/` — `candidatas.json` (noticias recolectadas y verificadas) y `estado_fuentes.json`; lo genera GitHub Actions cada 30 min.
+- `config/rss.json`, `config/categorias.json`, `config/evergreen.json` — feeds RSS/oficiales, categorías y guías de interés general.
 - `INSTRUCCIONES.md` — pasos que sigue la tarea programada.
 
 ## Variantes de diseño
@@ -26,3 +28,7 @@ Solo se usan fotos de dominio público, CC0 o CC BY. Se rechazan las licencias N
 ## Descarga de fotos
 
 Al actualizar `solicitudes/pendientes.json`, GitHub Actions ejecuta `scripts/descargar_fotos.py`, verifica la licencia con la API de cada proveedor, respeta sus límites y guarda las fotos en `fotos/`.
+
+## Recolección de noticias
+
+`.github/workflows/recolectar-noticias.yml` ejecuta `scripts/recolectar_noticias.py`: lee los feeds, agrupa los hechos y marca como verificados los que cuentan 2 medios independientes o 1 fuente oficial. Ventana de hasta 7 días; la edad se mide desde la primera publicación.

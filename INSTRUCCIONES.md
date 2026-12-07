@@ -13,7 +13,10 @@ programada (o «ninguno»).
 - No inventar citas, cifras ni fuentes. Atribuir lo disputado («según testigos», «según ICE»).
 - Ninguna foto engañosa: si la foto no es del hecho, etiqueta «FOTO DE ARCHIVO» y aclararlo en el texto.
 - Solo fotos con licencia permitida (dominio público, CC0, CC BY). El script ya rechaza NC, ND y SA.
-- Ahorrar uso (ver «Ahorro» abajo): máximo 6 búsquedas web por ejecución, una sola revisión visual de candidatas y una de resultados, sin subagentes.
+- Sin límite de búsquedas web: busca cuanto haga falta hasta tener K publicaciones verificadas (o agotar las fuentes). Sin subagentes. Una sola revisión visual de candidatas y una de resultados.
+- **Honestidad de fechas:** nunca presentes como actual una noticia vieja. «ÚLTIMA HORA» solo si la primera publicación tiene ≤12 h. La fecha de la imagen es la de la noticia, no la de hoy. Una noticia sin fecha comprobable no se usa.
+- Si faltan noticias verificadas, **programa las que tengas** (más las guías de interés general permitidas); nunca inventes ni rellenes con rumores para completar la cuota.
+- Mantén las 4 variantes de diseño, intervalo de 48 min y solo el canal de Facebook Dramachispa.
 - Las imágenes NO llevan créditos de foto: el crédito, la licencia y los enlaces van en el texto de Facebook.
 
 ## Pasos
@@ -24,24 +27,37 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
 
 1. **Preparar.** En la carpeta del repositorio: `git pull -q`. Siguiente variante: `python3 scripts/utilidades.py variante` (rotar 1→2→3→4 entre publicaciones).
 
-2. **Elegir K noticias nuevas.** Temas: Estados Unidos, inmigración, economía y acontecimientos virales verificables, de las últimas 24 horas (máximo 36 si es muy relevante).
-   - Usa WebSearch (y WebFetch solo si hace falta un dato). Prefiere AP, Reuters, NBC, CBS, ABC, CNN, NPR, The Washington Post, The New York Times, Univision, Telemundo y fuentes oficiales (BLS, AAA, Reserva Federal, DHS, tribunales, Registro Federal).
-   - Cada noticia necesita **2 fuentes confiables independientes** o **1 fuente oficial primaria**. Solo cuentan medios de esa lista u otros nacionales de reconocida trayectoria; no valen IBTimes, Daily Mail, tabloides, blogs, agregadores ni redes sociales. Las copias de un mismo despacho (AP o Reuters reproducido por Yahoo, MSN o canales locales) cuentan como **una sola** fuente: cita el medio original (AP, Reuters) y busca otro medio con reportería propia o el documento oficial (fallo, comunicado, informe).
-   - Antes de aceptarla: `python3 scripts/utilidades.py revisar "titular" url1 url2`. Si dice DUPLICADA, elige otra.
-   - Equilibra temas: no más de 2 noticias del mismo tema por lote.
+2. **Elegir K publicaciones nuevas** (noticias verificadas primero; guías de interés general solo si faltan).
+   - **Fuente principal: el recolector automático.** Un flujo de GitHub Actions (`Recolectar noticias`, cada 30 min) lee los feeds RSS y páginas oficiales de `config/rss.json` y guarda `noticias/candidatas.json`.
+     `python3 scripts/utilidades.py frescura` → si dice SIN_DATOS o «hace» más de 90 min, lánzalo y espera hasta 3 min:
+     `gh api -X POST repos/williammartine121-sketch/dramachispa-imagenes/actions/workflows/recolectar-noticias.yml/dispatches -f ref=main`, luego `git pull -q origin main`. Si no se puede, sigue con lo que haya y con WebSearch.
+   - **Ventana creciente (7 días).** `python3 scripts/utilidades.py noticias 24 40` (últimas 24 h). Si hay menos de K verificadas, repite con `72` y luego con `168` (7 días). Si aún faltan, completa con WebSearch (abajo). Siempre prefiere lo más reciente; no mezcles más de 2 noticias del mismo tema ni de la misma categoría (`config/categorias.json`).
+   - `python3 scripts/utilidades.py detalle ID` da las fuentes, URLs y resúmenes. **Redacta solo con hechos que aparezcan en esos títulos o resúmenes**, atribuidos al medio («según NPR»). Si el resumen no basta para afirmar un dato, no lo afirmes.
+   - **Verificación:** el recolector solo marca `verificada` si hay 2 medios independientes (AP y Reuters reproducidos por otros cuentan como uno) o 1 fuente oficial primaria (DHS, ICE, USCIS, BLS, Reserva Federal, DOJ, CDC, FDA, SEC, NASA, USGS, EIA, Casa Blanca…; siempre atribuida: «según el DHS»). Las `1_fuente` NO se publican.
+   - **WebSearch sin límite** para complementar o confirmar (AP, Reuters, NBC, CBS, ABC, CNN, NPR, The Washington Post, The New York Times, Univision, Telemundo y fuentes oficiales). Solo vale un resultado con fecha de publicación visible dentro de la ventana; no valen IBTimes, Daily Mail, tabloides, blogs, agregadores ni redes sociales. Mismas reglas de 2 fuentes o 1 oficial.
+   - Antes de aceptarla: `python3 scripts/utilidades.py revisar "titular en español" url1 url2`. Si dice DUPLICADA, elige otra.
+   - **Categorías amplias:** EE. UU., inmigración, política, economía, justicia, salud, ciencia, tecnología, clima y desastres, deportes, entretenimiento, mundo con impacto en EE. UU., latinos, educación, consumo y finanzas personales, viral verificable. Máximo 2 por categoría en cada lote mientras haya variedad.
+   - **Tratamiento según la edad de la noticia** (`ventana` del recolector):
+     · `ultima_hora` (≤12 h): puede llevar `breaking: true` si es realmente de última hora.
+     · `24h`: texto con «ayer» o «este fin de semana» según corresponda; sin «última hora».
+     · `72h` y `7d`: kick «Resumen de la semana» o la categoría; el texto dice la fecha exacta («el 3 de diciembre»); jamás «hoy», «ahora» ni «última hora».
+   - **Guías de interés general (solo si, tras todo lo anterior, faltan publicaciones):** `python3 scripts/utilidades.py evergreen 5` (máx. `max_por_lote` por lote, sin repetir antes de `repetir_cada_dias`). Son contenido útil, **no noticias**: `kick` = el de la guía, `breaking: false`, `fecha: ""`, `fuente` = la fuente oficial de la guía, `evergreen: "<id>"` en el lote; el texto usa solo los `datos` de la guía y termina con `📌 Fuente oficial: <nombre> <url>` en lugar de `📰 Fuentes`. Nunca las presentes como actualidad.
+   - **Si tras todo esto hay menos de K publicaciones verificadas, programa las que tengas** y sigue. No es un fallo ni requiere aviso al usuario; usa K' = las realmente creadas para calcular horarios.
+   - Si el recolector falla (0 feeds), anota la incidencia (paso «Problemas frecuentes») y sigue con WebSearch.
 
 3. **Fotos.**
    - Primero busca una foto ya guardada con `python3 scripts/utilidades.py fotos <palabra>` (persona, lugar o institución). No leas `fotos/indice.json` entero.
+   - Para guías de interés general y noticias genéricas, reutiliza fotos ya guardadas (etiqueta «archivo»: `archivo: true`) o pide una foto relacionada con el tema (agencia, edificio, lugar).
    - Si no hay, añade solicitudes a `solicitudes/pendientes.json` (formato del README): `wikimedia_busqueda` con términos en inglés concretos (nombre de la persona, edificio, agencia), `flickr` con la URL de una foto concreta de cuentas oficiales (ver `config/fuentes.json`) y `openverse_busqueda` como respaldo. Pide 3–4 candidatas por noticia.
    - `git add`, `git commit -m "Solicitud de fotos"`, `git push`. Espera al flujo de GitHub Actions: consulta `https://api.github.com/repos/williammartine121-sketch/dramachispa-imagenes/actions/runs?per_page=1` cada 30 s, hasta 8 min. Luego `git pull`.
    - Revisa `solicitudes/resultados.json`, crea una hoja de contacto con las candidatas descargadas (`python3 scripts/utilidades.py hoja /tmp/candidatas.jpg fotos/...`) y mírala **una vez** con Read. Elige la foto relevante y que no induzca a error. Si ninguna sirve, cambia de noticia.
 
 4. **Diseño.** Crea `lotes/AAAA-MM-DD-HHMM.json` con un elemento por publicación:
-   `slug, variante, foto, pos, breaking, archivo, kick, h, fs, fuente, fecha, urls_fuentes, texto`.
+   `slug, variante, foto, pos, breaking, archivo, kick, h, fs, fuente, fecha, urls_fuentes, categoria, evergreen (solo guías), texto`.
    - `h`: titular en español, impactante pero exacto, 8–14 palabras, una o dos palabras clave en `<em>` (amarillo).
-   - `breaking: true` solo si la noticia es de las últimas 12 horas y es realmente de última hora.
+   - `breaking: true` solo si la noticia tiene ≤12 h (`ventana` = `ultima_hora`) y es realmente de última hora; nunca en `72h`/`7d` ni en guías.
    - `archivo: true` siempre que la foto no sea del hecho.
-   - `fecha`: la de hoy, formato «6 dic. 2026».
+   - `fecha`: la de la **primera publicación de la noticia** (no la de hoy), formato «6 dic. 2026»; vacía en las guías.
    - Renderiza: `python3 scripts/renderizar.py lotes/ARCHIVO.json`. Crea una hoja de contacto de los PNG y revísala **una vez**: el titular no debe cortarse ni tapar caras. Corrige y vuelve a renderizar solo si hace falta.
 
 5. **Texto para Facebook (`texto`).** Español neutro, 90–160 palabras: emoji y gancho en la primera línea; 2–3 párrafos cortos con los hechos verificados y su atribución; una pregunta para comentarios; luego
@@ -51,9 +67,9 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
 6. **Subir a GitHub.** `git add -A && git commit -m "Lote AAAA-MM-DD-HHMM" && git push`. Comprueba que cada imagen responde 200 en
    `https://raw.githubusercontent.com/williammartine121-sketch/dramachispa-imagenes/main/publicaciones/<lote>/<slug>.png`.
 
-7. **Comprobar la cola otra vez** con `list_posts` (status scheduled, canal de Dramachispa). Recalcula K = 10 − N; si ya hay 10, no crees nada. No crees una publicación si su imagen o su titular ya están en la cola.
+7. **Comprobar la cola otra vez** con `list_posts` (status scheduled, canal de Dramachispa). Recalcula K = 10 − N; si ya hay 10, no crees nada. Si hay menos publicaciones que K, programa las que tengas. No crees una publicación si su imagen o su titular ya están en la cola.
 
-   **Crear en Buffer.** Horarios: `python3 scripts/utilidades.py horarios <dueAt_ultima_o_ninguno> K`.
+   **Crear en Buffer.** Horarios: `python3 scripts/utilidades.py horarios <dueAt_ultima_o_ninguno> K'` (K' = publicaciones realmente creadas; puede ser menor que K).
    Para cada publicación, `create_post` con: `channelId` del canal de Dramachispa, `schedulingType: "automatic"`,
    `metadata: {"facebook": {"type": "post"}}`, la imagen (`assets[0].image.url` = enlace raw, `altText` descriptivo), `text` = `texto`.
    - MODO ACTIVO: `mode: "customScheduled"`, `dueAt` = el horario que toca.
@@ -61,21 +77,27 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    Guarda en el lote `buffer_id` y `programada` de cada publicación.
 
 8. **Cerrar.** `python3 scripts/utilidades.py historial lotes/ARCHIVO.json`, `python3 scripts/utilidades.py liberar`, `git add -A`, `git commit`, `git push`. Si algo falló a mitad, libera igualmente el bloqueo antes de terminar.
-   Respuesta final: una sola línea («Lote listo: K publicaciones, cola en N»). Solo si algo requiere al usuario,
+   Respuesta final: una sola línea («Lote listo: X noticias + Y guías, cola en N»). Crear menos de K por falta de noticias verificadas NO requiere aviso. Aviso solo si se crea 0 y la cola queda vacía. Solo si algo requiere al usuario,
    empezar con «⚠️ ACCIÓN NECESARIA» y explicar qué hacer.
 
-## Ahorro
+## Ahorro (sin sacrificar cobertura)
 
-- No leas archivos grandes enteros (índice de fotos, historial, resultados): usa los comandos de `scripts/utilidades.py` o `tail`/`grep`.
-- Busca noticias con pocas consultas amplias (por ejemplo «immigration news today», «US economy news today», «viral news US today») y abre una página solo si falta un dato clave.
+- No leas archivos grandes enteros (`noticias/candidatas.json`, índice de fotos, historial, resultados): usa `utilidades.py noticias|detalle|fotos|evergreen`, `tail` o `grep`.
 - Pide todas las fotos del lote en una sola solicitud y revisa todas las candidatas en una sola hoja de contacto.
 - Un solo lote, un solo renderizado, un solo push de imágenes.
 - No vuelvas a leer este archivo durante la ejecución.
+
+## Recolector automático (referencia)
+
+- `config/rss.json`: feeds y páginas oficiales (se pueden añadir o quitar sin tocar código). `config/categorias.json`: categorías. `config/evergreen.json`: guías de interés general.
+- `scripts/recolectar_noticias.py` + `.github/workflows/recolectar-noticias.yml` (cada 30 min y al editar esos archivos). Resultado en `noticias/candidatas.json`; el estado de cada feed en `noticias/estado_fuentes.json`.
+- Un feed caído no detiene a los demás. Si varios feeds fallan siempre, quítalos o corrige su URL en `config/rss.json` (el workflow se vuelve a ejecutar solo).
 
 ## Problemas frecuentes
 
 - **Buffer rechaza por límite de cola (10 en el plan gratuito):** crea solo las que quepan; no es un problema para el usuario.
 - **Buffer pide reconectar o un permiso:** «⚠️ ACCIÓN NECESARIA: vuelve a conectar Buffer».
 - **GitHub rechaza el push (403):** «⚠️ ACCIÓN NECESARIA: revisa el acceso de la app de Claude al repositorio».
+- **El recolector no funciona (0 feeds o SIN_DATOS tras lanzarlo):** sigue con WebSearch, anota `sin_recolector` en `historial/incidencias.json` y avisa solo si es la tercera seguida.
 - **Las fotos no se descargan:** reutiliza fotos guardadas pertinentes; si no hay, crea menos publicaciones, anota la incidencia en `historial/incidencias.json` (fecha y tipo) y avisa solo si es la tercera seguida.
 - **Límite de uso de Claude alcanzado:** la ejecución termina sola; la siguiente retoma la cola.

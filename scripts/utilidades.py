@@ -9,6 +9,10 @@
   bloquear / liberar             -> evita dos ejecuciones a la vez (bloqueo de 55 min en estado/bloqueo.json)
   fotos palabra1 palabra2 ...    -> busca en fotos/indice.json sin leerlo entero
   credito ID_FOTO [archivo]      -> línea de crédito lista para el texto de Facebook
+  noticias [horas] [max] [cat]   -> lista compacta de noticias VERIFICADAS de noticias/candidatas.json (horas: 24, 72 o 168)
+  detalle ID                     -> fuentes, URLs y resúmenes de una noticia candidata (para redactar sin inventar)
+  evergreen [cantidad]           -> guías de interés general disponibles (config/evergreen.json), sin repetir
+  frescura                       -> hace cuánto se recolectaron las noticias y cuántos feeds funcionaron
 """
 import json, re, sys, pathlib, unicodedata
 from datetime import datetime, timedelta, timezone
@@ -75,6 +79,7 @@ def historial(lote):
     for p in datos:
         hist.append({"fecha": datetime.now(TZ).isoformat(timespec="minutes"), "titular": re.sub(r"<[^>]+>", "", p["h"]),
                      "fuentes": p.get("urls_fuentes", []), "foto": p["foto"], "variante": p.get("variante"),
+                     "categoria": p.get("categoria"), "evergreen": p.get("evergreen"),
                      "buffer_id": p.get("buffer_id"), "programada": p.get("programada")})
     HIST.write_text(json.dumps(hist[-3000:], ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"historial: {len(hist)} noticias")
@@ -125,8 +130,71 @@ def credito(fid, archivo="si"):
         print(f"{pref}: {v['autor']} / {NOMBRES.get(v['proveedor'], v['proveedor'])}, licencia {lic} ({v.get('url_licencia','')}). Original: {v.get('pagina','')}")
 
 
+NOT = RAIZ / "noticias" / "candidatas.json"
+
+
+def _cand():
+    if not NOT.exists():
+        print("SIN_DATOS: aún no hay noticias/candidatas.json (ejecuta el workflow «Recolectar noticias»)"); sys.exit(4)
+    return json.loads(NOT.read_text(encoding="utf-8"))
+
+
+def noticias(horas="168", maximo="40", cat=None):
+    d = _cand()
+    lim = float(horas)
+    print(f"# generado {d['generado']} · feeds {d['feeds_ok']}/{d['feeds_total']} · verificadas {d['verificadas']} (ventana máx {lim:.0f} h)")
+    n = 0
+    usados = set()
+    for h in (json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else []):
+        usados.update(h.get("fuentes", []))
+    for x in d["noticias"]:
+        if not x["verificada"] or x["edad_horas"] > lim or (cat and cat.lower() not in x["categoria"].lower()):
+            continue
+        if any(f["url"] in usados for f in x["fuentes"]):
+            continue
+        print(f"{x['id']} | {x['edad_horas']:>5.1f} h | {x['ventana']:<11} | {x['nivel']:<9} | {x['categoria']:<18} | {x['titular_en'][:110]} | {', '.join(f['medio'] for f in x['fuentes'])}")
+        n += 1
+        if n >= int(maximo):
+            break
+    if n == 0:
+        print("NINGUNA verificada en esa ventana")
+
+
+def detalle(nid):
+    for x in _cand()["noticias"]:
+        if x["id"] == nid:
+            print(json.dumps(x, ensure_ascii=False, indent=1)); return
+    print("no encontrada")
+
+
+def evergreen(cantidad="5"):
+    cfg = json.loads((RAIZ / "config" / "evergreen.json").read_text(encoding="utf-8"))
+    hist = json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else []
+    ultimo = {h["evergreen"]: h["fecha"] for h in hist if h.get("evergreen")}
+    ahora = datetime.now(TZ)
+    libres = []
+    for g in cfg["guias"]:
+        u = ultimo.get(g["id"])
+        dias = (ahora - datetime.fromisoformat(u)).days if u else 10**6
+        if dias >= cfg["repetir_cada_dias"]:
+            libres.append((dias, g))
+    libres.sort(key=lambda t: -t[0])
+    print(f"# máx. {cfg['max_por_lote']} guías por lote; se ofrecen las que llevan más tiempo sin usarse")
+    for _, g in libres[: int(cantidad)]:
+        print(json.dumps(g, ensure_ascii=False))
+    if not libres:
+        print("NINGUNA guía disponible (todas usadas hace menos de %d días)" % cfg["repetir_cada_dias"])
+
+
+def frescura():
+    d = _cand()
+    edad = (datetime.now(timezone.utc) - datetime.fromisoformat(d["generado"])).total_seconds() / 60
+    print(f"recolectado hace {edad:.0f} min · feeds {d['feeds_ok']}/{d['feeds_total']} · verificadas {d['verificadas']}")
+
+
 if __name__ == "__main__":
     c, a = sys.argv[1], sys.argv[2:]
     {"horarios": lambda: horarios(a[0], a[1]), "revisar": lambda: revisar(a[0], a[1:]),
      "hoja": lambda: hoja(a[0], a[1:]), "historial": lambda: historial(a[0]), "variante": variante,
-     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"]))}[c]()
+     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"])),
+     "noticias": lambda: noticias(*a), "detalle": lambda: detalle(a[0]), "evergreen": lambda: evergreen(*a), "frescura": frescura}[c]()
