@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Comprueba que las URL de fuentes de config/evergreen.json y config/contexto.json respondan (200).
+"""Comprueba que las URL de fuentes de config/evergreen.json y config/contexto.json existan (200; 401/403/429 = bloquea bots, se da por buena).
 
 Resultado: noticias/estado_urls.json. Una URL rota no debe citarse en publicaciones: el agente consulta
 `python3 scripts/utilidades.py urls` y evita las marcadas como rotas (o la sustituye tras verificarla).
@@ -37,14 +37,15 @@ def main():
     todas = urls()
     with cf.ThreadPoolExecutor(max_workers=6) as ex:
         res = list(ex.map(probar, todas))
-    estado = {u: {"id": todas[u], "ok": c == 200, "codigo": c, "error": e} for u, c, e in res}
+    # 403/401/429 = el sitio oficial bloquea bots de centros de datos: la página existe, no se puede comprobar desde aquí
+    estado = {u: {"id": todas[u], "ok": c in (200, 401, 403, 429), "codigo": c, "error": e, "verificada_200": c == 200} for u, c, e in res}
     salida = RAIZ / "noticias" / "estado_urls.json"
     salida.parent.mkdir(exist_ok=True)
     previo = json.loads(salida.read_text(encoding="utf-8")).get("urls") if salida.exists() else None
     if previo != estado:
         salida.write_text(json.dumps({"generado": datetime.now(timezone.utc).isoformat(timespec="minutes"), "urls": estado}, ensure_ascii=False, indent=1), encoding="utf-8")
     rotas = [u for u, v in estado.items() if not v["ok"]]
-    print(f"URLs ok: {len(estado) - len(rotas)}/{len(estado)}")
+    print(f"URLs ok: {len(estado) - len(rotas)}/{len(estado)} (200 confirmado: {sum(v['verificada_200'] for v in estado.values())})")
     for u in rotas:
         print("  ROTA", u, estado[u]["codigo"], estado[u]["error"])
 
