@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T00:27+00:00",
+ "generado": "2026-12-07T00:29+00:00",
  "feeds": {
   "npr-news": {
    "ok": true,
@@ -96,11 +96,6 @@
    "items": 25,
    "error": null
   },
-  "nbc-latino": {
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
-  },
   "cnn-top": {
    "ok": true,
    "items": 37,
@@ -166,11 +161,6 @@
    "items": 38,
    "error": null
   },
-  "nyt-deportes": {
-   "ok": false,
-   "items": 0,
-   "error": null
-  },
   "bbc-eeuu": {
    "ok": true,
    "items": 33,
@@ -216,11 +206,6 @@
    "items": 27,
    "error": null
   },
-  "usat-nacion": {
-   "ok": false,
-   "items": 0,
-   "error": "ParseError: syntax error: line 1, column 0"
-  },
   "latimes": {
    "ok": true,
    "items": 40,
@@ -244,7 +229,7 @@
   "ice": {
    "ok": false,
    "items": 0,
-   "error": "HTTPError: HTTP Error 404: Not Found"
+   "error": null
   },
   "uscis": {
    "ok": false,
@@ -278,7 +263,7 @@
   },
   "nasa": {
    "ok": true,
-   "items": 10,
+   "items": 7,
    "error": null
   },
   "usgs-sismos": {

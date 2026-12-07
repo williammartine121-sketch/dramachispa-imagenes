@@ -1,8 +1,8 @@
 {
- "generado": "2026-12-07T00:27+00:00",
+ "generado": "2026-12-07T00:29+00:00",
  "ventana_dias": 7,
  "feeds_ok": 52,
- "feeds_total": 58,
+ "feeds_total": 55,
  "verificadas": 115,
  "noticias": [
   {
@@ -31,7 +31,7 @@
    "titular_en": "M 4.0 - 7 km WSW of Manhattan Beach, CA",
    "categoria": "Clima y desastres",
    "primera_publicacion": "2026-12-06T21:55+00:00",
-   "edad_horas": 2.5,
+   "edad_horas": 2.6,
    "ventana": "ultima_hora",
    "nivel": "oficial",
    "verificada": true,
@@ -52,7 +52,7 @@
    "titular_en": "Schumer’s Retirement Sharpens a Dilemma for Ocasio-Cortez: Run for Senate or President?",
    "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T20:31+00:00",
-   "edad_horas": 3.9,
+   "edad_horas": 4.0,
    "ventana": "ultima_hora",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -117,50 +117,11 @@
    ]
   },
   {
-   "id": "8fddb83a77",
-   "titular_en": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-   "categoria": "EE. UU.",
-   "primera_publicacion": "2026-12-06T17:13+00:00",
-   "edad_horas": 7.2,
-   "ventana": "ultima_hora",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
-     "titulo": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
-     "resumen": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-     "publicado": "2026-12-06T17:13+00:00"
-    },
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098",
-     "titulo": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
-     "resumen": "DOHA, Qatar — A skyscraper in Saudi Arabia’s capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
-     "publicado": "2026-12-06T17:20+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/skyscraper-saudi-arabias-capital-hit-attack-claimed-iran-138703931",
-     "titulo": "Skyscraper in Saudi capital hit by Iran-backed Houthis",
-     "resumen": "The drone attack escalates tensions in the latest front in the Iran war.",
-     "publicado": "2026-12-06T19:38+00:00"
-    }
-   ]
-  },
-  {
    "id": "2c0a665b03",
    "titular_en": "A timeline of Chuck Schumer’s five-decade political career",
    "categoria": "Política",
    "primera_publicacion": "2026-12-06T15:55+00:00",
-   "edad_horas": 8.5,
+   "edad_horas": 8.6,
    "ventana": "ultima_hora",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -188,9 +149,9 @@
   {
    "id": "62c8108e54",
    "titular_en": "Todd Blanche says he doesn’t believe Jensen Huang, Nvidia broke laws: Full interview",
-   "categoria": "Inmigración",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T14:42+00:00",
-   "edad_horas": 9.7,
+   "edad_horas": 9.8,
    "ventana": "ultima_hora",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -212,24 +173,6 @@
      "titulo": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
      "resumen": "The attorney general's assertion comes days after Huang faced a bipartisan grilling in the Senate over an affair with an executive who national security experts allege is a Chinese spy.",
      "publicado": "2026-12-06T16:58+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
-     "titulo": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
-     "resumen": "“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.",
-     "publicado": "2026-12-06T18:07+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/ag-todd-blanche-says-hes-seen-no-evidence-nvidias-jensen-huang-has-been-offered-a-pardon/",
-     "titulo": "AG Todd Blanche says he's seen \"no evidence\" Nvidia's Jensen Huang has been offered a pardon",
-     "resumen": "Days after Nvidia CEO Jensen Huang faced hostile lawmakers from both parties on Capitol Hill, Attorney General Todd Blanche told \"Face the Nation with Margaret Brennan\" that he has \"no evidence\" that Huang has been offered a pardon or a shield from prosecution. Jensen Huang has not been charged with any crimes, and President Trump has said he believes he did nothing wrong.",
-     "publicado": "2026-12-06T18:14+00:00"
     }
    ]
   },
@@ -363,27 +306,6 @@
    ]
   },
   {
-   "id": "3308a36f55",
-   "titular_en": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-   "categoria": "Ciencia",
-   "primera_publicacion": "2026-12-06T05:05+00:00",
-   "edad_horas": 19.4,
-   "ventana": "24h",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NASA",
-     "grupo": "nasa",
-     "tipo": "oficial",
-     "url": "https://science.nasa.gov/image-article/apod-2026-december-6-parker-sounds-of-the-solar-wind/",
-     "titulo": "APOD: 2026 December 6: Parker: Sounds of the Solar Wind",
-     "resumen": "APOD Science APOD APOD: 2026 December 6: Parker:… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. To view this […]",
-     "publicado": "2026-12-06T05:05+00:00"
-    }
-   ]
-  },
-  {
    "id": "f2429ec690",
    "titular_en": "M 7.4 - 295 km ESE of Attu Station, Alaska",
    "categoria": "Clima y desastres",
@@ -409,7 +331,7 @@
    "titular_en": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
    "categoria": "Clima y desastres",
    "primera_publicacion": "2026-12-06T03:07+00:00",
-   "edad_horas": 21.3,
+   "edad_horas": 21.4,
    "ventana": "24h",
    "nivel": "oficial",
    "verificada": true,
@@ -422,27 +344,6 @@
      "titulo": "M 5.2 - 33 km WSW of Nanwalek, Alaska",
      "resumen": "ShakeMap - IV DYFI? - V Time 2026-12-02 02:57:25 UTC 2026-12-02 02:57:25 UTC at epicenter Location 59.243°N 152.470°W Depth 69.70 km (43.31 mi)",
      "publicado": "2026-12-06T03:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a5dbee0adc",
-   "titular_en": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
-   "categoria": "Clima y desastres",
-   "primera_publicacion": "2026-12-06T02:24+00:00",
-   "edad_horas": 22.0,
-   "ventana": "24h",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "USGS",
-     "grupo": "usgs",
-     "tipo": "oficial",
-     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
-     "titulo": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
-     "resumen": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-11-30 13:36:01 UTC 2026-11-30 13:36:01 UTC at epicenter Location 16.475°N 93.598°W Depth 138.61 km (86.13 mi)",
-     "publicado": "2026-12-06T02:24+00:00"
     }
    ]
   },
@@ -477,11 +378,32 @@
    ]
   },
   {
+   "id": "a5dbee0adc",
+   "titular_en": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+   "categoria": "Clima y desastres",
+   "primera_publicacion": "2026-12-06T02:24+00:00",
+   "edad_horas": 22.1,
+   "ventana": "24h",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "USGS",
+     "grupo": "usgs",
+     "tipo": "oficial",
+     "url": "https://earthquake.usgs.gov/earthquakes/eventpage/us6000uei4",
+     "titulo": "M 6.8 - 4 km ESE of Nueva Palestina, Mexico",
+     "resumen": "PAGER - GREEN ShakeMap - V DYFI? - V Time 2026-11-30 13:36:01 UTC 2026-11-30 13:36:01 UTC at epicenter Location 16.475°N 93.598°W Depth 138.61 km (86.13 mi)",
+     "publicado": "2026-12-06T02:24+00:00"
+    }
+   ]
+  },
+  {
    "id": "2a2dd950c3",
    "titular_en": "President Trump Delivers Historic Investment in American Technological Dominance",
    "categoria": "Política",
    "primera_publicacion": "2026-12-06T01:55+00:00",
-   "edad_horas": 22.5,
+   "edad_horas": 22.6,
    "ventana": "24h",
    "nivel": "oficial",
    "verificada": true,
@@ -532,7 +454,7 @@
    "titular_en": "Downing of U.S. fighter jet under investigation as friendly fire incident",
    "categoria": "Política",
    "primera_publicacion": "2026-12-05T22:49+00:00",
-   "edad_horas": 25.6,
+   "edad_horas": 25.7,
    "ventana": "72h",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -562,7 +484,7 @@
    "titular_en": "M 6.4 - Fiji region",
    "categoria": "Clima y desastres",
    "primera_publicacion": "2026-12-05T22:24+00:00",
-   "edad_horas": 26.0,
+   "edad_horas": 26.1,
    "ventana": "72h",
    "nivel": "oficial",
    "verificada": true,
@@ -583,7 +505,7 @@
    "titular_en": "Soldiers told to film multiple angles of Nidal Hassan execution",
    "categoria": "Entretenimiento",
    "primera_publicacion": "2026-12-05T21:37+00:00",
-   "edad_horas": 26.8,
+   "edad_horas": 26.9,
    "ventana": "72h",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -609,9 +531,39 @@
    ]
   },
   {
+   "id": "f92b1f1ad1",
+   "titular_en": "US Embassy warns that violent gang planning attacks in Guatemala City",
+   "categoria": "Mundo",
+   "primera_publicacion": "2026-12-05T21:17+00:00",
+   "edad_horas": 27.2,
+   "ventana": "72h",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/wireStory/us-embassy-warns-violent-gang-planning-attacks-guatemala-138694108",
+     "titulo": "US Embassy warns that violent gang planning attacks in Guatemala City",
+     "resumen": "The U.S. Embassy says it has received “specific and credible” information that a violent gang is planning to attack bars and nightclubs in certain parts of Guatemala City",
+     "publicado": "2026-12-05T21:17+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/",
+     "titulo": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
+     "resumen": "The U.S. Embassy said credible intelligence indicated that the MS-13 gang was plotting attacks in several areas of Guatemala's capital.",
+     "publicado": "2026-12-05T22:04+00:00"
+    }
+   ]
+  },
+  {
    "id": "5a3726782f",
    "titular_en": "Luigi Mangione's lawyers ask for 25-year maximum prison sentence",
-   "categoria": "Salud",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-05T20:46+00:00",
    "edad_horas": 27.7,
    "ventana": "72h",
@@ -635,6 +587,45 @@
      "titulo": "Luigi Mangione’s legal team requests 25-year sentence",
      "resumen": "Lawyers for Luigi Mangione, ​the man who admitted to stalking and fatally shooting UnitedHealthcare CEO Brian Thompson on a ‌Manhattan sidewalk, urged a judge to sentence him to no more than 25 years in prison in a new court filing. NBC News’ Emilie Ikeda reports.",
      "publicado": "2026-12-05T23:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8e25c49521",
+   "titular_en": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+   "categoria": "Mundo",
+   "primera_publicacion": "2026-12-05T19:14+00:00",
+   "edad_horas": 29.2,
+   "ventana": "72h",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/wireStory/saudi-arabia-accuses-houthis-port-attack-mideast-news-138686983",
+     "titulo": "Saudi Arabia accuses Houthis of port attack, and other Mideast news",
+     "resumen": "Saudi Arabia and Houthi rebels have traded strikes, escalating tensions in the region",
+     "publicado": "2026-12-05T19:14+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis",
+     "titulo": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
+     "resumen": "A skyscraper in Saudi Arabia's capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+     "publicado": "2026-12-06T17:13+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/world/iran/skyscraper-saudi-arabias-capital-hit-rcna613098",
+     "titulo": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
+     "resumen": "DOHA, Qatar — A skyscraper in Saudi Arabia’s capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
+     "publicado": "2026-12-06T17:20+00:00"
     }
    ]
   },
@@ -734,6 +725,36 @@
      "titulo": "New Yorkers march to honour immigrant chef killed in subway attack",
      "resumen": "Liang Jie Cai, a 42-year-old chef and Chinese immigrant, was riding the train home from work in November when three teenagers attacked him.",
      "publicado": "2026-12-06T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca25328ef1",
+   "titular_en": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-05T06:51+00:00",
+   "edad_horas": 41.6,
+   "ventana": "72h",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/army-firing-squad-set-execute-nidal-hasan-fatally-138685272",
+     "titulo": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
+     "resumen": "The U.S. Army plans to execute former Maj. Nidal Hasan by firing squad at Fort Hood",
+     "publicado": "2026-12-05T06:51+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/national-security/fort-hood-gunman-set-executed-firing-squad-site-2009-mass-shooting-rcna612830",
+     "titulo": "Fort Hood gunman Nidal Hasan executed by firing squad at site of 2009 mass shooting",
+     "resumen": "Former Army Maj. Nidal Hasan set to be executed by firing squad Saturday at Fort Hood",
+     "publicado": "2026-12-05T10:00+00:00"
     }
    ]
   },
@@ -868,7 +889,7 @@
    "titular_en": "NATIONAL PEARL HARBOR REMEMBRANCE DAY, 2026",
    "categoria": "Política",
    "primera_publicacion": "2026-12-05T02:12+00:00",
-   "edad_horas": 46.2,
+   "edad_horas": 46.3,
    "ventana": "72h",
    "nivel": "oficial",
    "verificada": true,
@@ -1021,7 +1042,7 @@
    "titular_en": "Trump posthumously pardons jazz legend Billie Holiday",
    "categoria": "Justicia",
    "primera_publicacion": "2026-12-04T21:55+00:00",
-   "edad_horas": 50.5,
+   "edad_horas": 50.6,
    "ventana": "72h",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -1088,7 +1109,7 @@
   {
    "id": "e07eb4efb8",
    "titular_en": "Presidential Message on Hanukkah",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Política",
    "primera_publicacion": "2026-12-04T20:00+00:00",
    "edad_horas": 52.5,
    "ventana": "72h",
@@ -1111,7 +1132,7 @@
    "titular_en": "Trump Administration Purges Tens of Thousands of Unqualified Illegal Alien Truck Drivers from America’s Highways",
    "categoria": "Inmigración",
    "primera_publicacion": "2026-12-04T19:49+00:00",
-   "edad_horas": 52.6,
+   "edad_horas": 52.7,
    "ventana": "72h",
    "nivel": "oficial",
    "verificada": true,
@@ -1132,7 +1153,7 @@
    "titular_en": "Federal government fights back against John Wayne Airport renaming",
    "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-04T19:00+00:00",
-   "edad_horas": 53.4,
+   "edad_horas": 53.5,
    "ventana": "72h",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -1154,27 +1175,6 @@
      "titulo": "Trump fires back with executive actions after John Wayne’s name removed from airport",
      "resumen": "The president signed an executive order renaming San Bernardino National Forest after the late film star, and said the FAA would still call it John Wayne Airport.",
      "publicado": "2026-12-05T03:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "25eda718e2",
-   "titular_en": "Artemis III Crew Inspects Orion",
-   "categoria": "Ciencia",
-   "primera_publicacion": "2026-12-04T17:19+00:00",
-   "edad_horas": 55.1,
-   "ventana": "72h",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NASA",
-     "grupo": "nasa",
-     "tipo": "oficial",
-     "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
-     "titulo": "Artemis III Crew Inspects Orion",
-     "resumen": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
-     "publicado": "2026-12-04T17:19+00:00"
     }
    ]
   },
@@ -1214,6 +1214,27 @@
      "titulo": "Judge allows Kennedy Center closure, but Trump seeks 'recognition' before renovations",
      "resumen": "The judge said the 55-year-old structure is sorely in need of repair.",
      "publicado": "2026-12-04T20:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "25eda718e2",
+   "titular_en": "Artemis III Crew Inspects Orion",
+   "categoria": "Ciencia",
+   "primera_publicacion": "2026-12-04T17:19+00:00",
+   "edad_horas": 55.2,
+   "ventana": "72h",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NASA",
+     "grupo": "nasa",
+     "tipo": "oficial",
+     "url": "https://www.nasa.gov/image-article/artemis-iii-crew-inspects-orion/",
+     "titulo": "Artemis III Crew Inspects Orion",
+     "resumen": "In this Nov. 17, 2026, photo, NASA astronauts Randy Bresnick (left) and Frank Rubio (middle left), ESA (European Space Agency) astronaut Luca Parmitano (middle right), and NASA astronaut Andre Douglas (right) smile as they inspect an Orion spacecraft window panel. During the Artemis III mission, the crew members will conduct critical rendezvous and docking tests […]",
+     "publicado": "2026-12-04T17:19+00:00"
     }
    ]
   },
@@ -1309,7 +1330,7 @@
    "titular_en": "NASA Volunteers Tracked Artemis II, Could Help Future Missions",
    "categoria": "Ciencia",
    "primera_publicacion": "2026-12-04T15:01+00:00",
-   "edad_horas": 57.4,
+   "edad_horas": 57.5,
    "ventana": "72h",
    "nivel": "oficial",
    "verificada": true,
@@ -1330,7 +1351,7 @@
    "titular_en": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
    "categoria": "Economía",
    "primera_publicacion": "2026-12-04T13:55+00:00",
-   "edad_horas": 58.5,
+   "edad_horas": 58.6,
    "ventana": "72h",
    "nivel": "oficial",
    "verificada": true,
@@ -1349,7 +1370,7 @@
   {
    "id": "cc2a53070d",
    "titular_en": "US unexpectedly lost 6,000 jobs in November, a stark contrast to economists’ predictions",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-04T13:41+00:00",
    "edad_horas": 58.8,
    "ventana": "72h",
@@ -1379,9 +1400,9 @@
   {
    "id": "609ca8f1b2",
    "titular_en": "Major Economic Indicators Latest Numbers",
-   "categoria": "Inmigración",
+   "categoria": "Economía",
    "primera_publicacion": "2026-12-04T13:31+00:00",
-   "edad_horas": 58.9,
+   "edad_horas": 59.0,
    "ventana": "72h",
    "nivel": "oficial",
    "verificada": true,
@@ -1423,7 +1444,7 @@
    "titular_en": "Congress Isn’t Done With Jensen Huang",
    "categoria": "Tecnología",
    "primera_publicacion": "2026-12-04T12:55+00:00",
-   "edad_horas": 59.5,
+   "edad_horas": 59.6,
    "ventana": "72h",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -1493,7 +1514,7 @@
   {
    "id": "87a68dec7d",
    "titular_en": "Contractor Pleads Guilty to Conspiracy Involving Wire Fraud, Money Laundering, Bribery, and Bid Rigging Related to Information Technology Contracts for the U.S. Air Force",
-   "categoria": "Deportes",
+   "categoria": "Consumo y finanzas personales",
    "primera_publicacion": "2026-12-04T12:00+00:00",
    "edad_horas": 60.5,
    "ventana": "72h",
@@ -1514,7 +1535,7 @@
   {
    "id": "823c1e43b4",
    "titular_en": "DOJ Fraud Division, FBI Efforts Lead to Arrests in Kenya of Fraudsters Tied to “Ghost Student” Fraud Scheme",
-   "categoria": "Inmigración",
+   "categoria": "Consumo y finanzas personales",
    "primera_publicacion": "2026-12-04T12:00+00:00",
    "edad_horas": 60.5,
    "ventana": "72h",
@@ -1586,7 +1607,7 @@
   {
    "id": "9b54d31a25",
    "titular_en": "Los Angeles-Area Doctor Pleads Guilty to $10M Hospice Fraud Scheme Targeting Medicare",
-   "categoria": "Inmigración",
+   "categoria": "Salud",
    "primera_publicacion": "2026-12-04T12:00+00:00",
    "edad_horas": 60.5,
    "ventana": "72h",
@@ -1762,7 +1783,7 @@
    "titular_en": "Major Storm Soaks Southern California",
    "categoria": "Clima y desastres",
    "primera_publicacion": "2026-12-04T05:01+00:00",
-   "edad_horas": 67.4,
+   "edad_horas": 67.5,
    "ventana": "72h",
    "nivel": "oficial",
    "verificada": true,
@@ -1788,30 +1809,9 @@
    ]
   },
   {
-   "id": "0657bb1c4d",
-   "titular_en": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-   "categoria": "Ciencia",
-   "primera_publicacion": "2026-12-04T05:05+00:00",
-   "edad_horas": 67.4,
-   "ventana": "72h",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NASA",
-     "grupo": "nasa",
-     "tipo": "oficial",
-     "url": "https://science.nasa.gov/image-article/apod-2026-december-4-northern-mercury-from-bepicolombo/",
-     "titulo": "APOD: 2026 December 4 – Northern Mercury from BepiColombo",
-     "resumen": "APOD Science APOD APOD: 2026 December 4 –… Today’s APOD Archive Submissions Index Search Calendar RSS Education About Discuss APOD Astronomy Picture of the Day Discover the cosmos! Each day a different image or photograph of our fascinating universe is featured, along with a brief explanation written by a professional astronomer. Northern Mercury from […]",
-     "publicado": "2026-12-04T05:05+00:00"
-    }
-   ]
-  },
-  {
    "id": "a675c70bf9",
    "titular_en": "Democrat wins after House recount in Minnesota, pushing the party’s majority to 260 seats",
-   "categoria": "Inmigración",
+   "categoria": "Educación",
    "primera_publicacion": "2026-12-04T00:58+00:00",
    "edad_horas": 71.5,
    "ventana": "72h",
@@ -1862,7 +1862,7 @@
   {
    "id": "a117f259b5",
    "titular_en": "NASA Contractor Steals Moon Rover Wheel to Sell It on Facebook",
-   "categoria": "Ciencia",
+   "categoria": "Inmigración",
    "primera_publicacion": "2026-12-03T22:06+00:00",
    "edad_horas": 74.4,
    "ventana": "7d",
@@ -2018,7 +2018,7 @@
   {
    "id": "4f12a5f61e",
    "titular_en": "Department of Justice Super Intelligence Task Force Issues Guidance for Corporate Compliance",
-   "categoria": "Inmigración",
+   "categoria": "Justicia",
    "primera_publicacion": "2026-12-03T12:00+00:00",
    "edad_horas": 84.5,
    "ventana": "7d",
@@ -2039,7 +2039,7 @@
   {
    "id": "5a6953724c",
    "titular_en": "The Department of Justice Files Complaint Against the State of Illinois for a Second Time to Challenge Its Renewed Attempt to Provide In-State Tuition to Illegal Aliens",
-   "categoria": "Inmigración",
+   "categoria": "Justicia",
    "primera_publicacion": "2026-12-03T12:00+00:00",
    "edad_horas": 84.5,
    "ventana": "7d",
@@ -2081,7 +2081,7 @@
   {
    "id": "8470e659f5",
    "titular_en": "Jensen Huang Faces Senate Grilling in First Public Testimony",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Tecnología",
    "primera_publicacion": "2026-12-03T10:04+00:00",
    "edad_horas": 86.4,
    "ventana": "7d",
@@ -2143,7 +2143,7 @@
    "titular_en": "TDS in Action: Democrat Governors Block Student Scholarships and Foster Kids’ Savings",
    "categoria": "Política",
    "primera_publicacion": "2026-12-03T00:49+00:00",
-   "edad_horas": 95.6,
+   "edad_horas": 95.7,
    "ventana": "7d",
    "nivel": "oficial",
    "verificada": true,
@@ -2160,30 +2160,9 @@
    ]
   },
   {
-   "id": "0c068dd402",
-   "titular_en": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
-   "categoria": "Política",
-   "primera_publicacion": "2026-12-03T00:13+00:00",
-   "edad_horas": 96.2,
-   "ventana": "7d",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "Casa Blanca",
-     "grupo": "casa",
-     "tipo": "oficial",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
-     "titulo": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
-     "resumen": "In 1823, with America rising to become a superpower and the leader of the Western Hemisphere, President James Monroe proudly proclaimed what the world now knows to be an indisputable fact: The United States of America will never waver in defending its freedoms, citizens, and national sovereignty from foreign interference. As we mark the 203rd […] The post Presidential Message on the 203rd Anniversary of the Monroe Do",
-     "publicado": "2026-12-03T00:13+00:00"
-    }
-   ]
-  },
-  {
    "id": "8725f3fb91",
    "titular_en": "First Lady Melania Trump Honors the Spirit of Blair House and the Enduring Pursuit of World Peace",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Política",
    "primera_publicacion": "2026-12-03T00:08+00:00",
    "edad_horas": 96.3,
    "ventana": "7d",
@@ -2219,6 +2198,27 @@
      "titulo": "Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into Law",
      "resumen": "On Wednesday, December 2, 2026, the President signed into law: H.R. 2302, the “Shingle Springs Band of Miwok Indians Land Transfer Act of 2025,” which takes certain land in the State of California into trust for the benefit of the Shingle Springs Band of Miwok Indians; H.R. 2400, the “Pit River Land Transfer Act of […] The post Congressional Bills H.R. 2302, H.R. 2400, H.R. 5254, H.R. 7834, and H.R. 8454 Signed into ",
      "publicado": "2026-12-03T00:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c068dd402",
+   "titular_en": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
+   "categoria": "Política",
+   "primera_publicacion": "2026-12-03T00:13+00:00",
+   "edad_horas": 96.3,
+   "ventana": "7d",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "Casa Blanca",
+     "grupo": "casa",
+     "tipo": "oficial",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-the-203rd-anniversary-of-the-monroe-doctrine/",
+     "titulo": "Presidential Message on the 203rd Anniversary of the Monroe Doctrine",
+     "resumen": "In 1823, with America rising to become a superpower and the leader of the Western Hemisphere, President James Monroe proudly proclaimed what the world now knows to be an indisputable fact: The United States of America will never waver in defending its freedoms, citizens, and national sovereignty from foreign interference. As we mark the 203rd […] The post Presidential Message on the 203rd Anniversary of the Monroe Do",
+     "publicado": "2026-12-03T00:13+00:00"
     }
    ]
   },
@@ -2323,7 +2323,7 @@
    "titular_en": "Trump administration proposes definition of ultraprocessed food and changes to school meals",
    "categoria": "Educación",
    "primera_publicacion": "2026-12-02T22:00+00:00",
-   "edad_horas": 98.4,
+   "edad_horas": 98.5,
    "ventana": "7d",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -2383,7 +2383,7 @@
    "titular_en": "Jensen Huang Surprises Audience With Appearance at Nvidia’s GTC Conference",
    "categoria": "Tecnología",
    "primera_publicacion": "2026-12-02T18:55+00:00",
-   "edad_horas": 101.5,
+   "edad_horas": 101.6,
    "ventana": "7d",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -2432,7 +2432,7 @@
   {
    "id": "431a091bbc",
    "titular_en": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Política",
    "primera_publicacion": "2026-12-02T17:15+00:00",
    "edad_horas": 103.2,
    "ventana": "7d",
@@ -2495,7 +2495,7 @@
   {
    "id": "658aef618a",
    "titular_en": "Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership",
-   "categoria": "Inmigración",
+   "categoria": "Tecnología",
    "primera_publicacion": "2026-12-02T12:00+00:00",
    "edad_horas": 108.5,
    "ventana": "7d",
@@ -2516,7 +2516,7 @@
   {
    "id": "6f66e540ed",
    "titular_en": "Justice Department Opinion Reaffirms Parents’ Right to Know About Their Children’s Gender Identity and School Curriculum",
-   "categoria": "Inmigración",
+   "categoria": "Educación",
    "primera_publicacion": "2026-12-02T12:00+00:00",
    "edad_horas": 108.5,
    "ventana": "7d",
@@ -2579,9 +2579,9 @@
   {
    "id": "632b1e2ebb",
    "titular_en": "Read Jensen Huang's full opening statement from Tuesday's hearing",
-   "categoria": "Inmigración",
+   "categoria": "Economía",
    "primera_publicacion": "2026-12-02T00:49+00:00",
-   "edad_horas": 119.6,
+   "edad_horas": 119.7,
    "ventana": "7d",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -2685,27 +2685,6 @@
    ]
   },
   {
-   "id": "c13e3cc7ae",
-   "titular_en": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-   "categoria": "Economía",
-   "primera_publicacion": "2026-12-01T21:00+00:00",
-   "edad_horas": 123.4,
-   "ventana": "7d",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "SEC",
-     "grupo": "sec",
-     "tipo": "oficial",
-     "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
-     "titulo": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
-     "resumen": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
-     "publicado": "2026-12-01T21:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "cbcaa1ffd1",
    "titular_en": "Federal Reserve Board finalizes rule that will allow U.S. banks and credit unions to use intermediaries to transfer funds through the FedNow® Service, the Federal Reserve’s instant payments infrastructure",
    "categoria": "Economía",
@@ -2727,9 +2706,30 @@
    ]
   },
   {
+   "id": "c13e3cc7ae",
+   "titular_en": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+   "categoria": "Economía",
+   "primera_publicacion": "2026-12-01T21:00+00:00",
+   "edad_horas": 123.5,
+   "ventana": "7d",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "SEC",
+     "grupo": "sec",
+     "tipo": "oficial",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-119-sec-charges-morgan-stanley-entities-security-based-swap-reporting-violations",
+     "titulo": "SEC Charges Morgan Stanley Entities with Security-Based Swap Reporting Violations",
+     "resumen": "The Securities and Exchange Commission today announced settled charges against registered security-based swap (SBS) dealers Morgan Stanley Capital Services LLC, Morgan Stanley & Co. International PLC, and Morgan Stanley Europe SE (collectively,…",
+     "publicado": "2026-12-01T21:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "970184efec",
    "titular_en": "President Trump’s Historic Permitting Reform Legislation Will Lower Costs, Unleash American Energy, and Get America Building Again",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Política",
    "primera_publicacion": "2026-12-01T17:09+00:00",
    "edad_horas": 127.3,
    "ventana": "7d",
@@ -2792,7 +2792,7 @@
   {
    "id": "0f01a92bbf",
    "titular_en": "Gen Z Wants to Save, But They're Not Giving Up Their Splurges | Money Moves with Jill Schlesinger",
-   "categoria": "Entretenimiento",
+   "categoria": "Economía",
    "primera_publicacion": "2026-12-01T12:00+00:00",
    "edad_horas": 132.5,
    "ventana": "7d",
@@ -2864,7 +2864,7 @@
   {
    "id": "ba2975fd1c",
    "titular_en": "Justice Department Obtains Remedies to Restore Competition in Critical Construction Products",
-   "categoria": "Inmigración",
+   "categoria": "Justicia",
    "primera_publicacion": "2026-12-01T12:00+00:00",
    "edad_horas": 132.5,
    "ventana": "7d",
@@ -2885,7 +2885,7 @@
   {
    "id": "468220db9a",
    "titular_en": "Justice Department Supports Christian Groups’ Lawsuits Seeking Relief for Youth and Educational Programs",
-   "categoria": "Inmigración",
+   "categoria": "Justicia",
    "primera_publicacion": "2026-12-01T12:00+00:00",
    "edad_horas": 132.5,
    "ventana": "7d",
@@ -2925,15 +2925,24 @@
    ]
   },
   {
-   "id": "824eececea",
-   "titular_en": "Jensen Huang showed ‘willful blindness’ in 11-hour testimony, lawmakers say",
-   "categoria": "Consumo y finanzas personales",
+   "id": "61895f1f57",
+   "titular_en": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+   "categoria": "Tecnología",
    "primera_publicacion": "2026-12-01T10:00+00:00",
    "edad_horas": 134.5,
    "ventana": "7d",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+     "titulo": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+     "resumen": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+     "publicado": "2026-12-01T10:00+00:00"
+    },
     {
      "medio": "NBC News",
      "grupo": "nbc",
@@ -2951,15 +2960,6 @@
      "titulo": "Jensen Huang and Nvidia Lawyer Tim Teter Gave Contradicting Information, Lawmakers Say",
      "resumen": "Mr. Huang, the company’s chief executive, and Tim Teter, its general counsel, were grilled by two House committees for hours this week.",
      "publicado": "2026-12-03T11:51+00:00"
-    },
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-     "titulo": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-     "resumen": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-     "publicado": "2026-12-03T19:17+00:00"
     },
     {
      "medio": "BBC News",
@@ -3044,7 +3044,7 @@
   {
    "id": "80b465107f",
    "titular_en": "First Lady Melania Trump Welcomes Children Adopted from Foster Care and Military Children to the White House",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Política",
    "primera_publicacion": "2026-11-30T17:34+00:00",
    "edad_horas": 150.9,
    "ventana": "7d",
@@ -3065,7 +3065,7 @@
   {
    "id": "3d41a291ba",
    "titular_en": "First Lady Melania Trump Unveils “America in Bloom,” a White House Christmas of American Independence",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Política",
    "primera_publicacion": "2026-11-30T14:00+00:00",
    "edad_horas": 154.5,
    "ventana": "7d",
@@ -3105,6 +3105,27 @@
    ]
   },
   {
+   "id": "8da72acf0f",
+   "titular_en": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+   "categoria": "Tecnología",
+   "primera_publicacion": "2026-12-07T00:28+00:00",
+   "edad_horas": 0.0,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c54gn3mwgx8no?at_medium=RSS&at_campaign=rss",
+     "titulo": "India's chipmaking ambitions are taking off, but the real challenge is ahead",
+     "resumen": "Despite a government push, catching up with Taiwan or South Korea will take time, say experts.",
+     "publicado": "2026-12-07T00:28+00:00"
+    }
+   ]
+  },
+  {
    "id": "78fa47bb38",
    "titular_en": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
    "categoria": "Justicia",
@@ -3122,27 +3143,6 @@
      "titulo": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
      "resumen": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
      "publicado": "2026-12-07T00:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "bf1ae65ada",
-   "titular_en": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
-   "categoria": "Inmigración",
-   "primera_publicacion": "2026-12-07T00:07+00:00",
-   "edad_horas": 0.3,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
-     "titulo": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
-     "resumen": "The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.",
-     "publicado": "2026-12-07T00:07+00:00"
     }
    ]
   },
@@ -3191,7 +3191,7 @@
   {
    "id": "3eee69243a",
    "titular_en": "NI Children's Hospice to get £600,000 annual funding boost",
-   "categoria": "Inmigración",
+   "categoria": "Salud",
    "primera_publicacion": "2026-12-07T00:04+00:00",
    "edad_horas": 0.4,
    "ventana": "ultima_hora",
@@ -3233,7 +3233,7 @@
   {
    "id": "01c581274e",
    "titular_en": "Will more budget airlines go bankrupt and ticket prices go up?",
-   "categoria": "Deportes",
+   "categoria": "Consumo y finanzas personales",
    "primera_publicacion": "2026-12-07T00:05+00:00",
    "edad_horas": 0.4,
    "ventana": "ultima_hora",
@@ -3252,9 +3252,30 @@
    ]
   },
   {
+   "id": "bf1ae65ada",
+   "titular_en": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-07T00:07+00:00",
+   "edad_horas": 0.4,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/alice-huang-justice-department-investigation-foreign-agent-violations-nvidia/",
+     "titulo": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
+     "resumen": "The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.",
+     "publicado": "2026-12-07T00:07+00:00"
+    }
+   ]
+  },
+  {
    "id": "b4cbbbd1f0",
    "titular_en": "Cameron Bancroft overlooked as Australia prepare for boos during Perth Test",
-   "categoria": "Inmigración",
+   "categoria": "Deportes",
    "primera_publicacion": "2026-12-06T23:56+00:00",
    "edad_horas": 0.5,
    "ventana": "ultima_hora",
@@ -3269,27 +3290,6 @@
      "titulo": "Cameron Bancroft overlooked as Australia prepare for boos during Perth Test",
      "resumen": "Jake Weatherald preferred to Bancroft for New Zealand series Very real prospect WA fans will voice displeasure at Optus Stadium Cameron Bancroft has missed out on a return to the Australia Test squad after Jake Weatherald was recalled for the upcoming series against New Zealand. The move by selectors comes as the home team prepare for a frosty reception from fans in Bancroft’s home town of Perth. Despite the recent f",
      "publicado": "2026-12-06T23:56+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f93be9ce3f",
-   "titular_en": "US military kills 2 in strike on alleged drug boat in Caribbean",
-   "categoria": "EE. UU.",
-   "primera_publicacion": "2026-12-06T23:24+00:00",
-   "edad_horas": 1.0,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-     "titulo": "US military kills 2 in strike on alleged drug boat in Caribbean",
-     "resumen": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed in such boat strike",
-     "publicado": "2026-12-06T23:24+00:00"
     }
    ]
   },
@@ -3332,6 +3332,27 @@
      "titulo": "Lani Pallister makes history with fourth title as Cam McEvoy seals golden Beijing finale",
      "resumen": "Australian adds 200m title to 400m, 800m and 1500m crowns McEvoy completes set of global titles with 50m freestyle gold Lani Pallister made swimming history with an “unreal” quadruple freestyle triumph while Cam McEvoy underlined his status as the fastest man in the water to put the seal on Australia’s golden world short course championships in Beijing. A tireless yet under-the-weather Pallister shocked even herself ",
      "publicado": "2026-12-06T23:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f93be9ce3f",
+   "titular_en": "US military kills 2 in strike on alleged drug boat in Caribbean",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-06T23:24+00:00",
+   "edad_horas": 1.1,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+     "titulo": "US military kills 2 in strike on alleged drug boat in Caribbean",
+     "resumen": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed in such boat strike",
+     "publicado": "2026-12-06T23:24+00:00"
     }
    ]
   },
@@ -3399,27 +3420,6 @@
    ]
   },
   {
-   "id": "16024d73a9",
-   "titular_en": "Judd Trump holds off Wu Yize charge to clinch UK Championship snooker title",
-   "categoria": "Deportes",
-   "primera_publicacion": "2026-12-06T22:55+00:00",
-   "edad_horas": 1.5,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/sport/2026/dec/06/judd-trump-beats-new-world-no-1-wu-yize-uk-snooker-championship",
-     "titulo": "Judd Trump holds off Wu Yize charge to clinch UK Championship snooker title",
-     "resumen": "Englishman beats new world No 1 10-6 in York final Trump ‘felt very nervy’ during Wu’s fightback Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Snooker Championship title with a 10-6 win in York. The 37-year-old produced a pressure-filled clearance of 66 to wrap up victory over Wu, the reigning world champion who will also become the new world No 1 on Monday. The Chinese star had fir",
-     "publicado": "2026-12-06T22:55+00:00"
-    }
-   ]
-  },
-  {
    "id": "60f837ec6e",
    "titular_en": "Here’s the biggest news you missed this weekend",
    "categoria": "EE. UU.",
@@ -3441,65 +3441,23 @@
    ]
   },
   {
-   "id": "a69cc68cb7",
-   "titular_en": "Worries swirl that encryption could be compromised. How urgent is the problem?",
-   "categoria": "Tecnología",
-   "primera_publicacion": "2026-12-06T22:49+00:00",
+   "id": "16024d73a9",
+   "titular_en": "Judd Trump holds off Wu Yize charge to clinch UK Championship snooker title",
+   "categoria": "Deportes",
+   "primera_publicacion": "2026-12-06T22:55+00:00",
    "edad_horas": 1.6,
    "ventana": "ultima_hora",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "NPR",
-     "grupo": "npr",
+     "medio": "The Guardian",
+     "grupo": "guardian",
      "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
-     "titulo": "Worries swirl that encryption could be compromised. How urgent is the problem?",
-     "resumen": "NPR's Felix Contreras speaks with renowned cryptography Bruce Schneier about widening concerns that standard methods of encryption could soon be undermined.",
-     "publicado": "2026-12-06T22:49+00:00"
-    }
-   ]
-  },
-  {
-   "id": "72ebd7aa9f",
-   "titular_en": "Inside a tech rehab center",
-   "categoria": "Tecnología",
-   "primera_publicacion": "2026-12-06T22:49+00:00",
-   "edad_horas": 1.6,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
-     "titulo": "Inside a tech rehab center",
-     "resumen": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist , about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
-     "publicado": "2026-12-06T22:49+00:00"
-    }
-   ]
-  },
-  {
-   "id": "007f95715e",
-   "titular_en": "Multiple tornados as storm system pushes across South",
-   "categoria": "Clima y desastres",
-   "primera_publicacion": "2026-12-06T22:43+00:00",
-   "edad_horas": 1.7,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
-     "titulo": "Multiple tornados as storm system pushes across South",
-     "resumen": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
-     "publicado": "2026-12-06T22:43+00:00"
+     "url": "https://www.theguardian.com/sport/2026/dec/06/judd-trump-beats-new-world-no-1-wu-yize-uk-snooker-championship",
+     "titulo": "Judd Trump holds off Wu Yize charge to clinch UK Championship snooker title",
+     "resumen": "Englishman beats new world No 1 10-6 in York final Trump ‘felt very nervy’ during Wu’s fightback Judd Trump repelled a brave fightback from Wu Yize to clinch his third career UK Snooker Championship title with a 10-6 win in York. The 37-year-old produced a pressure-filled clearance of 66 to wrap up victory over Wu, the reigning world champion who will also become the new world No 1 on Monday. The Chinese star had fir",
+     "publicado": "2026-12-06T22:55+00:00"
     }
    ]
   },
@@ -3521,6 +3479,69 @@
      "titulo": "How does an early claim affect a Social Security check?",
      "resumen": "Benefits are reduced for life once you’ve claimed early.",
      "publicado": "2026-12-06T22:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a69cc68cb7",
+   "titular_en": "Worries swirl that encryption could be compromised. How urgent is the problem?",
+   "categoria": "Tecnología",
+   "primera_publicacion": "2026-12-06T22:49+00:00",
+   "edad_horas": 1.7,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6063651/worries-swirl-that-encryption-could-be-compromised-how-urgent-is-the-problem",
+     "titulo": "Worries swirl that encryption could be compromised. How urgent is the problem?",
+     "resumen": "NPR's Felix Contreras speaks with renowned cryptography Bruce Schneier about widening concerns that standard methods of encryption could soon be undermined.",
+     "publicado": "2026-12-06T22:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "72ebd7aa9f",
+   "titular_en": "Inside a tech rehab center",
+   "categoria": "Tecnología",
+   "primera_publicacion": "2026-12-06T22:49+00:00",
+   "edad_horas": 1.7,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6065228/inside-a-tech-rehab-center",
+     "titulo": "Inside a tech rehab center",
+     "resumen": "NPR's Felix Contreras speaks with Caitlin Talbot of The Economist , about a recent trip she took to a tech rehab center, where people who are addicted to their devices can go to unplug.",
+     "publicado": "2026-12-06T22:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "007f95715e",
+   "titular_en": "Multiple tornados as storm system pushes across South",
+   "categoria": "Clima y desastres",
+   "primera_publicacion": "2026-12-06T22:43+00:00",
+   "edad_horas": 1.8,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/severe-weather-tornado-arkansas-louisiana-texas/",
+     "titulo": "Multiple tornados as storm system pushes across South",
+     "resumen": "More than 25,000 people and businesses in Texas, Arkansas, Mississippi and Louisiana were without power Sunday morning.",
+     "publicado": "2026-12-06T22:43+00:00"
     }
    ]
   },
@@ -3695,7 +3716,7 @@
   {
    "id": "6ffd61cd3c",
    "titular_en": "Fighting Gukesh lets winning chance slip as Sindarov holds lead with Game 10 draw",
-   "categoria": "Inmigración",
+   "categoria": "Deportes",
    "primera_publicacion": "2026-12-06T21:10+00:00",
    "edad_horas": 3.3,
    "ventana": "ultima_hora",
@@ -3735,27 +3756,6 @@
    ]
   },
   {
-   "id": "b80ad6ee05",
-   "titular_en": "What Schumer’s departure means for the future of the Democratic Party",
-   "categoria": "Política",
-   "primera_publicacion": "2026-12-06T20:49+00:00",
-   "edad_horas": 3.6,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/06/what-schumers-departure-means-future-democratic-party/",
-     "titulo": "What Schumer’s departure means for the future of the Democratic Party",
-     "resumen": "Sen. Chuck Schumer’s departure triggers high-profile succession contests in 2028 to represent New York in the Senate and to lead Senate Democrats.",
-     "publicado": "2026-12-06T20:49+00:00"
-    }
-   ]
-  },
-  {
    "id": "0d6cb3eadc",
    "titular_en": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
    "categoria": "EE. UU.",
@@ -3773,6 +3773,27 @@
      "titulo": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
      "resumen": "Israeli opposition leader Gadi Eisenkot has secured enough support to form a coalition government, paving the way for a Knesset vote that would see him become Israel's 15th prime minister.",
      "publicado": "2026-12-06T20:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b80ad6ee05",
+   "titular_en": "What Schumer’s departure means for the future of the Democratic Party",
+   "categoria": "Política",
+   "primera_publicacion": "2026-12-06T20:49+00:00",
+   "edad_horas": 3.7,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/06/what-schumers-departure-means-future-democratic-party/",
+     "titulo": "What Schumer’s departure means for the future of the Democratic Party",
+     "resumen": "Sen. Chuck Schumer’s departure triggers high-profile succession contests in 2028 to represent New York in the Senate and to lead Senate Democrats.",
+     "publicado": "2026-12-06T20:49+00:00"
     }
    ]
   },
@@ -3819,27 +3840,6 @@
    ]
   },
   {
-   "id": "495e7c723d",
-   "titular_en": "Hiker’s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks",
-   "categoria": "EE. UU.",
-   "primera_publicacion": "2026-12-06T20:06+00:00",
-   "edad_horas": 4.3,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/06/us/hiker-fall-death-colorado.html",
-     "titulo": "Hiker’s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks",
-     "resumen": "Custer County Search and Rescue said it recovered the hiker’s body in the Sangre de Cristo mountain range on Friday. On Nov. 24, the body of another hiker was recovered.",
-     "publicado": "2026-12-06T20:06+00:00"
-    }
-   ]
-  },
-  {
    "id": "088a813cd1",
    "titular_en": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
    "categoria": "Deportes",
@@ -3857,6 +3857,27 @@
      "titulo": "FA Cup second round: Stevenage manager apologises after sorry loss to Exeter",
      "resumen": "League Two Exeter win 3-1; Dover 0-5 Leicester; Sunday: Salisbury 0-3 Blackpool; Fylde 2-4 Luton Exeter’s manager, Matt Taylor, hailed his side for a superb performance in knocking League One Stevenage out of the FA Cup with a 3-1 win at St James Park. Having seen off Huddersfield in round one, it was the second time the League Two side had beaten higher-league opposition. It was no more than they deserved with the o",
      "publicado": "2026-12-06T20:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "495e7c723d",
+   "titular_en": "Hiker’s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-06T20:06+00:00",
+   "edad_horas": 4.4,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/06/us/hiker-fall-death-colorado.html",
+     "titulo": "Hiker’s Fatal Fall in Colorado Mountains Is the Second in Less Than Two Weeks",
+     "resumen": "Custer County Search and Rescue said it recovered the hiker’s body in the Sangre de Cristo mountain range on Friday. On Nov. 24, the body of another hiker was recovered.",
+     "publicado": "2026-12-06T20:06+00:00"
     }
    ]
   },
@@ -3905,7 +3926,7 @@
   {
    "id": "cfebf6b850",
    "titular_en": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
-   "categoria": "Justicia",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T19:53+00:00",
    "edad_horas": 4.6,
    "ventana": "ultima_hora",
@@ -3920,27 +3941,6 @@
      "titulo": "For Trump, Bipartisan Eruption Over Huang Underscores Painful New Reality",
      "resumen": "A president accustomed to dictating the terms of the debate misjudged the politics of the Nvidia scandal and is learning lessons about the limits of his power in a post-midterm Washington.",
      "publicado": "2026-12-06T19:53+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e2c1dbbdc7",
-   "titular_en": "President Adama Barrow secures controversial third term in Gambia’s election",
-   "categoria": "Mundo",
-   "primera_publicacion": "2026-12-06T19:13+00:00",
-   "edad_horas": 5.2,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623",
-     "titulo": "President Adama Barrow secures controversial third term in Gambia’s election",
-     "resumen": "Gambia’s President Adama Barrow has secured a third term in the West African country’s election, defeating the main opposition candidate Ousainou Darboe",
-     "publicado": "2026-12-06T19:13+00:00"
     }
    ]
   },
@@ -3962,6 +3962,27 @@
      "titulo": "Max Verstappen hauls his way back to win thrilling Abu Dhabi GP in final race of F1 season",
      "resumen": "Dutchman dedicates victory to recently deceased uncle Norris penalty hands Red Bull third in constructors’ race Max Verstappen once more delivered a definitive demonstration of why the four-time champion can never be written off and with it a reminder that he can be expected to line up front and centre in the title fight next season, after a mighty comeback victory where he took the lead on the penultimate lap at the",
      "publicado": "2026-12-06T19:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e2c1dbbdc7",
+   "titular_en": "President Adama Barrow secures controversial third term in Gambia’s election",
+   "categoria": "Mundo",
+   "primera_publicacion": "2026-12-06T19:13+00:00",
+   "edad_horas": 5.3,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/wireStory/president-adama-barrow-secures-controversial-term-gambias-election-138706623",
+     "titulo": "President Adama Barrow secures controversial third term in Gambia’s election",
+     "resumen": "Gambia’s President Adama Barrow has secured a third term in the West African country’s election, defeating the main opposition candidate Ousainou Darboe",
+     "publicado": "2026-12-06T19:13+00:00"
     }
    ]
   },
@@ -3989,7 +4010,7 @@
   {
    "id": "d0f7e007a2",
    "titular_en": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Política",
    "primera_publicacion": "2026-12-06T19:00+00:00",
    "edad_horas": 5.5,
    "ventana": "ultima_hora",
@@ -4073,7 +4094,7 @@
   {
    "id": "8a8fdbfe4e",
    "titular_en": "Gabriel rescues derby point for Arsenal after Kudus’s spectacular Spurs strike",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Deportes",
    "primera_publicacion": "2026-12-06T18:36+00:00",
    "edad_horas": 5.9,
    "ventana": "ultima_hora",
@@ -4283,7 +4304,7 @@
   {
    "id": "5cd47d46dd",
    "titular_en": "Sen. Mark Warner says there are \"ongoing FBI investigations\" involving Alice Huang",
-   "categoria": "Inmigración",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T18:06+00:00",
    "edad_horas": 6.4,
    "ventana": "ultima_hora",
@@ -4346,7 +4367,7 @@
   {
    "id": "1efa085672",
    "titular_en": "Outrage grows over death of Brooklyn chef following subway attack",
-   "categoria": "Tecnología",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T17:14+00:00",
    "edad_horas": 7.2,
    "ventana": "ultima_hora",
@@ -4409,7 +4430,7 @@
   {
    "id": "8d8a6a6342",
    "titular_en": "Russian airstrikes in Ukraine's Zaporizhzhia wound at least 24 people",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Mundo",
    "primera_publicacion": "2026-12-06T17:10+00:00",
    "edad_horas": 7.3,
    "ventana": "ultima_hora",
@@ -4430,7 +4451,7 @@
   {
    "id": "11d8790470",
    "titular_en": "Former Chilean police major arrested in Ecuador over 1973 dictatorship-era killings",
-   "categoria": "Inmigración",
+   "categoria": "Mundo",
    "primera_publicacion": "2026-12-06T17:10+00:00",
    "edad_horas": 7.3,
    "ventana": "ultima_hora",
@@ -4512,27 +4533,6 @@
    ]
   },
   {
-   "id": "3e03cd6a5a",
-   "titular_en": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
-   "categoria": "EE. UU.",
-   "primera_publicacion": "2026-12-06T16:43+00:00",
-   "edad_horas": 7.7,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448",
-     "titulo": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
-     "resumen": "Michigan Republican Rep. John Moolenaar was among lawmakers who questioned Nvidia CEO Jensen Huang behind closed doors.",
-     "publicado": "2026-12-06T16:43+00:00"
-    }
-   ]
-  },
-  {
    "id": "e0bb434e69",
    "titular_en": "El Niño Is Weakening a Key Natural Defense Against Warming",
    "categoria": "Clima y desastres",
@@ -4575,23 +4575,23 @@
    ]
   },
   {
-   "id": "f785261787",
-   "titular_en": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
-   "categoria": "Consumo y finanzas personales",
-   "primera_publicacion": "2026-12-06T16:24+00:00",
-   "edad_horas": 8.0,
+   "id": "3e03cd6a5a",
+   "titular_en": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-06T16:43+00:00",
+   "edad_horas": 7.8,
    "ventana": "ultima_hora",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "The New York Times",
-     "grupo": "nyt",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
-     "titulo": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
-     "resumen": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
-     "publicado": "2026-12-06T16:24+00:00"
+     "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448",
+     "titulo": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
+     "resumen": "Michigan Republican Rep. John Moolenaar was among lawmakers who questioned Nvidia CEO Jensen Huang behind closed doors.",
+     "publicado": "2026-12-06T16:43+00:00"
     }
    ]
   },
@@ -4613,6 +4613,27 @@
      "titulo": "Sunderland take derby glory as 10-man Newcastle rue Amar Dedic antics",
      "resumen": "Fortune has spent much of this season frowning on Sunderland, but at least their latest trip to Tyneside proved as reliably therapeutic as usual. The UK has had seven prime ministers since Newcastle last beat their Wearside neighbours in a league match and an extraordinary run stretching back to 2011 continued with a combination of Trai Hume’s decisive penalty and Amar Dedic’s idiotic sending‑off for Matthias Jaissle",
      "publicado": "2026-12-06T16:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f785261787",
+   "titular_en": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+   "categoria": "Ciencia",
+   "primera_publicacion": "2026-12-06T16:24+00:00",
+   "edad_horas": 8.1,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/06/science/james-russell-dead.html",
+     "titulo": "James Russell Has Died. He Created the Technology Behind Compact Discs.",
+     "resumen": "He conceived the idea of optical digital encoding and built the first device, but he never received credit — or much in the way of profit. He was 95.",
+     "publicado": "2026-12-06T16:24+00:00"
     }
    ]
   },
@@ -4640,7 +4661,7 @@
   {
    "id": "d851e6d6cb",
    "titular_en": "Fulham come from behind twice for battling point as boos ring out at Everton",
-   "categoria": "Inmigración",
+   "categoria": "Deportes",
    "primera_publicacion": "2026-12-06T16:15+00:00",
    "edad_horas": 8.2,
    "ventana": "ultima_hora",
@@ -4661,7 +4682,7 @@
   {
    "id": "0c3c2d271a",
    "titular_en": "Nantucket’s Christmas Stroll Has Turned Into a Day-Drinking Banger",
-   "categoria": "Salud",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T16:17+00:00",
    "edad_horas": 8.2,
    "ventana": "ultima_hora",
@@ -4934,7 +4955,7 @@
   {
    "id": "bfee12fac6",
    "titular_en": "New York police search for man who punched one-year-old at Brooklyn mall",
-   "categoria": "Inmigración",
+   "categoria": "Salud",
    "primera_publicacion": "2026-12-06T15:11+00:00",
    "edad_horas": 9.3,
    "ventana": "ultima_hora",
@@ -4949,27 +4970,6 @@
      "titulo": "New York police search for man who punched one-year-old at Brooklyn mall",
      "resumen": "Girl taken to hospital with lip and head injuries after incident at Brooklyn’s Kings Plaza Shopping Center Police in New York City are searching for a man who apparently punched a one-year-old toddler at a shopping mall. The incident happened at a shopping mall in Brooklyn on Saturday. The child was taken to hospital with a hurt lip and head, local ABC News reported . Continue reading...",
      "publicado": "2026-12-06T15:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "bf683a8fa4",
-   "titular_en": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
-   "categoria": "Ciencia",
-   "primera_publicacion": "2026-12-06T15:00+00:00",
-   "edad_horas": 9.4,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
-     "titulo": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
-     "resumen": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return Salmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back? ‘They’re swimming against the impossible’ Continue reading...",
-     "publicado": "2026-12-06T15:00+00:00"
     }
    ]
   },
@@ -4995,27 +4995,6 @@
    ]
   },
   {
-   "id": "bb6928ba60",
-   "titular_en": "Israeli strike kills Hamas military chief in Gaza",
-   "categoria": "EE. UU.",
-   "primera_publicacion": "2026-12-06T14:55+00:00",
-   "edad_horas": 9.5,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
-     "titulo": "Israeli strike kills Hamas military chief in Gaza",
-     "resumen": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
-     "publicado": "2026-12-06T14:55+00:00"
-    }
-   ]
-  },
-  {
    "id": "2d12bf5941",
    "titular_en": "Can the Kennedy Center be saved?",
    "categoria": "EE. UU.",
@@ -5037,23 +5016,44 @@
    ]
   },
   {
-   "id": "816a20d7a8",
-   "titular_en": "Business secretary warns against laws to slow AI development",
-   "categoria": "Tecnología",
-   "primera_publicacion": "2026-12-06T14:43+00:00",
-   "edad_horas": 9.7,
+   "id": "bf683a8fa4",
+   "titular_en": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+   "categoria": "Ciencia",
+   "primera_publicacion": "2026-12-06T15:00+00:00",
+   "edad_horas": 9.5,
    "ventana": "ultima_hora",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "BBC News",
-     "grupo": "bbc",
+     "medio": "The Guardian",
+     "grupo": "guardian",
      "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Business secretary warns against laws to slow AI development",
-     "resumen": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
-     "publicado": "2026-12-06T14:43+00:00"
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/sacramento-river-salmon",
+     "titulo": "These scientists don’t want to see a US without salmon. ‘River hotels’ may be the key",
+     "resumen": "After humans upended the flow of the Sacramento River, a new generation of ecologists are managing the fish’s return Salmon once swam wild and free this California river – then precipitously declined. Can an innovative restoration project bring them back? ‘They’re swimming against the impossible’ Continue reading...",
+     "publicado": "2026-12-06T15:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb6928ba60",
+   "titular_en": "Israeli strike kills Hamas military chief in Gaza",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-06T14:55+00:00",
+   "edad_horas": 9.6,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza",
+     "titulo": "Israeli strike kills Hamas military chief in Gaza",
+     "resumen": "The strike comes as the Trump administration's Board of Peace attempts to advance a plan for Hamas to disarm and Israeli forces to withdraw from the territory.",
+     "publicado": "2026-12-06T14:55+00:00"
     }
    ]
   },
@@ -5142,6 +5142,27 @@
    ]
   },
   {
+   "id": "816a20d7a8",
+   "titular_en": "Business secretary warns against laws to slow AI development",
+   "categoria": "Tecnología",
+   "primera_publicacion": "2026-12-06T14:43+00:00",
+   "edad_horas": 9.8,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cwm2j1j8j2g1o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Business secretary warns against laws to slow AI development",
+     "resumen": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
+     "publicado": "2026-12-06T14:43+00:00"
+    }
+   ]
+  },
+  {
    "id": "ce8ba5da17",
    "titular_en": "Identifying Pearl Harbor's heroes",
    "categoria": "EE. UU.",
@@ -5226,11 +5247,74 @@
    ]
   },
   {
+   "id": "bf69bdbfef",
+   "titular_en": "12/6: Sunday Morning",
+   "categoria": "Salud",
+   "primera_publicacion": "2026-12-06T14:00+00:00",
+   "edad_horas": 10.5,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/120626-sunday-morning/",
+     "titulo": "12/6: Sunday Morning",
+     "resumen": "Hosted by Jane Pauley, Featured: Selling a longer, healthier life; identifying Pearl Harbor's unknowns; upheaval at the Kennedy Center; Jesse Eisenberg's \"The Debut\"; country star Ella Langley; and Secret Santa's helper.",
+     "publicado": "2026-12-06T14:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf69bdbfef",
+   "titular_en": "12/6: Sunday Morning",
+   "categoria": "Salud",
+   "primera_publicacion": "2026-12-06T14:00+00:00",
+   "edad_horas": 10.5,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/120626-sunday-morning/",
+     "titulo": "12/6: Sunday Morning",
+     "resumen": "Hosted by Jane Pauley, Featured: Selling a longer, healthier life; identifying Pearl Harbor's unknowns; upheaval at the Kennedy Center; Jesse Eisenberg's \"The Debut\"; country star Ella Langley; and Secret Santa's helper.",
+     "publicado": "2026-12-06T14:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf69bdbfef",
+   "titular_en": "12/6: Sunday Morning",
+   "categoria": "Salud",
+   "primera_publicacion": "2026-12-06T14:00+00:00",
+   "edad_horas": 10.5,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/120626-sunday-morning/",
+     "titulo": "12/6: Sunday Morning",
+     "resumen": "Hosted by Jane Pauley, Featured: Selling a longer, healthier life; identifying Pearl Harbor's unknowns; upheaval at the Kennedy Center; Jesse Eisenberg's \"The Debut\"; country star Ella Langley; and Secret Santa's helper.",
+     "publicado": "2026-12-06T14:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "1c1106bd10",
    "titular_en": "Chris Van Hollen says ‘the heart of’ Nvidia scrutiny is ‘political corruption in the White House’",
    "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T14:01+00:00",
-   "edad_horas": 10.4,
+   "edad_horas": 10.5,
    "ventana": "ultima_hora",
    "nivel": "1_fuente",
    "verificada": false,
@@ -5247,74 +5331,11 @@
    ]
   },
   {
-   "id": "bf69bdbfef",
-   "titular_en": "12/6: Sunday Morning",
-   "categoria": "Salud",
-   "primera_publicacion": "2026-12-06T14:00+00:00",
-   "edad_horas": 10.5,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/120626-sunday-morning/",
-     "titulo": "12/6: Sunday Morning",
-     "resumen": "Hosted by Jane Pauley, Featured: Selling a longer, healthier life; identifying Pearl Harbor's unknowns; upheaval at the Kennedy Center; Jesse Eisenberg's \"The Debut\"; country star Ella Langley; and Secret Santa's helper.",
-     "publicado": "2026-12-06T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "bf69bdbfef",
-   "titular_en": "12/6: Sunday Morning",
-   "categoria": "Salud",
-   "primera_publicacion": "2026-12-06T14:00+00:00",
-   "edad_horas": 10.5,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/120626-sunday-morning/",
-     "titulo": "12/6: Sunday Morning",
-     "resumen": "Hosted by Jane Pauley, Featured: Selling a longer, healthier life; identifying Pearl Harbor's unknowns; upheaval at the Kennedy Center; Jesse Eisenberg's \"The Debut\"; country star Ella Langley; and Secret Santa's helper.",
-     "publicado": "2026-12-06T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "bf69bdbfef",
-   "titular_en": "12/6: Sunday Morning",
-   "categoria": "Salud",
-   "primera_publicacion": "2026-12-06T14:00+00:00",
-   "edad_horas": 10.5,
-   "ventana": "ultima_hora",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/120626-sunday-morning/",
-     "titulo": "12/6: Sunday Morning",
-     "resumen": "Hosted by Jane Pauley, Featured: Selling a longer, healthier life; identifying Pearl Harbor's unknowns; upheaval at the Kennedy Center; Jesse Eisenberg's \"The Debut\"; country star Ella Langley; and Secret Santa's helper.",
-     "publicado": "2026-12-06T14:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "937ae7681c",
    "titular_en": "People ask AI chatbots for diet advice. It could be making their eating disorders worse",
-   "categoria": "Inmigración",
+   "categoria": "Tecnología",
    "primera_publicacion": "2026-12-06T13:43+00:00",
-   "edad_horas": 10.7,
+   "edad_horas": 10.8,
    "ventana": "ultima_hora",
    "nivel": "1_fuente",
    "verificada": false,
@@ -5411,6 +5432,27 @@
      "titulo": "AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play",
      "resumen": "The proliferation of AI-powered toys for young children is creating a new set of decisions for parents already wondering how much technology to introduce to their children in the earliest years of life.",
      "publicado": "2026-12-06T13:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d2b0879b10",
+   "titular_en": "There is a name for the fatigue people of color feel over race relations in the US",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-06T12:50+00:00",
+   "edad_horas": 11.6,
+   "ventana": "ultima_hora",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/fatigue-people-color-feel-race-relations-us-138700299",
+     "titulo": "There is a name for the fatigue people of color feel over race relations in the US",
+     "resumen": "A Target ad featuring a controversial Halloween costume earlier this year sparked discussions about racial insensitivity and the exhaustion that people feel over it",
+     "publicado": "2026-12-06T12:50+00:00"
     }
    ]
   },
@@ -5545,7 +5587,7 @@
    "titular_en": "Millions of Embryos Sit Unused in Cryobanks. What Should Happen to Them?",
    "categoria": "Salud",
    "primera_publicacion": "2026-12-06T12:24+00:00",
-   "edad_horas": 12.0,
+   "edad_horas": 12.1,
    "ventana": "24h",
    "nivel": "1_fuente",
    "verificada": false,
@@ -5604,48 +5646,6 @@
    ]
   },
   {
-   "id": "886e61c14f",
-   "titular_en": "Floods, earthquakes, unrest: will we ever get a breather in Los Angeles? | Dave Schilling",
-   "categoria": "Clima y desastres",
-   "primera_publicacion": "2026-12-06T12:00+00:00",
-   "edad_horas": 12.4,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/los-angeles-floods-earthquakes-fires",
-     "titulo": "Floods, earthquakes, unrest: will we ever get a breather in Los Angeles? | Dave Schilling",
-     "resumen": "My city has spent years lurching from one disaster to another. I think we’ve earned some respite I get nervous when the New York Times starts asking questions about Los Angeles, specifically ones like “ can’t Los Angeles catch a break ?” I have no beef with the Times, other than their refusal to run a comic section . Rather, I stress over any moment where LA is important enough to media people on the east coast of Am",
-     "publicado": "2026-12-06T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eb62429a1e",
-   "titular_en": "Immigration authorities retaliate against hunger-striking detainees, families say",
-   "categoria": "Inmigración",
-   "primera_publicacion": "2026-12-06T12:00+00:00",
-   "edad_horas": 12.4,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
-     "titulo": "Immigration authorities retaliate against hunger-striking detainees, families say",
-     "resumen": "Striking detainees at Louisiana ICE facility face threats, violence and transfers, five women told the Guardian Family members of immigrants who recently participated in a mass hunger strike inside a Louisiana detention center say that immigration officials and correctional guards retaliated against their loved ones for protesting against conditions of their confinement. Five women who spoke with the Guardian describ",
-     "publicado": "2026-12-06T12:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "25887d852a",
    "titular_en": "Could a new treatment for West Nile and dengue come from… iguanas?",
    "categoria": "Salud",
@@ -5667,11 +5667,11 @@
    ]
   },
   {
-   "id": "c22ab5e8ca",
-   "titular_en": "America’s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
-   "categoria": "EE. UU.",
-   "primera_publicacion": "2026-12-06T11:00+00:00",
-   "edad_horas": 13.4,
+   "id": "886e61c14f",
+   "titular_en": "Floods, earthquakes, unrest: will we ever get a breather in Los Angeles? | Dave Schilling",
+   "categoria": "Clima y desastres",
+   "primera_publicacion": "2026-12-06T12:00+00:00",
+   "edad_horas": 12.5,
    "ventana": "24h",
    "nivel": "1_fuente",
    "verificada": false,
@@ -5680,17 +5680,38 @@
      "medio": "The Guardian",
      "grupo": "guardian",
      "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/americas-execution-by-firing-squad-reveals-a-nation-high-on-bloodlust",
-     "titulo": "America’s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
-     "resumen": "The midterms were encouraging, but for now we are still being governed by the vengeful, the bigoted and mean-spirited On 31 January 1945, Pte Edward “Eddie” Donald Slovik was executed for desertion by the US Army. That was the last time the military used a firing squad to kill one of its own until this Saturday, 5 December, when Nidal Malik Hasan – a former army major and psychiatrist – was shot for having murdered 1",
-     "publicado": "2026-12-06T11:00+00:00"
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/los-angeles-floods-earthquakes-fires",
+     "titulo": "Floods, earthquakes, unrest: will we ever get a breather in Los Angeles? | Dave Schilling",
+     "resumen": "My city has spent years lurching from one disaster to another. I think we’ve earned some respite I get nervous when the New York Times starts asking questions about Los Angeles, specifically ones like “ can’t Los Angeles catch a break ?” I have no beef with the Times, other than their refusal to run a comic section . Rather, I stress over any moment where LA is important enough to media people on the east coast of Am",
+     "publicado": "2026-12-06T12:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb62429a1e",
+   "titular_en": "Immigration authorities retaliate against hunger-striking detainees, families say",
+   "categoria": "Inmigración",
+   "primera_publicacion": "2026-12-06T12:00+00:00",
+   "edad_horas": 12.5,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/ice-detention-hunger-strike-alleged-retaliation",
+     "titulo": "Immigration authorities retaliate against hunger-striking detainees, families say",
+     "resumen": "Striking detainees at Louisiana ICE facility face threats, violence and transfers, five women told the Guardian Family members of immigrants who recently participated in a mass hunger strike inside a Louisiana detention center say that immigration officials and correctional guards retaliated against their loved ones for protesting against conditions of their confinement. Five women who spoke with the Guardian describ",
+     "publicado": "2026-12-06T12:00+00:00"
     }
    ]
   },
   {
    "id": "fb05e39f10",
    "titular_en": "Two British men freed after 18 years in Dubai prison",
-   "categoria": "Tecnología",
+   "categoria": "Economía",
    "primera_publicacion": "2026-12-06T11:04+00:00",
    "edad_horas": 13.4,
    "ventana": "24h",
@@ -5711,7 +5732,7 @@
   {
    "id": "623432c5cf",
    "titular_en": "Jon Ossoff, running in 2028 or not, has some advice for Democrats",
-   "categoria": "Inmigración",
+   "categoria": "Política",
    "primera_publicacion": "2026-12-06T11:00+00:00",
    "edad_horas": 13.5,
    "ventana": "24h",
@@ -5795,7 +5816,7 @@
   {
    "id": "7c0ea65ec7",
    "titular_en": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-   "categoria": "Inmigración",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T11:00+00:00",
    "edad_horas": 13.5,
    "ventana": "24h",
@@ -5856,6 +5877,27 @@
    ]
   },
   {
+   "id": "c22ab5e8ca",
+   "titular_en": "America’s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-06T11:00+00:00",
+   "edad_horas": 13.5,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/americas-execution-by-firing-squad-reveals-a-nation-high-on-bloodlust",
+     "titulo": "America’s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
+     "resumen": "The midterms were encouraging, but for now we are still being governed by the vengeful, the bigoted and mean-spirited On 31 January 1945, Pte Edward “Eddie” Donald Slovik was executed for desertion by the US Army. That was the last time the military used a firing squad to kill one of its own until this Saturday, 5 December, when Nidal Malik Hasan – a former army major and psychiatrist – was shot for having murdered 1",
+     "publicado": "2026-12-06T11:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "4f24ff0921",
    "titular_en": "Avram Glazer concedes Manchester United protesting fans have the right to be ‘frustrated’",
    "categoria": "Deportes",
@@ -5894,48 +5936,6 @@
      "titulo": "Hits, misses and hidden gems - the games that made 2026",
      "resumen": "These are the games that caught our attention, and what they told us about the wider video game industry.",
      "publicado": "2026-12-06T10:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f50f1afa84",
-   "titular_en": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-   "categoria": "Economía",
-   "primera_publicacion": "2026-12-06T10:00+00:00",
-   "edad_horas": 14.4,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
-     "titulo": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
-     "resumen": "The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
-     "publicado": "2026-12-06T10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "15683596fa",
-   "titular_en": "Like Humans, These Wasps Can Recognize Faces",
-   "categoria": "Ciencia",
-   "primera_publicacion": "2026-12-06T10:01+00:00",
-   "edad_horas": 14.4,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
-     "titulo": "Like Humans, These Wasps Can Recognize Faces",
-     "resumen": "Paper wasps have specialized brains cells that help them know each one of their frenemies’ faces.",
-     "publicado": "2026-12-06T10:01+00:00"
     }
    ]
   },
@@ -6110,7 +6110,7 @@
   {
    "id": "9119ab6173",
    "titular_en": "Babylist Expands to Stores and Media to Compete in the Momfluencer Era",
-   "categoria": "Salud",
+   "categoria": "Ciencia",
    "primera_publicacion": "2026-12-06T10:00+00:00",
    "edad_horas": 14.5,
    "ventana": "24h",
@@ -6129,11 +6129,53 @@
    ]
   },
   {
+   "id": "f50f1afa84",
+   "titular_en": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+   "categoria": "Economía",
+   "primera_publicacion": "2026-12-06T10:00+00:00",
+   "edad_horas": 14.5,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/06/business/stock-market-iround-the-clock-trading.html",
+     "titulo": "Wall Street’s Biggest Stock Markets Introduce Round-the-Clock Trading",
+     "resumen": "The New York Stock Exchange and the Nasdaq will enable investors to trade for 23 hours a day, five days a week, a momentous shift in how the venues work.",
+     "publicado": "2026-12-06T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "15683596fa",
+   "titular_en": "Like Humans, These Wasps Can Recognize Faces",
+   "categoria": "Ciencia",
+   "primera_publicacion": "2026-12-06T10:01+00:00",
+   "edad_horas": 14.5,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/06/science/paper-wasps-facial-recognition.html",
+     "titulo": "Like Humans, These Wasps Can Recognize Faces",
+     "resumen": "Paper wasps have specialized brains cells that help them know each one of their frenemies’ faces.",
+     "publicado": "2026-12-06T10:01+00:00"
+    }
+   ]
+  },
+  {
    "id": "7cc5be86bc",
    "titular_en": "Five celestial events to look out for this winter",
    "categoria": "Ciencia",
    "primera_publicacion": "2026-12-06T09:49+00:00",
-   "edad_horas": 14.6,
+   "edad_horas": 14.7,
    "ventana": "24h",
    "nivel": "1_fuente",
    "verificada": false,
@@ -6213,69 +6255,6 @@
    ]
   },
   {
-   "id": "b4f977aa00",
-   "titular_en": "What really happened when Fury and Joshua sparred at a Finchley gym?",
-   "categoria": "Deportes",
-   "primera_publicacion": "2026-12-06T08:00+00:00",
-   "edad_horas": 16.4,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/sport/2026/dec/06/what-really-happened-when-fury-and-joshua-sparred-at-a-finchley-gym",
-     "titulo": "What really happened when Fury and Joshua sparred at a Finchley gym?",
-     "resumen": "Sean Murphy and George Carman watched the infamous 2010 spar between the two heavyweights and set the record straight on the urban myths ‘I had no idea that these young fighters would go on to become superstars,” Sean Murphy says as he trawls through his memories of a now almost mythic sparring session that took place between Anthony Joshua and Tyson Fury at his Finchley Amateur Boxing Club gym in September 2010. Six",
-     "publicado": "2026-12-06T08:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "989f5b08bf",
-   "titular_en": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-   "categoria": "Deportes",
-   "primera_publicacion": "2026-12-06T08:00+00:00",
-   "edad_horas": 16.4,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
-     "titulo": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
-     "resumen": "England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the European champions forced to play two two-legged playoff rounds after finishing second in their qualifying group, with more points than two g",
-     "publicado": "2026-12-06T08:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0b4efd3d00",
-   "titular_en": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
-   "categoria": "Deportes",
-   "primera_publicacion": "2026-12-06T08:00+00:00",
-   "edad_horas": 16.4,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league",
-     "titulo": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
-     "resumen": "He may have won it all but – as Manchester City come to town – Barcelona have gone 12 years without tasting Champions League glory The footballer who started his senior career still a student was seduced by the idea of ending it as a teacher, a legacy left and a little of what was learned along the way given back. How closely the kids are actually listening might be a different matter but they’re happy to have him. W",
-     "publicado": "2026-12-06T08:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "11ccfd8302",
    "titular_en": "Meet the goats soft-launching Scottish-grown cashmere",
    "categoria": "Ciencia",
@@ -6299,7 +6278,7 @@
   {
    "id": "ac7d73a6ff",
    "titular_en": "Do Chinese Citizens Have to Tell All to the Communist Party?",
-   "categoria": "Inmigración",
+   "categoria": "Política",
    "primera_publicacion": "2026-12-06T08:05+00:00",
    "edad_horas": 16.4,
    "ventana": "24h",
@@ -6314,6 +6293,69 @@
      "titulo": "Do Chinese Citizens Have to Tell All to the Communist Party?",
      "resumen": "The Nvidia C.E.O. Jensen Huang was questioned in Congress if he knew about Chinese laws that require nationals such as Alice Huang to cooperate with national intelligence efforts.",
      "publicado": "2026-12-06T08:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b4f977aa00",
+   "titular_en": "What really happened when Fury and Joshua sparred at a Finchley gym?",
+   "categoria": "Deportes",
+   "primera_publicacion": "2026-12-06T08:00+00:00",
+   "edad_horas": 16.5,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/06/what-really-happened-when-fury-and-joshua-sparred-at-a-finchley-gym",
+     "titulo": "What really happened when Fury and Joshua sparred at a Finchley gym?",
+     "resumen": "Sean Murphy and George Carman watched the infamous 2010 spar between the two heavyweights and set the record straight on the urban myths ‘I had no idea that these young fighters would go on to become superstars,” Sean Murphy says as he trawls through his memories of a now almost mythic sparring session that took place between Anthony Joshua and Tyson Fury at his Finchley Amateur Boxing Club gym in September 2010. Six",
+     "publicado": "2026-12-06T08:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "989f5b08bf",
+   "titular_en": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+   "categoria": "Deportes",
+   "primera_publicacion": "2026-12-06T08:00+00:00",
+   "edad_horas": 16.5,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/football/2026/dec/06/lionesses-womens-world-cup-england-ukraine",
+     "titulo": "Lionesses face fresh cycle challenge of blending old and new in time for World Cup | Suzanne Wrack",
+     "resumen": "England will have high expectations in Brazil but Sarina Wiegman needs to continue integration of younger players into the squad to excel The World Cup starts now. There may have been an inconvenient delay to England booking their place at the 2027 World Cup in Brazil, with the European champions forced to play two two-legged playoff rounds after finishing second in their qualifying group, with more points than two g",
+     "publicado": "2026-12-06T08:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b4efd3d00",
+   "titular_en": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
+   "categoria": "Deportes",
+   "primera_publicacion": "2026-12-06T08:00+00:00",
+   "edad_horas": 16.5,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/football/2026/dec/06/rodri-barcelona-manchester-city-champions-league",
+     "titulo": "Studious Rodri faces City reunion on road to taking final ‘small step’ with Barça",
+     "resumen": "He may have won it all but – as Manchester City come to town – Barcelona have gone 12 years without tasting Champions League glory The footballer who started his senior career still a student was seduced by the idea of ending it as a teacher, a legacy left and a little of what was learned along the way given back. How closely the kids are actually listening might be a different matter but they’re happy to have him. W",
+     "publicado": "2026-12-06T08:00+00:00"
     }
    ]
   },
@@ -6341,7 +6383,7 @@
   {
    "id": "e331f08770",
    "titular_en": "Who pulled the trigger in North Carolina firefighter's shooting death?",
-   "categoria": "Inmigración",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T07:05+00:00",
    "edad_horas": 17.4,
    "ventana": "24h",
@@ -6377,27 +6419,6 @@
      "titulo": "2 die after a market building collapses in Indonesia’s East Java",
      "resumen": "A section of a market building in Indonesia's East Java province collapses, killing two people",
      "publicado": "2026-12-06T06:42+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cdc97f8b84",
-   "titular_en": "'An extraordinary year' for UK weather",
-   "categoria": "Consumo y finanzas personales",
-   "primera_publicacion": "2026-12-06T06:25+00:00",
-   "edad_horas": 18.0,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
-     "titulo": "'An extraordinary year' for UK weather",
-     "resumen": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
-     "publicado": "2026-12-06T06:25+00:00"
     }
    ]
   },
@@ -6444,6 +6465,27 @@
    ]
   },
   {
+   "id": "cdc97f8b84",
+   "titular_en": "'An extraordinary year' for UK weather",
+   "categoria": "Ciencia",
+   "primera_publicacion": "2026-12-06T06:25+00:00",
+   "edad_horas": 18.1,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/videos/cq1md7drlrz3o?at_medium=RSS&at_campaign=rss",
+     "titulo": "'An extraordinary year' for UK weather",
+     "resumen": "While November was the first colder-than-average month since January, temperatures for most of the year have been much higher than normal.",
+     "publicado": "2026-12-06T06:25+00:00"
+    }
+   ]
+  },
+  {
    "id": "5a34c1428b",
    "titular_en": "A Utah family's decades-long search for answers in teen's disappearance",
    "categoria": "Educación",
@@ -6467,7 +6509,7 @@
   {
    "id": "b5c32b45c5",
    "titular_en": "‘I know he’s watching’: David Benavidez calls out Opetaia after routing Cieślak to unify belts",
-   "categoria": "Inmigración",
+   "categoria": "Deportes",
    "primera_publicacion": "2026-12-06T05:46+00:00",
    "edad_horas": 18.7,
    "ventana": "24h",
@@ -6509,7 +6551,7 @@
   {
    "id": "f2c74cb25d",
    "titular_en": "C.I.A. Chief Broadly Confirms Alice Huang’s Ties to Chinese Intelligence",
-   "categoria": "Inmigración",
+   "categoria": "Tecnología",
    "primera_publicacion": "2026-12-06T02:41+00:00",
    "edad_horas": 21.8,
    "ventana": "24h",
@@ -6574,7 +6616,7 @@
    "titular_en": "Marking 85 years since the Pearl Harbor attack that drew the U.S. into WWII",
    "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T02:07+00:00",
-   "edad_horas": 22.3,
+   "edad_horas": 22.4,
    "ventana": "24h",
    "nivel": "1_fuente",
    "verificada": false,
@@ -6587,27 +6629,6 @@
      "titulo": "Marking 85 years since the Pearl Harbor attack that drew the U.S. into WWII",
      "resumen": "Earl \"Chuck\" Kohler was 17 when Japanese forces attacked the U.S. at Pearl Harbor in 1941. Today, at 102 years old, he shares his story to mark the 85th anniversary of the event that drew the United States into World War II.",
      "publicado": "2026-12-06T02:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d5bac8d55f",
-   "titular_en": "Trump administration set to overhaul early childhood education program that serves over 700,000",
-   "categoria": "EE. UU.",
-   "primera_publicacion": "2026-12-06T01:55+00:00",
-   "edad_horas": 22.5,
-   "ventana": "24h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/trump-administration-to-overhaul-early-childhood-education-program-that-serves-over-700000/",
-     "titulo": "Trump administration set to overhaul early childhood education program that serves over 700,000",
-     "resumen": "The Trump administration is planning to overhaul Head Start, an early childhood education program that serves over 700,000 children, by slashing 80% of regulations. The Assistant Secretary at the Administration for Children and Families, Alex Adams, said the goal is \"flexibility.\" Mark Strassman reports.",
-     "publicado": "2026-12-06T01:55+00:00"
     }
    ]
   },
@@ -6633,9 +6654,30 @@
    ]
   },
   {
+   "id": "d5bac8d55f",
+   "titular_en": "Trump administration set to overhaul early childhood education program that serves over 700,000",
+   "categoria": "EE. UU.",
+   "primera_publicacion": "2026-12-06T01:55+00:00",
+   "edad_horas": 22.6,
+   "ventana": "24h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/trump-administration-to-overhaul-early-childhood-education-program-that-serves-over-700000/",
+     "titulo": "Trump administration set to overhaul early childhood education program that serves over 700,000",
+     "resumen": "The Trump administration is planning to overhaul Head Start, an early childhood education program that serves over 700,000 children, by slashing 80% of regulations. The Assistant Secretary at the Administration for Children and Families, Alex Adams, said the goal is \"flexibility.\" Mark Strassman reports.",
+     "publicado": "2026-12-06T01:55+00:00"
+    }
+   ]
+  },
+  {
    "id": "17f2e595fb",
    "titular_en": "Wisconsin G.O.P. Votes Out Chairman After Dismal Midterm Election",
-   "categoria": "Inmigración",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T00:56+00:00",
    "edad_horas": 23.5,
    "ventana": "24h",
@@ -6679,7 +6721,7 @@
    "titular_en": "New York City activists rally against plan to raze and rebuild public housing",
    "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-06T00:43+00:00",
-   "edad_horas": 23.7,
+   "edad_horas": 23.8,
    "ventana": "24h",
    "nivel": "1_fuente",
    "verificada": false,
@@ -6700,7 +6742,7 @@
    "titular_en": "China Tested a Space-Based Weapon, U.S. Official Says",
    "categoria": "Ciencia",
    "primera_publicacion": "2026-12-06T00:43+00:00",
-   "edad_horas": 23.7,
+   "edad_horas": 23.8,
    "ventana": "24h",
    "nivel": "1_fuente",
    "verificada": false,
@@ -6721,7 +6763,7 @@
    "titular_en": "Video shows San Bernardino County firefighters rescuing horse trapped in septic pit during storm",
    "categoria": "Clima y desastres",
    "primera_publicacion": "2026-12-06T00:31+00:00",
-   "edad_horas": 23.9,
+   "edad_horas": 24.0,
    "ventana": "24h",
    "nivel": "1_fuente",
    "verificada": false,
@@ -6742,7 +6784,7 @@
    "titular_en": "The Disney star who turned Eurovision setback into pop success",
    "categoria": "Entretenimiento",
    "primera_publicacion": "2026-12-06T00:19+00:00",
-   "edad_horas": 24.1,
+   "edad_horas": 24.2,
    "ventana": "72h",
    "nivel": "1_fuente",
    "verificada": false,
@@ -6780,27 +6822,6 @@
    ]
   },
   {
-   "id": "b6a8766972",
-   "titular_en": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-   "categoria": "Economía",
-   "primera_publicacion": "2026-12-05T23:49+00:00",
-   "edad_horas": 24.6,
-   "ventana": "72h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
-     "titulo": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
-     "resumen": "Team owners have different incentives.",
-     "publicado": "2026-12-05T23:49+00:00"
-    }
-   ]
-  },
-  {
    "id": "eada3c60c0",
    "titular_en": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
    "categoria": "Justicia",
@@ -6818,6 +6839,27 @@
      "titulo": "Casino Executive and Seller of Military Arms Among Trump’s Recent Pardon Recipients",
      "resumen": "In his second term, President Trump has used his clemency powers widely, including to grant relief to people convicted of white collar crimes.",
      "publicado": "2026-12-05T23:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b6a8766972",
+   "titular_en": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+   "categoria": "Economía",
+   "primera_publicacion": "2026-12-05T23:49+00:00",
+   "edad_horas": 24.7,
+   "ventana": "72h",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/05/business/dealbook/mlb-lockout-owners.html",
+     "titulo": "M.L.B. Is in Another Painful Lockout. This Time Wall Street Is a Player.",
+     "resumen": "Team owners have different incentives.",
+     "publicado": "2026-12-05T23:49+00:00"
     }
    ]
   },
@@ -6887,7 +6929,7 @@
   {
    "id": "12c4dfa480",
    "titular_en": "New Yorkers march across Brooklyn Bridge to honor Chinese chef",
-   "categoria": "Tecnología",
+   "categoria": "EE. UU.",
    "primera_publicacion": "2026-12-05T23:17+00:00",
    "edad_horas": 25.2,
    "ventana": "72h",
@@ -6929,7 +6971,7 @@
   {
    "id": "4e20892065",
    "titular_en": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
-   "categoria": "Consumo y finanzas personales",
+   "categoria": "Deportes",
    "primera_publicacion": "2026-12-05T22:28+00:00",
    "edad_horas": 26.0,
    "ventana": "72h",
@@ -6944,48 +6986,6 @@
      "titulo": "Evelyn Shores scores first US goal as Americans beat Mexico to finish third",
      "resumen": "Shores breaks 1-1 deadlock in the 73rd minute Ashley Sanchez adds third in 3-1 win over Mexico US finish with 10 after Claire Hutton injury Evelyn Shores scored the go-ahead goal in the 73rd minute as the United States beat Mexico 3-1 to finish third at the Concacaf W Championship on Saturday. Rose Lavelle and Ashley Sanchez also scored for the US, who have won the tournament nine times. The Americans fell into the t",
      "publicado": "2026-12-05T22:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "79edf7244a",
-   "titular_en": "Credit card debt? Don’t be so quick to do a balance transfer.",
-   "categoria": "Consumo y finanzas personales",
-   "primera_publicacion": "2026-12-05T22:30+00:00",
-   "edad_horas": 26.0,
-   "ventana": "72h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/05/credit-card-debt-dont-be-so-quick-do-balance-transfer/",
-     "titulo": "Credit card debt? Don’t be so quick to do a balance transfer.",
-     "resumen": "Before you do a balance transfer, look closely at the fine print.",
-     "publicado": "2026-12-05T22:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5e69a3a8b8",
-   "titular_en": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-   "categoria": "Mundo",
-   "primera_publicacion": "2026-12-05T22:04+00:00",
-   "edad_horas": 26.4,
-   "ventana": "72h",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/guatemala-city-ms-13-gang-attack-warning/",
-     "titulo": "U.S. Embassy issues warning over gang attack threats in Guatemala City",
-     "resumen": "The U.S. Embassy said credible intelligence indicated that the MS-13 gang was plotting attacks in several areas of Guatemala's capital.",
-     "publicado": "2026-12-05T22:04+00:00"
     }
    ]
   }
