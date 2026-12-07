@@ -1,0 +1,295 @@
+{
+ "generado": "2026-12-07T00:27+00:00",
+ "feeds": {
+  "npr-news": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "npr-politica": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "npr-economia": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "npr-salud": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "npr-ciencia": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "npr-tecnologia": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "cbs-main": {
+   "ok": true,
+   "items": 30,
+   "error": null
+  },
+  "cbs-us": {
+   "ok": true,
+   "items": 30,
+   "error": null
+  },
+  "cbs-politica": {
+   "ok": true,
+   "items": 30,
+   "error": null
+  },
+  "cbs-mundo": {
+   "ok": true,
+   "items": 30,
+   "error": null
+  },
+  "cbs-dinero": {
+   "ok": true,
+   "items": 30,
+   "error": null
+  },
+  "abc-top": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "abc-us": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "abc-politica": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "abc-mundo": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "nbc-top": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "nbc-politica": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "nbc-economia": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "nbc-salud": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "nbc-latino": {
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "cnn-top": {
+   "ok": true,
+   "items": 37,
+   "error": null
+  },
+  "cnn-us": {
+   "ok": true,
+   "items": 12,
+   "error": null
+  },
+  "cnn-dinero": {
+   "ok": true,
+   "items": 1,
+   "error": null
+  },
+  "cnn-salud": {
+   "ok": true,
+   "items": 12,
+   "error": null
+  },
+  "wapo-nacional": {
+   "ok": true,
+   "items": 16,
+   "error": null
+  },
+  "wapo-politica": {
+   "ok": true,
+   "items": 28,
+   "error": null
+  },
+  "wapo-negocios": {
+   "ok": true,
+   "items": 11,
+   "error": null
+  },
+  "nyt-us": {
+   "ok": true,
+   "items": 21,
+   "error": null
+  },
+  "nyt-politica": {
+   "ok": true,
+   "items": 20,
+   "error": null
+  },
+  "nyt-negocios": {
+   "ok": true,
+   "items": 40,
+   "error": null
+  },
+  "nyt-salud": {
+   "ok": true,
+   "items": 20,
+   "error": null
+  },
+  "nyt-ciencia": {
+   "ok": true,
+   "items": 24,
+   "error": null
+  },
+  "nyt-tecnologia": {
+   "ok": true,
+   "items": 38,
+   "error": null
+  },
+  "nyt-deportes": {
+   "ok": false,
+   "items": 0,
+   "error": null
+  },
+  "bbc-eeuu": {
+   "ok": true,
+   "items": 33,
+   "error": null
+  },
+  "bbc-negocios": {
+   "ok": true,
+   "items": 40,
+   "error": null
+  },
+  "bbc-salud": {
+   "ok": true,
+   "items": 40,
+   "error": null
+  },
+  "bbc-ciencia": {
+   "ok": true,
+   "items": 40,
+   "error": null
+  },
+  "bbc-tecnologia": {
+   "ok": true,
+   "items": 21,
+   "error": null
+  },
+  "bbc-entretenimiento": {
+   "ok": true,
+   "items": 23,
+   "error": null
+  },
+  "guardian-eeuu": {
+   "ok": true,
+   "items": 33,
+   "error": null
+  },
+  "guardian-economia": {
+   "ok": true,
+   "items": 20,
+   "error": null
+  },
+  "guardian-deportes": {
+   "ok": true,
+   "items": 27,
+   "error": null
+  },
+  "usat-nacion": {
+   "ok": false,
+   "items": 0,
+   "error": "ParseError: syntax error: line 1, column 0"
+  },
+  "latimes": {
+   "ok": true,
+   "items": 40,
+   "error": null
+  },
+  "bls": {
+   "ok": true,
+   "items": 1,
+   "error": null
+  },
+  "fed": {
+   "ok": true,
+   "items": 20,
+   "error": null
+  },
+  "dhs": {
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "ice": {
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
+  },
+  "uscis": {
+   "ok": false,
+   "items": 0,
+   "error": null
+  },
+  "doj": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "casa-blanca": {
+   "ok": true,
+   "items": 30,
+   "error": null
+  },
+  "cdc": {
+   "ok": true,
+   "items": 40,
+   "error": null
+  },
+  "fda": {
+   "ok": true,
+   "items": 20,
+   "error": null
+  },
+  "sec": {
+   "ok": true,
+   "items": 25,
+   "error": null
+  },
+  "nasa": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "usgs-sismos": {
+   "ok": true,
+   "items": 7,
+   "error": null
+  },
+  "eia": {
+   "ok": true,
+   "items": 15,
+   "error": null
+  }
+ }
+}
