@@ -4,6 +4,13 @@ La tarea programada lee este archivo solo cuando hay que crear publicaciones. Re
 el MODO (PRUEBA o ACTIVO), K (cuántas publicaciones crear) y la hora `dueAt` de la última publicación
 programada (o «ninguno»).
 
+## REGLA PERMANENTE Y OBLIGATORIA: FOTOS SIN ATRIBUCIÓN Y TEXTO PÚBLICO LIMPIO (desde el 7 dic. 2026; prevalece sobre cualquier otra línea de este archivo)
+
+- **Solo fotos de dominio público o CC0** (Public Domain, PDM, CC0, obras del gobierno de EE. UU.), que no exigen atribución. **Nunca** CC BY ni ninguna licencia que exija créditos (tampoco NC, ND ni SA). Si la mejor foto exige atribución, **busca otra**; si no hay ninguna adecuada, cambia de noticia. No hay excepción.
+- **La descripción pública termina con la pregunta y los hashtags, nada más.** Sin líneas `📷`, sin créditos, sin enlaces ni dominios, sin mención a Wikimedia/Flickr/Openverse, licencias, «Original:» ni fuentes.
+- **Fuentes, enlaces, autor y licencia de la foto se guardan solo en GitHub** (`historial/verificaciones.json`, `fotos/indice.json`, campos del lote).
+- **Cumplimiento automático:** `config/fuentes.json` y `scripts/descargar_fotos.py` rechazan al descargar cualquier licencia con atribución; `utilidades.py credito ID` falla si la foto exige atribución; `utilidades.py validar` falla si el texto lleva créditos/enlaces o si la foto del lote no es dominio público/CC0 según `fotos/indice.json`; `utilidades.py auditar` lista las fotos guardadas con atribución (no usarlas). Si `validar` no dice OK, no se crea nada en Buffer.
+
 ## TEMÁTICA E IMÁGENES (definitivas desde el 7 dic. 2026; prevalecen sobre cualquier otra línea de este archivo)
 
 **Temática (`config/tema.json`):** noticias de Estados Unidos, inmigración, frontera y comunidad latina. Prioridad: Donald Trump (declaraciones, decisiones, advertencias) · ICE, operativos y deportaciones · Patrulla Fronteriza · migrantes mexicanos, hondureños, salvadoreños, guatemaltecos y de otras nacionalidades · historias de migrantes que cruzan el desierto · rescates, detenciones y hechos en la frontera · historias humanas de inmigrantes y sus familias · leyes y reformas migratorias · política de EE. UU. · beneficios, ayudas, impuestos y empleo · seguridad y hechos importantes dentro de EE. UU. · noticias relevantes de los 50 estados.
@@ -17,7 +24,7 @@ programada (o «ninguno»).
 - **Honestidad:** `archivo: true` siempre que la foto no muestre el hecho real (la imagen lleva «FOTO DE ARCHIVO» y el texto no la presenta como del suceso). `archivo: false` solo si la foto es del propio hecho (p. ej. foto oficial del operativo). Nunca foto de archivo como si fuera la escena real.
 - Calidad: nítidas (ancho ≥ 1200 px), sin borrosidad, encuadre correcto (`pos`), sin titulares cortados. `renderizar.py` revisa tamaño, titular desbordado (reduce el tamaño y repite) y resolución de la foto. **Además, revisión visual obligatoria:** hoja de contacto (`utilidades.py hoja`) vista con Read; si hay un error, corrige y vuelve a renderizar antes de crear en Buffer.
 
-**Mantener:** 30 publicaciones al día · una cada 48 min · 24 h los 7 días · revisión de Buffer cada hora · rellenar hasta 10 cuando queden ≤5 · solo Facebook Dramachispa · sin pedir autorización por publicación · sin compras ni servicios · sin duplicados · estilo de texto aprobado (titular en mayúsculas con emojis, gancho, 3–5 párrafos, emojis naturales, cierre, pregunta, 6–10 hashtags; sin apartados de fuentes/créditos/enlaces; fotos sin atribución primero; solo los créditos que la licencia exija). Fuentes, enlaces, licencias y verificaciones, en GitHub (`historial/verificaciones.json`). Avisar al usuario solo si hay un problema que requiera su intervención.
+**Mantener:** 30 publicaciones al día · una cada 48 min · 24 h los 7 días · revisión de Buffer cada hora · rellenar hasta 10 cuando queden ≤5 · solo Facebook Dramachispa · sin pedir autorización por publicación · sin compras ni servicios · sin duplicados · estilo de texto aprobado (titular en mayúsculas con emojis, gancho, 3–5 párrafos, emojis naturales, cierre, pregunta, 6–10 hashtags; sin apartados de fuentes/créditos/enlaces; fotos solo de dominio público/CC0, sin créditos en el texto). Fuentes, enlaces, licencias y verificaciones, en GitHub (`historial/verificaciones.json`). Avisar al usuario solo si hay un problema que requiera su intervención.
 
 ## Reglas que nunca se rompen
 
@@ -27,7 +34,7 @@ programada (o «ninguno»).
 - Nada de noticias falsas, rumores, sátira ni teorías sin respaldo. Ante la duda, descartar la noticia.
 - No inventar citas, cifras ni fuentes. Atribuir lo disputado («según testigos», «según ICE»).
 - Ninguna foto engañosa: si la foto no es del hecho, etiqueta «FOTO DE ARCHIVO» y aclararlo en el texto.
-- Solo fotos con licencia permitida (dominio público, CC0, CC BY). El script ya rechaza NC, ND y SA.
+- Solo fotos de dominio público o CC0 (sin atribución). El script rechaza CC BY, NC, ND y SA.
 - Sin límite de búsquedas web: busca cuanto haga falta hasta tener K publicaciones verificadas (o agotar las fuentes). Sin subagentes. Una sola revisión visual de candidatas y una de resultados.
 - **Honestidad de fechas:** nunca presentes como actual una noticia vieja. «ÚLTIMA HORA» solo si la primera publicación tiene ≤12 h. La fecha de la imagen es la de la noticia, no la de hoy. Una noticia sin fecha comprobable no se usa.
 - Si faltan noticias verificadas, **programa las que tengas** (más las guías de interés general permitidas); nunca inventes ni rellenes con rumores para completar la cuota.
@@ -41,10 +48,10 @@ programada (o «ninguno»).
   5. **Una pregunta** relacionada con el hecho para generar conversación.
   6. **De 6 a 10 hashtags** relevantes al final.
   Tono atractivo, dinámico, profesional y natural. **No inventes declaraciones, cifras ni detalles; no exageres; no presentes noticias antiguas como última hora** (usa la fecha real y sigue las reglas de honestidad de fechas). Las atribuciones del propio hecho se mantienen **dentro del párrafo** y de forma natural («según The Guardian», «de acuerdo con el CDC»): sin ellas no se puede afirmar lo disputado. Longitud orientativa: 150–260 palabras.
-- **ELIMINADO DEL TEXTO PÚBLICO (nunca lo escribas):** el apartado `📰 Fuentes`, el apartado de créditos fotográficos (`📷 …`), cualquier enlace o URL (Wikimedia, Flickr, medios, licencias) y cualquier mención a dominio público, CC0 o licencias. La única excepción es la atribución mínima que **exija** una licencia (CC BY) cuando de verdad no exista otra foto adecuada: una sola línea `📷 Foto: Autor / Proveedor, CC BY x.x (enlace a la licencia). Original: enlace` justo antes de los hashtags; la genera `utilidades.py credito`.
+- **ELIMINADO DEL TEXTO PÚBLICO (nunca lo escribas):** el apartado `📰 Fuentes`, el apartado de créditos fotográficos (`📷 …`), cualquier enlace o URL (Wikimedia, Flickr, medios, licencias) y cualquier mención a dominio público, CC0 o licencias. **Sin excepciones**: nunca hay línea de créditos.
 - **Registro interno en GitHub:** fuentes (nombre y URL), nivel de verificación, autor, licencia, enlaces de la foto y el texto publicado se guardan en el lote (`urls_fuentes`, `noticia_id`, `verificacion`) y en `historial/verificaciones.json` (lo escribe `utilidades.py historial`). Nada de eso va en el texto público.
 - **Validación obligatoria antes de crear en Buffer:** `python3 scripts/utilidades.py validar lotes/ARCHIVO.json` debe terminar en OK (titular en mayúsculas, 3–5 párrafos de desarrollo, cierre y pregunta, 6–10 hashtags, sin fuentes/créditos/enlaces).
-- **Prioridad de fotos:** usa preferentemente fotos verificadas de **dominio público o CC0**, que no requieren atribución. Si la mejor foto fuera CC BY (exige créditos), busca otra de dominio público/CC0 que sirva (pide más candidatas); solo si no hay ninguna adecuada, usa la CC BY y conserva la atribución mínima de la regla anterior.
+- **Fotos:** solo dominio público o CC0. Si la mejor foto exigiera atribución (CC BY u otra), se descarta y se busca otra (pide más candidatas); si no hay ninguna adecuada, se cambia de noticia.
 
 ## REGLA PERMANENTE: la cola de Buffer nunca se queda vacía
 
@@ -95,7 +102,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    - Para guías de interés general y noticias genéricas, reutiliza fotos ya guardadas (etiqueta «archivo»: `archivo: true`) o pide una foto relacionada con el tema (agencia, edificio, lugar).
    - Si no hay, añade solicitudes (lugares, instituciones y objetos; nunca personas públicas) a `solicitudes/pendientes.json` (formato del README): `wikimedia_busqueda` con términos en inglés concretos (nombre de la persona, edificio, agencia), `flickr` con la URL de una foto concreta de cuentas oficiales (ver `config/fuentes.json`) y `openverse_busqueda` como respaldo. Pide 3–4 candidatas por noticia.
    - `git add`, `git commit -m "Solicitud de fotos"`, `git push`. Espera al flujo de GitHub Actions: consulta `https://api.github.com/repos/williammartine121-sketch/dramachispa-imagenes/actions/runs?per_page=1` cada 30 s, hasta 8 min. Luego `git pull`.
-   - Revisa `solicitudes/resultados.json`, crea una hoja de contacto con las candidatas descargadas (`python3 scripts/utilidades.py hoja /tmp/candidatas.jpg fotos/...`) y mírala **una vez** con Read. Elige la foto relevante y que no induzca a error. **Prefiere dominio público y CC0** (no requieren atribución); si la mejor es CC BY, pide más candidatas de dominio público/CC0 antes de aceptarla. Si ninguna sirve, cambia de noticia.
+   - Revisa `solicitudes/resultados.json`, crea una hoja de contacto con las candidatas descargadas (`python3 scripts/utilidades.py hoja /tmp/candidatas.jpg fotos/...`) y mírala **una vez** con Read. Elige la foto relevante y que no induzca a error. **Acepta solo dominio público y CC0** (no requieren atribución); descarta cualquier CC BY y pide más candidatas de dominio público/CC0. Si ninguna sirve, cambia de noticia.
 
 4. **Diseño.** Crea `lotes/AAAA-MM-DD-HHMM.json` con un elemento por publicación:
    `slug, variante, foto, pos, breaking, archivo, kick, h, fs, fuente, fecha, urls_fuentes, noticia_id (id de `utilidades.py noticias`; vacío en guías), verificacion (nota breve: «2 fuentes independientes» o «fuente oficial»), categoria, evergreen (solo guías), texto`.
@@ -105,7 +112,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    - `fecha`: la de la **primera publicación de la noticia** (no la de hoy), formato «6 dic. 2026»; vacía en las guías.
    - Renderiza: `python3 scripts/renderizar.py lotes/ARCHIVO.json`. Crea una hoja de contacto de los PNG y revísala **una vez**: el titular no debe cortarse ni tapar caras. Corrige y vuelve a renderizar solo si hace falta.
 
-5. **Texto para Facebook (`texto`).** Sigue al pie de la letra el «ESTILO DE REDACCIÓN» de las reglas permanentes: titular en MAYÚSCULAS con emojis · gancho · 3–5 párrafos de desarrollo con la atribución dentro del texto · frase de cierre · pregunta · 6–10 hashtags. **Sin** apartado de fuentes, **sin** créditos fotográficos y **sin** enlaces. Foto de dominio público/CC0: `python3 scripts/utilidades.py credito <ID_FOTO> si|no` no imprime nada (no añadas nada). Foto CC BY (solo si no hubo alternativa): el comando imprime la atribución mínima obligatoria; pégala justo antes de los hashtags. Termina con `python3 scripts/utilidades.py validar lotes/ARCHIVO.json` (debe decir OK).
+5. **Texto para Facebook (`texto`).** Sigue al pie de la letra el «ESTILO DE REDACCIÓN» de las reglas permanentes: titular en MAYÚSCULAS con emojis · gancho · 3–5 párrafos de desarrollo con la atribución dentro del texto · frase de cierre · pregunta · 6–10 hashtags. **Sin** apartado de fuentes, **sin** créditos fotográficos y **sin** enlaces. El texto nunca lleva créditos ni enlaces; comprueba la foto con `python3 scripts/utilidades.py credito <ID_FOTO>` (no imprime nada si es válida; si dice RECHAZADA, busca otra foto). Termina con `python3 scripts/utilidades.py validar lotes/ARCHIVO.json` (debe decir OK).
 
 6. **Subir a GitHub.** `git add -A && git commit -m "Lote AAAA-MM-DD-HHMM" && git push`. Comprueba que cada imagen responde 200 en
    `https://raw.githubusercontent.com/williammartine121-sketch/dramachispa-imagenes/main/publicaciones/<lote>/<slug>.png`.

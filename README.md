@@ -23,7 +23,7 @@ Sistema de producción de imágenes de noticias para la página de Facebook Dram
 
 ## Licencias
 
-Solo se usan fotos de dominio público, CC0 o CC BY. Se rechazan las licencias NC, ND y SA. Cada imagen lleva el crédito del autor.
+Solo se usan fotos de dominio público o CC0 (sin atribución). Se rechazan CC BY, NC, ND y SA. Las imágenes y los textos públicos no llevan créditos; autor, licencia y enlaces se guardan solo en GitHub.
 
 ## Descarga de fotos
 

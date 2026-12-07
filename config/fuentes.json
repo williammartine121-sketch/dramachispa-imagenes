@@ -1,7 +1,7 @@
 {
  "user_agent": "DramachispaNewsImages/1.0 (https://facebook.com/1218118771377606)",
- "licencias_permitidas": ["public domain", "pdm", "cc0", "^cc by [0-9.]+$", "^cc by$", "united states government work", "no known copyright"],
- "licencias_prohibidas": ["nc", "nd", "sa", "all rights reserved", "fair use"],
+ "licencias_permitidas": ["public domain", "pdm", "cc0", "united states government work", "no known copyright"],
+ "licencias_prohibidas": ["by", "nc", "nd", "sa", "attribution", "all rights reserved", "fair use"],
  "proveedores": {
   "wikimedia": {"nombre": "Wikimedia Commons", "pausa_segundos": 2},
   "flickr": {"nombre": "Flickr", "pausa_segundos": 3},

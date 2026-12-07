@@ -112,8 +112,8 @@ def buscar_wikimedia(texto, n):
 
 
 def buscar_openverse(texto, n):
-    """Devuelve hasta n identificadores de Openverse con licencia comercial (CC BY, CC0, PDM)."""
-    q = urllib.parse.urlencode({"q": texto, "license": "by,cc0,pdm", "page_size": max(n * 3, 10),
+    """Devuelve hasta n identificadores de Openverse sin atribución (CC0, PDM)."""
+    q = urllib.parse.urlencode({"q": texto, "license": "cc0,pdm", "page_size": max(n * 3, 10),
                                 "mature": "false"})
     d = pedir("https://api.openverse.org/v1/images/?" + q, "openverse")
     ids = [r["id"] for r in d.get("results", []) if not r.get("width") or r["width"] >= 1200]

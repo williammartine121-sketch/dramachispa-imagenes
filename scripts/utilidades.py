@@ -8,7 +8,8 @@
   variante                       -> siguiente variante de diseño (rota 1, 2, 3, 4)
   bloquear / liberar             -> evita dos ejecuciones a la vez (bloqueo de 55 min en estado/bloqueo.json)
   fotos palabra1 palabra2 ...    -> busca en fotos/indice.json sin leerlo entero
-  credito ID_FOTO [archivo]      -> línea de crédito lista para el texto de Facebook
+  credito ID_FOTO                -> comprueba que la foto no exige atribución (si la exige, error: buscar otra)
+  auditar                        -> lista fotos del índice con atribución obligatoria (no usar)
   noticias [horas] [max] [cat]   -> lista compacta de noticias VERIFICADAS de noticias/candidatas.json (horas: 24, 168 o 720 = 30 días)
   detalle ID                     -> fuentes, URLs y resúmenes de una noticia candidata (para redactar sin inventar)
   evergreen [cantidad]           -> guías de interés general disponibles (config/evergreen.json), sin repetir
@@ -159,16 +160,30 @@ def _autor(a):
     return a or "autor desconocido"
 
 
+def licencia_libre(lic):
+    """True solo si la licencia NO exige atribución (dominio público, CC0, PDM, obra del gobierno de EE. UU.)."""
+    n = (lic or "").lower().replace("-", " ")
+    if re.search(r"\b(by|nc|nd|sa|attribution|all rights reserved|fair use)\b", n):
+        return False
+    return bool(re.search(r"public domain|dominio p|\bpdm\b|\bcc0\b|government work|no known copyright", n))
+
+
 def credito(fid, archivo="si"):
-    """Atribución de la foto para el texto de Facebook.
-    Dominio público / CC0 / PDM: NO requiere atribución -> no imprime nada (nada de créditos en el texto público).
-    CC BY (exige créditos): imprime la atribución mínima obligatoria (autor, licencia con enlace y original)."""
+    """REGLA PERMANENTE: el texto público NO lleva créditos ni enlaces. Solo se aceptan fotos de dominio público / CC0
+    (sin atribución). Si la foto exige atribución (CC BY u otra), termina con error: hay que buscar otra foto."""
     v = json.loads((RAIZ / "fotos" / "indice.json").read_text(encoding="utf-8"))[fid]
-    lic = v["licencia"]
-    if re.search(r"public domain|dominio|pdm|cc0|government work", lic, re.I):
-        return
-    prov = NOMBRES.get(v["proveedor"], v["proveedor"])
-    print(f"📷 Foto: {_autor(v.get('autor',''))} / {prov}, {lic} ({v.get('url_licencia','')}). Original: {v.get('pagina','')}")
+    if not licencia_libre(v.get("licencia", "")):
+        print(f"RECHAZADA: {fid} tiene licencia «{v.get('licencia')}» y exige atribución. Busca otra foto de dominio público o CC0.")
+        sys.exit(1)
+
+
+def auditar_fotos():
+    """Lista las fotos del índice cuya licencia exige atribución (no deben usarse)."""
+    idx = json.loads((RAIZ / "fotos" / "indice.json").read_text(encoding="utf-8"))
+    malas = [k for k, v in idx.items() if not licencia_libre(v.get("licencia", ""))]
+    for k in malas:
+        print(f"{k} | {idx[k].get('licencia')}")
+    print(f"{len(malas)} fotos con atribución obligatoria de {len(idx)}")
 
 
 def validar(lote):
@@ -185,10 +200,8 @@ def validar(lote):
         if not (6 <= n_h <= 10) or not all(w.startswith("#") for w in hashtags.split()):
             errs.append(f"hashtags {n_h} (deben ser 6-10, en el último bloque)")
         cuerpo = bloques[:-1]
-        atrib = [b for b in cuerpo if b.startswith("📷")]
-        if len(atrib) > 1 or (atrib and cuerpo[-1] is not atrib[0]):
-            errs.append("la atribución 📷 (solo CC BY) debe ser una sola línea justo antes de los hashtags")
-        cuerpo = [b for b in cuerpo if not b.startswith("📷")]
+        if re.search(r"📷|Foto:|Photo:", t):
+            errs.append("el texto público no puede llevar créditos fotográficos (📷)")
         if len(cuerpo) < 7:
             errs.append("faltan bloques: titular, gancho, 3-5 de desarrollo, cierre y pregunta")
         else:
@@ -210,11 +223,23 @@ def validar(lote):
                 errs.append("falta `archivo` (true si la foto no es del hecho real; la imagen lleva «FOTO DE ARCHIVO»)")
             if p.get("archivo") is False and re.search(r"(?i)foto de archivo|imagen de archivo", t):
                 errs.append("el texto dice «de archivo» pero archivo=false")
-        publico = re.sub(r"📷[^\n]*", "", t)
-        if re.search(r"https?://|www\.", publico):
-            errs.append("hay enlaces fuera de la atribución obligatoria")
-        if re.search(r"📰|Fuentes?:|Créditos?|dominio público|\bCC0\b|Wikimedia|Flickr|licencia", publico, re.I):
+        publico = t
+        if re.search(r"https?://|www\.|\b\w+\.(com|org|net|gov|edu)\b|commons\.", publico, re.I):
+            errs.append("hay enlaces o dominios en el texto público")
+        if re.search(r"📰|Fuentes?:|Créditos?|dominio público|\bCC0\b|\bCC BY|Creative Commons|Wikimedia|Flickr|Openverse|licencia|Original:", publico, re.I):
             errs.append("apartado de fuentes/créditos/licencia en el texto público")
+        # Licencia de la foto: debe existir en el índice y no exigir atribución
+        if not p.get("muestra") and p.get("foto"):
+            try:
+                idx = json.loads((RAIZ / "fotos" / "indice.json").read_text(encoding="utf-8"))
+                fid = pathlib.Path(p["foto"]).stem
+                reg = idx.get(fid) or next((v for v in idx.values() if v.get("archivo") == p["foto"]), None)
+                if reg is None:
+                    errs.append(f"la foto {p['foto']} no está en fotos/indice.json (licencia sin verificar)")
+                elif not licencia_libre(reg.get("licencia", "")):
+                    errs.append(f"foto con licencia «{reg.get('licencia')}» que exige atribución: usa dominio público o CC0")
+            except Exception as e:
+                errs.append(f"no se pudo verificar la licencia de la foto: {e}")
         if errs:
             malos += 1
             print(f"✗ {p.get('slug')}: " + "; ".join(errs))
@@ -354,5 +379,5 @@ if __name__ == "__main__":
     c, a = sys.argv[1], sys.argv[2:]
     {"horarios": lambda: horarios(a[0], a[1]), "revisar": lambda: revisar(a[0], a[1:]),
      "hoja": lambda: hoja(a[0], a[1:]), "historial": lambda: historial(a[0]), "variante": variante,
-     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"])), "validar": lambda: validar(a[0]),
+     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"])), "auditar": auditar_fotos, "validar": lambda: validar(a[0]),
      "noticias": lambda: noticias(*a), "detalle": lambda: detalle(a[0]), "evergreen": lambda: evergreen(*a), "contexto": lambda: contexto(*a), "urls": urls, "frescura": frescura}[c]()
