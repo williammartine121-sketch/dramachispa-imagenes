@@ -17,9 +17,19 @@ programada (o «ninguno»).
 - **Honestidad de fechas:** nunca presentes como actual una noticia vieja. «ÚLTIMA HORA» solo si la primera publicación tiene ≤12 h. La fecha de la imagen es la de la noticia, no la de hoy. Una noticia sin fecha comprobable no se usa.
 - Si faltan noticias verificadas, **programa las que tengas** (más las guías de interés general permitidas); nunca inventes ni rellenes con rumores para completar la cuota.
 - Mantén las 4 variantes de diseño, intervalo de 48 min y solo el canal de Facebook Dramachispa.
-- Las imágenes NO llevan créditos de foto: el crédito y la licencia van en el texto de Facebook.
-- **FORMATO LIMPIO DEL TEXTO (regla permanente):** el texto de Facebook no lleva enlaces innecesarios. Las fuentes periodísticas se mencionan **por su nombre** («Según The Guardian…», `📰 Fuentes: The Guardian y CBS News.`), sin URL. Los enlaces originales de las noticias y de las fotos, y la verificación, **se guardan en GitHub** (campos `urls_fuentes`, `noticia_id`, `verificacion` del lote y `historial/verificaciones.json`), no en el texto. Se mantienen emojis, párrafos explicativos, la pregunta para comentar y 3–4 hashtags. Única excepción: una foto con licencia que **exija** enlaces (p. ej. CC BY) conserva en el crédito autor, licencia con su enlace y enlace al original.
-- **Prioridad de fotos:** primero dominio público y CC0 (crédito corto sin enlaces: `📷 Foto de archivo: Autor / Wikimedia Commons (dominio público)`); CC BY solo si ninguna foto de dominio público/CC0 sirve para la noticia. `utilidades.py credito` ya genera el formato correcto: úsalo tal cual.
+- Las imágenes NO llevan créditos de foto. El texto público de Facebook tampoco lleva apartado de fuentes ni de créditos (ver «ESTILO DE REDACCIÓN»); todo eso se guarda en GitHub.
+- **ESTILO DE REDACCIÓN (regla permanente, texto de Facebook):** estructura obligatoria, en este orden y separada por líneas en blanco:
+  1. **Titular llamativo en MAYÚSCULAS con emojis relacionados** con la noticia (una línea).
+  2. **Primer párrafo que capte la atención** (gancho).
+  3. **De 3 a 5 párrafos** que desarrollen la información verificada, con emojis repartidos de forma natural (no uno por frase).
+  4. **Una frase de cierre** que destaque la importancia de la noticia, sin exagerar.
+  5. **Una pregunta** relacionada con el hecho para generar conversación.
+  6. **De 6 a 10 hashtags** relevantes al final.
+  Tono atractivo, dinámico, profesional y natural. **No inventes declaraciones, cifras ni detalles; no exageres; no presentes noticias antiguas como última hora** (usa la fecha real y sigue las reglas de honestidad de fechas). Las atribuciones del propio hecho se mantienen **dentro del párrafo** y de forma natural («según The Guardian», «de acuerdo con el CDC»): sin ellas no se puede afirmar lo disputado. Longitud orientativa: 150–260 palabras.
+- **ELIMINADO DEL TEXTO PÚBLICO (nunca lo escribas):** el apartado `📰 Fuentes`, el apartado de créditos fotográficos (`📷 …`), cualquier enlace o URL (Wikimedia, Flickr, medios, licencias) y cualquier mención a dominio público, CC0 o licencias. La única excepción es la atribución mínima que **exija** una licencia (CC BY) cuando de verdad no exista otra foto adecuada: una sola línea `📷 Foto: Autor / Proveedor, CC BY x.x (enlace a la licencia). Original: enlace` justo antes de los hashtags; la genera `utilidades.py credito`.
+- **Registro interno en GitHub:** fuentes (nombre y URL), nivel de verificación, autor, licencia, enlaces de la foto y el texto publicado se guardan en el lote (`urls_fuentes`, `noticia_id`, `verificacion`) y en `historial/verificaciones.json` (lo escribe `utilidades.py historial`). Nada de eso va en el texto público.
+- **Validación obligatoria antes de crear en Buffer:** `python3 scripts/utilidades.py validar lotes/ARCHIVO.json` debe terminar en OK (titular en mayúsculas, 3–5 párrafos de desarrollo, cierre y pregunta, 6–10 hashtags, sin fuentes/créditos/enlaces).
+- **Prioridad de fotos:** usa preferentemente fotos verificadas de **dominio público o CC0**, que no requieren atribución. Si la mejor foto fuera CC BY (exige créditos), busca otra de dominio público/CC0 que sirva (pide más candidatas); solo si no hay ninguna adecuada, usa la CC BY y conserva la atribución mínima de la regla anterior.
 
 ## REGLA PERMANENTE: la cola de Buffer nunca se queda vacía
 
@@ -35,7 +45,7 @@ Reglas de honestidad para los niveles 3 a 5 (nunca se rompen):
 - Nunca los presentes como recién ocurridos ni digas o insinúes que «volvió a suceder». Prohibido «ÚLTIMA HORA», «acaba de», «hoy», «ahora mismo», «esta semana» para hechos que no lo son.
 - Pon siempre la **fecha real** del hecho en el texto («El 15 de junio de 2012…») y en `fecha` de la imagen (fecha del hecho; vacía solo en guías sin fecha). «Un día como hoy» solo si la fecha del hecho coincide con el día y mes de hoy.
 - Redáctalos como retrospectiva o explicación: «Qué pasó con…», «Antecedentes», «Lo que debes saber», «Historia». Marca la foto como archivo (`archivo: true`).
-- Usa solo datos de la noticia verificada, de `datos` del tema o de fuentes que hayas confirmado; sin cifras inventadas. Termina el texto con `📌 Fuente: <nombre>` (sin URL; el enlace oficial queda en `urls_fuentes` del lote).
+- Usa solo datos de la noticia verificada, de `datos` del tema o de fuentes que hayas confirmado; sin cifras inventadas. La fuente oficial se nombra dentro del texto («según el DHS…»); el enlace queda solo en `urls_fuentes` del lote.
 - Contenido de fondo en el lote: `evergreen: "<clave>"` (la `clave` de `contexto`, p. ej. `plyler#antecedentes`, o el `id` de la guía) para que no se repita antes de 45 días; `breaking: false`.
 - Si tras los 5 niveles aún faltan publicaciones (casi imposible), programa las que tengas; nunca inventes.
 
@@ -61,7 +71,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
      · `ultima_hora` (≤12 h): puede llevar `breaking: true` si es realmente de última hora.
      · `24h`: texto con «ayer» o «este fin de semana» según corresponda; sin «última hora».
      · `72h`, `7d` y `30d`: kick «Resumen de la semana», la categoría o «Qué pasó con…»; el texto dice la fecha exacta («el 3 de diciembre»); jamás «hoy», «ahora» ni «última hora».
-   - **Nivel 5 (contenido de fondo y guías):** solo cuando los niveles 1–4 no alcanzan. Comandos y formato en la «REGLA PERMANENTE». Las guías (`evergreen`) llevan `fecha: ""`, `fuente` = su fuente oficial y texto con `📌 Fuente oficial: <nombre>` (sin URL; el enlace queda en `urls_fuentes`) en lugar de `📰 Fuentes`.
+   - **Nivel 5 (contenido de fondo y guías):** solo cuando los niveles 1–4 no alcanzan. Comandos y formato en la «REGLA PERMANENTE». Las guías (`evergreen`) llevan `fecha: ""`, `fuente` = su fuente oficial y texto en el mismo estilo de redacción, nombrando la fuente oficial dentro del texto (sin apartado de fuentes ni enlaces).
    - **Si tras todo esto hay menos de K publicaciones verificadas, programa las que tengas** y sigue. No es un fallo ni requiere aviso al usuario; usa K' = las realmente creadas para calcular horarios.
    - Si el recolector falla (0 feeds), anota la incidencia (paso «Problemas frecuentes») y sigue con WebSearch.
 
@@ -70,7 +80,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    - Para guías de interés general y noticias genéricas, reutiliza fotos ya guardadas (etiqueta «archivo»: `archivo: true`) o pide una foto relacionada con el tema (agencia, edificio, lugar).
    - Si no hay, añade solicitudes a `solicitudes/pendientes.json` (formato del README): `wikimedia_busqueda` con términos en inglés concretos (nombre de la persona, edificio, agencia), `flickr` con la URL de una foto concreta de cuentas oficiales (ver `config/fuentes.json`) y `openverse_busqueda` como respaldo. Pide 3–4 candidatas por noticia.
    - `git add`, `git commit -m "Solicitud de fotos"`, `git push`. Espera al flujo de GitHub Actions: consulta `https://api.github.com/repos/williammartine121-sketch/dramachispa-imagenes/actions/runs?per_page=1` cada 30 s, hasta 8 min. Luego `git pull`.
-   - Revisa `solicitudes/resultados.json`, crea una hoja de contacto con las candidatas descargadas (`python3 scripts/utilidades.py hoja /tmp/candidatas.jpg fotos/...`) y mírala **una vez** con Read. Elige la foto relevante y que no induzca a error. **Prefiere dominio público y CC0** (sin enlaces en el texto); usa CC BY solo si no hay otra opción adecuada. Si ninguna sirve, cambia de noticia.
+   - Revisa `solicitudes/resultados.json`, crea una hoja de contacto con las candidatas descargadas (`python3 scripts/utilidades.py hoja /tmp/candidatas.jpg fotos/...`) y mírala **una vez** con Read. Elige la foto relevante y que no induzca a error. **Prefiere dominio público y CC0** (no requieren atribución); si la mejor es CC BY, pide más candidatas de dominio público/CC0 antes de aceptarla. Si ninguna sirve, cambia de noticia.
 
 4. **Diseño.** Crea `lotes/AAAA-MM-DD-HHMM.json` con un elemento por publicación:
    `slug, variante, foto, pos, breaking, archivo, kick, h, fs, fuente, fecha, urls_fuentes, noticia_id (id de `utilidades.py noticias`; vacío en guías), verificacion (nota breve: «2 fuentes independientes» o «fuente oficial»), categoria, evergreen (solo guías), texto`.
@@ -80,9 +90,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    - `fecha`: la de la **primera publicación de la noticia** (no la de hoy), formato «6 dic. 2026»; vacía en las guías.
    - Renderiza: `python3 scripts/renderizar.py lotes/ARCHIVO.json`. Crea una hoja de contacto de los PNG y revísala **una vez**: el titular no debe cortarse ni tapar caras. Corrige y vuelve a renderizar solo si hace falta.
 
-5. **Texto para Facebook (`texto`).** Español neutro, 90–160 palabras: emoji y gancho en la primera línea; 2–3 párrafos cortos con los hechos verificados y su atribución; una pregunta para comentarios; luego
-   `📰 Fuentes: <nombres de los medios, sin URL>` · la línea de crédito exacta de `python3 scripts/utilidades.py credito <ID_FOTO> si|no` (si = foto de archivo) · 3–4 hashtags.
-   **Sin enlaces** en el texto, salvo los que exige una licencia CC BY (autor, licencia con enlace y enlace al original; en ese caso nunca los quites). Dominio público/CC0: crédito corto sin enlaces. Los enlaces de las noticias van solo en `urls_fuentes` (GitHub).
+5. **Texto para Facebook (`texto`).** Sigue al pie de la letra el «ESTILO DE REDACCIÓN» de las reglas permanentes: titular en MAYÚSCULAS con emojis · gancho · 3–5 párrafos de desarrollo con la atribución dentro del texto · frase de cierre · pregunta · 6–10 hashtags. **Sin** apartado de fuentes, **sin** créditos fotográficos y **sin** enlaces. Foto de dominio público/CC0: `python3 scripts/utilidades.py credito <ID_FOTO> si|no` no imprime nada (no añadas nada). Foto CC BY (solo si no hubo alternativa): el comando imprime la atribución mínima obligatoria; pégala justo antes de los hashtags. Termina con `python3 scripts/utilidades.py validar lotes/ARCHIVO.json` (debe decir OK).
 
 6. **Subir a GitHub.** `git add -A && git commit -m "Lote AAAA-MM-DD-HHMM" && git push`. Comprueba que cada imagen responde 200 en
    `https://raw.githubusercontent.com/williammartine121-sketch/dramachispa-imagenes/main/publicaciones/<lote>/<slug>.png`.

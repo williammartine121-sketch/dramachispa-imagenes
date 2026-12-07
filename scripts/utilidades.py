@@ -160,19 +160,58 @@ def _autor(a):
 
 
 def credito(fid, archivo="si"):
-    """Línea de crédito de la foto para Facebook.
-    Dominio público / CC0 / PDM: solo autor, proveedor y licencia, SIN enlaces (no son obligatorios).
-    CC BY: se conservan los enlaces obligatorios (licencia y original)."""
+    """Atribución de la foto para el texto de Facebook.
+    Dominio público / CC0 / PDM: NO requiere atribución -> no imprime nada (nada de créditos en el texto público).
+    CC BY (exige créditos): imprime la atribución mínima obligatoria (autor, licencia con enlace y original)."""
     v = json.loads((RAIZ / "fotos" / "indice.json").read_text(encoding="utf-8"))[fid]
-    pref = "📷 Foto de archivo" if archivo in ("si", "true", "1") else "📷 Foto"
     lic = v["licencia"]
-    prov = NOMBRES.get(v["proveedor"], v["proveedor"])
-    autor = _autor(v.get("autor", ""))
     if re.search(r"public domain|dominio|pdm|cc0|government work", lic, re.I):
-        marca = "CC0" if re.search(r"cc0", lic, re.I) else "dominio público"
-        print(f"{pref}: {autor} / {prov} ({marca})")
-    else:
-        print(f"{pref}: {autor} / {prov}, licencia {lic} ({v.get('url_licencia','')}). Original: {v.get('pagina','')}")
+        return
+    prov = NOMBRES.get(v["proveedor"], v["proveedor"])
+    print(f"📷 Foto: {_autor(v.get('autor',''))} / {prov}, {lic} ({v.get('url_licencia','')}). Original: {v.get('pagina','')}")
+
+
+def validar(lote):
+    """Comprueba el ESTILO DE REDACCIÓN del texto de Facebook de cada publicación del lote."""
+    datos = json.loads(pathlib.Path(lote).read_text(encoding="utf-8"))
+    malos = 0
+    for p in datos:
+        if p.get("validar") is False:
+            continue
+        t = p.get("texto", ""); errs = []
+        bloques = [b.strip() for b in t.strip().split("\n\n") if b.strip()]
+        hashtags = bloques[-1] if bloques else ""
+        n_h = len(re.findall(r"#\w+", hashtags))
+        if not (6 <= n_h <= 10) or not all(w.startswith("#") for w in hashtags.split()):
+            errs.append(f"hashtags {n_h} (deben ser 6-10, en el último bloque)")
+        cuerpo = bloques[:-1]
+        atrib = [b for b in cuerpo if b.startswith("📷")]
+        if len(atrib) > 1 or (atrib and cuerpo[-1] is not atrib[0]):
+            errs.append("la atribución 📷 (solo CC BY) debe ser una sola línea justo antes de los hashtags")
+        cuerpo = [b for b in cuerpo if not b.startswith("📷")]
+        if len(cuerpo) < 7:
+            errs.append("faltan bloques: titular, gancho, 3-5 de desarrollo, cierre y pregunta")
+        else:
+            letras = re.sub(r"[^A-Za-zÁÉÍÓÚÜÑáéíóúüñ]", "", cuerpo[0])
+            if len(letras) < 15 or letras != letras.upper() or "\n" in cuerpo[0]:
+                errs.append("el titular debe ser una línea en MAYÚSCULAS")
+            if not re.search(r"[\U0001F300-\U0001FAFF☀-➿]", cuerpo[0]):
+                errs.append("el titular necesita emojis")
+            desarrollo = len(cuerpo) - 4  # titular, gancho, cierre, pregunta
+            if not 3 <= desarrollo <= 5:
+                errs.append(f"{desarrollo} párrafos de desarrollo (deben ser 3-5)")
+            if "¿" not in cuerpo[-1] or "?" not in cuerpo[-1]:
+                errs.append("el último bloque antes de los hashtags debe ser la pregunta (¿…?)")
+        publico = re.sub(r"📷[^\n]*", "", t)
+        if re.search(r"https?://|www\.", publico):
+            errs.append("hay enlaces fuera de la atribución obligatoria")
+        if re.search(r"📰|Fuentes?:|Créditos?|dominio público|\bCC0\b|Wikimedia|Flickr|licencia", publico, re.I):
+            errs.append("apartado de fuentes/créditos/licencia en el texto público")
+        if errs:
+            malos += 1
+            print(f"✗ {p.get('slug')}: " + "; ".join(errs))
+    print("OK" if not malos else f"{malos} publicaciones con errores")
+    sys.exit(1 if malos else 0)
 
 
 NOT = RAIZ / "noticias" / "candidatas.json"
@@ -303,5 +342,5 @@ if __name__ == "__main__":
     c, a = sys.argv[1], sys.argv[2:]
     {"horarios": lambda: horarios(a[0], a[1]), "revisar": lambda: revisar(a[0], a[1:]),
      "hoja": lambda: hoja(a[0], a[1:]), "historial": lambda: historial(a[0]), "variante": variante,
-     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"])),
+     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"])), "validar": lambda: validar(a[0]),
      "noticias": lambda: noticias(*a), "detalle": lambda: detalle(a[0]), "evergreen": lambda: evergreen(*a), "contexto": lambda: contexto(*a), "urls": urls, "frescura": frescura}[c]()
