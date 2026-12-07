@@ -1,0 +1,355 @@
+{
+ "descripcion": "Temas de fondo (inmigración, ICE, deportaciones, economía, leyes, historia y comunidad latina) para el nivel 5 de la regla «la cola nunca se queda vacía». No son noticias: se publican con su fecha real, con un ángulo distinto cada vez y citando la fuente. Solo datos estables; los temas con verificar_actual=true exigen comprobar con WebSearch la situación vigente antes de hablar de hoy (si no se puede, usar solo los antecedentes). Se puede añadir más temas siempre con fuente oficial o de archivo y fecha real.",
+ "repetir_cada_dias": 45,
+ "angulos": [
+  "antecedentes",
+  "por qué importa hoy",
+  "qué significa para ti",
+  "mitos y realidades",
+  "cronología"
+ ],
+ "reglas_angulos": {
+  "por qué importa hoy": "solo si verificar_actual es false, o tras confirmar la situación vigente con 2 fuentes o 1 oficial",
+  "qué significa para ti": "explica derechos, trámites o efectos prácticos usando solo los datos del tema",
+  "mitos y realidades": "aclara confusiones frecuentes sin inventar cifras",
+  "cronología": "solo hechos con fecha en datos o en la fuente"
+ },
+ "temas": [
+  {
+   "id": "ice-origen",
+   "tema": "De dónde salió ICE y para qué se creó",
+   "kick": "Antecedentes · ICE",
+   "datos": [
+    "ICE nació dentro del Departamento de Seguridad Nacional (DHS), creado tras los ataques del 11 de septiembre de 2001 mediante la Ley de Seguridad Nacional de 2002.",
+    "Comenzó a operar el 1 de marzo de 2003 al unir funciones del antiguo Servicio de Inmigración y Naturalización (INS) y del Servicio de Aduanas.",
+    "Desde entonces, la aplicación de las leyes migratorias en el interior del país quedó en manos de ICE."
+   ],
+   "fuente": "ICE",
+   "url": "https://www.ice.gov/about-ice",
+   "fecha_hecho": "2003-03-01",
+   "fecha_texto": "1 de marzo de 2003"
+  },
+  {
+   "id": "ice-estructura",
+   "tema": "Qué hace ICE: sus tres áreas principales",
+   "kick": "Lo que debes saber · ICE",
+   "datos": [
+    "ERO (Operaciones de Cumplimiento y Remoción) arresta, detiene y deporta a personas sujetas a órdenes de remoción.",
+    "HSI (Investigaciones de Seguridad Nacional) investiga delitos como tráfico de personas, drogas y delitos transnacionales.",
+    "OPLA (Oficina del Asesor Legal Principal) representa al gobierno ante las cortes de inmigración."
+   ],
+   "fuente": "ICE",
+   "url": "https://www.ice.gov/about-ice"
+  },
+  {
+   "id": "proceso-remocion",
+   "tema": "Cómo funciona un proceso de deportación en la corte de inmigración",
+   "kick": "Lo que debes saber · Deportaciones",
+   "datos": [
+    "El proceso suele comenzar con un Aviso de Comparecencia (Notice to Appear) que indica los cargos y la fecha de la audiencia.",
+    "Las cortes de inmigración pertenecen a la Oficina Ejecutiva de Revisión de Casos de Inmigración (EOIR) del Departamento de Justicia, no al DHS.",
+    "Quien enfrenta un proceso puede contratar un abogado, pero a diferencia de los casos penales el gobierno no se lo asigna gratis.",
+    "Las decisiones de un juez de inmigración pueden apelarse ante la Junta de Apelaciones de Inmigración (BIA)."
+   ],
+   "fuente": "Departamento de Justicia (EOIR)",
+   "url": "https://www.justice.gov/eoir"
+  },
+  {
+   "id": "plyler",
+   "tema": "Plyler v. Doe: el fallo que protege la educación de todos los niños",
+   "kick": "Historia · Derechos",
+   "datos": [
+    "El 15 de junio de 1982 la Corte Suprema decidió en Plyler v. Doe que un estado no puede negar educación pública gratuita (K-12) a niños por su estatus migratorio.",
+    "El fallo se basó en la cláusula de igual protección de la Enmienda 14.",
+    "Las escuelas públicas no pueden exigir pruebas de estatus migratorio para inscribir a un niño."
+   ],
+   "fuente": "Corte Suprema de EE. UU. (vía Cornell LII)",
+   "url": "https://www.law.cornell.edu/supremecourt/text/457/202",
+   "fecha_hecho": "1982-06-15",
+   "fecha_texto": "15 de junio de 1982"
+  },
+  {
+   "id": "daca",
+   "tema": "DACA: qué es y cómo nació",
+   "kick": "Antecedentes · Inmigración",
+   "datos": [
+    "El 15 de junio de 2012 el gobierno de Obama anunció DACA (Acción Diferida para los Llegados en la Infancia).",
+    "Ofrece protección temporal contra la deportación y permiso de trabajo, renovables cada dos años, a quienes llegaron de niños y cumplen requisitos.",
+    "DACA no otorga residencia ni ciudadanía y no es una ley del Congreso: nació de una política del DHS."
+   ],
+   "fuente": "USCIS",
+   "url": "https://www.uscis.gov/DACA",
+   "fecha_hecho": "2012-06-15",
+   "fecha_texto": "15 de junio de 2012",
+   "verificar_actual": true
+  },
+  {
+   "id": "irca-1986",
+   "tema": "La ley de 1986 que legalizó a inmigrantes y creó el formulario I-9",
+   "kick": "Historia · Leyes",
+   "datos": [
+    "El presidente Ronald Reagan firmó la Ley de Reforma y Control de la Inmigración (IRCA) el 6 de noviembre de 1986.",
+    "Permitió legalizar a ciertos inmigrantes sin estatus que habían vivido en EE. UU. de forma continua desde antes del 1 de enero de 1982.",
+    "También prohibió contratar a sabiendas a personas sin autorización de trabajo y estableció el formulario I-9 para verificar empleo."
+   ],
+   "fuente": "USCIS",
+   "url": "https://www.uscis.gov/history-and-genealogy",
+   "fecha_hecho": "1986-11-06",
+   "fecha_texto": "6 de noviembre de 1986"
+  },
+  {
+   "id": "ina-1965",
+   "tema": "La ley de 1965 que cambió el rostro de la inmigración en EE. UU.",
+   "kick": "Historia · Leyes",
+   "datos": [
+    "El presidente Lyndon B. Johnson firmó la Ley de Inmigración y Nacionalidad (Hart-Celler) el 3 de octubre de 1965.",
+    "Eliminó el sistema de cuotas por origen nacional vigente desde la década de 1920.",
+    "Dio prioridad a la reunificación familiar y a ciertas habilidades laborales."
+   ],
+   "fuente": "Cámara de Representantes de EE. UU.",
+   "url": "https://history.house.gov/Historical-Highlights/1951-2000/The-Immigration-and-Nationality-Act-of-1965/",
+   "fecha_hecho": "1965-10-03",
+   "fecha_texto": "3 de octubre de 1965"
+  },
+  {
+   "id": "bracero",
+   "tema": "El Programa Bracero: trabajadores mexicanos contratados en EE. UU.",
+   "kick": "Historia · Latinos",
+   "datos": [
+    "Entre 1942 y 1964 el Programa Bracero llevó trabajadores mexicanos con contratos temporales a campos agrícolas y ferrocarriles de EE. UU., en virtud de acuerdos entre ambos gobiernos.",
+    "Surgió por la escasez de mano de obra durante la Segunda Guerra Mundial.",
+    "Terminó en 1964; sus condiciones de trabajo y descuentos salariales fueron objeto de denuncias."
+   ],
+   "fuente": "Bracero History Archive",
+   "url": "http://braceroarchive.org/",
+   "fecha_hecho": "1942-08-04",
+   "fecha_texto": "4 de agosto de 1942"
+  },
+  {
+   "id": "ellis-island",
+   "tema": "Ellis Island: la puerta de entrada de millones de inmigrantes",
+   "kick": "Historia · Inmigración",
+   "datos": [
+    "Ellis Island abrió como estación de inmigración el 1 de enero de 1892 y cerró el 12 de noviembre de 1954.",
+    "Por allí pasaron más de 12 millones de inmigrantes, según el Servicio de Parques Nacionales.",
+    "Hoy forma parte del Monumento Nacional de la Estatua de la Libertad y es un museo."
+   ],
+   "fuente": "Servicio de Parques Nacionales (NPS)",
+   "url": "https://www.nps.gov/elis/learn/historyculture/index.htm",
+   "fecha_hecho": "1892-01-01",
+   "fecha_texto": "1 de enero de 1892"
+  },
+  {
+   "id": "exclusion-china",
+   "tema": "La primera ley que prohibió inmigrar por nacionalidad",
+   "kick": "Historia · Leyes",
+   "datos": [
+    "La Ley de Exclusión de Chinos se firmó el 6 de mayo de 1882 y fue la primera gran ley federal que restringió la inmigración según el origen nacional.",
+    "Se derogó el 17 de diciembre de 1943.",
+    "Es un antecedente de las cuotas por origen nacional que dominaron la política migratoria hasta 1965."
+   ],
+   "fuente": "Archivos Nacionales (NARA)",
+   "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
+   "fecha_hecho": "1882-05-06",
+   "fecha_texto": "6 de mayo de 1882"
+  },
+  {
+   "id": "enmienda-14",
+   "tema": "La Enmienda 14: quién es ciudadano por nacimiento",
+   "kick": "Lo que debes saber · Leyes",
+   "datos": [
+    "La Enmienda 14 se ratificó el 9 de julio de 1868.",
+    "Su cláusula de ciudadanía dice que toda persona nacida o naturalizada en EE. UU. y sujeta a su jurisdicción es ciudadana.",
+    "En 1898, en United States v. Wong Kim Ark, la Corte Suprema confirmó la ciudadanía por nacimiento de un hombre nacido en San Francisco de padres chinos."
+   ],
+   "fuente": "Congreso de EE. UU. (Constitución anotada)",
+   "url": "https://constitution.congress.gov/constitution/amendment-14/",
+   "fecha_hecho": "1868-07-09",
+   "fecha_texto": "9 de julio de 1868",
+   "verificar_actual": true
+  },
+  {
+   "id": "tps",
+   "tema": "Qué es el TPS (Estatus de Protección Temporal)",
+   "kick": "Lo que debes saber · Inmigración",
+   "datos": [
+    "El TPS lo creó la Ley de Inmigración de 1990.",
+    "El secretario de Seguridad Nacional puede designar un país por conflicto armado, desastre natural u otras condiciones extraordinarias.",
+    "Quienes califican reciben permiso de trabajo y protección contra la deportación mientras dure la designación.",
+    "El TPS es temporal y por sí solo no da residencia permanente."
+   ],
+   "fuente": "USCIS",
+   "url": "https://www.uscis.gov/humanitarian/temporary-protected-status",
+   "verificar_actual": true
+  },
+  {
+   "id": "asilo",
+   "tema": "Asilo: quién puede pedirlo y en qué plazo",
+   "kick": "Lo que debes saber · Inmigración",
+   "datos": [
+    "El asilo protege a quien teme persecución por raza, religión, nacionalidad, opinión política o pertenencia a un grupo social particular.",
+    "En general debe solicitarse dentro del primer año de llegada a EE. UU., con excepciones.",
+    "Puede pedirse de forma afirmativa ante USCIS o de forma defensiva ante un juez de inmigración."
+   ],
+   "fuente": "USCIS",
+   "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
+   "verificar_actual": true
+  },
+  {
+   "id": "ciudadania",
+   "tema": "Cómo se hace uno ciudadano: requisitos generales",
+   "kick": "Lo que debes saber · Ciudadanía",
+   "datos": [
+    "En general se requiere ser residente permanente por 5 años (3 si se está casado con un ciudadano y se cumplen otras condiciones).",
+    "También se evalúan el inglés, el conocimiento cívico, la buena conducta moral y la presencia física continua.",
+    "El trámite se hace con el formulario N-400 ante USCIS."
+   ],
+   "fuente": "USCIS",
+   "url": "https://www.uscis.gov/citizenship"
+  },
+  {
+   "id": "fed-1913",
+   "tema": "La Reserva Federal: cuándo nació y qué busca",
+   "kick": "Lo que debes saber · Economía",
+   "datos": [
+    "La Ley de la Reserva Federal fue firmada por el presidente Woodrow Wilson el 23 de diciembre de 1913.",
+    "El Congreso le fijó un doble mandato: máximo empleo y precios estables.",
+    "Su principal herramienta es la tasa de interés de referencia, que influye en hipotecas, tarjetas y préstamos."
+   ],
+   "fuente": "Federal Reserve History",
+   "url": "https://www.federalreservehistory.org/essays/federal-reserve-act",
+   "fecha_hecho": "1913-12-23",
+   "fecha_texto": "23 de diciembre de 1913"
+  },
+  {
+   "id": "ipc",
+   "tema": "Cómo se mide la inflación (IPC)",
+   "kick": "Lo que debes saber · Economía",
+   "datos": [
+    "El Índice de Precios al Consumidor (IPC) lo calcula cada mes la Oficina de Estadísticas Laborales (BLS).",
+    "Mide el cambio en el precio de una canasta de bienes y servicios que compran los consumidores urbanos.",
+    "La «inflación» es cuánto sube ese índice frente al mismo mes del año anterior."
+   ],
+   "fuente": "BLS",
+   "url": "https://www.bls.gov/cpi/"
+  },
+  {
+   "id": "desempleo",
+   "tema": "Cómo se calcula la tasa de desempleo",
+   "kick": "Lo que debes saber · Economía",
+   "datos": [
+    "La BLS publica cada mes el informe de empleo, normalmente el primer viernes.",
+    "La tasa de desempleo es el porcentaje de la fuerza laboral que no tiene trabajo y lo busca activamente.",
+    "Quien dejó de buscar empleo no cuenta como desempleado en esa tasa."
+   ],
+   "fuente": "BLS",
+   "url": "https://www.bls.gov/cps/cps_htgm.htm"
+  },
+  {
+   "id": "aranceles",
+   "tema": "Qué es un arancel y quién lo paga",
+   "kick": "Lo que debes saber · Economía",
+   "datos": [
+    "Un arancel es un impuesto sobre los productos importados.",
+    "En EE. UU. lo paga el importador al entrar la mercancía, a través de la Oficina de Aduanas y Protección Fronteriza (CBP).",
+    "Las empresas pueden trasladar ese costo a los precios o absorberlo."
+   ],
+   "fuente": "CBP",
+   "url": "https://www.cbp.gov/trade/basic-import-export"
+  },
+  {
+   "id": "seguro-social-1935",
+   "tema": "El Seguro Social: cómo empezó",
+   "kick": "Historia · Economía",
+   "datos": [
+    "El presidente Franklin D. Roosevelt firmó la Ley del Seguro Social el 14 de agosto de 1935.",
+    "Creó el sistema de pensiones de jubilación y el seguro de desempleo federal-estatal.",
+    "Hoy los beneficios se financian sobre todo con impuestos a la nómina."
+   ],
+   "fuente": "Seguro Social (SSA)",
+   "url": "https://www.ssa.gov/history/35act.html",
+   "fecha_hecho": "1935-08-14",
+   "fecha_texto": "14 de agosto de 1935"
+  },
+  {
+   "id": "derechos-civiles",
+   "tema": "La Ley de Derechos Civiles de 1964 y la Ley de Derecho al Voto de 1965",
+   "kick": "Historia · Leyes",
+   "datos": [
+    "La Ley de Derechos Civiles se firmó el 2 de julio de 1964 y prohibió la discriminación por raza, color, religión, sexo u origen nacional.",
+    "La Ley de Derecho al Voto se firmó el 6 de agosto de 1965 para combatir las barreras al voto.",
+    "Ampliaciones posteriores de la Ley de Derecho al Voto añadieron protecciones para votantes de minorías lingüísticas, incluidos los hispanohablantes."
+   ],
+   "fuente": "Archivos Nacionales (NARA)",
+   "url": "https://www.archives.gov/milestone-documents/civil-rights-act",
+   "fecha_hecho": "1964-07-02",
+   "fecha_texto": "2 de julio de 1964"
+  },
+  {
+   "id": "mendez",
+   "tema": "Mendez v. Westminster: el caso que abrió el camino a la integración escolar",
+   "kick": "Historia · Latinos",
+   "datos": [
+    "El 14 de abril de 1947 un tribunal federal de apelaciones confirmó que separar a los niños mexicoamericanos en escuelas distintas en California era ilegal.",
+    "El caso lo llevaron familias como la de Sylvia Mendez.",
+    "Es un antecedente de Brown v. Board of Education de 1954."
+   ],
+   "fuente": "Biblioteca del Congreso",
+   "url": "https://www.loc.gov/classroom-materials/mendez-v-westminster/",
+   "fecha_hecho": "1947-04-14",
+   "fecha_texto": "14 de abril de 1947"
+  },
+  {
+   "id": "hernandez-texas",
+   "tema": "Hernandez v. Texas: los mexicoamericanos y la Enmienda 14",
+   "kick": "Historia · Latinos",
+   "datos": [
+    "El 3 de mayo de 1954 la Corte Suprema decidió por unanimidad en Hernandez v. Texas que la Enmienda 14 protege a los mexicoamericanos de la discriminación.",
+    "El caso trataba de la exclusión sistemática de mexicoamericanos de los jurados en un condado de Texas.",
+    "Fue el primer caso ante la Corte Suprema litigado por abogados mexicoamericanos."
+   ],
+   "fuente": "Corte Suprema de EE. UU. (vía Cornell LII)",
+   "url": "https://www.law.cornell.edu/supremecourt/text/347/475",
+   "fecha_hecho": "1954-05-03",
+   "fecha_texto": "3 de mayo de 1954"
+  },
+  {
+   "id": "sotomayor",
+   "tema": "Sonia Sotomayor: la primera jueza latina de la Corte Suprema",
+   "kick": "Historia · Latinos",
+   "datos": [
+    "Sonia Sotomayor fue confirmada por el Senado el 6 de agosto de 2009 como jueza de la Corte Suprema.",
+    "Es la primera persona de origen latino en ocupar ese cargo.",
+    "Nació en el Bronx, Nueva York, de padres puertorriqueños."
+   ],
+   "fuente": "Corte Suprema de EE. UU.",
+   "url": "https://www.supremecourt.gov/about/biographies.aspx",
+   "fecha_hecho": "2009-08-06",
+   "fecha_texto": "6 de agosto de 2009"
+  },
+  {
+   "id": "chavez-ufw",
+   "tema": "César Chávez y el movimiento de los campesinos",
+   "kick": "Historia · Latinos",
+   "datos": [
+    "César Chávez y Dolores Huerta fundaron en 1962 la Asociación Nacional de Campesinos, que más tarde se convirtió en United Farm Workers (UFW).",
+    "En septiembre de 1965 los campesinos de Delano, California, iniciaron la huelga de la uva.",
+    "Su lucha impulsó mejoras salariales y protecciones laborales para trabajadores agrícolas."
+   ],
+   "fuente": "Servicio de Parques Nacionales (NPS)",
+   "url": "https://www.nps.gov/cech/index.htm"
+  },
+  {
+   "id": "mes-herencia",
+   "tema": "Por qué el Mes de la Herencia Hispana empieza el 15 de septiembre",
+   "kick": "Lo que debes saber · Latinos",
+   "datos": [
+    "Comenzó como una semana en 1968 con el presidente Lyndon B. Johnson y se amplió a un mes en 1988.",
+    "Va del 15 de septiembre al 15 de octubre.",
+    "El 15 de septiembre es la fecha de independencia de Costa Rica, El Salvador, Guatemala, Honduras y Nicaragua; México celebra el 16 y Chile el 18."
+   ],
+   "fuente": "Gobierno de EE. UU. (HispanicHeritageMonth.gov)",
+   "url": "https://www.hispanicheritagemonth.gov/about/"
+  }
+ ]
+}

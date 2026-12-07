@@ -9,9 +9,9 @@ Reglas de verificación (las mismas de INSTRUCCIONES.md):
     reproducidos por varios medios cuentan como UNA sola fuente (grupo "ap" / "reuters").
   - «1_fuente»: una sola fuente de medio; NO está verificada y no debe publicarse.
 
-Salida (noticias/candidatas.json): solo noticias de los últimos N días (ventana_dias), con su ventana:
-  ultima_hora (<=12 h) · 24h · 72h · 7d. La edad se mide desde la PRIMERA publicación, para no presentar
-  como reciente algo viejo. Solo biblioteca estándar; un feed caído no detiene al resto.
+Salida (noticias/candidatas.json): noticias de los últimos N días (ventana_dias = 30). Las verificadas se conservan
+  entre ejecuciones (los feeds solo guardan unos días). La edad (ultima_hora <=12 h · 24h · 72h · 7d · 30d) la calcula
+  utilidades.py desde primera_publicacion, para no presentar como reciente algo viejo. Solo biblioteca estándar; un feed caído no detiene al resto.
 """
 import argparse, concurrent.futures as cf, hashlib, html, json, pathlib, re, sys, unicodedata
 import urllib.request, xml.etree.ElementTree as ET
@@ -140,11 +140,11 @@ def agrupar(items):
 
 
 def ventana(horas):
-    return "ultima_hora" if horas <= 12 else "24h" if horas <= 24 else "72h" if horas <= 72 else "7d"
+    return "ultima_hora" if horas <= 12 else "24h" if horas <= 24 else "72h" if horas <= 72 else "7d" if horas <= 168 else "30d"
 
 
 def construir(todos, urls_hist):
-    limite = CFG.get("ventana_dias", 7) * 24
+    limite = CFG.get("ventana_dias", 30) * 24
     out = []
     for c in agrupar(todos):
         its = c["items"]
@@ -167,15 +167,26 @@ def construir(todos, urls_hist):
             "titular_en": ref["titulo"],
             "categoria": ref["categoria"],
             "primera_publicacion": primera.isoformat(timespec="minutes"),
-            "edad_horas": round(edad, 1),
-            "ventana": ventana(edad),
             "nivel": nivel,
             "verificada": nivel in ("oficial", "2_fuentes"),
             "fuentes": [{"medio": f["medio"], "grupo": f["grupo"], "tipo": f["tipo"], "url": f["url"], "titulo": f["titulo"],
                          "resumen": f["resumen"], "publicado": f["publicado"].isoformat(timespec="minutes")} for f in fuentes],
         })
-    out.sort(key=lambda n: (not n["verificada"], n["edad_horas"]))
     return out
+
+
+def arrastrar(nuevas, previas, limite_h):
+    """Conserva las noticias verificadas de ejecuciones anteriores (los feeds solo guardan unos días) hasta el límite de la ventana."""
+    urls_nuevas = {f["url"] for n in nuevas for f in n["fuentes"]}
+    ids = {n["id"] for n in nuevas}
+    conservadas = []
+    for n in previas:
+        if not n.get("verificada") or n["id"] in ids or any(f["url"] in urls_nuevas for f in n["fuentes"]):
+            continue
+        edad = (AHORA - datetime.fromisoformat(n["primera_publicacion"]).astimezone(timezone.utc)).total_seconds() / 3600
+        if edad <= limite_h:
+            conservadas.append(n)
+    return conservadas
 
 
 def main():
@@ -207,9 +218,14 @@ def main():
                 todos.append(it)
 
     noticias = construir(todos, urls_hist)
-    resultado = {"generado": AHORA.isoformat(timespec="minutes"), "ventana_dias": CFG.get("ventana_dias", 7),
+    previo_f = pathlib.Path(a.salida)
+    previas = json.loads(previo_f.read_text(encoding="utf-8")).get("noticias", []) if previo_f.exists() else []
+    noticias += arrastrar(noticias, previas, CFG.get("ventana_dias", 30) * 24)
+    # verificadas primero y, dentro de cada grupo, de la más reciente a la más antigua
+    noticias.sort(key=lambda n: (not n["verificada"], -datetime.fromisoformat(n["primera_publicacion"]).timestamp()))
+    resultado = {"generado": AHORA.isoformat(timespec="minutes"), "ventana_dias": CFG.get("ventana_dias", 30),
                  "feeds_ok": sum(v["ok"] for v in estado.values()), "feeds_total": len(estado),
-                 "verificadas": sum(n["verificada"] for n in noticias), "noticias": noticias[:300]}
+                 "verificadas": sum(n["verificada"] for n in noticias), "noticias": noticias[:500]}
     salida = pathlib.Path(a.salida)
     salida.parent.mkdir(parents=True, exist_ok=True)
     # no reescribir si solo cambió la hora de generación (evita commits inútiles)

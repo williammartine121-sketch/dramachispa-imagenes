@@ -1,0 +1,42 @@
+name: Validar URLs de guías y temas de fondo
+
+# Comprueba que las fuentes citadas en config/evergreen.json y config/contexto.json sigan respondiendo.
+on:
+  schedule:
+    - cron: "23 6 * * 1"
+  workflow_dispatch:
+  push:
+    paths:
+      - "config/evergreen.json"
+      - "config/contexto.json"
+      - "scripts/validar_urls.py"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: validar-urls
+  cancel-in-progress: false
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python scripts/validar_urls.py
+      - name: Guardar resultados
+        run: |
+          git config user.name "dramachispa-bot"
+          git config user.email "dramachispa-bot@users.noreply.github.com"
+          git add noticias
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Estado de URLs [skip ci]"
+          for i in 1 2 3 4; do
+            git pull --rebase -q origin main && git push -q && exit 0
+            sleep $((i * 5))
+          done
+          exit 1

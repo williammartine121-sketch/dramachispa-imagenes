@@ -9,9 +9,11 @@
   bloquear / liberar             -> evita dos ejecuciones a la vez (bloqueo de 55 min en estado/bloqueo.json)
   fotos palabra1 palabra2 ...    -> busca en fotos/indice.json sin leerlo entero
   credito ID_FOTO [archivo]      -> línea de crédito lista para el texto de Facebook
-  noticias [horas] [max] [cat]   -> lista compacta de noticias VERIFICADAS de noticias/candidatas.json (horas: 24, 72 o 168)
+  noticias [horas] [max] [cat]   -> lista compacta de noticias VERIFICADAS de noticias/candidatas.json (horas: 24, 168 o 720 = 30 días)
   detalle ID                     -> fuentes, URLs y resúmenes de una noticia candidata (para redactar sin inventar)
   evergreen [cantidad]           -> guías de interés general disponibles (config/evergreen.json), sin repetir
+  contexto [cantidad]            -> temas de fondo (inmigración, ICE, leyes, economía, historia) con ángulo nuevo y aniversarios de hoy
+  urls                           -> URL de guías y temas de fondo que NO respondieron (no citarlas)
   frescura                       -> hace cuánto se recolectaron las noticias y cuántos feeds funcionaron
 """
 import json, re, sys, pathlib, unicodedata
@@ -139,6 +141,14 @@ def _cand():
     return json.loads(NOT.read_text(encoding="utf-8"))
 
 
+def _edad(x):
+    return (datetime.now(timezone.utc) - datetime.fromisoformat(x["primera_publicacion"]).astimezone(timezone.utc)).total_seconds() / 3600
+
+
+def _ventana(h):
+    return "ultima_hora" if h <= 12 else "24h" if h <= 24 else "72h" if h <= 72 else "7d" if h <= 168 else "30d"
+
+
 def noticias(horas="168", maximo="40", cat=None):
     d = _cand()
     lim = float(horas)
@@ -147,12 +157,13 @@ def noticias(horas="168", maximo="40", cat=None):
     usados = set()
     for h in (json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else []):
         usados.update(h.get("fuentes", []))
-    for x in d["noticias"]:
-        if not x["verificada"] or x["edad_horas"] > lim or (cat and cat.lower() not in x["categoria"].lower()):
+    for x in sorted(d["noticias"], key=lambda z: z["primera_publicacion"], reverse=True):
+        edad = _edad(x)
+        if not x["verificada"] or edad > lim or (cat and cat.lower() not in x["categoria"].lower()):
             continue
         if any(f["url"] in usados for f in x["fuentes"]):
             continue
-        print(f"{x['id']} | {x['edad_horas']:>5.1f} h | {x['ventana']:<11} | {x['nivel']:<9} | {x['categoria']:<18} | {x['titular_en'][:110]} | {', '.join(f['medio'] for f in x['fuentes'])}")
+        print(f"{x['id']} | {x['primera_publicacion'][:10]} | {edad:>5.1f} h | {_ventana(edad):<11} | {x['nivel']:<9} | {x['categoria']:<18} | {x['titular_en'][:110]} | {', '.join(f['medio'] for f in x['fuentes'])}")
         n += 1
         if n >= int(maximo):
             break
@@ -186,6 +197,59 @@ def evergreen(cantidad="5"):
         print("NINGUNA guía disponible (todas usadas hace menos de %d días)" % cfg["repetir_cada_dias"])
 
 
+def contexto(cantidad="6"):
+    cfg = json.loads((RAIZ / "config" / "contexto.json").read_text(encoding="utf-8"))
+    hist = json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else []
+    ultimo = {h["evergreen"]: h["fecha"] for h in hist if h.get("evergreen")}
+    hoy = datetime.now(TZ)
+    filas = []
+    for t in cfg["temas"]:
+        f = datetime.fromisoformat(t["fecha_hecho"]) if t.get("fecha_hecho") else None
+        aniv = None
+        if f:
+            try:
+                prox = f.replace(year=hoy.year, tzinfo=TZ)
+            except ValueError:
+                prox = None
+            if prox is not None:
+                d = (prox.date() - hoy.date()).days
+                aniv = d if -3 <= d <= 3 else None
+        for ang in cfg["angulos"]:
+            if ang in t.get("angulos_no", []):
+                continue
+            clave = f"{t['id']}#{ang}"
+            u = ultimo.get(clave)
+            dias = (hoy - datetime.fromisoformat(u)).days if u else 10**6
+            if dias >= cfg["repetir_cada_dias"]:
+                filas.append((aniv is None, dias * -1, t, ang, aniv))
+    filas.sort(key=lambda r: (r[0], r[1]))
+    print("# prioridad: aniversarios de ±3 días, luego lo menos usado. Un tema por lote como máximo por ángulo; varía temas.")
+    vistos, n = set(), 0
+    for _, _, t, ang, aniv in filas:
+        if t["id"] in vistos:
+            continue
+        vistos.add(t["id"])
+        nota = f" ANIVERSARIO (en {aniv} días; fecha real {t['fecha_hecho']})" if aniv is not None else ""
+        print(json.dumps({"clave": f"{t['id']}#{ang}", "angulo": ang, "tema": t["tema"], "kick": t["kick"], "fecha_hecho": t.get("fecha_hecho", ""),
+                          "fecha_texto": t.get("fecha_texto", ""), "verificar_actual": t.get("verificar_actual", False),
+                          "datos": t["datos"], "fuente": t["fuente"], "url": t["url"], "nota": nota.strip()}, ensure_ascii=False))
+        n += 1
+        if n >= int(cantidad):
+            break
+    if n == 0:
+        print("NINGÚN tema disponible (todos usados hace menos de %d días)" % cfg["repetir_cada_dias"])
+
+
+def urls():
+    f = RAIZ / "noticias" / "estado_urls.json"
+    if not f.exists():
+        print("SIN_DATOS: aún no se han validado las URL"); return
+    rotas = {u: v for u, v in json.loads(f.read_text(encoding="utf-8"))["urls"].items() if not v["ok"]}
+    for u, v in rotas.items():
+        print(f"ROTA {v['id']} {u} ({v['codigo']})")
+    print(f"{len(rotas)} URL rotas")
+
+
 def frescura():
     d = _cand()
     edad = (datetime.now(timezone.utc) - datetime.fromisoformat(d["generado"])).total_seconds() / 60
@@ -197,4 +261,4 @@ if __name__ == "__main__":
     {"horarios": lambda: horarios(a[0], a[1]), "revisar": lambda: revisar(a[0], a[1:]),
      "hoja": lambda: hoja(a[0], a[1:]), "historial": lambda: historial(a[0]), "variante": variante,
      "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"])),
-     "noticias": lambda: noticias(*a), "detalle": lambda: detalle(a[0]), "evergreen": lambda: evergreen(*a), "frescura": frescura}[c]()
+     "noticias": lambda: noticias(*a), "detalle": lambda: detalle(a[0]), "evergreen": lambda: evergreen(*a), "contexto": lambda: contexto(*a), "urls": urls, "frescura": frescura}[c]()

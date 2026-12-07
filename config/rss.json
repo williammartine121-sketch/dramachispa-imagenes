@@ -1,6 +1,6 @@
 {
- "descripcion": "Fuentes RSS/Atom para scripts/recolectar_noticias.py. tipo: medio = medio nacional de reconocida trayectoria (cada medio cuenta como una fuente independiente); oficial = fuente primaria del hecho (basta una, siempre atribuida). Si una URL falla, el recolector la anota en noticias/estado_fuentes.json y sigue con las demás. Se pueden añadir feeds sin tocar el código.",
- "ventana_dias": 7,
+ "descripcion": "Fuentes RSS/Atom para scripts/recolectar_noticias.py. tipo: medio = medio nacional de reconocida trayectoria (cada medio cuenta como una fuente independiente); oficial = fuente primaria del hecho (basta una, siempre atribuida). Si una URL falla, el recolector la anota en noticias/estado_fuentes.json y sigue con las demás. Se pueden añadir feeds sin tocar el código. ventana_dias=30: las noticias verificadas se conservan entre ejecuciones hasta 30 días.",
+ "ventana_dias": 30,
  "max_items_por_feed": 40,
  "feeds": [
   {

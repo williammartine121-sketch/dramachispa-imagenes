@@ -19,6 +19,24 @@ programada (o «ninguno»).
 - Mantén las 4 variantes de diseño, intervalo de 48 min y solo el canal de Facebook Dramachispa.
 - Las imágenes NO llevan créditos de foto: el crédito, la licencia y los enlaces van en el texto de Facebook.
 
+## REGLA PERMANENTE: la cola de Buffer nunca se queda vacía
+
+Objetivo del usuario: cola siempre llena (10 programadas) y 30 publicaciones al día, con contenido variado, llamativo y verificable. Para llegar a K, recorre estos **niveles de prioridad en orden** y no pases al siguiente hasta agotar el anterior. Mezcla categorías y formatos dentro del lote (máx. 2 por categoría mientras se pueda).
+
+1. **Últimas 24 horas.** `utilidades.py noticias 24 40` (+ WebSearch con fecha visible).
+2. **Últimos 7 días.** `utilidades.py noticias 168 40`.
+3. **Relevantes de los últimos 30 días.** `utilidades.py noticias 720 60` y WebSearch. Elige solo las que aún importan (decisiones judiciales, leyes, cambios de política, economía, hechos con consecuencias).
+4. **Anteriores que aún importan a la comunidad latina**, retomadas con enfoque nuevo: antecedentes, consecuencias, «qué pasó después», situación actual (p. ej. un fallo, una ley, un programa como DACA o TPS, un caso de deportaciones). Busca con WebSearch el estado actual; los hechos nuevos necesitan 2 fuentes o 1 oficial; el hecho original, su fecha real.
+5. **Contenido informativo de fondo** sobre inmigración, ICE, deportaciones, economía, leyes y acontecimientos históricos: `utilidades.py contexto 6` (temas de `config/contexto.json`, cada uno con ángulos distintos: antecedentes, por qué importa hoy, qué significa para ti, mitos y realidades, cronología; los aniversarios de hoy salen primero) y las guías de `utilidades.py evergreen`. Antes de citar una URL, `utilidades.py urls` (no uses las rotas). Para temas con `verificar_actual: true`, la parte «hoy» exige comprobar la situación vigente con WebSearch; si no se puede, usa solo los antecedentes.
+
+Reglas de honestidad para los niveles 3 a 5 (nunca se rompen):
+- Nunca los presentes como recién ocurridos ni digas o insinúes que «volvió a suceder». Prohibido «ÚLTIMA HORA», «acaba de», «hoy», «ahora mismo», «esta semana» para hechos que no lo son.
+- Pon siempre la **fecha real** del hecho en el texto («El 15 de junio de 2012…») y en `fecha` de la imagen (fecha del hecho; vacía solo en guías sin fecha). «Un día como hoy» solo si la fecha del hecho coincide con el día y mes de hoy.
+- Redáctalos como retrospectiva o explicación: «Qué pasó con…», «Antecedentes», «Lo que debes saber», «Historia». Marca la foto como archivo (`archivo: true`).
+- Usa solo datos de la noticia verificada, de `datos` del tema o de fuentes que hayas confirmado; sin cifras inventadas. Termina el texto con `📌 Fuente: <nombre> <url>`.
+- Contenido de fondo en el lote: `evergreen: "<clave>"` (la `clave` de `contexto`, p. ej. `plyler#antecedentes`, o el `id` de la guía) para que no se repita antes de 45 días; `breaking: false`.
+- Si tras los 5 niveles aún faltan publicaciones (casi imposible), programa las que tengas; nunca inventes.
+
 ## Pasos
 
 Si la ejecución recibe mensajes adicionales después de terminar, no repitas el proceso: responde con el resumen ya dado.
@@ -31,17 +49,17 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    - **Fuente principal: el recolector automático.** Un flujo de GitHub Actions (`Recolectar noticias`, cada 30 min) lee los feeds RSS y páginas oficiales de `config/rss.json` y guarda `noticias/candidatas.json`.
      `python3 scripts/utilidades.py frescura` → si dice SIN_DATOS o «hace» más de 90 min, lánzalo y espera hasta 3 min:
      `gh api -X POST repos/williammartine121-sketch/dramachispa-imagenes/actions/workflows/recolectar-noticias.yml/dispatches -f ref=main`, luego `git pull -q origin main`. Si no se puede, sigue con lo que haya y con WebSearch.
-   - **Ventana creciente (7 días).** `python3 scripts/utilidades.py noticias 24 40` (últimas 24 h). Si hay menos de K verificadas, repite con `72` y luego con `168` (7 días). Si aún faltan, completa con WebSearch (abajo). Siempre prefiere lo más reciente; no mezcles más de 2 noticias del mismo tema ni de la misma categoría (`config/categorias.json`).
+   - **Niveles de prioridad:** sigue la «REGLA PERMANENTE» de arriba (24 h → 7 días → 30 días → anteriores relevantes para latinos → contenido de fondo). Prefiere siempre lo más reciente y varía categorías (`config/categorias.json`).
    - `python3 scripts/utilidades.py detalle ID` da las fuentes, URLs y resúmenes. **Redacta solo con hechos que aparezcan en esos títulos o resúmenes**, atribuidos al medio («según NPR»). Si el resumen no basta para afirmar un dato, no lo afirmes.
    - **Verificación:** el recolector solo marca `verificada` si hay 2 medios independientes (AP y Reuters reproducidos por otros cuentan como uno) o 1 fuente oficial primaria (DHS, ICE, USCIS, BLS, Reserva Federal, DOJ, CDC, FDA, SEC, NASA, USGS, EIA, Casa Blanca…; siempre atribuida: «según el DHS»). Las `1_fuente` NO se publican. Sismos del USGS: solo magnitud ≥5.5 o con impacto claro en EE. UU.; elige lo relevante para la audiencia, no todo lo verificado.
    - **WebSearch sin límite** para complementar o confirmar (AP, Reuters, NBC, CBS, ABC, CNN, NPR, The Washington Post, The New York Times, Univision, Telemundo y fuentes oficiales). Solo vale un resultado con fecha de publicación visible dentro de la ventana; no valen IBTimes, Daily Mail, tabloides, blogs, agregadores ni redes sociales. Mismas reglas de 2 fuentes o 1 oficial.
    - Antes de aceptarla: `python3 scripts/utilidades.py revisar "titular en español" url1 url2`. Si dice DUPLICADA, elige otra.
    - **Categorías amplias:** EE. UU., inmigración, política, economía, justicia, salud, ciencia, tecnología, clima y desastres, deportes, entretenimiento, mundo con impacto en EE. UU., latinos, educación, consumo y finanzas personales, viral verificable. Máximo 2 por categoría en cada lote mientras haya variedad.
-   - **Tratamiento según la edad de la noticia** (`ventana` del recolector):
+   - **Tratamiento según la edad de la noticia** (columna `ventana` de `utilidades.py noticias`):
      · `ultima_hora` (≤12 h): puede llevar `breaking: true` si es realmente de última hora.
      · `24h`: texto con «ayer» o «este fin de semana» según corresponda; sin «última hora».
-     · `72h` y `7d`: kick «Resumen de la semana» o la categoría; el texto dice la fecha exacta («el 3 de diciembre»); jamás «hoy», «ahora» ni «última hora».
-   - **Guías de interés general (solo si, tras todo lo anterior, faltan publicaciones):** `python3 scripts/utilidades.py evergreen 5` (máx. `max_por_lote` por lote, sin repetir antes de `repetir_cada_dias`). Son contenido útil, **no noticias**: `kick` = el de la guía, `breaking: false`, `fecha: ""`, `fuente` = la fuente oficial de la guía, `evergreen: "<id>"` en el lote; el texto usa solo los `datos` de la guía y termina con `📌 Fuente oficial: <nombre> <url>` en lugar de `📰 Fuentes`. Nunca las presentes como actualidad.
+     · `72h`, `7d` y `30d`: kick «Resumen de la semana», la categoría o «Qué pasó con…»; el texto dice la fecha exacta («el 3 de diciembre»); jamás «hoy», «ahora» ni «última hora».
+   - **Nivel 5 (contenido de fondo y guías):** solo cuando los niveles 1–4 no alcanzan. Comandos y formato en la «REGLA PERMANENTE». Las guías (`evergreen`) llevan `fecha: ""`, `fuente` = su fuente oficial y texto con `📌 Fuente oficial: <nombre> <url>` en lugar de `📰 Fuentes`.
    - **Si tras todo esto hay menos de K publicaciones verificadas, programa las que tengas** y sigue. No es un fallo ni requiere aviso al usuario; usa K' = las realmente creadas para calcular horarios.
    - Si el recolector falla (0 feeds), anota la incidencia (paso «Problemas frecuentes») y sigue con WebSearch.
 
@@ -55,7 +73,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
 4. **Diseño.** Crea `lotes/AAAA-MM-DD-HHMM.json` con un elemento por publicación:
    `slug, variante, foto, pos, breaking, archivo, kick, h, fs, fuente, fecha, urls_fuentes, categoria, evergreen (solo guías), texto`.
    - `h`: titular en español, impactante pero exacto, 8–14 palabras, una o dos palabras clave en `<em>` (amarillo).
-   - `breaking: true` solo si la noticia tiene ≤12 h (`ventana` = `ultima_hora`) y es realmente de última hora; nunca en `72h`/`7d` ni en guías.
+   - `breaking: true` solo si la noticia tiene ≤12 h (`ventana` = `ultima_hora`) y es realmente de última hora; nunca en `72h`/`7d`/`30d` ni en contenido de fondo.
    - `archivo: true` siempre que la foto no sea del hecho.
    - `fecha`: la de la **primera publicación de la noticia** (no la de hoy), formato «6 dic. 2026»; vacía en las guías.
    - Renderiza: `python3 scripts/renderizar.py lotes/ARCHIVO.json`. Crea una hoja de contacto de los PNG y revísala **una vez**: el titular no debe cortarse ni tapar caras. Corrige y vuelve a renderizar solo si hace falta.
@@ -89,7 +107,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
 
 ## Recolector automático (referencia)
 
-- `config/rss.json`: feeds y páginas oficiales (se pueden añadir o quitar sin tocar código). `config/categorias.json`: categorías. `config/evergreen.json`: guías de interés general.
+- `config/rss.json` (ventana de 30 días; el recolector conserva las verificadas entre ejecuciones): feeds y páginas oficiales (se pueden añadir o quitar sin tocar código). `config/categorias.json`: categorías. `config/evergreen.json`: guías de interés general. `config/contexto.json`: temas de fondo con ángulos. `scripts/validar_urls.py` (workflow semanal) comprueba sus URL.
 - `scripts/recolectar_noticias.py` + `.github/workflows/recolectar-noticias.yml` (cada 30 min y al editar esos archivos). Resultado en `noticias/candidatas.json`; el estado de cada feed en `noticias/estado_fuentes.json`.
 - Un feed caído no detiene a los demás. Si varios feeds fallan siempre, quítalos o corrige su URL en `config/rss.json` (el workflow se vuelve a ejecutar solo).
 

@@ -32,3 +32,7 @@ Al actualizar `solicitudes/pendientes.json`, GitHub Actions ejecuta `scripts/des
 ## Recolección de noticias
 
 `.github/workflows/recolectar-noticias.yml` ejecuta `scripts/recolectar_noticias.py`: lee los feeds, agrupa los hechos y marca como verificados los que cuentan 2 medios independientes o 1 fuente oficial. Ventana de hasta 7 días; la edad se mide desde la primera publicación.
+
+## Regla permanente: cola siempre llena
+
+`INSTRUCCIONES.md` define cinco niveles de prioridad: noticias de 24 h, de 7 días, de 30 días, antecedentes que aún importan a la comunidad latina y contenido de fondo (`config/contexto.json`, `config/evergreen.json`). Los hechos antiguos siempre con su fecha real y nunca como si acabaran de ocurrir.
