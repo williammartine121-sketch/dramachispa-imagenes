@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T05:16+00:00",
+ "generado": "2026-12-07T05:24+00:00",
  "feeds": {
   "npr-news": {
    "ok": true,
@@ -17,16 +17,6 @@
    "error": null
   },
   "npr-salud": {
-   "ok": true,
-   "items": 10,
-   "error": null
-  },
-  "npr-ciencia": {
-   "ok": true,
-   "items": 10,
-   "error": null
-  },
-  "npr-tecnologia": {
    "ok": true,
    "items": 10,
    "error": null
@@ -151,16 +141,6 @@
    "items": 20,
    "error": null
   },
-  "nyt-ciencia": {
-   "ok": true,
-   "items": 25,
-   "error": null
-  },
-  "nyt-tecnologia": {
-   "ok": true,
-   "items": 38,
-   "error": null
-  },
   "bbc-eeuu": {
    "ok": true,
    "items": 33,
@@ -176,21 +156,6 @@
    "items": 40,
    "error": null
   },
-  "bbc-ciencia": {
-   "ok": true,
-   "items": 40,
-   "error": null
-  },
-  "bbc-tecnologia": {
-   "ok": true,
-   "items": 21,
-   "error": null
-  },
-  "bbc-entretenimiento": {
-   "ok": true,
-   "items": 24,
-   "error": null
-  },
   "guardian-eeuu": {
    "ok": true,
    "items": 33,
@@ -199,11 +164,6 @@
   "guardian-economia": {
    "ok": true,
    "items": 20,
-   "error": null
-  },
-  "guardian-deportes": {
-   "ok": true,
-   "items": 27,
    "error": null
   },
   "latimes": {
@@ -259,21 +219,6 @@
   "sec": {
    "ok": true,
    "items": 25,
-   "error": null
-  },
-  "nasa": {
-   "ok": true,
-   "items": 7,
-   "error": null
-  },
-  "usgs-sismos": {
-   "ok": true,
-   "items": 6,
-   "error": null
-  },
-  "eia": {
-   "ok": true,
-   "items": 15,
    "error": null
   }
  }
