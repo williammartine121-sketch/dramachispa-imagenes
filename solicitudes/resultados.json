@@ -1,683 +1,5 @@
 [
  {
-  "id": "camiones-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "frontera-wm",
-  "estado": "busqueda",
-  "encontrados": 0
- },
- {
-  "id": "votacion-wm",
-  "estado": "busqueda",
-  "encontrados": 7
- },
- {
-  "id": "comedor-wm",
-  "estado": "busqueda",
-  "encontrados": 5
- },
- {
-  "id": "construccion-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "ice-vehiculo-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "sanantonio-wm",
-  "estado": "busqueda",
-  "encontrados": 6
- },
- {
-  "id": "camiones-wm-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Truck 44.jpg",
-  "etiquetas": [
-   "camiones",
-   "carretera"
-  ]
- },
- {
-  "id": "camiones-wm-2",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Truck Florida.jpg",
-  "etiquetas": [
-   "camiones",
-   "carretera"
-  ]
- },
- {
-  "id": "camiones-wm-3",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "camiones-wm-4",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Peterbilt, Along the Highway, Semi-Retired, AZ 7-31-13 (11501438143).jpg",
-  "etiquetas": [
-   "camiones",
-   "carretera"
-  ]
- },
- {
-  "id": "camiones-wm-5",
-  "estado": "descargada",
-  "licencia": "CC BY 4.0"
- },
- {
-  "id": "camiones-wm-6",
-  "estado": "descargada",
-  "licencia": "CC0"
- },
- {
-  "id": "camiones-wm-7",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Bike Hauling Truck @ Davis Travel Plaza; Stony Creek, VA.jpg",
-  "etiquetas": [
-   "camiones",
-   "carretera"
-  ]
- },
- {
-  "id": "camiones-wm-8",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Florida 94.jpg",
-  "etiquetas": [
-   "camiones",
-   "carretera"
-  ]
- },
- {
-  "id": "votacion-wm-1",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "votacion-wm-2",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "votacion-wm-3",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "votacion-wm-4",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "votacion-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "votacion-wm-6",
-  "estado": "descargada",
-  "licencia": "CC0"
- },
- {
-  "id": "votacion-wm-7",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "comedor-wm-1",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "comedor-wm-2",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "comedor-wm-3",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "comedor-wm-4",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "comedor-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "construccion-wm-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Crane at construction site - geograph.org.uk - 7593527.jpg",
-  "etiquetas": [
-   "construccion",
-   "obras"
-  ]
- },
- {
-  "id": "construccion-wm-2",
-  "estado": "rechazada",
-  "motivo": "licencia Attribution",
-  "proveedor": "wikimedia",
-  "ref": "File:Tower crane at a building construction site in Taichung 2023-05-13 01.jpg",
-  "etiquetas": [
-   "construccion",
-   "obras"
-  ]
- },
- {
-  "id": "construccion-wm-3",
-  "estado": "rechazada",
-  "motivo": "licencia Attribution",
-  "proveedor": "wikimedia",
-  "ref": "File:Tower crane at a building construction site in Taichung 2023-05-13 03.jpg",
-  "etiquetas": [
-   "construccion",
-   "obras"
-  ]
- },
- {
-  "id": "construccion-wm-4",
-  "estado": "rechazada",
-  "motivo": "licencia Attribution",
-  "proveedor": "wikimedia",
-  "ref": "File:Tower crane at a building construction site in Taichung 2023-05-13 02.jpg",
-  "etiquetas": [
-   "construccion",
-   "obras"
-  ]
- },
- {
-  "id": "construccion-wm-5",
-  "estado": "rechazada",
-  "motivo": "licencia Attribution",
-  "proveedor": "wikimedia",
-  "ref": "File:Tower crane at a building construction site in Taichung 2023-05-13 04.jpg",
-  "etiquetas": [
-   "construccion",
-   "obras"
-  ]
- },
- {
-  "id": "construccion-wm-6",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "construccion-wm-7",
-  "estado": "descargada",
-  "licencia": "CC BY 3.0"
- },
- {
-  "id": "construccion-wm-8",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Construction site Russia.jpg",
-  "etiquetas": [
-   "construccion",
-   "obras"
-  ]
- },
- {
-  "id": "ice-vehiculo-wm-1",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ice-vehiculo-wm-2",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ice-vehiculo-wm-3",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ice-vehiculo-wm-4",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ice-vehiculo-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ice-vehiculo-wm-6",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ice-vehiculo-wm-7",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ice-vehiculo-wm-8",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "sanantonio-wm-1",
-  "estado": "descargada",
-  "licencia": "CC BY 4.0"
- },
- {
-  "id": "sanantonio-wm-2",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Houston Street SA Nima.JPG",
-  "etiquetas": [
-   "san antonio",
-   "texas"
-  ]
- },
- {
-  "id": "sanantonio-wm-3",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:San Antonio Texas June 1993 - 04.jpg",
-  "etiquetas": [
-   "san antonio",
-   "texas"
-  ]
- },
- {
-  "id": "sanantonio-wm-4",
-  "estado": "descargada",
-  "licencia": "CC BY 4.0"
- },
- {
-  "id": "sanantonio-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "sanantonio-wm-6",
-  "estado": "descargada",
-  "licencia": "CC0"
- },
- {
-  "id": "frontera2-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "frontera3-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "frontera2-wm-1",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera2-wm-2",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Border Wall at Tijuana and San Diego Border.jpg",
-  "etiquetas": [
-   "frontera",
-   "muro"
-  ]
- },
- {
-  "id": "frontera2-wm-3",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "frontera2-wm-4",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "frontera2-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera2-wm-6",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera2-wm-7",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "frontera2-wm-8",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Tertiary fence of the US-Mexico barrier.jpg",
-  "etiquetas": [
-   "frontera",
-   "muro"
-  ]
- },
- {
-  "id": "frontera3-wm-1",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera3-wm-2",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera3-wm-3",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera3-wm-4",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera3-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera3-wm-6",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera3-wm-7",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "frontera3-wm-8",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "arco-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "arco-wm-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Arlington Memorial Bridge 2026.jpg",
-  "etiquetas": [
-   "washington",
-   "arco"
-  ]
- },
- {
-  "id": "arco-wm-2",
-  "estado": "descargada",
-  "licencia": "CC BY 4.0"
- },
- {
-  "id": "arco-wm-3",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "arco-wm-4",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "arco-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "arco-wm-6",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "arco-wm-7",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "arco-wm-8",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "illinois-capitolio-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "illinois-universidad-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "casablanca-wm",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "john-wayne-aeropuerto-wm",
-  "estado": "busqueda",
-  "encontrados": 1
- },
- {
-  "id": "illinois-capitolio-wm-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Illinois State Capitol pano.jpg",
-  "etiquetas": [
-   "illinois",
-   "capitolio"
-  ]
- },
- {
-  "id": "illinois-capitolio-wm-2",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Illinois State Capitol dome.jpg",
-  "etiquetas": [
-   "illinois",
-   "capitolio"
-  ]
- },
- {
-  "id": "illinois-capitolio-wm-3",
-  "estado": "descargada",
-  "licencia": "CC0"
- },
- {
-  "id": "illinois-capitolio-wm-4",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Springfield, Illinois State Capitol.jpg",
-  "etiquetas": [
-   "illinois",
-   "capitolio"
-  ]
- },
- {
-  "id": "illinois-capitolio-wm-5",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Old Illinois State Capitol, Adams Street, Springfield, IL.jpg",
-  "etiquetas": [
-   "illinois",
-   "capitolio"
-  ]
- },
- {
-  "id": "illinois-capitolio-wm-6",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "illinois-capitolio-wm-7",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Old Illinois State Capitol, Adams Street, Springfield, IL - 53330661143.jpg",
-  "etiquetas": [
-   "illinois",
-   "capitolio"
-  ]
- },
- {
-  "id": "illinois-capitolio-wm-8",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Old Illinois State Capitol, Adams Street, Springfield, IL - 53330774244.jpg",
-  "etiquetas": [
-   "illinois",
-   "capitolio"
-  ]
- },
- {
-  "id": "illinois-universidad-wm-1",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "illinois-universidad-wm-2",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "illinois-universidad-wm-3",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Illinois Alma Mater granite base with statue removed Aug 2012.jpg",
-  "etiquetas": [
-   "illinois",
-   "universidad",
-   "campus"
-  ]
- },
- {
-  "id": "illinois-universidad-wm-4",
-  "estado": "descargada",
-  "licencia": "CC BY 3.0"
- },
- {
-  "id": "illinois-universidad-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "illinois-universidad-wm-6",
-  "estado": "descargada",
-  "licencia": "CC BY 3.0"
- },
- {
-  "id": "illinois-universidad-wm-7",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:UIUCAlma Mater2015.JPG",
-  "etiquetas": [
-   "illinois",
-   "universidad",
-   "campus"
-  ]
- },
- {
-  "id": "illinois-universidad-wm-8",
-  "estado": "rechazada",
-  "motivo": "licencia No restrictions",
-  "proveedor": "wikimedia",
-  "ref": "File:Announcement; afternoon, evening and Saturday classes, Morningside Heights (1908) (14760774121).jpg",
-  "etiquetas": [
-   "illinois",
-   "universidad",
-   "campus"
-  ]
- },
- {
-  "id": "casablanca-wm-1",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "casablanca-wm-2",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "casablanca-wm-3",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "casablanca-wm-4",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "casablanca-wm-5",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "casablanca-wm-6",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "casablanca-wm-7",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "casablanca-wm-8",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "john-wayne-aeropuerto-wm-1",
-  "estado": "error",
-  "motivo": "la respuesta no es una imagen"
- },
- {
   "id": "jwa2-wm",
   "estado": "busqueda",
   "encontrados": 12
@@ -2344,5 +1666,866 @@
    "fort cavazos",
    "texas"
   ]
+ },
+ {
+  "id": "metro-pd",
+  "estado": "busqueda",
+  "encontrados": 20
+ },
+ {
+  "id": "aca-pd",
+  "estado": "busqueda",
+  "encontrados": 20
+ },
+ {
+  "id": "nato-pd",
+  "estado": "busqueda",
+  "encontrados": 20
+ },
+ {
+  "id": "mall-pd",
+  "estado": "busqueda",
+  "encontrados": 20
+ },
+ {
+  "id": "cocaina-pd",
+  "estado": "busqueda",
+  "encontrados": 20
+ },
+ {
+  "id": "metro-pd-1",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Skylight in the abandoned City Hall Station (32155).jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-2",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:14th Street Union Square BMT Canarsie Line elevator.JPG",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-3",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:14th Street – Union Square Station.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-4",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:14 St-Union Square (NYC subway station map).png",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-5",
+  "estado": "descargada",
+  "licencia": "CC0"
+ },
+ {
+  "id": "metro-pd-6",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:New York City MTA 7 subway at 33rd and Rawson.png",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-7",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Uptown 6 train at 14th Street Union Square.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-8",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Subway Platform at 14th Street-Union Square station, June 11 2026.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-9",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:L train at 14th Street - Union Square Jan 2025.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-10",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:14th Street-Union Square concourse columns 1.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-11",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Piano-busking kid watches TV to entertain himself, subway platform, New York City, NY, USA (32300049594).jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-12",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Travelers at Wall Street subway Station, New York.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-13",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:14th Street Union Square BMT Canarsie combined.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-14",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:14th Street-Union Square - Broadway Line Platform.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-15",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:BMT Broadway 14th Street-Union Square Southbound Platform.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-16",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "metro-pd-17",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Subway platform, 207 Street-bound A train sign, Washington Heights, New York City, October 2024.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-18",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "metro-pd-19",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:14th Street Union Square BMT Canarsie 002.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "metro-pd-20",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:14th Street Union Square BMT Canarsie 003.jpg",
+  "etiquetas": [
+   "metro",
+   "nueva york",
+   "subway"
+  ]
+ },
+ {
+  "id": "aca-pd-1",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Bob Meeks- Thank You Affordable Care Act (6860698572).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-2",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Felicia Willems- Thank You Affordable Care Act (7006814717).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-3",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Small Businesses and America’s Affordable Health Choices Act (3768051258).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-4",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "aca-pd-5",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "aca-pd-6",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Congresswoman Pelosi attends a forum for stakeholders and community leaders on the Affordable Care Act (9938836343).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-7",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "aca-pd-8",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "aca-pd-9",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Health Care Premiums For An Individual Under Reform (4151840970).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-10",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:98.8% OF SMALL BUSINESS OWNERS NOT SUBJECT TO HEALTH CARE SURCHARGE (4110241755).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-11",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "aca-pd-12",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:House Republican Press Conference on Health Care Reform (4056192500).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-13",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Speaker Pelosi’s 1,990 Government Takeover of Health Care (4055449119).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-14",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Health Insurance Reform For Children & Families (4047295810).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-15",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Governor Wolf, Senator Casey Rally for Affordable Care Act at “Protect Our Care” Event (48638109236).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-16",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Governor Wolf, Senator Casey Rally for Affordable Care Act at “Protect Our Care” Event (48638245817).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-17",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Governor Wolf, Senator Casey Rally for Affordable Care Act at “Protect Our Care” Event (48638100566).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-18",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:House Republican Press Conference on Health Care Reform (4055448985).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-19",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Governor Wolf, Senator Casey Rally for Affordable Care Act at “Protect Our Care” Event (48638111281).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "aca-pd-20",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Governor Wolf, Senator Casey Rally for Affordable Care Act at “Protect Our Care” Event (48637751028).jpg",
+  "etiquetas": [
+   "aca",
+   "seguro de salud",
+   "obamacare"
+  ]
+ },
+ {
+  "id": "nato-pd-1",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-3",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-4",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Finland flag raising at NATO Headquarters 4 April 2023.jpg",
+  "etiquetas": [
+   "otan",
+   "nato",
+   "ucrania"
+  ]
+ },
+ {
+  "id": "nato-pd-5",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-6",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:United States Secretary of Defense Lloyd Austin and Secretary-General of NATO, Mark Rutte share warm words at NATO Headquarters in Brussels, Belgium, Oct. 17, 2024.jpg",
+  "etiquetas": [
+   "otan",
+   "nato",
+   "ucrania"
+  ]
+ },
+ {
+  "id": "nato-pd-7",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-8",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-9",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-10",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-11",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-12",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-13",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-14",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-15",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-16",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-17",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-18",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-19",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "nato-pd-20",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:United States Secretary of Defense Lloyd Austin addresses the media at NATO Headquarters in Brussels, Belgium, October 18, 2024.jpg",
+  "etiquetas": [
+   "otan",
+   "nato",
+   "ucrania"
+  ]
+ },
+ {
+  "id": "mall-pd-1",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 2.5",
+  "proveedor": "wikimedia",
+  "ref": "File:Washington Monument Dusk Jan 2006.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "mall-pd-3",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Washington Monument - 01.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-4",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Washington Monument at sunrise (97797).jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-5",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:National Mall, Washington, D.C. (20100325-DSC01316).jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-6",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Washington Monument 2022.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-7",
+  "estado": "descargada",
+  "licencia": "CC0"
+ },
+ {
+  "id": "mall-pd-8",
+  "estado": "descargada",
+  "licencia": "CC0"
+ },
+ {
+  "id": "mall-pd-9",
+  "estado": "descargada",
+  "licencia": "CC0"
+ },
+ {
+  "id": "mall-pd-10",
+  "estado": "descargada",
+  "licencia": "CC0"
+ },
+ {
+  "id": "mall-pd-11",
+  "estado": "descargada",
+  "licencia": "CC0"
+ },
+ {
+  "id": "mall-pd-12",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Washington Monument in 2017, NW side.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-13",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:National Mall and Washington Monument.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-14",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Washington Monument and Mall at Sunset.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-15",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:National Mall and Washington Monument 2026.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-16",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Washington Monument Buried Underground.JPG",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-17",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:The Washington Monument midst of the National Mall.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-18",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Washington Monument October 2017.tif",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "mall-pd-19",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "mall-pd-20",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Servicemembers salute to America on the National Mall in Washington, D.C. on July 4, 2026 - 70.jpg",
+  "etiquetas": [
+   "washington",
+   "national mall",
+   "monumento"
+  ]
+ },
+ {
+  "id": "cocaina-pd-1",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-3",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-4",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-5",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-6",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-7",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-8",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-9",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-10",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-11",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-12",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-13",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-14",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-15",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-16",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-17",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-18",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-19",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cocaina-pd-20",
+  "estado": "descargada",
+  "licencia": "Public domain"
  }
 ]
