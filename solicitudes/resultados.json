@@ -1,10 +1,5 @@
 [
  {
-  "id": "nyse-wm-6",
-  "estado": "descargada",
-  "licencia": "CC BY 4.0"
- },
- {
   "id": "nyse-wm-7",
   "estado": "rechazada",
   "motivo": "licencia CC BY-SA 2.0",
@@ -2280,5 +2275,10 @@
    "empleo",
    "washington"
   ]
+ },
+ {
+  "id": "fthood-pd",
+  "estado": "busqueda",
+  "encontrados": 0
  }
 ]
