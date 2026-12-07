@@ -75,16 +75,46 @@ def hoja(salida, imagenes):
     print(salida)
 
 
+VERIF = RAIZ / "historial" / "verificaciones.json"
+
+
+def _registro_verificacion(p):
+    """Registro permanente (en GitHub) de enlaces originales y verificación de una publicación.
+    Los enlaces ya NO van en el texto de Facebook: se guardan aquí."""
+    fid = pathlib.Path(p["foto"]).stem
+    idx = json.loads((RAIZ / "fotos" / "indice.json").read_text(encoding="utf-8")) if (RAIZ / "fotos" / "indice.json").exists() else {}
+    f = idx.get(fid, {})
+    cand = {}
+    if p.get("noticia_id") and NOT.exists():
+        cand = next((c for c in json.loads(NOT.read_text(encoding="utf-8")).get("noticias", []) if c.get("id") == p["noticia_id"]), {})
+    return {"fecha": datetime.now(TZ).isoformat(timespec="minutes"),
+            "titular": re.sub(r"<[^>]+>", "", p["h"]), "slug": p.get("slug"), "buffer_id": p.get("buffer_id"),
+            "programada": p.get("programada"), "noticia_id": p.get("noticia_id"),
+            "verificacion": {"nivel": cand.get("nivel") or p.get("verificacion"), "verificada": cand.get("verificada"),
+                             "primera_publicacion": cand.get("primera_publicacion"),
+                             "fuentes": [{"medio": x.get("medio"), "tipo": x.get("tipo"), "url": x.get("url"),
+                                          "publicado": x.get("publicado")} for x in cand.get("fuentes", [])] or p.get("urls_fuentes", []),
+                             "nota": p.get("verificacion")},
+            "urls_fuentes": p.get("urls_fuentes", []),
+            "foto": {"id": fid, "archivo": p["foto"], "autor": f.get("autor"), "licencia": f.get("licencia"),
+                     "url_licencia": f.get("url_licencia"), "pagina_original": f.get("pagina"), "proveedor": f.get("proveedor")},
+            "texto_facebook": p.get("texto")}
+
+
 def historial(lote):
     datos = json.loads(pathlib.Path(lote).read_text(encoding="utf-8"))
     hist = json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else []
+    verif = json.loads(VERIF.read_text(encoding="utf-8")) if VERIF.exists() else []
     for p in datos:
         hist.append({"fecha": datetime.now(TZ).isoformat(timespec="minutes"), "titular": re.sub(r"<[^>]+>", "", p["h"]),
                      "fuentes": p.get("urls_fuentes", []), "foto": p["foto"], "variante": p.get("variante"),
                      "categoria": p.get("categoria"), "evergreen": p.get("evergreen"),
                      "buffer_id": p.get("buffer_id"), "programada": p.get("programada")})
+        verif = [v for v in verif if not (v.get("buffer_id") and v["buffer_id"] == p.get("buffer_id"))]
+        verif.append(_registro_verificacion(p))
     HIST.write_text(json.dumps(hist[-3000:], ensure_ascii=False, indent=1), encoding="utf-8")
-    print(f"historial: {len(hist)} noticias")
+    VERIF.write_text(json.dumps(verif[-3000:], ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"historial: {len(hist)} noticias · verificaciones: {len(verif)}")
 
 
 def variante():
@@ -122,14 +152,27 @@ def fotos(palabras):
             print(f"{k} | {v['archivo']} | {v['licencia']} | {v.get('titulo','')[:60]}")
 
 
+def _autor(a):
+    """Limpia el autor para el texto: sin «(talk)», sin duplicados ni «Unknown»."""
+    a = re.sub(r"\s*\((talk|discusión)[^)]*\)", "", a or "", flags=re.I).strip()
+    a = re.sub(r"(?i)unknown (author|photographer)\s*(unknown (author|photographer))?", "autor desconocido", a).strip(" /")
+    return a or "autor desconocido"
+
+
 def credito(fid, archivo="si"):
+    """Línea de crédito de la foto para Facebook.
+    Dominio público / CC0 / PDM: solo autor, proveedor y licencia, SIN enlaces (no son obligatorios).
+    CC BY: se conservan los enlaces obligatorios (licencia y original)."""
     v = json.loads((RAIZ / "fotos" / "indice.json").read_text(encoding="utf-8"))[fid]
     pref = "📷 Foto de archivo" if archivo in ("si", "true", "1") else "📷 Foto"
     lic = v["licencia"]
+    prov = NOMBRES.get(v["proveedor"], v["proveedor"])
+    autor = _autor(v.get("autor", ""))
     if re.search(r"public domain|dominio|pdm|cc0|government work", lic, re.I):
-        print(f"{pref}: {v['autor']} / {NOMBRES.get(v['proveedor'], v['proveedor'])} (dominio público). {v.get('pagina','')}")
+        marca = "CC0" if re.search(r"cc0", lic, re.I) else "dominio público"
+        print(f"{pref}: {autor} / {prov} ({marca})")
     else:
-        print(f"{pref}: {v['autor']} / {NOMBRES.get(v['proveedor'], v['proveedor'])}, licencia {lic} ({v.get('url_licencia','')}). Original: {v.get('pagina','')}")
+        print(f"{pref}: {autor} / {prov}, licencia {lic} ({v.get('url_licencia','')}). Original: {v.get('pagina','')}")
 
 
 NOT = RAIZ / "noticias" / "candidatas.json"

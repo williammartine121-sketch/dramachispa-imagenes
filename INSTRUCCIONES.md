@@ -17,7 +17,9 @@ programada (o «ninguno»).
 - **Honestidad de fechas:** nunca presentes como actual una noticia vieja. «ÚLTIMA HORA» solo si la primera publicación tiene ≤12 h. La fecha de la imagen es la de la noticia, no la de hoy. Una noticia sin fecha comprobable no se usa.
 - Si faltan noticias verificadas, **programa las que tengas** (más las guías de interés general permitidas); nunca inventes ni rellenes con rumores para completar la cuota.
 - Mantén las 4 variantes de diseño, intervalo de 48 min y solo el canal de Facebook Dramachispa.
-- Las imágenes NO llevan créditos de foto: el crédito, la licencia y los enlaces van en el texto de Facebook.
+- Las imágenes NO llevan créditos de foto: el crédito y la licencia van en el texto de Facebook.
+- **FORMATO LIMPIO DEL TEXTO (regla permanente):** el texto de Facebook no lleva enlaces innecesarios. Las fuentes periodísticas se mencionan **por su nombre** («Según The Guardian…», `📰 Fuentes: The Guardian y CBS News.`), sin URL. Los enlaces originales de las noticias y de las fotos, y la verificación, **se guardan en GitHub** (campos `urls_fuentes`, `noticia_id`, `verificacion` del lote y `historial/verificaciones.json`), no en el texto. Se mantienen emojis, párrafos explicativos, la pregunta para comentar y 3–4 hashtags. Única excepción: una foto con licencia que **exija** enlaces (p. ej. CC BY) conserva en el crédito autor, licencia con su enlace y enlace al original.
+- **Prioridad de fotos:** primero dominio público y CC0 (crédito corto sin enlaces: `📷 Foto de archivo: Autor / Wikimedia Commons (dominio público)`); CC BY solo si ninguna foto de dominio público/CC0 sirve para la noticia. `utilidades.py credito` ya genera el formato correcto: úsalo tal cual.
 
 ## REGLA PERMANENTE: la cola de Buffer nunca se queda vacía
 
@@ -33,7 +35,7 @@ Reglas de honestidad para los niveles 3 a 5 (nunca se rompen):
 - Nunca los presentes como recién ocurridos ni digas o insinúes que «volvió a suceder». Prohibido «ÚLTIMA HORA», «acaba de», «hoy», «ahora mismo», «esta semana» para hechos que no lo son.
 - Pon siempre la **fecha real** del hecho en el texto («El 15 de junio de 2012…») y en `fecha` de la imagen (fecha del hecho; vacía solo en guías sin fecha). «Un día como hoy» solo si la fecha del hecho coincide con el día y mes de hoy.
 - Redáctalos como retrospectiva o explicación: «Qué pasó con…», «Antecedentes», «Lo que debes saber», «Historia». Marca la foto como archivo (`archivo: true`).
-- Usa solo datos de la noticia verificada, de `datos` del tema o de fuentes que hayas confirmado; sin cifras inventadas. Termina el texto con `📌 Fuente: <nombre> <url>`.
+- Usa solo datos de la noticia verificada, de `datos` del tema o de fuentes que hayas confirmado; sin cifras inventadas. Termina el texto con `📌 Fuente: <nombre>` (sin URL; el enlace oficial queda en `urls_fuentes` del lote).
 - Contenido de fondo en el lote: `evergreen: "<clave>"` (la `clave` de `contexto`, p. ej. `plyler#antecedentes`, o el `id` de la guía) para que no se repita antes de 45 días; `breaking: false`.
 - Si tras los 5 niveles aún faltan publicaciones (casi imposible), programa las que tengas; nunca inventes.
 
@@ -59,7 +61,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
      · `ultima_hora` (≤12 h): puede llevar `breaking: true` si es realmente de última hora.
      · `24h`: texto con «ayer» o «este fin de semana» según corresponda; sin «última hora».
      · `72h`, `7d` y `30d`: kick «Resumen de la semana», la categoría o «Qué pasó con…»; el texto dice la fecha exacta («el 3 de diciembre»); jamás «hoy», «ahora» ni «última hora».
-   - **Nivel 5 (contenido de fondo y guías):** solo cuando los niveles 1–4 no alcanzan. Comandos y formato en la «REGLA PERMANENTE». Las guías (`evergreen`) llevan `fecha: ""`, `fuente` = su fuente oficial y texto con `📌 Fuente oficial: <nombre> <url>` en lugar de `📰 Fuentes`.
+   - **Nivel 5 (contenido de fondo y guías):** solo cuando los niveles 1–4 no alcanzan. Comandos y formato en la «REGLA PERMANENTE». Las guías (`evergreen`) llevan `fecha: ""`, `fuente` = su fuente oficial y texto con `📌 Fuente oficial: <nombre>` (sin URL; el enlace queda en `urls_fuentes`) en lugar de `📰 Fuentes`.
    - **Si tras todo esto hay menos de K publicaciones verificadas, programa las que tengas** y sigue. No es un fallo ni requiere aviso al usuario; usa K' = las realmente creadas para calcular horarios.
    - Si el recolector falla (0 feeds), anota la incidencia (paso «Problemas frecuentes») y sigue con WebSearch.
 
@@ -68,10 +70,10 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    - Para guías de interés general y noticias genéricas, reutiliza fotos ya guardadas (etiqueta «archivo»: `archivo: true`) o pide una foto relacionada con el tema (agencia, edificio, lugar).
    - Si no hay, añade solicitudes a `solicitudes/pendientes.json` (formato del README): `wikimedia_busqueda` con términos en inglés concretos (nombre de la persona, edificio, agencia), `flickr` con la URL de una foto concreta de cuentas oficiales (ver `config/fuentes.json`) y `openverse_busqueda` como respaldo. Pide 3–4 candidatas por noticia.
    - `git add`, `git commit -m "Solicitud de fotos"`, `git push`. Espera al flujo de GitHub Actions: consulta `https://api.github.com/repos/williammartine121-sketch/dramachispa-imagenes/actions/runs?per_page=1` cada 30 s, hasta 8 min. Luego `git pull`.
-   - Revisa `solicitudes/resultados.json`, crea una hoja de contacto con las candidatas descargadas (`python3 scripts/utilidades.py hoja /tmp/candidatas.jpg fotos/...`) y mírala **una vez** con Read. Elige la foto relevante y que no induzca a error. Si ninguna sirve, cambia de noticia.
+   - Revisa `solicitudes/resultados.json`, crea una hoja de contacto con las candidatas descargadas (`python3 scripts/utilidades.py hoja /tmp/candidatas.jpg fotos/...`) y mírala **una vez** con Read. Elige la foto relevante y que no induzca a error. **Prefiere dominio público y CC0** (sin enlaces en el texto); usa CC BY solo si no hay otra opción adecuada. Si ninguna sirve, cambia de noticia.
 
 4. **Diseño.** Crea `lotes/AAAA-MM-DD-HHMM.json` con un elemento por publicación:
-   `slug, variante, foto, pos, breaking, archivo, kick, h, fs, fuente, fecha, urls_fuentes, categoria, evergreen (solo guías), texto`.
+   `slug, variante, foto, pos, breaking, archivo, kick, h, fs, fuente, fecha, urls_fuentes, noticia_id (id de `utilidades.py noticias`; vacío en guías), verificacion (nota breve: «2 fuentes independientes» o «fuente oficial»), categoria, evergreen (solo guías), texto`.
    - `h`: titular en español, impactante pero exacto, 8–14 palabras, una o dos palabras clave en `<em>` (amarillo).
    - `breaking: true` solo si la noticia tiene ≤12 h (`ventana` = `ultima_hora`) y es realmente de última hora; nunca en `72h`/`7d`/`30d` ni en contenido de fondo.
    - `archivo: true` siempre que la foto no sea del hecho.
@@ -79,8 +81,8 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    - Renderiza: `python3 scripts/renderizar.py lotes/ARCHIVO.json`. Crea una hoja de contacto de los PNG y revísala **una vez**: el titular no debe cortarse ni tapar caras. Corrige y vuelve a renderizar solo si hace falta.
 
 5. **Texto para Facebook (`texto`).** Español neutro, 90–160 palabras: emoji y gancho en la primera línea; 2–3 párrafos cortos con los hechos verificados y su atribución; una pregunta para comentarios; luego
-   `📰 Fuentes: …` · la línea de crédito exacta de `python3 scripts/utilidades.py credito <ID_FOTO> si|no` (si = foto de archivo) · 3–4 hashtags.
-   La línea de crédito es obligatoria con licencias CC BY (autor, licencia con enlace y enlace al original); nunca la quites.
+   `📰 Fuentes: <nombres de los medios, sin URL>` · la línea de crédito exacta de `python3 scripts/utilidades.py credito <ID_FOTO> si|no` (si = foto de archivo) · 3–4 hashtags.
+   **Sin enlaces** en el texto, salvo los que exige una licencia CC BY (autor, licencia con enlace y enlace al original; en ese caso nunca los quites). Dominio público/CC0: crédito corto sin enlaces. Los enlaces de las noticias van solo en `urls_fuentes` (GitHub).
 
 6. **Subir a GitHub.** `git add -A && git commit -m "Lote AAAA-MM-DD-HHMM" && git push`. Comprueba que cada imagen responde 200 en
    `https://raw.githubusercontent.com/williammartine121-sketch/dramachispa-imagenes/main/publicaciones/<lote>/<slug>.png`.
@@ -94,7 +96,7 @@ Si la ejecución recibe mensajes adicionales después de terminar, no repitas el
    - MODO PRUEBA: `saveToDraft: true`, sin `dueAt`.
    Guarda en el lote `buffer_id` y `programada` de cada publicación.
 
-8. **Cerrar.** `python3 scripts/utilidades.py historial lotes/ARCHIVO.json`, `python3 scripts/utilidades.py liberar`, `git add -A`, `git commit`, `git push`. Si algo falló a mitad, libera igualmente el bloqueo antes de terminar.
+8. **Cerrar.** `python3 scripts/utilidades.py historial lotes/ARCHIVO.json` (guarda también `historial/verificaciones.json`: enlaces originales de noticias y fotos, nivel de verificación y texto publicado), `python3 scripts/utilidades.py liberar`, `git add -A`, `git commit`, `git push`. Si algo falló a mitad, libera igualmente el bloqueo antes de terminar.
    Respuesta final: una sola línea («Lote listo: X noticias + Y guías, cola en N»). Crear menos de K por falta de noticias verificadas NO requiere aviso. Aviso solo si se crea 0 y la cola queda vacía. Solo si algo requiere al usuario,
    empezar con «⚠️ ACCIÓN NECESARIA» y explicar qué hacer.
 
