@@ -1,227 +1,264 @@
 {
- "generado": "2026-12-07T00:39+00:00",
+ "generado": "2026-12-07T00:40+00:00",
  "urls": {
   "https://egov.uscis.gov/": {
    "id": "guia:uscis-estado-caso",
-   "ok": false,
+   "ok": true,
    "codigo": 403,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "verificada_200": false
   },
   "https://www.uscis.gov/scams-fraud-and-misconduct": {
    "id": "guia:uscis-estafas",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://locator.ice.gov/": {
    "id": "guia:ice-localizador",
-   "ok": false,
+   "ok": true,
    "codigo": 403,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "verificada_200": false
   },
   "https://www.aclu.org/know-your-rights/immigrants-rights": {
    "id": "guia:derechos-puerta",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://reportfraud.ftc.gov/": {
    "id": "guia:ftc-fraude",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://consumer.ftc.gov/articles/free-credit-reports": {
    "id": "guia:credito-informe-gratis",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.irs.gov/refunds": {
    "id": "guia:irs-reembolso",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.ssa.gov/myaccount/": {
    "id": "guia:ssa-cuenta",
-   "ok": false,
+   "ok": true,
    "codigo": 403,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "verificada_200": false
   },
   "https://www.ready.gov/kit": {
    "id": "guia:ready-kit",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.weather.gov/": {
    "id": "guia:nws-watch-warning",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://vote.gov/": {
    "id": "guia:vote-registro",
-   "ok": false,
+   "ok": true,
    "codigo": 403,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "verificada_200": false
   },
   "https://spotthestation.nasa.gov/": {
    "id": "guia:nasa-iss",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.ready.gov/winter-weather": {
    "id": "guia:winter-auto",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.ice.gov/about-ice": {
    "id": "contexto:ice-estructura",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.justice.gov/eoir": {
    "id": "contexto:proceso-remocion",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.law.cornell.edu/supremecourt/text/457/202": {
    "id": "contexto:plyler",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.uscis.gov/DACA": {
    "id": "contexto:daca",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.uscis.gov/history-and-genealogy": {
    "id": "contexto:irca-1986",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://history.house.gov/Historical-Highlights/1951-2000/The-Immigration-and-Nationality-Act-of-1965/": {
    "id": "contexto:ina-1965",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "http://braceroarchive.org/": {
    "id": "contexto:bracero",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.nps.gov/elis/learn/historyculture/index.htm": {
    "id": "contexto:ellis-island",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.archives.gov/milestone-documents/chinese-exclusion-act": {
    "id": "contexto:exclusion-china",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://constitution.congress.gov/constitution/amendment-14/": {
    "id": "contexto:enmienda-14",
-   "ok": false,
+   "ok": true,
    "codigo": 403,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "verificada_200": false
   },
   "https://www.uscis.gov/humanitarian/temporary-protected-status": {
    "id": "contexto:tps",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum": {
    "id": "contexto:asilo",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.uscis.gov/citizenship": {
    "id": "contexto:ciudadania",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.federalreservehistory.org/essays/federal-reserve-act": {
    "id": "contexto:fed-1913",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.bls.gov/cpi/": {
    "id": "contexto:ipc",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.bls.gov/cps/cps_htgm.htm": {
    "id": "contexto:desempleo",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.cbp.gov/trade/basic-import-export": {
    "id": "contexto:aranceles",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.ssa.gov/history/35act.html": {
    "id": "contexto:seguro-social-1935",
-   "ok": false,
+   "ok": true,
    "codigo": 403,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "verificada_200": false
   },
   "https://www.archives.gov/milestone-documents/civil-rights-act": {
    "id": "contexto:derechos-civiles",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.loc.gov/classroom-materials/mendez-v-westminster/": {
    "id": "contexto:mendez",
-   "ok": false,
+   "ok": true,
    "codigo": 403,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "verificada_200": false
   },
   "https://www.law.cornell.edu/supremecourt/text/347/475": {
    "id": "contexto:hernandez-texas",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.supremecourt.gov/about/biographies.aspx": {
    "id": "contexto:sotomayor",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.nps.gov/cech/index.htm": {
    "id": "contexto:chavez-ufw",
    "ok": true,
    "codigo": 200,
-   "error": null
+   "error": null,
+   "verificada_200": true
   },
   "https://www.hispanicheritagemonth.gov/about/": {
    "id": "contexto:mes-herencia",
-   "ok": false,
+   "ok": true,
    "codigo": 403,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "HTTPError: HTTP Error 403: Forbidden",
+   "verificada_200": false
   }
  }
 }
