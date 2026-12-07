@@ -1,85 +1,5 @@
 [
  {
-  "id": "schumer-mta-2026-06-08",
-  "estado": "descargada",
-  "licencia": "CC BY 4.0"
- },
- {
-  "id": "schumer-oficial-2017",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "gasolinera-precios-minneapolis",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "ice-operativo-texas",
-  "estado": "descargada",
-  "licencia": "Public Domain Mark"
- },
- {
-  "id": "ice-arresto-archivo",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "gasolina-wm",
-  "estado": "busqueda",
-  "encontrados": 2
- },
- {
-  "id": "gasolina-ov",
-  "estado": "busqueda",
-  "encontrados": 0
- },
- {
-  "id": "gasolina-wm-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Fueling Car.jpg",
-  "etiquetas": [
-   "gasolina"
-  ]
- },
- {
-  "id": "gasolina-wm-2",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "gasolina-ov2",
-  "estado": "busqueda",
-  "encontrados": 0
- },
- {
-  "id": "gasolina-ov3",
-  "estado": "busqueda",
-  "encontrados": 1
- },
- {
-  "id": "gasolina-wm2",
-  "estado": "busqueda",
-  "encontrados": 8
- },
- {
-  "id": "gasolina-ov3-1",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "gasolina-wm2-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 2.5",
-  "proveedor": "wikimedia",
-  "ref": "File:Gas Station Pump Five Octane Ratings.jpg",
-  "etiquetas": [
-   "gasolina"
-  ]
- },
- {
   "id": "gasolina-wm2-2",
   "estado": "rechazada",
   "motivo": "licencia CC BY-SA 4.0",
@@ -1974,5 +1894,152 @@
   "id": "john-wayne-aeropuerto-wm-1",
   "estado": "error",
   "motivo": "la respuesta no es una imagen"
+ },
+ {
+  "id": "jwa2-wm",
+  "estado": "busqueda",
+  "encontrados": 12
+ },
+ {
+  "id": "jwa3-wm",
+  "estado": "busqueda",
+  "encontrados": 0
+ },
+ {
+  "id": "jwa2-wm-1",
+  "estado": "rechazada",
+  "motivo": "licencia 0BSD",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Orange County International Airport (SNA).jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-2",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport Terminal photo Don Ramey Logan.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-3",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Statue Orange County Airport.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-4",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport Terminal by Don Ramey Logan.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-5",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport by Don Ramey Logan.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-6",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport March 2020 by Don Ramey Logan.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-7",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport control tower 2023 Don Ramey Logan.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-8",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport Control Tower by Don Ramey Logan.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-9",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport - panoramio.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-10",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport 2026 by Don Ramey Logan Alt 2.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-11",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:John Wayne Airport Fire Department by Don Ramey Logan.jpg",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ]
+ },
+ {
+  "id": "jwa2-wm-12",
+  "estado": "descargada",
+  "licencia": "CC BY 4.0"
  }
 ]
