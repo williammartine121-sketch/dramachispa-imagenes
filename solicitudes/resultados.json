@@ -1,135 +1,5 @@
 [
  {
-  "id": "jwa2-wm",
-  "estado": "busqueda",
-  "encontrados": 12
- },
- {
-  "id": "jwa3-wm",
-  "estado": "busqueda",
-  "encontrados": 0
- },
- {
-  "id": "jwa2-wm-1",
-  "estado": "rechazada",
-  "motivo": "licencia 0BSD",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Orange County International Airport (SNA).jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-2",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Airport Terminal photo Don Ramey Logan.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-3",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Statue Orange County Airport.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-4",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Airport Terminal by Don Ramey Logan.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-5",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Airport by Don Ramey Logan.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-6",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Airport March 2020 by Don Ramey Logan.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-7",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Airport control tower 2023 Don Ramey Logan.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-8",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Airport Control Tower by Don Ramey Logan.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-9",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Airport - panoramio.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
-  "id": "jwa2-wm-10",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:John Wayne Airport 2026 by Don Ramey Logan Alt 2.jpg",
-  "etiquetas": [
-   "aeropuerto",
-   "john wayne airport",
-   "california"
-  ]
- },
- {
   "id": "jwa2-wm-11",
   "estado": "rechazada",
   "motivo": "licencia CC BY-SA 4.0",
@@ -2525,6 +2395,73 @@
  },
  {
   "id": "cocaina-pd-20",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "kc-pd",
+  "estado": "busqueda",
+  "encontrados": 9
+ },
+ {
+  "id": "hosp-pd",
+  "estado": "busqueda",
+  "encontrados": 1
+ },
+ {
+  "id": "kc-pd-1",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "kc-pd-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "kc-pd-3",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "kc-pd-4",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "kc-pd-5",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "kc-pd-6",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "kc-pd-7",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "kc-pd-8",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 3.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Charles Evans Whittaker Courthouse.jpeg",
+  "etiquetas": [
+   "kansas city",
+   "missouri",
+   "tribunal federal"
+  ]
+ },
+ {
+  "id": "kc-pd-9",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "hosp-pd-1",
   "estado": "descargada",
   "licencia": "Public domain"
  }
