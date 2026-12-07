@@ -7,21 +7,21 @@
    "id": "npr-news",
    "medio": "NPR",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://feeds.npr.org/1001/rss.xml"
   },
   {
    "id": "npr-politica",
    "medio": "NPR",
    "tipo": "medio",
-   "categoria": "Política",
+   "categoria": "Política de EE. UU.",
    "url": "https://feeds.npr.org/1014/rss.xml"
   },
   {
    "id": "npr-economia",
    "medio": "NPR",
    "tipo": "medio",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://feeds.npr.org/1006/rss.xml"
   },
   {
@@ -35,21 +35,21 @@
    "id": "cbs-main",
    "medio": "CBS News",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://www.cbsnews.com/latest/rss/main"
   },
   {
    "id": "cbs-us",
    "medio": "CBS News",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://www.cbsnews.com/latest/rss/us"
   },
   {
    "id": "cbs-politica",
    "medio": "CBS News",
    "tipo": "medio",
-   "categoria": "Política",
+   "categoria": "Política de EE. UU.",
    "url": "https://www.cbsnews.com/latest/rss/politics"
   },
   {
@@ -63,28 +63,28 @@
    "id": "cbs-dinero",
    "medio": "CBS News",
    "tipo": "medio",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://www.cbsnews.com/latest/rss/moneywatch"
   },
   {
    "id": "abc-top",
    "medio": "ABC News",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://abcnews.go.com/abcnews/topstories"
   },
   {
    "id": "abc-us",
    "medio": "ABC News",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://abcnews.go.com/abcnews/usheadlines"
   },
   {
    "id": "abc-politica",
    "medio": "ABC News",
    "tipo": "medio",
-   "categoria": "Política",
+   "categoria": "Política de EE. UU.",
    "url": "https://abcnews.go.com/abcnews/politicsheadlines"
   },
   {
@@ -98,21 +98,21 @@
    "id": "nbc-top",
    "medio": "NBC News",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://feeds.nbcnews.com/nbcnews/public/news"
   },
   {
    "id": "nbc-politica",
    "medio": "NBC News",
    "tipo": "medio",
-   "categoria": "Política",
+   "categoria": "Política de EE. UU.",
    "url": "https://feeds.nbcnews.com/nbcnews/public/politics"
   },
   {
    "id": "nbc-economia",
    "medio": "NBC News",
    "tipo": "medio",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://feeds.nbcnews.com/nbcnews/public/business"
   },
   {
@@ -126,21 +126,21 @@
    "id": "cnn-top",
    "medio": "CNN",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "http://rss.cnn.com/rss/cnn_topstories.rss"
   },
   {
    "id": "cnn-us",
    "medio": "CNN",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "http://rss.cnn.com/rss/cnn_us.rss"
   },
   {
    "id": "cnn-dinero",
    "medio": "CNN",
    "tipo": "medio",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "http://rss.cnn.com/rss/money_latest.rss"
   },
   {
@@ -154,42 +154,42 @@
    "id": "wapo-nacional",
    "medio": "The Washington Post",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://feeds.washingtonpost.com/rss/national"
   },
   {
    "id": "wapo-politica",
    "medio": "The Washington Post",
    "tipo": "medio",
-   "categoria": "Política",
+   "categoria": "Política de EE. UU.",
    "url": "https://feeds.washingtonpost.com/rss/politics"
   },
   {
    "id": "wapo-negocios",
    "medio": "The Washington Post",
    "tipo": "medio",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://feeds.washingtonpost.com/rss/business"
   },
   {
    "id": "nyt-us",
    "medio": "The New York Times",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
   },
   {
    "id": "nyt-politica",
    "medio": "The New York Times",
    "tipo": "medio",
-   "categoria": "Política",
+   "categoria": "Política de EE. UU.",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
   },
   {
    "id": "nyt-negocios",
    "medio": "The New York Times",
    "tipo": "medio",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
   },
   {
@@ -203,14 +203,14 @@
    "id": "bbc-eeuu",
    "medio": "BBC News",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"
   },
   {
    "id": "bbc-negocios",
    "medio": "BBC News",
    "tipo": "medio",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
   },
   {
@@ -224,35 +224,35 @@
    "id": "guardian-eeuu",
    "medio": "The Guardian",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://www.theguardian.com/us-news/rss"
   },
   {
    "id": "guardian-economia",
    "medio": "The Guardian",
    "tipo": "medio",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://www.theguardian.com/us/business/rss"
   },
   {
    "id": "latimes",
    "medio": "Los Angeles Times",
    "tipo": "medio",
-   "categoria": "EE. UU.",
+   "categoria": "Noticias de los estados",
    "url": "https://www.latimes.com/california/rss2.0.xml"
   },
   {
    "id": "bls",
    "medio": "Oficina de Estadísticas Laborales (BLS)",
    "tipo": "oficial",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://www.bls.gov/feed/bls_latest.rss"
   },
   {
    "id": "fed",
    "medio": "Reserva Federal",
    "tipo": "oficial",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://www.federalreserve.gov/feeds/press_all.xml"
   },
   {
@@ -295,36 +295,64 @@
    "id": "doj",
    "medio": "Departamento de Justicia",
    "tipo": "oficial",
-   "categoria": "Justicia",
+   "categoria": "Seguridad y justicia",
    "url": "https://www.justice.gov/news/rss?type=press_release&m=1"
   },
   {
    "id": "casa-blanca",
    "medio": "Casa Blanca",
    "tipo": "oficial",
-   "categoria": "Política",
+   "categoria": "Política de EE. UU.",
    "url": "https://www.whitehouse.gov/news/feed/"
   },
   {
    "id": "cdc",
    "medio": "CDC",
    "tipo": "oficial",
-   "categoria": "Salud",
+   "categoria": "Noticias de los estados",
    "url": "https://tools.cdc.gov/api/v2/resources/media/132608.rss"
   },
   {
    "id": "fda",
    "medio": "FDA",
    "tipo": "oficial",
-   "categoria": "Salud",
+   "categoria": "Noticias de los estados",
    "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
   },
   {
    "id": "sec",
    "medio": "SEC",
    "tipo": "oficial",
-   "categoria": "Economía",
+   "categoria": "Economía, ayudas e impuestos",
    "url": "https://www.sec.gov/news/pressreleases.rss"
+  },
+  {
+   "id": "borderreport",
+   "medio": "Border Report",
+   "tipo": "medio",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "url": "https://www.borderreport.com/feed/"
+  },
+  {
+   "id": "texastribune",
+   "medio": "The Texas Tribune",
+   "tipo": "medio",
+   "categoria": "Noticias de los estados",
+   "url": "https://www.texastribune.org/feeds/main/"
+  },
+  {
+   "id": "calmatters",
+   "medio": "CalMatters",
+   "tipo": "medio",
+   "categoria": "Noticias de los estados",
+   "url": "https://calmatters.org/feed/"
+  },
+  {
+   "id": "cbp",
+   "medio": "CBP",
+   "tipo": "oficial",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "url": "https://www.cbp.gov/rss/press-releases"
   }
  ]
 }

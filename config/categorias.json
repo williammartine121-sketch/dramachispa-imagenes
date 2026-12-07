@@ -1,16 +1,18 @@
 {
- "descripcion": "Categorías de Dramachispa (tema exclusivo: Donald Trump y su administración). Máximo 2 por categoría y lote mientras haya variedad. Las reglas de palabras clave las usa scripts/recolectar_noticias.py.",
+ "descripcion": "Categorías de Dramachispa: EE. UU., inmigración, frontera y comunidad latina. Máx. 2 por categoría y lote mientras haya variedad.",
  "max_por_categoria_y_lote": 2,
  "categorias": [
-  "Declaraciones de Trump",
-  "Órdenes ejecutivas",
+  "Trump y la Casa Blanca",
   "ICE y deportaciones",
-  "Restricciones migratorias",
-  "Trump y otros políticos",
-  "Leyes y justicia",
-  "Economía e impuestos",
-  "Beneficios y ayudas",
-  "Propuestas y promesas",
+  "Frontera y Patrulla Fronteriza",
+  "Historias de migrantes",
+  "Leyes y reformas migratorias",
+  "Política de EE. UU.",
+  "Economía, ayudas e impuestos",
+  "Empleo",
+  "Seguridad y justicia",
+  "Noticias de los estados",
+  "Comunidad latina",
   "Contexto y antecedentes"
  ],
  "palabras_clave": {
@@ -19,95 +21,99 @@
    "deport",
    "detention",
    "removal",
-   "raid"
+   "raid",
+   "arrest"
   ],
-  "Restricciones migratorias": [
-   "immigra",
-   "asylum",
+  "Frontera y Patrulla Fronteriza": [
    "border",
+   "cbp",
+   "border patrol",
+   "crossing",
+   "desert",
+   "rescue",
+   "rescued",
+   "smuggl"
+  ],
+  "Historias de migrantes": [
+   "migrant",
+   "family",
+   "asylum seeker",
+   "separated",
+   "dreamer",
+   "undocumented",
+   "refugee"
+  ],
+  "Leyes y reformas migratorias": [
+   "immigra",
    "visa",
    "daca",
    "green card",
-   "migrant",
    "uscis",
-   "refugee",
    "tps ",
-   "travel ban"
+   "birthright",
+   "citizenship",
+   "asylum"
   ],
-  "Órdenes ejecutivas": [
+  "Trump y la Casa Blanca": [
+   "trump",
+   "white house",
    "executive order",
-   "signed an order",
-   "proclamation",
-   "orden ejecutiva",
-   "memorandum"
+   "vance",
+   "rubio",
+   "noem",
+   "bondi",
+   "leavitt"
   ],
-  "Leyes y justicia": [
-   "judge",
-   "court",
-   "supreme court",
-   "lawsuit",
-   "ruling",
-   "law ",
-   "bill ",
-   "congress",
-   "senate",
-   "house passes",
-   "pardon"
-  ],
-  "Economía e impuestos": [
+  "Economía, ayudas e impuestos": [
    "tariff",
    "inflation",
-   "jobs report",
-   "economy",
    "tax ",
-   "fed ",
-   "interest rate",
-   "prices",
-   "trade deal"
-  ],
-  "Beneficios y ayudas": [
+   "irs",
    "social security",
    "medicare",
    "medicaid",
-   "snap",
+   "snap ",
    "benefit",
-   "tax refund",
-   "aid",
    "stimulus",
-   "student loan"
+   "prices",
+   "economy"
   ],
-  "Trump y otros políticos": [
-   "feud",
-   "slams",
-   "attacks",
-   "criticizes",
+  "Empleo": [
+   "jobs report",
+   "unemployment",
+   "layoffs",
+   "hiring",
+   "wages",
+   "labor"
+  ],
+  "Seguridad y justicia": [
+   "judge",
+   "court",
+   "shooting",
+   "police",
+   "fbi",
+   "doj",
+   "sentenced",
+   "indict",
+   "national guard"
+  ],
+  "Comunidad latina": [
+   "latino",
+   "latina",
+   "hispanic",
+   "spanish-language",
+   "mexican american"
+  ],
+  "Política de EE. UU.": [
+   "congress",
+   "senate",
+   "house ",
    "democrat",
    "republican",
    "governor",
-   "senator",
-   "mayor",
-   "newsom",
-   "schumer",
-   "jeffries",
-   "pelosi",
-   "vance"
-  ],
-  "Propuestas y promesas": [
-   "plans to",
-   "proposes",
-   "promise",
-   "vows",
-   "wants to",
-   "announces plan"
-  ],
-  "Declaraciones de Trump": [
-   "said",
-   "says",
-   "warns",
-   "threatens",
-   "told reporters",
-   "truth social",
-   "post"
+   "election",
+   "shutdown",
+   "bill "
   ]
  }
 }

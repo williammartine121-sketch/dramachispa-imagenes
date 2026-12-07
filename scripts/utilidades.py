@@ -159,25 +159,6 @@ def _autor(a):
     return a or "autor desconocido"
 
 
-def trump_fotos():
-    """Lista la biblioteca fotos/trump/ (indice.json) con cuántas veces se usó cada foto, para rotar y evitar monotonía."""
-    f = RAIZ / "fotos" / "trump" / "indice.json"
-    idx = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
-    usos = {}
-    for lf in sorted((RAIZ / "lotes").glob("*.json")):
-        try:
-            for it in json.loads(lf.read_text(encoding="utf-8")):
-                if isinstance(it, dict) and it.get("foto"):
-                    usos[it["foto"]] = usos.get(it["foto"], 0) + 1
-        except Exception:
-            pass
-    if not idx:
-        print("SIN_FOTOS_TRUMP: la biblioteca fotos/trump/ está vacía. ⚠️ ACCIÓN NECESARIA: el usuario debe subir fotos de Trump (ver fotos/trump/LEEME.md).")
-        sys.exit(5)
-    for k, v in sorted(idx.items(), key=lambda kv: usos.get(kv[1]["archivo"], 0)):
-        print(f"{usos.get(v['archivo'], 0)} usos | {k} | {v['archivo']} | {v.get('licencia','')} | {v.get('descripcion','')} | pos={v.get('pos','center 20%')}")
-
-
 def credito(fid, archivo="si"):
     """Atribución de la foto para el texto de Facebook.
     Dominio público / CC0 / PDM: NO requiere atribución -> no imprime nada (nada de créditos en el texto público).
@@ -221,18 +202,14 @@ def validar(lote):
                 errs.append(f"{desarrollo} párrafos de desarrollo (deben ser 3-5)")
             if "¿" not in cuerpo[-1] or "?" not in cuerpo[-1]:
                 errs.append("el último bloque antes de los hashtags debe ser la pregunta (¿…?)")
-        # TEMA EXCLUSIVO: Donald Trump protagonista (config/tema.json)
+        # Temática (config/tema.json) y honestidad de la foto
         if not p.get("muestra"):
-            if "trump" not in t.lower():
-                errs.append("el texto no menciona a Donald Trump (tema exclusivo)")
-            if "trump" not in (p.get("h", "") + " " + p.get("kick", "")).lower() and not p.get("h_sin_nombre_ok"):
-                errs.append("el titular de la imagen debe nombrar a Trump (o marca h_sin_nombre_ok si la imagen lo muestra claramente)")
-            if not str(p.get("foto", "")).startswith("fotos/trump/"):
-                errs.append("la foto principal debe ser de Trump (fotos/trump/)")
-            if p.get("foto2") and not p.get("persona2"):
-                errs.append("foto2 requiere persona2 (nombre de la segunda persona, verificada)")
-            if re.search(r"(?i)\b(nfl|nba|mlb|grammy|oscar|tibur[oó]n|celebridad|cantante)\b", t.split("\n")[0]):
+            if re.search(r"(?i)\b(nfl|nba|mlb|grammy|oscar|tibur[oó]n|celebridad|cantante|f[uú]tbol)\b", t.split("\n")[0]):
                 errs.append("tema fuera de línea (deportes/entretenimiento/animales)")
+            if "archivo" not in p:
+                errs.append("falta `archivo` (true si la foto no es del hecho real; la imagen lleva «FOTO DE ARCHIVO»)")
+            if p.get("archivo") is False and re.search(r"(?i)foto de archivo|imagen de archivo", t):
+                errs.append("el texto dice «de archivo» pero archivo=false")
         publico = re.sub(r"📷[^\n]*", "", t)
         if re.search(r"https?://|www\.", publico):
             errs.append("hay enlaces fuera de la atribución obligatoria")
@@ -292,13 +269,14 @@ def detalle(nid):
 
 
 def evergreen(cantidad="5"):
-    print("DESACTIVADO: las guías de interés general no tienen relación con Trump (tema exclusivo). Usa `contexto` y WebSearch."); return
     cfg = json.loads((RAIZ / "config" / "evergreen.json").read_text(encoding="utf-8"))
     hist = json.loads(HIST.read_text(encoding="utf-8")) if HIST.exists() else []
     ultimo = {h["evergreen"]: h["fecha"] for h in hist if h.get("evergreen")}
     ahora = datetime.now(TZ)
     libres = []
     for g in cfg["guias"]:
+        if not g.get("en_tematica"):
+            continue  # solo guías dentro de la temática (inmigración, fraudes, ayudas, impuestos)
         u = ultimo.get(g["id"])
         dias = (ahora - datetime.fromisoformat(u)).days if u else 10**6
         if dias >= cfg["repetir_cada_dias"]:
@@ -318,8 +296,8 @@ def contexto(cantidad="6"):
     hoy = datetime.now(TZ)
     filas = []
     for t in cfg["temas"]:
-        if not t.get("trump"):
-            continue  # tema exclusivo Trump: solo temas ligados a su administración
+        if not t.get("en_tematica"):
+            continue  # solo temas dentro de la temática
         f = datetime.fromisoformat(t["fecha_hecho"]) if t.get("fecha_hecho") else None
         aniv = None
         if f:
@@ -376,5 +354,5 @@ if __name__ == "__main__":
     c, a = sys.argv[1], sys.argv[2:]
     {"horarios": lambda: horarios(a[0], a[1]), "revisar": lambda: revisar(a[0], a[1:]),
      "hoja": lambda: hoja(a[0], a[1:]), "historial": lambda: historial(a[0]), "variante": variante,
-     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "trump_fotos": trump_fotos, "credito": lambda: credito(a[0], *(a[1:2] or ["si"])), "validar": lambda: validar(a[0]),
+     "bloquear": bloquear, "liberar": liberar, "fotos": lambda: fotos(a), "credito": lambda: credito(a[0], *(a[1:2] or ["si"])), "validar": lambda: validar(a[0]),
      "noticias": lambda: noticias(*a), "detalle": lambda: detalle(a[0]), "evergreen": lambda: evergreen(*a), "contexto": lambda: contexto(*a), "urls": urls, "frescura": frescura}[c]()

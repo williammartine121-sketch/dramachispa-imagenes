@@ -1,51 +1,71 @@
 {
- "descripcion": "Temática EXCLUSIVA de Dramachispa desde 2026-12-07: Donald Trump es el protagonista de todas las publicaciones. Lo usan el recolector, el validador y las instrucciones.",
- "protagonista": "Donald Trump",
- "temas_permitidos": [
-  "Declaraciones, anuncios y advertencias de Donald Trump",
-  "Decisiones y órdenes ejecutivas de Trump",
-  "ICE, inmigración y deportaciones relacionadas con su administración",
-  "Restricciones migratorias",
-  "Medidas que afecten a los inmigrantes",
-  "Conflictos entre Trump y otros políticos",
-  "Cambios de leyes impulsados por Trump",
-  "Economía, impuestos, beneficios y ayudas de su administración",
-  "Promesas, propuestas y decisiones gubernamentales relacionadas con Trump"
+ "descripcion": "Temática de Dramachispa (definitiva desde 2026-12-07): noticias de Estados Unidos, inmigración, frontera y comunidad latina. Lo usan el recolector, el validador y las instrucciones.",
+ "temas_prioritarios": [
+  "Donald Trump: declaraciones, decisiones y advertencias",
+  "ICE, operativos migratorios y deportaciones",
+  "Patrulla Fronteriza (CBP)",
+  "Migrantes mexicanos, hondureños, salvadoreños, guatemaltecos y de otras nacionalidades",
+  "Historias de migrantes que cruzan el desierto",
+  "Rescates, detenciones y hechos en la frontera",
+  "Historias humanas de inmigrantes y sus familias",
+  "Leyes y reformas migratorias",
+  "Política estadounidense",
+  "Beneficios económicos, ayudas, impuestos y empleo",
+  "Seguridad y hechos importantes dentro de EE. UU.",
+  "Noticias relevantes de los 50 estados"
  ],
- "temas_prohibidos": [
+ "extranjero": "Solo si tiene relación directa con la migración hacia EE. UU., las deportaciones o la frontera estadounidense.",
+ "prohibido": [
+  "noticias internacionales sin relación migratoria",
   "deportes",
-  "animales",
-  "celebridades",
-  "entretenimiento",
-  "clima y desastres sin decisión de Trump",
-  "cualquier hecho sin relación directa y verificable con Trump o su administración"
+  "celebridades y entretenimiento",
+  "hechos extranjeros ajenos a la temática"
  ],
- "palabras_trump": [
-  "trump"
- ],
- "palabras_administracion": [
+ "nucleo": [
+  "trump",
   "white house",
   "casa blanca",
-  "executive order",
-  "orden ejecutiva",
-  "ice ",
-  "dhs",
-  "homeland security",
-  "deport",
   "immigra",
-  "tariff",
-  "arancel",
-  "tax cut",
-  "doge",
-  "birthright",
-  "national guard",
-  "border",
   "migrant",
+  "ice ",
+  "deport",
+  "border",
+  "cbp",
   "asylum",
+  "refugee",
   "visa",
-  "green card",
   "daca",
-  "tps "
+  "tps ",
+  "green card",
+  "uscis",
+  "latino",
+  "latina",
+  "hispanic",
+  "detention",
+  "removal",
+  "undocumented",
+  "executive order",
+  "social security",
+  "medicare",
+  "medicaid",
+  "snap ",
+  "tax ",
+  "irs",
+  "unemployment",
+  "jobs report",
+  "stimulus",
+  "benefit"
+ ],
+ "feeds_ee_uu_generales": [
+  "Noticias de los estados",
+  "Política de EE. UU.",
+  "Economía, ayudas e impuestos",
+  "Seguridad y justicia",
+  "Frontera y Patrulla Fronteriza"
+ ],
+ "feeds_mundo_ids": [
+  "cbs-mundo",
+  "abc-mundo"
  ],
  "excluir_si_contiene": [
   "nfl",
@@ -54,24 +74,24 @@
   "nhl",
   "super bowl",
   "world cup",
+  "olympic",
   "grammy",
   "oscar",
+  "emmy",
   "box office",
   "taylor swift",
+  "celebrity",
+  "kardashian",
   "shark",
-  "zoo",
+  "zoo ",
   "puppy",
   "kitten",
-  "horoscope"
+  "horoscope",
+  "royal family",
+  "premier league",
+  "champions league"
  ],
- "validador_texto": {
-  "debe_mencionar": [
-   "Trump"
-  ]
- },
- "fotos_trump": {
-  "carpeta": "fotos/trump",
-  "indice": "fotos/trump/indice.json",
-  "nota": "Biblioteca de fotos de Trump subida por el usuario o con licencia verificada por él (dominio público/CC0 preferidas). Claude no descarga fotos de personas públicas de la web."
+ "fotos": {
+  "regla": "Fotos autorizadas del acontecimiento, lugar, institución u objeto (dominio público, CC0, CC BY). Claude no solicita ni descarga fotos de personas públicas (políticos, funcionarios, famosos). Si la foto no es del hecho: etiqueta FOTO DE ARCHIVO."
  }
 }

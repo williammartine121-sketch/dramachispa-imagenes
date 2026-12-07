@@ -38,6 +38,6 @@ Al actualizar `solicitudes/pendientes.json`, GitHub Actions ejecuta `scripts/des
 `INSTRUCCIONES.md` define cinco niveles de prioridad: noticias de 24 h, de 7 días, de 30 días, antecedentes que aún importan a la comunidad latina y contenido de fondo (`config/contexto.json`, `config/evergreen.json`). Los hechos antiguos siempre con su fecha real y nunca como si acabaran de ocurrir.
 
 
-## Temática exclusiva (desde 2026-12-07)
+## Temática (desde 2026-12-07)
 
-Donald Trump es el protagonista de todas las publicaciones y de todas las imágenes. Ver `config/tema.json`, `fotos/trump/LEEME.md` y la sección «TEMÁTICA Y DISEÑO EXCLUSIVOS» de `INSTRUCCIONES.md`.
+EE. UU., inmigración, frontera y comunidad latina (Trump, ICE, Patrulla Fronteriza, migrantes, leyes, ayudas, empleo, estados). Ver `config/tema.json` y «TEMÁTICA E IMÁGENES» en `INSTRUCCIONES.md`.

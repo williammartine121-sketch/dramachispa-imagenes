@@ -13,7 +13,8 @@
     "USCIS ofrece una herramienta gratuita en línea (Case Status Online) para consultar el estado de un caso.",
     "Se necesita el número de recibo de 13 caracteres: tres letras seguidas de diez dígitos (por ejemplo, EAC, WAC, LIN o IOE al inicio).",
     "La consulta en el sitio oficial uscis.gov no tiene costo; desconfía de páginas que cobran por darte esa información."
-   ]
+   ],
+   "en_tematica": true
   },
   {
    "id": "uscis-estafas",
@@ -25,7 +26,8 @@
     "En Estados Unidos un notario público NO es abogado y no puede dar asesoría legal migratoria, aunque en otros países el término signifique otra cosa.",
     "Solo abogados autorizados o representantes acreditados pueden representarte ante USCIS.",
     "Los formularios oficiales de USCIS son gratuitos en uscis.gov; no pagues por descargarlos."
-   ]
+   ],
+   "en_tematica": true
   },
   {
    "id": "ice-localizador",
@@ -37,7 +39,8 @@
     "ICE mantiene un localizador público de detenidos (Online Detainee Locator System) en locator.ice.gov.",
     "Se puede buscar con el número de extranjero (número A) y el país de nacimiento, o con nombre, apellido y país de nacimiento.",
     "Si no aparece, puede que la persona aún esté en procesamiento: conviene volver a consultar más tarde y pedir ayuda a un abogado u organización de ayuda legal."
-   ]
+   ],
+   "en_tematica": true
   },
   {
    "id": "derechos-puerta",
@@ -49,7 +52,8 @@
     "Según la ACLU, no estás obligado a abrir la puerta a agentes de inmigración si no presentan una orden firmada por un juez.",
     "Una orden administrativa de inmigración no equivale a una orden judicial para entrar a una vivienda.",
     "Toda persona en EE. UU. tiene derecho a guardar silencio y a hablar con un abogado."
-   ]
+   ],
+   "en_tematica": true
   },
   {
    "id": "ftc-fraude",
@@ -61,7 +65,8 @@
     "La Comisión Federal de Comercio (FTC) recibe reportes de fraude en reportfraud.ftc.gov, también disponible en español.",
     "Señales comunes de estafa: te piden pagar con tarjetas de regalo, criptomonedas o transferencias, o te presionan para actuar de inmediato.",
     "Ninguna agencia del gobierno te llamará para exigir un pago con tarjeta de regalo."
-   ]
+   ],
+   "en_tematica": true
   },
   {
    "id": "credito-informe-gratis",
@@ -73,7 +78,8 @@
     "Las tres agencias de crédito (Equifax, Experian y TransUnion) ofrecen informes gratuitos en AnnualCreditReport.com, el sitio autorizado por la ley federal.",
     "Revisar tu informe sirve para detectar cuentas que no abriste y corregir errores.",
     "Si encuentras un error, puedes disputarlo directamente con la agencia de crédito y con quien reportó el dato."
-   ]
+   ],
+   "en_tematica": false
   },
   {
    "id": "irs-reembolso",
@@ -85,7 +91,8 @@
     "El IRS ofrece la herramienta gratuita «¿Dónde está mi reembolso?» en irs.gov/refunds.",
     "Necesitas tu número de Seguro Social o ITIN, tu estado civil para efectos de la declaración y el monto exacto del reembolso.",
     "El IRS no te pide datos personales por mensaje de texto ni por redes sociales; desconfía de esos mensajes."
-   ]
+   ],
+   "en_tematica": true
   },
   {
    "id": "ssa-cuenta",
@@ -97,7 +104,8 @@
     "La cuenta gratuita my Social Security, en ssa.gov/myaccount, permite revisar tu historial de ingresos y calcular beneficios estimados.",
     "Revisar tu historial de ingresos ayuda a detectar errores o uso indebido de tu número.",
     "Crearla tú mismo evita que otra persona abra una cuenta con tus datos."
-   ]
+   ],
+   "en_tematica": true
   },
   {
    "id": "ready-kit",
@@ -109,7 +117,8 @@
     "Ready.gov recomienda tener agua para al menos tres días, a razón de un galón (unos 3,8 litros) por persona por día.",
     "También alimentos no perecederos para tres días, linterna, radio de baterías, botiquín y baterías de repuesto.",
     "Añade medicinas, copias de documentos importantes y cargadores de teléfono."
-   ]
+   ],
+   "en_tematica": false
   },
   {
    "id": "nws-watch-warning",
@@ -121,7 +130,8 @@
     "Un «watch» (vigilancia) significa que las condiciones son favorables para que ocurra un fenómeno peligroso: hay que estar atento y preparado.",
     "Un «warning» (aviso o advertencia) significa que el fenómeno está ocurriendo o es inminente: hay que actuar de inmediato.",
     "Las alertas oficiales se consultan en weather.gov."
-   ]
+   ],
+   "en_tematica": false
   },
   {
    "id": "vote-registro",
@@ -133,7 +143,8 @@
     "Vote.gov, el sitio del gobierno federal, explica cómo registrarse en cada estado y está disponible en español.",
     "Las reglas, plazos y requisitos los define cada estado.",
     "Solo los ciudadanos estadounidenses pueden votar en elecciones federales."
-   ]
+   ],
+   "en_tematica": false
   },
   {
    "id": "nasa-iss",
@@ -145,7 +156,8 @@
     "La Estación Espacial Internacional da una vuelta a la Tierra aproximadamente cada 90 minutos, según la NASA.",
     "El sitio «Spot the Station» de la NASA avisa cuándo pasará sobre tu ciudad.",
     "Se ve a simple vista como un punto luminoso que cruza el cielo sin parpadear, poco después del atardecer o antes del amanecer."
-   ]
+   ],
+   "en_tematica": false
   },
   {
    "id": "winter-auto",
@@ -157,7 +169,8 @@
     "Ready.gov recomienda llevar en el auto una manta, linterna, botiquín, agua, comida no perecedera y un cargador de teléfono.",
     "Mantén el tanque de gasolina con más de la mitad de capacidad en temporada de nieve.",
     "Si quedas atrapado por la nieve, permanece dentro del vehículo y pide ayuda."
-   ]
+   ],
+   "en_tematica": false
   }
  ]
 }

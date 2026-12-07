@@ -7,8 +7,6 @@ Cada elemento del lote:
   slug, variante (1-4), foto (ruta en fotos/), pos (encuadre CSS), kick, h (titular,
   <em>palabra</em> en amarillo), fuente, fecha, breaking (bool), archivo (bool)
   foto2 (opcional) + pos2: segunda persona; composición de dos fotos con divisor amarillo (sin insinuar que estuvieron juntas).
-  TEMA EXCLUSIVO TRUMP: `foto` debe estar en fotos/trump/ (biblioteca de fotos de Trump con licencia verificada); si no, el
-  renderizador se niega (salvo `muestra: true`, solo para pruebas de diseño). El crédito de la foto NO va en la imagen.
   Revisión automática: tras renderizar comprueba 1080×1350, titular sin cortes (si no cabe, baja el tamaño y repite) y resolución de la foto.
 
 Las fuentes están en assets/fonts (licencia OFL). El titular se reduce solo hasta caber.
@@ -117,22 +115,12 @@ def revisar_png(png, p):
     return errs
 
 
-def comprobar_tema(p):
-    if p.get("muestra"):
-        return
-    for k in ("foto", "foto2"):
-        if p.get(k) and not p[k].startswith("fotos/trump/"):
-            if k == "foto":
-                raise SystemExit(f"{p['slug']}: la foto principal debe ser de Trump y estar en fotos/trump/ (tema exclusivo)")
-
-
 def main(lote):
     datos = json.loads(pathlib.Path(lote).read_text(encoding="utf-8"))
     salida_dir = RAIZ / "publicaciones" / pathlib.Path(lote).stem
     salida_dir.mkdir(parents=True, exist_ok=True)
     malas = 0
     for p in datos:
-        comprobar_tema(p)
         png = salida_dir / f"{p['slug']}.png"
         for intento in range(4):  # si el titular no cabe, baja el tamaño y repite (corrección automática)
             with tempfile.NamedTemporaryFile("w", suffix=".html", delete=False, encoding="utf-8") as f:

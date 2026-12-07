@@ -1,5 +1,5 @@
 {
- "descripcion": "Temas de fondo (inmigración, ICE, deportaciones, economía, leyes, historia y comunidad latina) para el nivel 5 de la regla «la cola nunca se queda vacía». No son noticias: se publican con su fecha real, con un ángulo distinto cada vez y citando la fuente. Solo datos estables; los temas con verificar_actual=true exigen comprobar con WebSearch la situación vigente antes de hablar de hoy (si no se puede, usar solo los antecedentes). Se puede añadir más temas siempre con fuente oficial o de archivo y fecha real. TEMA TRUMP (2026-12-07): solo se usan los temas con trump:true y siempre con enfoque en la política/decisiones de Trump (verificar con WebSearch qué decidió o propuso su administración; fecha real de cada decisión). Sin ese enlace verificable, no se publica.",
+ "descripcion": "Temas de fondo (inmigración, ICE, deportaciones, economía, leyes, historia y comunidad latina) para el nivel 5 de la regla «la cola nunca se queda vacía». No son noticias: se publican con su fecha real, con un ángulo distinto cada vez y citando la fuente. Solo datos estables; los temas con verificar_actual=true exigen comprobar con WebSearch la situación vigente antes de hablar de hoy (si no se puede, usar solo los antecedentes). Se puede añadir más temas siempre con fuente oficial o de archivo y fecha real. EN TEMÁTICA (2026-12-07): solo se usan temas con en_tematica:true (EE. UU., inmigración, frontera, comunidad latina, ayudas/empleo).",
  "repetir_cada_dias": 45,
  "angulos": [
   "antecedentes",
@@ -28,7 +28,7 @@
    "url": "https://www.ice.gov/about-ice",
    "fecha_hecho": "2003-03-01",
    "fecha_texto": "1 de marzo de 2003",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "ice-estructura",
@@ -41,7 +41,7 @@
    ],
    "fuente": "ICE",
    "url": "https://www.ice.gov/about-ice",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "proceso-remocion",
@@ -55,7 +55,7 @@
    ],
    "fuente": "Departamento de Justicia (EOIR)",
    "url": "https://www.justice.gov/eoir",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "plyler",
@@ -70,7 +70,7 @@
    "url": "https://www.law.cornell.edu/supremecourt/text/457/202",
    "fecha_hecho": "1982-06-15",
    "fecha_texto": "15 de junio de 1982",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "daca",
@@ -86,7 +86,7 @@
    "fecha_hecho": "2012-06-15",
    "fecha_texto": "15 de junio de 2012",
    "verificar_actual": true,
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "irca-1986",
@@ -101,7 +101,7 @@
    "url": "https://www.uscis.gov/history-and-genealogy",
    "fecha_hecho": "1986-11-06",
    "fecha_texto": "6 de noviembre de 1986",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "ina-1965",
@@ -116,7 +116,7 @@
    "url": "https://history.house.gov/Historical-Highlights/1951-2000/The-Immigration-and-Nationality-Act-of-1965/",
    "fecha_hecho": "1965-10-03",
    "fecha_texto": "3 de octubre de 1965",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "bracero",
@@ -131,7 +131,7 @@
    "url": "http://braceroarchive.org/",
    "fecha_hecho": "1942-08-04",
    "fecha_texto": "4 de agosto de 1942",
-   "trump": false
+   "en_tematica": true
   },
   {
    "id": "ellis-island",
@@ -146,7 +146,7 @@
    "url": "https://www.nps.gov/elis/learn/historyculture/index.htm",
    "fecha_hecho": "1892-01-01",
    "fecha_texto": "1 de enero de 1892",
-   "trump": false
+   "en_tematica": true
   },
   {
    "id": "exclusion-china",
@@ -161,7 +161,7 @@
    "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
    "fecha_hecho": "1882-05-06",
    "fecha_texto": "6 de mayo de 1882",
-   "trump": false
+   "en_tematica": true
   },
   {
    "id": "enmienda-14",
@@ -177,7 +177,7 @@
    "fecha_hecho": "1868-07-09",
    "fecha_texto": "9 de julio de 1868",
    "verificar_actual": true,
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "tps",
@@ -192,7 +192,7 @@
    "fuente": "USCIS",
    "url": "https://www.uscis.gov/humanitarian/temporary-protected-status",
    "verificar_actual": true,
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "asilo",
@@ -206,7 +206,7 @@
    "fuente": "USCIS",
    "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
    "verificar_actual": true,
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "ciudadania",
@@ -219,7 +219,7 @@
    ],
    "fuente": "USCIS",
    "url": "https://www.uscis.gov/citizenship",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "fed-1913",
@@ -234,7 +234,7 @@
    "url": "https://www.federalreservehistory.org/essays/federal-reserve-act",
    "fecha_hecho": "1913-12-23",
    "fecha_texto": "23 de diciembre de 1913",
-   "trump": false
+   "en_tematica": false
   },
   {
    "id": "ipc",
@@ -247,7 +247,7 @@
    ],
    "fuente": "BLS",
    "url": "https://www.bls.gov/cpi/",
-   "trump": false
+   "en_tematica": false
   },
   {
    "id": "desempleo",
@@ -260,7 +260,7 @@
    ],
    "fuente": "BLS",
    "url": "https://www.bls.gov/cps/cps_htgm.htm",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "aranceles",
@@ -273,7 +273,7 @@
    ],
    "fuente": "CBP",
    "url": "https://www.cbp.gov/trade/basic-import-export",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "seguro-social-1935",
@@ -288,7 +288,7 @@
    "url": "https://www.ssa.gov/history/35act.html",
    "fecha_hecho": "1935-08-14",
    "fecha_texto": "14 de agosto de 1935",
-   "trump": true
+   "en_tematica": true
   },
   {
    "id": "derechos-civiles",
@@ -303,7 +303,7 @@
    "url": "https://www.archives.gov/milestone-documents/civil-rights-act",
    "fecha_hecho": "1964-07-02",
    "fecha_texto": "2 de julio de 1964",
-   "trump": false
+   "en_tematica": false
   },
   {
    "id": "mendez",
@@ -318,7 +318,7 @@
    "url": "https://www.loc.gov/classroom-materials/mendez-v-westminster/",
    "fecha_hecho": "1947-04-14",
    "fecha_texto": "14 de abril de 1947",
-   "trump": false
+   "en_tematica": true
   },
   {
    "id": "hernandez-texas",
@@ -333,7 +333,7 @@
    "url": "https://www.law.cornell.edu/supremecourt/text/347/475",
    "fecha_hecho": "1954-05-03",
    "fecha_texto": "3 de mayo de 1954",
-   "trump": false
+   "en_tematica": true
   },
   {
    "id": "sotomayor",
@@ -348,7 +348,7 @@
    "url": "https://www.supremecourt.gov/about/biographies.aspx",
    "fecha_hecho": "2009-08-06",
    "fecha_texto": "6 de agosto de 2009",
-   "trump": false
+   "en_tematica": true
   },
   {
    "id": "chavez-ufw",
@@ -361,7 +361,7 @@
    ],
    "fuente": "Servicio de Parques Nacionales (NPS)",
    "url": "https://www.nps.gov/cech/index.htm",
-   "trump": false
+   "en_tematica": true
   },
   {
    "id": "mes-herencia",
@@ -374,7 +374,7 @@
    ],
    "fuente": "Gobierno de EE. UU. (HispanicHeritageMonth.gov)",
    "url": "https://www.hispanicheritagemonth.gov/about/",
-   "trump": false
+   "en_tematica": true
   }
  ]
 }

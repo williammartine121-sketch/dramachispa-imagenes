@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recolecta noticias (solo las relacionadas con Donald Trump y su administración, ver config/tema.json) de feeds RSS/Atom (config/rss.json), las agrupa por hecho y marca cuáles están verificadas.
+"""Recolecta noticias (solo las de EE. UU., inmigración, frontera y comunidad latina, ver config/tema.json) de feeds RSS/Atom (config/rss.json), las agrupa por hecho y marca cuáles están verificadas.
 
 Uso:  python3 scripts/recolectar_noticias.py [--salida noticias/candidatas.json] [--local carpeta_con_xml]
 
@@ -34,16 +34,20 @@ def _contiene(texto, claves):
     return False
 
 
-def es_trump(titulo, resumen="", tipo="medio"):
-    """Tema exclusivo de Dramachispa: solo noticias con relación directa con Donald Trump o su administración.
-    Pasa si el título/resumen menciona a Trump; o si es una fuente oficial (Casa Blanca, DHS, ICE...) y trata de decisiones/medidas
-    de la administración. Se excluyen deportes, farándula, animales, etc."""
+def es_tema(titulo, resumen="", tipo="medio", feed=None):
+    """Temática de Dramachispa (config/tema.json): EE. UU., inmigración, frontera y comunidad latina.
+    Pasa si el título/resumen toca el núcleo temático (Trump, inmigración, ICE, frontera, latinos, ayudas, impuestos, empleo…);
+    o si viene de un feed nacional de EE. UU. (política, economía, justicia, estados) y no es deporte/farándula/animales.
+    Los feeds «mundo» solo pasan si el hecho tiene relación migratoria. Se excluyen deportes, celebridades, etc."""
     t = " " + (titulo + " " + (resumen or "")[:300]).lower() + " "
-    if _contiene(t, TEMA["excluir_si_contiene"]) and "trump" not in titulo.lower():
+    nucleo = _contiene(t, TEMA["nucleo"])
+    if _contiene(t, TEMA["excluir_si_contiene"]) and not _contiene(" " + titulo.lower() + " ", ["trump", "immigra", "migrant", "deport", "border"]):
         return False
-    if _contiene(t, TEMA["palabras_trump"]):
+    if nucleo:
         return True
-    return tipo == "oficial" and _contiene(t, TEMA["palabras_administracion"])
+    if feed is None or feed["id"] in TEMA["feeds_mundo_ids"]:
+        return False
+    return feed["categoria"] in TEMA["feeds_ee_uu_generales"]
 
 VACIAS = set("""the a an and or of to in on at for with from by as is are was were be been it its this that these those
 after before over under into out up down new says say said will would could should may might has have had not no more
@@ -202,7 +206,7 @@ def arrastrar(nuevas, previas, limite_h):
     ids = {n["id"] for n in nuevas}
     conservadas = []
     for n in previas:
-        if not n.get("verificada") or n["id"] in ids or not es_trump(n.get("titular_en", ""), " ".join(f.get("resumen", "") for f in n["fuentes"]), "oficial" if n.get("nivel") == "oficial" else "medio") or any(f["url"] in urls_nuevas for f in n["fuentes"]):
+        if not n.get("verificada") or n["id"] in ids or not es_tema(n.get("titular_en", ""), " ".join(f.get("resumen", "") for f in n["fuentes"]), "oficial" if n.get("nivel") == "oficial" else "medio", {"id": "x", "categoria": n.get("categoria", "")}) or any(f["url"] in urls_nuevas for f in n["fuentes"]):
             continue
         edad = (AHORA - datetime.fromisoformat(n["primera_publicacion"]).astimezone(timezone.utc)).total_seconds() / 3600
         if edad <= limite_h:
@@ -234,8 +238,8 @@ def main():
         for feed, items, err in ex.map(tarea, CFG["feeds"]):
             estado[feed["id"]] = {"ok": err is None and bool(items), "items": len(items), "error": err}
             for it in items:
-                if not es_trump(it["titulo"], it["resumen"], feed["tipo"]):
-                    continue  # fuera de tema: no es de Trump ni de su administración
+                if not es_tema(it["titulo"], it["resumen"], feed["tipo"], feed):
+                    continue  # fuera de tema (deportes, farándula, extranjero sin relación migratoria…)
                 it.update(medio=feed["medio"], tipo=feed["tipo"], grupo=grupo_de(feed, it), categoria=categoria_de(feed, it),
                           _tok=norm_tokens(it["titulo"]))
                 todos.append(it)
