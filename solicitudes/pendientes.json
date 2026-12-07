@@ -1,1 +1,29 @@
-[]
+[
+ {
+  "id": "riad2-wm",
+  "proveedor": "wikimedia_busqueda",
+  "ref": "Kingdom Centre Riyadh",
+  "n": 4,
+  "etiquetas": [
+   "riad2"
+  ]
+ },
+ {
+  "id": "barrett2-wm",
+  "proveedor": "wikimedia_busqueda",
+  "ref": "Chicago Med cast Marlyne Barrett",
+  "n": 4,
+  "etiquetas": [
+   "barrett2"
+  ]
+ },
+ {
+  "id": "barrett2-ov",
+  "proveedor": "openverse_busqueda",
+  "ref": "Marlyne Barrett",
+  "n": 4,
+  "etiquetas": [
+   "barrett2"
+  ]
+ }
+]
