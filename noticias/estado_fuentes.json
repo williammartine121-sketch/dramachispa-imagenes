@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T05:24+00:00",
+ "generado": "2026-12-07T05:31+00:00",
  "feeds": {
   "npr-news": {
    "ok": true,
@@ -220,6 +220,26 @@
    "ok": true,
    "items": 25,
    "error": null
+  },
+  "borderreport": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "texastribune": {
+   "ok": true,
+   "items": 20,
+   "error": null
+  },
+  "calmatters": {
+   "ok": true,
+   "items": 10,
+   "error": null
+  },
+  "cbp": {
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 404: Not Found"
   }
  }
 }
