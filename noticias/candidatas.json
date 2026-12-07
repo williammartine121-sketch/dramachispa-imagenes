@@ -1,10 +1,66 @@
 {
- "generado": "2026-12-07T05:31+00:00",
+ "generado": "2026-12-07T08:54+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 104,
+ "verificadas": 106,
  "noticias": [
+  {
+   "id": "0087e34157",
+   "titular_en": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T07:28+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/07/nx-s1-6067814/thomas-begay-navajo-code-talker-obit",
+     "titulo": "Thomas Begay, one of the last surviving Navajo Code Talkers from WWII, has died",
+     "resumen": "Begay was among some 400 Navajo men recruited by the U.S. Marine Corps during World War II to learn a complex military code based on the then-unwritten Navajo language.",
+     "publicado": "2026-12-07T07:28+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/thomas-begay-surviving-navajo-code-talkers-world-war-138714542",
+     "titulo": "Thomas Begay, one of the last surviving Navajo Code Talkers from World War II, has died",
+     "resumen": "Thomas Begay, one of the last surviving Navajo Code Talkers who used their language to communicate military secrets during World War II, has died",
+     "publicado": "2026-12-07T08:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "68ea441d0d",
+   "titular_en": "Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T03:02+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/dusty-baker-and-bruce-bochy-elected-to-baseballs-hall-of-fame-2/",
+     "titulo": "Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame",
+     "resumen": "Bruce Bochy and Dusty Baker were elected by the contemporary era committee, which can consider managers, umpires and executives for inclusion in the Hall of Fame.",
+     "publicado": "2026-12-07T03:02+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/dusty-baker-bruce-bochy-elected-baseballs-hall-fame-138712224",
+     "titulo": "Dusty Baker and Bruce Bochy elected to baseball’s Hall of Fame",
+     "resumen": "Dusty Baker and Bruce Bochy elected to baseball’s Hall of Fame",
+     "publicado": "2026-12-07T08:46+00:00"
+    }
+   ]
+  },
   {
    "id": "007f95715e",
    "titular_en": "Multiple tornadoes as storm system pushes across South",
@@ -30,6 +86,15 @@
      "titulo": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes across South",
      "resumen": "A tornado that tore through a small Arkansas community in the early hours has left a trail of destruction and more than two dozen people injured",
      "publicado": "2026-12-07T04:16+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/weather/tornadoes/tornado-injures-least-25-arkansas-dangerous-storm-system-pushes-south-rcna613237",
+     "titulo": "Tornado injures at least 25 in Arkansas as dangerous storm system pushes south",
+     "resumen": "A strong tornado whipped through a small city in northwestern Arkansas Sunday, tearing apart buildings, knocking down power lines and leaving more than two dozen people injured.",
+     "publicado": "2026-12-07T08:25+00:00"
     }
    ]
   },
@@ -49,6 +114,34 @@
      "titulo": "Ambassador Waltz, Attorney General Blanche Take President Trump’s Winning Record to the Sunday Shows",
      "resumen": "This morning, UN Ambassador Mike Waltz and Attorney General Todd Blanche took President Trump’s historic record straight to the American people on the Sunday shows. Ambassador Waltz spoke about his recent appointment as Press Secretary and laid out how this Administration is bringing industry home and showing strength abroad. Attorney General Blanche made clear that […] The post Ambassador Waltz, Attorney General Bla",
      "publicado": "2026-12-06T23:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f93be9ce3f",
+   "titular_en": "US military kills 2 in strike on alleged drug boat in Caribbean",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-06T23:24+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
+     "titulo": "US military kills 2 in strike on alleged drug boat in Caribbean",
+     "resumen": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed in such boat strike",
+     "publicado": "2026-12-06T23:24+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-138709461",
+     "titulo": "US military kills 2 in strike on alleged drug boat in Caribbean",
+     "resumen": "The U.S. military says it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people",
+     "publicado": "2026-12-07T08:47+00:00"
     }
    ]
   },
@@ -170,24 +263,6 @@
      "titulo": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
      "resumen": "The attorney general's assertion comes days after Huang faced a bipartisan grilling in the Senate over an affair with an executive who national security experts allege is a Chinese spy.",
      "publicado": "2026-12-06T16:58+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/06/us/politics/jensen-huang-attorney-general.html",
-     "titulo": "Todd Blanche Says There Is No Evidence Jensen Huang, Nvidia CEO, Was National Security Risk",
-     "resumen": "“I don’t even know that she is a spy,” the attorney general said on Sunday, referring to the woman with whom Jensen Huang, the leader of Nvidia, has admitted to having an affair.",
-     "publicado": "2026-12-06T18:07+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/todd-blanche-jensen-huang-pardon-trump/",
-     "titulo": "Blanche: \"No evidence\" Jensen Huang has been offered pardon",
-     "resumen": "Attorney General Todd Blanche said that he's seen \"no evidence\" that Nvidia CEO Jensen Huang has been offered a pardon by President Trump.",
-     "publicado": "2026-12-06T18:55+00:00"
     }
    ]
   },
@@ -214,7 +289,7 @@
      "tipo": "medio",
      "url": "https://www.bbc.co.uk/news/articles/cm7025epy6n3o?at_medium=RSS&at_campaign=rss",
      "titulo": "New 23-hour-a-day Wall Street trading kicks off in Asia",
-     "resumen": "It is now easier for investors in key Asian financial hubs to trade US shares during their own working day.",
+     "resumen": "Investors in key Asian financial hubs can now more easily trade US shares during their own working day.",
      "publicado": "2026-12-07T04:25+00:00"
     }
    ]
@@ -1306,25 +1381,6 @@
    ]
   },
   {
-   "id": "45f2e880d8",
-   "titular_en": "Alien from India Charged with False Claim of U.S. Citizenship and Unlawful Voting in 2024 Election",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-03T12:00+00:00",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "Departamento de Justicia",
-     "grupo": "doj",
-     "tipo": "oficial",
-     "url": "https://www.justice.gov/opa/pr/alien-india-charged-false-claim-us-citizenship-and-unlawful-voting-2024-election",
-     "titulo": "Alien from India Charged with False Claim of U.S. Citizenship and Unlawful Voting in 2024 Election",
-     "resumen": "A federal grand jury in the District of Minnesota returned a three-count indictment charging Shruti Chola, an alien from India, with knowingly making a false claim of United States citizenship in order to vote, and unlawfully voting in the Nov. 5, 2024, general election.",
-     "publicado": "2026-12-03T12:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "0e1d21c121",
    "titular_en": "Jensen Huang’s testimony leaves Washington with more questions than answers",
    "categoria": "Frontera y Patrulla Fronteriza",
@@ -1455,15 +1511,6 @@
      "publicado": "2026-12-02T23:26+00:00"
     },
     {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/army-firing-squad-set-execute-nidal-hasan-fatally-138685272",
-     "titulo": "An Army firing squad is set to execute Nidal Hasan for fatally shooting 13 at Fort Hood",
-     "resumen": "The U.S. Army plans to execute former Maj. Nidal Hasan by firing squad at Fort Hood",
-     "publicado": "2026-12-05T06:51+00:00"
-    },
-    {
      "medio": "The Washington Post",
      "grupo": "wapo",
      "tipo": "medio",
@@ -1476,28 +1523,10 @@
      "medio": "BBC News",
      "grupo": "bbc",
      "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
-     "resumen": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
-     "publicado": "2026-12-05T15:11+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/fort-hood-shooting-victims-plan-to-witness-nidal-hasans-execution-hoping-for-justice-closure/",
-     "titulo": "Fort Hood shooting victims plan to witness Nidal Hasan's execution, hoping for justice, closure",
-     "resumen": "Some survivors and family members of victims of the 2009 Fort Hood shooting plan to witness the execution of gunman Nidal Hasan.",
-     "publicado": "2026-12-05T16:24+00:00"
-    },
-    {
-     "medio": "Border Report",
-     "grupo": "borderreport",
-     "tipo": "medio",
-     "url": "https://www.borderreport.com/news/military/fort-hood-shooter-nidal-hasan-executed-by-firing-squad/",
-     "titulo": "Fort Hood shooter Nidal Hasan executed by firing squad",
-     "resumen": "The U.S. military on Saturday carried out the firing squad execution of convicted Fort Hood shooter, former Army Maj. Nidal Hasan, after the Supreme Court a day earlier refused to halt the event.",
-     "publicado": "2026-12-05T21:40+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/cv8e0507432jo?at_medium=RSS&at_campaign=rss",
+     "titulo": "US military executes Fort Hood attacker by firing squad",
+     "resumen": "The execution, the first carried out by the US military since 1961, had been the subject of a years-long legal battle.",
+     "publicado": "2026-12-05T21:48+00:00"
     },
     {
      "medio": "The New York Times",
@@ -1507,6 +1536,15 @@
      "titulo": "The Firing Squad Execution of the Fort Hood Killer",
      "resumen": "A firing squad put former Maj. Nidal Malik Hasan to death for his 2009 shooting spree. About 55 victims and two reporters witnessed the execution over nine minutes.",
      "publicado": "2026-12-06T01:00+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/fort-hood-shooting-survivors-family-members-discuss-execution-of-gunman/",
+     "titulo": "Fort Hood shooting survivors, family members discuss execution of gunman",
+     "resumen": "Survivors of the 2009 attack at Fort Hood in Texas, where former Army psychiatrist Nidal Hasan killed 13 people, as well as family members of some of those killed or wounded, returned to the same Army base Saturday to close that chapter of their lives, by witnessing Hasan being executed by a firing squad. Correspondent Jason Allen reports.",
+     "publicado": "2026-12-06T14:23+00:00"
     },
     {
      "medio": "The Guardian",
@@ -1954,13 +1992,22 @@
    ]
   },
   {
-   "id": "824eececea",
-   "titular_en": "Jensen Huang showed ‘willful blindness’ in 11-hour testimony, lawmakers say",
-   "categoria": "Política de EE. UU.",
+   "id": "61895f1f57",
+   "titular_en": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+   "categoria": "Trump y la Casa Blanca",
    "primera_publicacion": "2026-12-01T10:00+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+     "titulo": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+     "resumen": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+     "publicado": "2026-12-01T10:00+00:00"
+    },
     {
      "medio": "NBC News",
      "grupo": "nbc",
@@ -1969,15 +2016,6 @@
      "titulo": "Jensen Huang showed ‘willful blindness’ in 11-hour testimony, lawmakers say",
      "resumen": "Nvidia CEO Jensen Huang is answering questions from the House Foreign Affairs Committee and the China Select Committee in a closed-door, transcribed interview.",
      "publicado": "2026-12-01T10:00+00:00"
-    },
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
-     "titulo": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
-     "resumen": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
-     "publicado": "2026-12-03T19:17+00:00"
     },
     {
      "medio": "The New York Times",
@@ -2540,7 +2578,178 @@
    ]
   },
   {
-   "id": "f4cd2d62d0",
+   "id": "6355fa0752",
+   "titular_en": "Spending too much already this month? Here are 3 ways to stop",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-07T08:43+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Spending too much already this month? Here are 3 ways to stop",
+     "resumen": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
+     "publicado": "2026-12-07T08:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dc2c1d3a9e",
+   "titular_en": "The Browns’ Shedeur Sanders Era is here and it looks … promising?",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T08:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/07/shedeur-sanders-cleveland-browns-nfl",
+     "titulo": "The Browns’ Shedeur Sanders Era is here and it looks … promising?",
+     "resumen": "With Deshaun Watson almost certainly gone for good, it was time for a new quarterback to step up in Cleveland. The early results are encouraging They say God works in mysterious ways, that some blessings come in disguise. An expensive quarterback sidelined for upwards of a year is maybe one of those moments of fortune wrapped in a tinfoil of sadness. The Deshaun Watson era in Cleveland, a turbulent time to say the le",
+     "publicado": "2026-12-07T08:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5f7cbc5df6",
+   "titular_en": "Mike Waltz went from Congress to the Situation Room to the UN. Now he takes on Trump’s briefing room",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-07T08:26+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/mike-waltz-congress-situation-room-now-takes-trumps-138715179",
+     "titulo": "Mike Waltz went from Congress to the Situation Room to the UN. Now he takes on Trump’s briefing room",
+     "resumen": "Mike Waltz has been a congressman, the White House national security adviser, and the ambassador to the United Nations",
+     "publicado": "2026-12-07T08:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "78fa47bb38",
+   "titular_en": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-07T08:24+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
+     "titulo": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
+     "resumen": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
+     "publicado": "2026-12-07T08:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2e17bb18a4",
+   "titular_en": "Kennedy Center Honors move across town as the venue itself is closed for repairs",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-07T08:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Entertainment/wireStory/kennedy-center-honors-move-town-monday-venue-closed-138714910",
+     "titulo": "Kennedy Center Honors move across town as the venue itself is closed for repairs",
+     "resumen": "President Donald Trump celebrates the artists receiving the 2026 Kennedy Center Honors on Monday",
+     "publicado": "2026-12-07T08:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7c5b58e536",
+   "titular_en": "Search for MH370 resumes more than 12 years after disappearance",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T08:05+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/malaysia-airlines-mh370-search-continues/",
+     "titulo": "Search for MH370 resumes more than 12 years after disappearance",
+     "resumen": "The search for Malaysia Airlines flight MH370 will be conducted over a cumulative period of 60 days, Malaysia's Transport Ministry said.",
+     "publicado": "2026-12-07T08:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b3ac69cf4f",
+   "titular_en": "Utah board to consider parole for YouTuber Ruby Franke after child abuse conviction",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T07:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/utah-board-parole-youtuber-ruby-franke-after-child-138714932",
+     "titulo": "Utah board to consider parole for YouTuber Ruby Franke after child abuse conviction",
+     "resumen": "A Utah parole board is set to consider the release date for a woman who dispensed online parenting advice before being convicted of abusing her children",
+     "publicado": "2026-12-07T07:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "676e20fb60",
+   "titular_en": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-07T07:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/wireStory/trump-administration-barred-south-africa-g20-summit-florida-138715725",
+     "titulo": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
+     "resumen": "South Africa's president and other government officials won't attend next week's Group of 20 summit in Florida after the Trump administration barred them",
+     "publicado": "2026-12-07T07:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "52fa968bcf",
+   "titular_en": "No. 15 UCLA to face SMU in 93rd annual Sun Bowl",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-07T06:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/sports/no-15-ucla-to-face-smu-in-93rd-annual-sun-bowl/",
+     "titulo": "No. 15 UCLA to face SMU in 93rd annual Sun Bowl",
+     "resumen": "EL PASO, Texas (KTSM) -- The No. 15 UCLA Bruins and the SMU Mustangs will face off in the 93rd annual Sun Bowl game. The selection process happened at noon on Sunday, Dec. 6, as the association picked one team from the ACC and one team from the former PAC-12 to face off in the [...]",
+     "publicado": "2026-12-07T06:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "77d3ec8cd0",
    "titular_en": "Reports: UTEP 'targeting' Petrino as next head coach",
    "categoria": "Empleo",
    "primera_publicacion": "2026-12-07T05:20+00:00",
@@ -2551,7 +2760,7 @@
      "medio": "Border Report",
      "grupo": "borderreport",
      "tipo": "medio",
-     "url": "https://www.borderreport.com/sports-2/reports-utep-targeting-petrino-as-next-head-coach/",
+     "url": "https://www.borderreport.com/sports/sports-2/reports-utep-targeting-petrino-as-next-head-coach/",
      "titulo": "Reports: UTEP 'targeting' Petrino as next head coach",
      "resumen": "EL PASO, Texas (KTSM) -- UTEP is \"targeting\" and moving toward hiring former Atlanta Falcons and University of Louisville football coach Bobby Petrino as its next head coach and a deal is expected to come together in the near future, ESPN and other media outlets are reporting. The Athletic first linked Petrino to UTEP earlier [...]",
      "publicado": "2026-12-07T05:20+00:00"
@@ -2560,7 +2769,7 @@
   },
   {
    "id": "adb1c5fc1f",
-   "titular_en": "Mason Rudolph leads Steelers to another win as Chris Boswell hits last-second field goal to beat Texans 13-10",
+   "titular_en": "Mason Rudolph leads Steelers to another win, Chris Boswell hits late field goal to beat Texans 13-10",
    "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-07T05:19+00:00",
    "nivel": "1_fuente",
@@ -2571,7 +2780,7 @@
      "grupo": "nbc",
      "tipo": "medio",
      "url": "https://www.nbcnews.com/sports/nfl/mason-rudolph-leads-steelers-another-win-chris-boswell-hits-last-secon-rcna613228",
-     "titulo": "Mason Rudolph leads Steelers to another win as Chris Boswell hits last-second field goal to beat Texans 13-10",
+     "titulo": "Mason Rudolph leads Steelers to another win, Chris Boswell hits late field goal to beat Texans 13-10",
      "resumen": "Mason Rudolph threw for 286 yards and picked up two first downs to set up Chris Boswell’s 32-yard field goal as time expired, and the Pittsburgh Steelers slipped past the Houston Texans 13-10 on Sunday night.",
      "publicado": "2026-12-07T05:19+00:00"
     }
@@ -2591,7 +2800,7 @@
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-06/secure-holiday-decor-santa-ana-winds-bring-strong-gusts-to-socal",
      "titulo": "Batten down the holiday decorations. Santa Ana winds bringing strong gusts to SoCal",
-     "resumen": "Harsh gusts of wind and severe coastal continues are expected to hit Southern California this week. Wind advisories are in place for Monday.",
+     "resumen": "Harsh gusts of wind and severe coastal conditions are expected to hit Southern California this week. Wind advisories are in place for Monday.",
      "publicado": "2026-12-07T05:10+00:00"
     }
    ]
@@ -2612,25 +2821,6 @@
      "titulo": "At Bass sendoff, a heartfelt ode to decades of service and nods to L.A.'s enduring problems",
      "resumen": "Mayor Karen Bass spoke to supporters at a theater in Leimert Park one week before the end of her term, reckoning with the end of a decades-long run in elective office.",
      "publicado": "2026-12-07T05:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "559cba2773",
-   "titular_en": "60 Minutes Transcript: Jontay Porter's gambling addiction",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-07T05:07+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/jontay-porter-banned-from-the-nba-for-sports-gambling-speaks-out-60-minutes-transcript/",
-     "titulo": "60 Minutes Transcript: Jontay Porter's gambling addiction",
-     "resumen": "Former Raptors forward Jontay Porter stole from family to fuel his sports betting habit. He discusses his addiction, betting on his own games and what happened when he got caught.",
-     "publicado": "2026-12-07T05:07+00:00"
     }
    ]
   },
@@ -2726,25 +2916,6 @@
      "titulo": "Trump touts renderings of Lincoln Memorial promenade as next D.C. project",
      "resumen": "The president has said his planned pedestrian walkway will connect the National Mall with the Potomac River.",
      "publicado": "2026-12-07T03:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "68ea441d0d",
-   "titular_en": "Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T03:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/dusty-baker-and-bruce-bochy-elected-to-baseballs-hall-of-fame-2/",
-     "titulo": "Dusty Baker, Bruce Bochy elected to baseball's Hall of Fame",
-     "resumen": "Bruce Bochy and Dusty Baker were elected by the contemporary era committee, which can consider managers, umpires and executives for inclusion in the Hall of Fame.",
-     "publicado": "2026-12-07T03:02+00:00"
     }
    ]
   },
@@ -2863,25 +3034,6 @@
    ]
   },
   {
-   "id": "78fa47bb38",
-   "titular_en": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-07T01:18+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/06/us/politics/trump-tiktok-settlement-dc-makeover.html",
-     "titulo": "Trump Administration Used $300 Million TikTok Settlement to Fund D.C. Makeover",
-     "resumen": "The government has funneled money paid by defendants to settle federal lawsuits, including $300 million from TikTok, into the president’s pet projects in the capital.",
-     "publicado": "2026-12-07T01:18+00:00"
-    }
-   ]
-  },
-  {
    "id": "7af9d9c73d",
    "titular_en": "Shrinking US population projection linked to Trump policies sparks alarm",
    "categoria": "Leyes y reformas migratorias",
@@ -2916,6 +3068,25 @@
      "titulo": "Trump’s commerce secretary draws growing scrutiny amid Nvidia probe",
      "resumen": "Lawmakers have said they want to press Howard Lutnick over how Nvidia’s AI computer chips were diverted to China in violation of U.S. export controls.",
      "publicado": "2026-12-07T00:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f217e6b433",
+   "titular_en": "How ex-Raptors forward Jontay Porter bet on his games, what happened when he was caught | 60 Minutes",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-07T00:35+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/jontay-porter-60-minutes-video-2026-12-06/",
+     "titulo": "How ex-Raptors forward Jontay Porter bet on his games, what happened when he was caught | 60 Minutes",
+     "resumen": "Former Raptors forward Jontay Porter stole from family to fuel his sports betting habit. He discusses his addiction, betting on his own games and what happened when he got caught.",
+     "publicado": "2026-12-07T00:35+00:00"
     }
    ]
   },
@@ -2977,25 +3148,6 @@
    ]
   },
   {
-   "id": "74ac6a27ed",
-   "titular_en": "US stock markets to launch overnight trading late Sunday",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T00:14+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Business/wireStory/us-stock-markets-launch-overnight-trading-late-sunday-138708873",
-     "titulo": "US stock markets to launch overnight trading late Sunday",
-     "resumen": "The move is mostly intended to serve overseas investors.",
-     "publicado": "2026-12-07T00:14+00:00"
-    }
-   ]
-  },
-  {
    "id": "bf1ae65ada",
    "titular_en": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
    "categoria": "Seguridad y justicia",
@@ -3011,25 +3163,6 @@
      "titulo": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
      "resumen": "The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.",
      "publicado": "2026-12-07T00:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6355fa0752",
-   "titular_en": "Dodging rounds and ditching impulse buys – three ways to save in December",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-07T00:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y1qvxlvedo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Dodging rounds and ditching impulse buys – three ways to save in December",
-     "resumen": "Sticking to a budget doesn't mean missing out and three experts share their tips on how to keep your spending in check.",
-     "publicado": "2026-12-07T00:05+00:00"
     }
    ]
   },
@@ -3068,6 +3201,44 @@
      "titulo": "New calls for justice after deadly New York City subway attack",
      "resumen": "Thousands of New Yorkers marched across the Brooklyn Bridge Saturday to call for justice for the man who died after being beaten on the subway. Jie Cai Liang died a little over a week ago after the attack. NBC News’ Valerie Castro reports.",
      "publicado": "2026-12-07T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cc8bbb1da9",
+   "titular_en": "12/6/2026: Sex, Lies and Microchips; Betting on the Game",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T00:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/60minutes-2026-12-06/",
+     "titulo": "12/6/2026: Sex, Lies and Microchips; Betting on the Game",
+     "resumen": "First, a look at the Jensen Huang, Nvidia and China controversy. Then, Jontay Porter on his sports betting scandal.",
+     "publicado": "2026-12-07T00:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d81058b718",
+   "titular_en": "Tornado outbreak causes widespread devastation",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T00:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/tornado-outbreak-causes-widespread-devastation-274748485830",
+     "titulo": "Tornado outbreak causes widespread devastation",
+     "resumen": "A tornado outbreak tore across several states this weekend leaving a trail of destruction. Siloam Springs, Arkansas, was hit hard. Officials say hundreds of homes, businesses and structures were damaged. NBC News’ Ryan Chandler reports.",
+     "publicado": "2026-12-07T00:00+00:00"
     }
    ]
   },
@@ -3144,25 +3315,6 @@
      "titulo": "12/6: CBS Weekend News",
      "resumen": "Tornadoes leave a path of destruction in several states; Chuck Schumer says he's not running for reelection in 2028.",
      "publicado": "2026-12-06T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f93be9ce3f",
-   "titular_en": "US military kills 2 in strike on alleged drug boat in Caribbean",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T23:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/06/military-strike-boat-caribbean",
-     "titulo": "US military kills 2 in strike on alleged drug boat in Caribbean",
-     "resumen": "Latest attack brings the number of people killed in such boat strikes to at least 248 since September 2025 The US military said on Sunday it blew up a boat accused of smuggling drugs in the Caribbean Sea, killing two people as the Trump administration wages a campaign against suspected drug traffickers in Latin America. The latest attack on Saturday brings the number of people who have been killed in such boat strike",
-     "publicado": "2026-12-06T23:24+00:00"
     }
    ]
   },
@@ -3277,25 +3429,6 @@
      "titulo": "Windansea Beach bluff collapse spurs expanded closures in La Jolla",
      "resumen": "San Diego officials expanded closures around Windansea Beach in La Jolla after heavy rain and high surf caused a coastal bluff and staircase to collapse.",
      "publicado": "2026-12-06T21:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c1706a2423",
-   "titular_en": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T21:56+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/sport/2026/dec/06/college-football-playoff-georgia-utah-notre-dame-and-wake-forest-earn-byes-as-alabama-and-usc-miss-out",
-     "titulo": "Cignetti rails against ‘corrupted and rigged’ CFP after champions Indiana given trip to BYU",
-     "resumen": "Bulldogs and Utes have been top teams for five weeks USC and Alabama could not force way into bracket Georgia will head into the College Football Playoff as the top seed, with Utah, Notre Dame and Wake Forest filling out the ranks of the top four programs awarded first-round byes in the bracket released on Sunday. But the most striking moment of the day was when Curt Cignetti, who heads the reigning national champion",
-     "publicado": "2026-12-06T21:56+00:00"
     }
    ]
   },
@@ -3832,25 +3965,6 @@
    ]
   },
   {
-   "id": "38ced86972",
-   "titular_en": "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T16:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/obituaries/marlyne-barrett-dead-age-48-rcna613079",
-     "titulo": "Marlyne Barrett, star of ‘Chicago Med,’ dead at age 48",
-     "resumen": "Actor Marlyne Barrett, known for her roles in “Chicago Med” and “The Wire,” died Saturday at the age of 48 following a “brief illness,” according to a statement from Wolf Entertainment.",
-     "publicado": "2026-12-06T16:12+00:00"
-    }
-   ]
-  },
-  {
    "id": "0e0ddf4281",
    "titular_en": "The picturesque California city under siege from the sea: ‘We’re constantly worried’",
    "categoria": "Noticias de los estados",
@@ -3885,25 +3999,6 @@
      "titulo": "Post Game: How will JD Vance navigate ‘the Trump dance’ in 2028?",
      "resumen": "Ashley Etienne, Sam Jacobs, Amna Nawaz and Marc Short join the Meet the Press Post Game for an extended conversation on the week’s biggest political stories.",
      "publicado": "2026-12-06T15:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ef2a717b8e",
-   "titular_en": "12/6: Face the Nation",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-06T15:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/120626-face-the-nation/",
-     "titulo": "12/6: Face the Nation",
-     "resumen": "This week on \"Face the Nation with Margaret Brennan,\" Sen. Mark Warner joins amid a political earthquake in Washington as Democratic leader Sen. Chuck Schumer announces he will not seek reelection in 2028. Plus, interviews with Attorney General Todd Blanche and Hugging Face CEO Clement Delangue.",
-     "publicado": "2026-12-06T15:30+00:00"
     }
    ]
   },
@@ -4081,7 +4176,7 @@
   {
    "id": "2b4d1dc025",
    "titular_en": "Sen. Chris van Hollen says he’s prepared to withhold funding over Nvidia scandal",
-   "categoria": "Noticias de los estados",
+   "categoria": "Política de EE. UU.",
    "primera_publicacion": "2026-12-06T14:53+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -4231,25 +4326,6 @@
    ]
   },
   {
-   "id": "e18cdcb707",
-   "titular_en": "Selling a longer, healthier life",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T14:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/selling-a-longer-healthier-life/",
-     "titulo": "Selling a longer, healthier life",
-     "resumen": "People seeking new ways to extend their life and preserve their health seemingly have more options than ever before. But Dr. Eric Topol says you should be skeptical of many pills, supplements and treatments being sold today. He talks with CBS News chief medical correspondent Dr. Jonathan LaPook about the potential hazards lurking on this ever-expanding frontier of medicine, as well as real potential advancements in t",
-     "publicado": "2026-12-06T14:15+00:00"
-    }
-   ]
-  },
-  {
    "id": "1c1106bd10",
    "titular_en": "Chris Van Hollen says ‘the heart of’ Nvidia scrutiny is ‘political corruption in the White House’",
    "categoria": "Trump y la Casa Blanca",
@@ -4322,25 +4398,6 @@
      "titulo": "AI toys infiltrate holiday gifts, leading parents to ponder the future of childhood play",
      "resumen": "The proliferation of AI-powered toys for young children is creating a new set of decisions for parents already wondering how much technology to introduce to their children in the earliest years of life.",
      "publicado": "2026-12-06T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d2b0879b10",
-   "titular_en": "There is a name for the fatigue people of color feel over race relations in the US",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T12:50+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/fatigue-people-color-feel-race-relations-us-138700299",
-     "titulo": "There is a name for the fatigue people of color feel over race relations in the US",
-     "resumen": "A Target ad featuring a controversial Halloween costume earlier this year sparked discussions about racial insensitivity and the exhaustion that people feel over it",
-     "publicado": "2026-12-06T12:50+00:00"
     }
    ]
   },
@@ -4820,25 +4877,6 @@
    ]
   },
   {
-   "id": "b6c893386a",
-   "titular_en": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T08:53+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/06/g-s1-157719/pakistan-accuses-indian-spy-agency-of-orchestrating-deadly-mine-attack",
-     "titulo": "Pakistan accuses Indian spy agency of orchestrating deadly mine attack",
-     "resumen": "Canadian mining company Barrick has suspended operations at its Reko Diq copper and gold project in Pakistan after militants killed eight hostages, including an Australian and two South Africans",
-     "publicado": "2026-12-06T08:53+00:00"
-    }
-   ]
-  },
-  {
    "id": "ac7d73a6ff",
    "titular_en": "Do Chinese Citizens Have to Tell All to the Communist Party?",
    "categoria": "Política de EE. UU.",
@@ -5143,21 +5181,21 @@
    ]
   },
   {
-   "id": "12c4dfa480",
-   "titular_en": "New Yorkers march across Brooklyn Bridge to honor Chinese chef",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-05T23:17+00:00",
+   "id": "ba417a29db",
+   "titular_en": "Fort Hood shooting survivors describe finding closure, justice after execution",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-05T23:04+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "ABC News",
-     "grupo": "abc",
+     "medio": "The Washington Post",
+     "grupo": "wapo",
      "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/new-yorkers-march-brooklyn-bridge-honor-chinese-chef-138695286",
-     "titulo": "New Yorkers march across Brooklyn Bridge to honor Chinese chef",
-     "resumen": "Liang Jie Cai died after being beaten in a subway on his way home from work.",
-     "publicado": "2026-12-05T23:17+00:00"
+     "url": "https://www.washingtonpost.com/nation/2026/12/05/fort-hood-shooting-survivors-describe-finding-closure-justice-after-execution/",
+     "titulo": "Fort Hood shooting survivors describe finding closure, justice after execution",
+     "resumen": "Fifty-five victims and family members attended the execution of Nidal Malik Hasan, according to the Army.",
+     "publicado": "2026-12-05T23:04+00:00"
     }
    ]
   },
@@ -5561,25 +5599,6 @@
    ]
   },
   {
-   "id": "7d13729414",
-   "titular_en": "POV: At the Supreme Court, a small town's name transports a reporter back 4 decades",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-05T16:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "ap",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/pov-supreme-court-small-towns-transports-reporter-back-138690066",
-     "titulo": "POV: At the Supreme Court, a small town's name transports a reporter back 4 decades",
-     "resumen": "An Associated Press reporter covering a Supreme Court case was surprised by a reference to Colfax, Louisiana, during arguments in a Second Amendment case",
-     "publicado": "2026-12-05T16:34+00:00"
-    }
-   ]
-  },
-  {
    "id": "4286c16852",
    "titular_en": "Cryptocurrency prices tumble after NSA warns of AI cryptography threat",
    "categoria": "Economía, ayudas e impuestos",
@@ -5633,6 +5652,25 @@
      "titulo": "WATCH: Looking back at the hit songs of 2026",
      "resumen": "ABC News' Will Ganss looks at what the music streaming and social media platforms are saying about the top songs and artists of 2026, plus a look ahead to 2027.",
      "publicado": "2026-12-05T15:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "65b4340dd3",
+   "titular_en": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-05T15:11+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/ckr5g7840j06o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Fort Hood attacker's execution set to go ahead after Supreme Court refused to grant delay",
+     "resumen": "Nidal Hasan, who killed 13 unarmed soldiers at a Texas base in 2009, is scheduled to face a firing squad on Saturday.",
+     "publicado": "2026-12-05T15:11+00:00"
     }
    ]
   },
@@ -5808,25 +5846,6 @@
    ]
   },
   {
-   "id": "69ab330ed6",
-   "titular_en": "Anti-immigrant crimes increased sharply in L.A. County last year",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-05T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
-     "titulo": "Anti-immigrant crimes increased sharply in L.A. County last year",
-     "resumen": "Hate crimes involving anti-immigrant slurs, such as \"wetback\" and \"go back to your country,\" increased by 75% — the highest level ever.",
-     "publicado": "2026-12-05T11:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "e846f8e569",
    "titular_en": "Arellano: I knew Huntington Park's latest scandal was inevitable",
    "categoria": "Noticias de los estados",
@@ -5841,6 +5860,25 @@
      "url": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
      "titulo": "Arellano: I knew Huntington Park's latest scandal was inevitable",
      "resumen": "I want to tell political consultant Efren Martinez and City Councilmember-elect Graciela Ortiz how disappointed I am — because they both swore to me that this day would never come.",
+     "publicado": "2026-12-05T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "69ab330ed6",
+   "titular_en": "Anti-immigrant crimes increased sharply in L.A. County last year",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-05T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
+     "titulo": "Anti-immigrant crimes increased sharply in L.A. County last year",
+     "resumen": "Hate crimes involving anti-immigrant slurs, such as \"wetback\" and \"go back to your country,\" increased by 75% — the highest level ever.",
      "publicado": "2026-12-05T11:00+00:00"
     }
    ]
@@ -6127,44 +6165,6 @@
      "titulo": "Meet the face behind a viral AI chatbot",
      "resumen": "An AI chatbot modelled on real a woman has gone viral - with some clips being viewed more than 70 million times.",
      "publicado": "2026-12-05T06:56+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1be6b4a224",
-   "titular_en": "Memorial set for beloved Fiona the hippo at a Cincinnati park",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-05T06:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/memorial-set-beloved-fiona-hippo-cincinnati-park-138685365",
-     "titulo": "Memorial set for beloved Fiona the hippo at a Cincinnati park",
-     "resumen": "Fiona the hippo is being remembered during a public memorial at a Cincinnati park",
-     "publicado": "2026-12-05T06:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c90d12582d",
-   "titular_en": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-05T06:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/livestream-military-execution-hasan-killing-13-people-media-138685244",
-     "titulo": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
-     "resumen": "The execution of Fort Hood shooter Nidal Hasan is a significant media event, even without a livestream",
-     "publicado": "2026-12-05T06:51+00:00"
     }
    ]
   },
@@ -6872,6 +6872,25 @@
    ]
   },
   {
+   "id": "9c4a2f723b",
+   "titular_en": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-04T20:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cqm25j2dv11yo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk",
+     "resumen": "The president’s support of Jensen Huang, writes Anthony Zurcher, is out of step with many in his party - and could even shape his legacy.",
+     "publicado": "2026-12-04T20:03+00:00"
+    }
+   ]
+  },
+  {
    "id": "9177196286",
    "titular_en": "For the Dodger Stadium gondola project, two wins in three days",
    "categoria": "Noticias de los estados",
@@ -7267,6 +7286,25 @@
      "titulo": "How a Falling Unemployment Rate Squares With a Drop in Hiring",
      "resumen": "Changes in the trajectory of the U.S. population are affecting the shape of the work force.",
      "publicado": "2026-12-04T16:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06687ea43d",
+   "titular_en": "Congo's rebel violence rages on a year after Trump said he ended it",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-04T15:47+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/wireStory/congos-rebel-violence-rages-year-after-trump-ended-138666519",
+     "titulo": "Congo's rebel violence rages on a year after Trump said he ended it",
+     "resumen": "Fighting rages on in eastern Congo despite a peace deal signed a year ago",
+     "publicado": "2026-12-04T15:47+00:00"
     }
    ]
   },
@@ -7689,25 +7727,6 @@
    ]
   },
   {
-   "id": "1b01bf3ea9",
-   "titular_en": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-04T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
-     "titulo": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
-     "resumen": "The L.A. County public defender's office will stop taking new misdemeanor clients in Long Beach in certain cases, citing staffing shortages.",
-     "publicado": "2026-12-04T11:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "61216f2b33",
    "titular_en": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
    "categoria": "Noticias de los estados",
@@ -7722,6 +7741,25 @@
      "url": "https://www.latimes.com/california/story/2026-12-04/toll-of-ventura-floods-two-fatalities-lost-crops-260-dead-animals",
      "titulo": "'Unprecedented' toll from Ventura floods: Two fatalities, fields of damaged crops, 260 dead animals",
      "resumen": "At least one person died and another is presumed dead. Flash flooding and mud flows killed hundreds of animals, inundated homes, washed away roads and damaged more than 25,000 acres of crops.",
+     "publicado": "2026-12-04T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1b01bf3ea9",
+   "titular_en": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-04T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-04/la-county-public-defender-long-beach-cases-staffing-crisis",
+     "titulo": "L.A. County public defender to stop taking some Long Beach cases amid staffing crisis",
+     "resumen": "The L.A. County public defender's office will stop taking new misdemeanor clients in Long Beach in certain cases, citing staffing shortages.",
      "publicado": "2026-12-04T11:00+00:00"
     }
    ]
@@ -7936,10 +7974,10 @@
    ]
   },
   {
-   "id": "be0880a6f0",
-   "titular_en": "Trump's East Potomac Park golf course plan approved despite public opposition",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-04T08:03+00:00",
+   "id": "a16e3c8779",
+   "titular_en": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-04T08:00+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
@@ -7947,67 +7985,10 @@
      "medio": "ABC News",
      "grupo": "abc",
      "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/trumps-east-potomac-park-golf-plan-approved-despite-138654919",
-     "titulo": "Trump's East Potomac Park golf course plan approved despite public opposition",
-     "resumen": "The National Capital Planning Commission has approved President Donald Trump's preliminary plans to convert a historic park into a championship golf course",
-     "publicado": "2026-12-04T08:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0e1a3d99e8",
-   "titular_en": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-04T07:28+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/justice-department-withdraws-subpoenas-los-angeles-county-election-138646228",
-     "titulo": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe",
-     "resumen": "Los Angeles elections officials are no longer required to testify in a federal criminal investigation",
-     "publicado": "2026-12-04T07:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0b9d9538e6",
-   "titular_en": "Illinois lawmakers pass bill that could lead to a new Chicago Bears stadium in the state",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-04T07:25+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/illinois-lawmakers-pass-bill-lead-new-chicago-bears-138650450",
-     "titulo": "Illinois lawmakers pass bill that could lead to a new Chicago Bears stadium in the state",
-     "resumen": "Illinois lawmakers have approved a bill that establishes a framework for the Chicago Bears to build a stadium in the state",
-     "publicado": "2026-12-04T07:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "19bde42130",
-   "titular_en": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-04T07:18+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/trump-heads-arizona-highlight-jobs-tied-ai-boom-138656587",
-     "titulo": "Trump heads to Arizona to highlight jobs tied to AI boom after a week of bruising Nvidia headlines",
-     "resumen": "President Donald Trump plans to visit a computer chip factory in Arizona to highlight Taiwan Semiconductor Manufacturing Company's U.S. expansion",
-     "publicado": "2026-12-04T07:18+00:00"
+     "url": "https://abcnews.com/US/wireStory/husband-former-laws-hong-kong-socialite-abby-choi-138655459",
+     "titulo": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+     "resumen": "Ex-husband and former in-laws of Hong Kong socialite Abby Choi found guilty of murder",
+     "publicado": "2026-12-04T08:00+00:00"
     }
    ]
   },
@@ -8027,6 +8008,25 @@
      "titulo": "UN still hasn't agreed on its next secretary-general as Dec. 31 deadline nears",
      "resumen": "December has arrived, and the U.N. Security Council still cannot agree on a successor to Secretary-General António Guterres",
      "publicado": "2026-12-04T07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fac21b4f8b",
+   "titular_en": "A growing ad hoc bike movement is giving out bikes and reshaping America's bike culture",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-04T06:57+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/growing-ad-hoc-bike-movement-giving-bikes-reshaping-138655997",
+     "titulo": "A growing ad hoc bike movement is giving out bikes and reshaping America's bike culture",
+     "resumen": "A Denver-based social enterprise provides bicycles and bike repair lessons to people in need",
+     "publicado": "2026-12-04T06:57+00:00"
     }
    ]
   },
@@ -8103,6 +8103,25 @@
      "titulo": "Analysis: India’s parliamentary expansion draws scrutiny over gerrymandering and gains for Modi",
      "resumen": "Prime Minister Narendra Modi has initiated a significant electoral overhaul in India, aiming to expand Parliament and redraw voting boundaries before the 2029 general election",
      "publicado": "2026-12-04T04:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "159fac3096",
+   "titular_en": "Trump's East Potomac Park golf course plan approved despite overwhelming public opposition",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-04T04:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/trumps-east-potomac-park-golf-plan-approved-despite-138654918",
+     "titulo": "Trump's East Potomac Park golf course plan approved despite overwhelming public opposition",
+     "resumen": "The National Capital Planning Commission has approved President Donald Trump's preliminary plans to convert a historic park into a championship golf course",
+     "publicado": "2026-12-04T04:18+00:00"
     }
    ]
   },
@@ -8544,25 +8563,6 @@
    ]
   },
   {
-   "id": "81ba93e204",
-   "titular_en": "ICE loosened training standards for thousands of officers, internal watchdog finds",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-03T21:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/ice-loosened-training-standards-thousands-officers-internal-watchdog/story?id=138631497",
-     "titulo": "ICE loosened training standards for thousands of officers, internal watchdog finds",
-     "resumen": "U.S. Immigration and Customs Enforcement loosened training standards for thousands of immigration officers, an internal department watchdog has found.",
-     "publicado": "2026-12-03T21:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "518a1dd12c",
    "titular_en": "Charter school accused of misspending $180 million gets OK to expand into new community",
    "categoria": "Noticias de los estados",
@@ -8654,25 +8654,6 @@
      "titulo": "In an election where Democrats made big gains, the South Dakota Senate was the exception",
      "resumen": "In an election in which Democrats made big gains nationally, there is one state legislative chamber that stands out as the exception",
      "publicado": "2026-12-03T19:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a4556f7ed1",
-   "titular_en": "Trump administration wades into legal fight over NYC's pied-à-terre tax",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-03T19:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/trump-administration-wades-legal-fight-nycs-pied-terre-138641567",
-     "titulo": "Trump administration wades into legal fight over NYC's pied-à-terre tax",
-     "resumen": "President Donald Trump's administration has joined the fight against New York City’s tax on luxury second homes",
-     "publicado": "2026-12-03T19:08+00:00"
     }
    ]
   },
@@ -9627,25 +9608,6 @@
    ]
   },
   {
-   "id": "67f6eb23d4",
-   "titular_en": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-01T13:38+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/faa-leader-face-congress-contractor-incompatible-routers-caused-138555152",
-     "titulo": "FAA leader to face Congress as contractor says incompatible routers caused nationwide ground stop",
-     "resumen": "More than two weeks after planes were grounded across the United States for more than four hours by a cascade of technical problems, the administrator of the Federal Aviation Administration is set to face questions from lawmakers on Capitol Hill",
-     "publicado": "2026-12-01T13:38+00:00"
-    }
-   ]
-  },
-  {
    "id": "a156ca0704",
    "titular_en": "Ford to end car production in Germany after nearly a century",
    "categoria": "Economía, ayudas e impuestos",
@@ -9684,21 +9646,59 @@
    ]
   },
   {
-   "id": "1b58a84dea",
-   "titular_en": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+   "id": "d89413907d",
+   "titular_en": "A rainy night, no turnovers and a rookie breakthrough for Raiders QB Fernando Mendoza",
    "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-01T10:00+00:00",
+   "primera_publicacion": "2026-12-01T09:56+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "NPR",
-     "grupo": "npr",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
-     "titulo": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
-     "resumen": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
-     "publicado": "2026-12-01T10:00+00:00"
+     "url": "https://abcnews.com/Politics/wireStory/rainy-night-turnovers-rookie-breakthrough-raiders-qb-fernando-138551910",
+     "titulo": "A rainy night, no turnovers and a rookie breakthrough for Raiders QB Fernando Mendoza",
+     "resumen": "Las Vegas Raiders quarterback Fernando Mendoza secured a 16-13 victory against Cleveland with his game management",
+     "publicado": "2026-12-01T09:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5f05546b6d",
+   "titular_en": "Warning letters to Democrats thrust Texas prosecutor into spotlight",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-01T01:22+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/warning-letters-democrats-thrust-texas-prosecutor-spotlight-138544875",
+     "titulo": "Warning letters to Democrats thrust Texas prosecutor into spotlight",
+     "resumen": "As Democrats pledge to use their newfound power in Congress to investigate the Trump administration, the loudest pushback has come not from Washington but from a little-known prosecutor hundreds of miles away in Houston",
+     "publicado": "2026-12-01T01:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7e6b5aebcf",
+   "titular_en": "Aaron Glenn says he'll return from the bye with answers on how to improve the suddenly surging Jets",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-11-30T21:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/aaron-glenn-hell-return-bye-answers-improve-suddenly-138544768",
+     "titulo": "Aaron Glenn says he'll return from the bye with answers on how to improve the suddenly surging Jets",
+     "resumen": "The New York Jets have won two consecutive road games, beating the Los Angeles Chargers and Miami Dolphins",
+     "publicado": "2026-11-30T21:30+00:00"
     }
    ]
   },
