@@ -1,6 +1,13 @@
 [
- {"id":"illinois-capitolio-wm","proveedor":"wikimedia_busqueda","ref":"Illinois State Capitol Springfield building","n":4,"etiquetas":["illinois","capitolio"]},
- {"id":"illinois-universidad-wm","proveedor":"wikimedia_busqueda","ref":"University of Illinois Urbana-Champaign Alma Mater campus","n":4,"etiquetas":["illinois","universidad","campus"]},
- {"id":"casablanca-wm","proveedor":"wikimedia_busqueda","ref":"White House North Lawn Washington exterior","n":4,"etiquetas":["casa blanca","white house"]},
- {"id":"john-wayne-aeropuerto-wm","proveedor":"wikimedia_busqueda","ref":"John Wayne Airport terminal Santa Ana","n":4,"etiquetas":["aeropuerto","john wayne airport","california"]}
+ {
+  "id": "john-wayne-aeropuerto-wm-1",
+  "proveedor": "wikimedia",
+  "ref": "File:Top 500 airports by enplanements in the United States.webp",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne airport",
+   "california"
+  ],
+  "intentos": 1
+ }
 ]
