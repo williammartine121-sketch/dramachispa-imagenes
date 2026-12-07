@@ -1,5 +1,5 @@
 {
- "descripcion": "Temas de fondo (inmigración, ICE, deportaciones, economía, leyes, historia y comunidad latina) para el nivel 5 de la regla «la cola nunca se queda vacía». No son noticias: se publican con su fecha real, con un ángulo distinto cada vez y citando la fuente. Solo datos estables; los temas con verificar_actual=true exigen comprobar con WebSearch la situación vigente antes de hablar de hoy (si no se puede, usar solo los antecedentes). Se puede añadir más temas siempre con fuente oficial o de archivo y fecha real.",
+ "descripcion": "Temas de fondo (inmigración, ICE, deportaciones, economía, leyes, historia y comunidad latina) para el nivel 5 de la regla «la cola nunca se queda vacía». No son noticias: se publican con su fecha real, con un ángulo distinto cada vez y citando la fuente. Solo datos estables; los temas con verificar_actual=true exigen comprobar con WebSearch la situación vigente antes de hablar de hoy (si no se puede, usar solo los antecedentes). Se puede añadir más temas siempre con fuente oficial o de archivo y fecha real. TEMA TRUMP (2026-12-07): solo se usan los temas con trump:true y siempre con enfoque en la política/decisiones de Trump (verificar con WebSearch qué decidió o propuso su administración; fecha real de cada decisión). Sin ese enlace verificable, no se publica.",
  "repetir_cada_dias": 45,
  "angulos": [
   "antecedentes",
@@ -27,7 +27,8 @@
    "fuente": "ICE",
    "url": "https://www.ice.gov/about-ice",
    "fecha_hecho": "2003-03-01",
-   "fecha_texto": "1 de marzo de 2003"
+   "fecha_texto": "1 de marzo de 2003",
+   "trump": true
   },
   {
    "id": "ice-estructura",
@@ -39,7 +40,8 @@
     "OPLA (Oficina del Asesor Legal Principal) representa al gobierno ante las cortes de inmigración."
    ],
    "fuente": "ICE",
-   "url": "https://www.ice.gov/about-ice"
+   "url": "https://www.ice.gov/about-ice",
+   "trump": true
   },
   {
    "id": "proceso-remocion",
@@ -52,7 +54,8 @@
     "Las decisiones de un juez de inmigración pueden apelarse ante la Junta de Apelaciones de Inmigración (BIA)."
    ],
    "fuente": "Departamento de Justicia (EOIR)",
-   "url": "https://www.justice.gov/eoir"
+   "url": "https://www.justice.gov/eoir",
+   "trump": true
   },
   {
    "id": "plyler",
@@ -66,7 +69,8 @@
    "fuente": "Corte Suprema de EE. UU. (vía Cornell LII)",
    "url": "https://www.law.cornell.edu/supremecourt/text/457/202",
    "fecha_hecho": "1982-06-15",
-   "fecha_texto": "15 de junio de 1982"
+   "fecha_texto": "15 de junio de 1982",
+   "trump": true
   },
   {
    "id": "daca",
@@ -81,7 +85,8 @@
    "url": "https://www.uscis.gov/DACA",
    "fecha_hecho": "2012-06-15",
    "fecha_texto": "15 de junio de 2012",
-   "verificar_actual": true
+   "verificar_actual": true,
+   "trump": true
   },
   {
    "id": "irca-1986",
@@ -95,7 +100,8 @@
    "fuente": "USCIS",
    "url": "https://www.uscis.gov/history-and-genealogy",
    "fecha_hecho": "1986-11-06",
-   "fecha_texto": "6 de noviembre de 1986"
+   "fecha_texto": "6 de noviembre de 1986",
+   "trump": true
   },
   {
    "id": "ina-1965",
@@ -109,7 +115,8 @@
    "fuente": "Cámara de Representantes de EE. UU.",
    "url": "https://history.house.gov/Historical-Highlights/1951-2000/The-Immigration-and-Nationality-Act-of-1965/",
    "fecha_hecho": "1965-10-03",
-   "fecha_texto": "3 de octubre de 1965"
+   "fecha_texto": "3 de octubre de 1965",
+   "trump": true
   },
   {
    "id": "bracero",
@@ -123,7 +130,8 @@
    "fuente": "Bracero History Archive",
    "url": "http://braceroarchive.org/",
    "fecha_hecho": "1942-08-04",
-   "fecha_texto": "4 de agosto de 1942"
+   "fecha_texto": "4 de agosto de 1942",
+   "trump": false
   },
   {
    "id": "ellis-island",
@@ -137,7 +145,8 @@
    "fuente": "Servicio de Parques Nacionales (NPS)",
    "url": "https://www.nps.gov/elis/learn/historyculture/index.htm",
    "fecha_hecho": "1892-01-01",
-   "fecha_texto": "1 de enero de 1892"
+   "fecha_texto": "1 de enero de 1892",
+   "trump": false
   },
   {
    "id": "exclusion-china",
@@ -151,7 +160,8 @@
    "fuente": "Archivos Nacionales (NARA)",
    "url": "https://www.archives.gov/milestone-documents/chinese-exclusion-act",
    "fecha_hecho": "1882-05-06",
-   "fecha_texto": "6 de mayo de 1882"
+   "fecha_texto": "6 de mayo de 1882",
+   "trump": false
   },
   {
    "id": "enmienda-14",
@@ -166,7 +176,8 @@
    "url": "https://constitution.congress.gov/constitution/amendment-14/",
    "fecha_hecho": "1868-07-09",
    "fecha_texto": "9 de julio de 1868",
-   "verificar_actual": true
+   "verificar_actual": true,
+   "trump": true
   },
   {
    "id": "tps",
@@ -180,7 +191,8 @@
    ],
    "fuente": "USCIS",
    "url": "https://www.uscis.gov/humanitarian/temporary-protected-status",
-   "verificar_actual": true
+   "verificar_actual": true,
+   "trump": true
   },
   {
    "id": "asilo",
@@ -193,7 +205,8 @@
    ],
    "fuente": "USCIS",
    "url": "https://www.uscis.gov/humanitarian/refugees-and-asylum/asylum",
-   "verificar_actual": true
+   "verificar_actual": true,
+   "trump": true
   },
   {
    "id": "ciudadania",
@@ -205,7 +218,8 @@
     "El trámite se hace con el formulario N-400 ante USCIS."
    ],
    "fuente": "USCIS",
-   "url": "https://www.uscis.gov/citizenship"
+   "url": "https://www.uscis.gov/citizenship",
+   "trump": true
   },
   {
    "id": "fed-1913",
@@ -219,7 +233,8 @@
    "fuente": "Federal Reserve History",
    "url": "https://www.federalreservehistory.org/essays/federal-reserve-act",
    "fecha_hecho": "1913-12-23",
-   "fecha_texto": "23 de diciembre de 1913"
+   "fecha_texto": "23 de diciembre de 1913",
+   "trump": false
   },
   {
    "id": "ipc",
@@ -231,7 +246,8 @@
     "La «inflación» es cuánto sube ese índice frente al mismo mes del año anterior."
    ],
    "fuente": "BLS",
-   "url": "https://www.bls.gov/cpi/"
+   "url": "https://www.bls.gov/cpi/",
+   "trump": false
   },
   {
    "id": "desempleo",
@@ -243,7 +259,8 @@
     "Quien dejó de buscar empleo no cuenta como desempleado en esa tasa."
    ],
    "fuente": "BLS",
-   "url": "https://www.bls.gov/cps/cps_htgm.htm"
+   "url": "https://www.bls.gov/cps/cps_htgm.htm",
+   "trump": true
   },
   {
    "id": "aranceles",
@@ -255,7 +272,8 @@
     "Las empresas pueden trasladar ese costo a los precios o absorberlo."
    ],
    "fuente": "CBP",
-   "url": "https://www.cbp.gov/trade/basic-import-export"
+   "url": "https://www.cbp.gov/trade/basic-import-export",
+   "trump": true
   },
   {
    "id": "seguro-social-1935",
@@ -269,7 +287,8 @@
    "fuente": "Seguro Social (SSA)",
    "url": "https://www.ssa.gov/history/35act.html",
    "fecha_hecho": "1935-08-14",
-   "fecha_texto": "14 de agosto de 1935"
+   "fecha_texto": "14 de agosto de 1935",
+   "trump": true
   },
   {
    "id": "derechos-civiles",
@@ -283,7 +302,8 @@
    "fuente": "Archivos Nacionales (NARA)",
    "url": "https://www.archives.gov/milestone-documents/civil-rights-act",
    "fecha_hecho": "1964-07-02",
-   "fecha_texto": "2 de julio de 1964"
+   "fecha_texto": "2 de julio de 1964",
+   "trump": false
   },
   {
    "id": "mendez",
@@ -297,7 +317,8 @@
    "fuente": "Biblioteca del Congreso",
    "url": "https://www.loc.gov/classroom-materials/mendez-v-westminster/",
    "fecha_hecho": "1947-04-14",
-   "fecha_texto": "14 de abril de 1947"
+   "fecha_texto": "14 de abril de 1947",
+   "trump": false
   },
   {
    "id": "hernandez-texas",
@@ -311,7 +332,8 @@
    "fuente": "Corte Suprema de EE. UU. (vía Cornell LII)",
    "url": "https://www.law.cornell.edu/supremecourt/text/347/475",
    "fecha_hecho": "1954-05-03",
-   "fecha_texto": "3 de mayo de 1954"
+   "fecha_texto": "3 de mayo de 1954",
+   "trump": false
   },
   {
    "id": "sotomayor",
@@ -325,7 +347,8 @@
    "fuente": "Corte Suprema de EE. UU.",
    "url": "https://www.supremecourt.gov/about/biographies.aspx",
    "fecha_hecho": "2009-08-06",
-   "fecha_texto": "6 de agosto de 2009"
+   "fecha_texto": "6 de agosto de 2009",
+   "trump": false
   },
   {
    "id": "chavez-ufw",
@@ -337,7 +360,8 @@
     "Su lucha impulsó mejoras salariales y protecciones laborales para trabajadores agrícolas."
    ],
    "fuente": "Servicio de Parques Nacionales (NPS)",
-   "url": "https://www.nps.gov/cech/index.htm"
+   "url": "https://www.nps.gov/cech/index.htm",
+   "trump": false
   },
   {
    "id": "mes-herencia",
@@ -349,7 +373,8 @@
     "El 15 de septiembre es la fecha de independencia de Costa Rica, El Salvador, Guatemala, Honduras y Nicaragua; México celebra el 16 y Chile el 18."
    ],
    "fuente": "Gobierno de EE. UU. (HispanicHeritageMonth.gov)",
-   "url": "https://www.hispanicheritagemonth.gov/about/"
+   "url": "https://www.hispanicheritagemonth.gov/about/",
+   "trump": false
   }
  ]
 }

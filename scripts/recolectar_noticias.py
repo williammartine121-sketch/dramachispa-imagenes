@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Recolecta noticias de feeds RSS/Atom (config/rss.json), las agrupa por hecho y marca cuáles están verificadas.
+"""Recolecta noticias (solo las relacionadas con Donald Trump y su administración, ver config/tema.json) de feeds RSS/Atom (config/rss.json), las agrupa por hecho y marca cuáles están verificadas.
 
 Uso:  python3 scripts/recolectar_noticias.py [--salida noticias/candidatas.json] [--local carpeta_con_xml]
 
@@ -22,7 +22,28 @@ RAIZ = pathlib.Path(__file__).resolve().parent.parent
 CFG = json.loads((RAIZ / "config" / "rss.json").read_text(encoding="utf-8"))
 CATS = json.loads((RAIZ / "config" / "categorias.json").read_text(encoding="utf-8"))
 UA = json.loads((RAIZ / "config" / "fuentes.json").read_text(encoding="utf-8")).get("user_agent", "DramachispaNews/1.0")
+TEMA = json.loads((RAIZ / "config" / "tema.json").read_text(encoding="utf-8"))
 AHORA = datetime.now(timezone.utc)
+
+
+def _contiene(texto, claves):
+    for c in claves:  # clave con espacio final = palabra completa
+        patron = r"(?<![a-z])" + re.escape(c.strip()) + (r"(?![a-z])" if c.endswith(" ") else "")
+        if re.search(patron, texto):
+            return True
+    return False
+
+
+def es_trump(titulo, resumen="", tipo="medio"):
+    """Tema exclusivo de Dramachispa: solo noticias con relación directa con Donald Trump o su administración.
+    Pasa si el título/resumen menciona a Trump; o si es una fuente oficial (Casa Blanca, DHS, ICE...) y trata de decisiones/medidas
+    de la administración. Se excluyen deportes, farándula, animales, etc."""
+    t = " " + (titulo + " " + (resumen or "")[:300]).lower() + " "
+    if _contiene(t, TEMA["excluir_si_contiene"]) and "trump" not in titulo.lower():
+        return False
+    if _contiene(t, TEMA["palabras_trump"]):
+        return True
+    return tipo == "oficial" and _contiene(t, TEMA["palabras_administracion"])
 
 VACIAS = set("""the a an and or of to in on at for with from by as is are was were be been it its this that these those
 after before over under into out up down new says say said will would could should may might has have had not no more
@@ -181,7 +202,7 @@ def arrastrar(nuevas, previas, limite_h):
     ids = {n["id"] for n in nuevas}
     conservadas = []
     for n in previas:
-        if not n.get("verificada") or n["id"] in ids or any(f["url"] in urls_nuevas for f in n["fuentes"]):
+        if not n.get("verificada") or n["id"] in ids or not es_trump(n.get("titular_en", ""), " ".join(f.get("resumen", "") for f in n["fuentes"]), "oficial" if n.get("nivel") == "oficial" else "medio") or any(f["url"] in urls_nuevas for f in n["fuentes"]):
             continue
         edad = (AHORA - datetime.fromisoformat(n["primera_publicacion"]).astimezone(timezone.utc)).total_seconds() / 3600
         if edad <= limite_h:
@@ -213,6 +234,8 @@ def main():
         for feed, items, err in ex.map(tarea, CFG["feeds"]):
             estado[feed["id"]] = {"ok": err is None and bool(items), "items": len(items), "error": err}
             for it in items:
+                if not es_trump(it["titulo"], it["resumen"], feed["tipo"]):
+                    continue  # fuera de tema: no es de Trump ni de su administración
                 it.update(medio=feed["medio"], tipo=feed["tipo"], grupo=grupo_de(feed, it), categoria=categoria_de(feed, it),
                           _tok=norm_tokens(it["titulo"]))
                 todos.append(it)

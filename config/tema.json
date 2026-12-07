@@ -1,0 +1,77 @@
+{
+ "descripcion": "Temática EXCLUSIVA de Dramachispa desde 2026-12-07: Donald Trump es el protagonista de todas las publicaciones. Lo usan el recolector, el validador y las instrucciones.",
+ "protagonista": "Donald Trump",
+ "temas_permitidos": [
+  "Declaraciones, anuncios y advertencias de Donald Trump",
+  "Decisiones y órdenes ejecutivas de Trump",
+  "ICE, inmigración y deportaciones relacionadas con su administración",
+  "Restricciones migratorias",
+  "Medidas que afecten a los inmigrantes",
+  "Conflictos entre Trump y otros políticos",
+  "Cambios de leyes impulsados por Trump",
+  "Economía, impuestos, beneficios y ayudas de su administración",
+  "Promesas, propuestas y decisiones gubernamentales relacionadas con Trump"
+ ],
+ "temas_prohibidos": [
+  "deportes",
+  "animales",
+  "celebridades",
+  "entretenimiento",
+  "clima y desastres sin decisión de Trump",
+  "cualquier hecho sin relación directa y verificable con Trump o su administración"
+ ],
+ "palabras_trump": [
+  "trump"
+ ],
+ "palabras_administracion": [
+  "white house",
+  "casa blanca",
+  "executive order",
+  "orden ejecutiva",
+  "ice ",
+  "dhs",
+  "homeland security",
+  "deport",
+  "immigra",
+  "tariff",
+  "arancel",
+  "tax cut",
+  "doge",
+  "birthright",
+  "national guard",
+  "border",
+  "migrant",
+  "asylum",
+  "visa",
+  "green card",
+  "daca",
+  "tps "
+ ],
+ "excluir_si_contiene": [
+  "nfl",
+  "nba",
+  "mlb",
+  "nhl",
+  "super bowl",
+  "world cup",
+  "grammy",
+  "oscar",
+  "box office",
+  "taylor swift",
+  "shark",
+  "zoo",
+  "puppy",
+  "kitten",
+  "horoscope"
+ ],
+ "validador_texto": {
+  "debe_mencionar": [
+   "Trump"
+  ]
+ },
+ "fotos_trump": {
+  "carpeta": "fotos/trump",
+  "indice": "fotos/trump/indice.json",
+  "nota": "Biblioteca de fotos de Trump subida por el usuario o con licencia verificada por él (dominio público/CC0 preferidas). Claude no descarga fotos de personas públicas de la web."
+ }
+}

@@ -1,23 +1,113 @@
 {
- "descripcion": "Categorías de contenido de Dramachispa. Máximo 2 publicaciones por categoría en cada lote (salvo que falten noticias). Las reglas de palabras clave las usa scripts/recolectar_noticias.py; si ninguna coincide se usa la categoría del feed.",
+ "descripcion": "Categorías de Dramachispa (tema exclusivo: Donald Trump y su administración). Máximo 2 por categoría y lote mientras haya variedad. Las reglas de palabras clave las usa scripts/recolectar_noticias.py.",
  "max_por_categoria_y_lote": 2,
  "categorias": [
-  "EE. UU.", "Inmigración", "Política", "Economía", "Justicia", "Salud", "Ciencia", "Tecnología",
-  "Clima y desastres", "Deportes", "Entretenimiento", "Mundo", "Latinos", "Educación", "Consumo y finanzas personales",
-  "Viral verificable", "Guía útil"
+  "Declaraciones de Trump",
+  "Órdenes ejecutivas",
+  "ICE y deportaciones",
+  "Restricciones migratorias",
+  "Trump y otros políticos",
+  "Leyes y justicia",
+  "Economía e impuestos",
+  "Beneficios y ayudas",
+  "Propuestas y promesas",
+  "Contexto y antecedentes"
  ],
  "palabras_clave": {
-  "Inmigración": ["immigra", "ice ", "deport", "asylum", "border", "visa", "daca", "green card", "migrant", "uscis", "refugee", "tps "],
-  "Justicia": ["judge", "court", "sentenced", "indict", "lawsuit", "supreme court", "verdict", "convicted", "prosecutor", "trial"],
-  "Economía": ["inflation", "jobs report", "unemployment", "tariff", "fed ", "interest rate", "stocks", "wall street", "gas price", "gasoline", "economy", "recession", "mortgage", "layoffs", "gdp"],
-  "Salud": ["health", "vaccine", "cdc", "fda", "medicare", "medicaid", "hospital", "virus", "outbreak", "cancer", "flu"],
-  "Ciencia": ["nasa", "scientist", "space", "asteroid", "research", "study finds", "telescope", "species", "climate change"],
-  "Tecnología": ["ai ", "artificial intelligence", "openai", "apple", "google", "meta ", "tesla", "chip", "cyber", "tiktok", "app "],
-  "Clima y desastres": ["storm", "hurricane", "tornado", "wildfire", "earthquake", "flood", "blizzard", "snow", "heat wave", "winter weather"],
-  "Deportes": ["nfl", "nba", "mlb", "nhl", "world cup", "super bowl", "olympic", "playoff", "championship", "mls", "ufc"],
-  "Entretenimiento": ["movie", "film", "oscar", "grammy", "netflix", "album", "singer", "actor", "celebrity", "box office", "taylor swift"],
-  "Latinos": ["latino", "latina", "hispanic", "spanish-language", "latin american"],
-  "Educación": ["school", "student loan", "university", "college", "teacher", "education department"],
-  "Consumo y finanzas personales": ["recall", "consumer", "prices", "social security", "irs", "tax ", "credit card", "scam", "fraud"]
+  "ICE y deportaciones": [
+   "ice ",
+   "deport",
+   "detention",
+   "removal",
+   "raid"
+  ],
+  "Restricciones migratorias": [
+   "immigra",
+   "asylum",
+   "border",
+   "visa",
+   "daca",
+   "green card",
+   "migrant",
+   "uscis",
+   "refugee",
+   "tps ",
+   "travel ban"
+  ],
+  "Órdenes ejecutivas": [
+   "executive order",
+   "signed an order",
+   "proclamation",
+   "orden ejecutiva",
+   "memorandum"
+  ],
+  "Leyes y justicia": [
+   "judge",
+   "court",
+   "supreme court",
+   "lawsuit",
+   "ruling",
+   "law ",
+   "bill ",
+   "congress",
+   "senate",
+   "house passes",
+   "pardon"
+  ],
+  "Economía e impuestos": [
+   "tariff",
+   "inflation",
+   "jobs report",
+   "economy",
+   "tax ",
+   "fed ",
+   "interest rate",
+   "prices",
+   "trade deal"
+  ],
+  "Beneficios y ayudas": [
+   "social security",
+   "medicare",
+   "medicaid",
+   "snap",
+   "benefit",
+   "tax refund",
+   "aid",
+   "stimulus",
+   "student loan"
+  ],
+  "Trump y otros políticos": [
+   "feud",
+   "slams",
+   "attacks",
+   "criticizes",
+   "democrat",
+   "republican",
+   "governor",
+   "senator",
+   "mayor",
+   "newsom",
+   "schumer",
+   "jeffries",
+   "pelosi",
+   "vance"
+  ],
+  "Propuestas y promesas": [
+   "plans to",
+   "proposes",
+   "promise",
+   "vows",
+   "wants to",
+   "announces plan"
+  ],
+  "Declaraciones de Trump": [
+   "said",
+   "says",
+   "warns",
+   "threatens",
+   "told reporters",
+   "truth social",
+   "post"
+  ]
  }
 }

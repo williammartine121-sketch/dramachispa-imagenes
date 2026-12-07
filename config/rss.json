@@ -1,5 +1,5 @@
 {
- "descripcion": "Fuentes RSS/Atom para scripts/recolectar_noticias.py. tipo: medio = medio nacional de reconocida trayectoria (cada medio cuenta como una fuente independiente); oficial = fuente primaria del hecho (basta una, siempre atribuida). Si una URL falla, el recolector la anota en noticias/estado_fuentes.json y sigue con las demás. Se pueden añadir feeds sin tocar el código. ventana_dias=30: las noticias verificadas se conservan entre ejecuciones hasta 30 días.",
+ "descripcion": "Fuentes RSS/Atom para scripts/recolectar_noticias.py. tipo: medio = medio nacional de reconocida trayectoria (cada medio cuenta como una fuente independiente); oficial = fuente primaria del hecho (basta una, siempre atribuida). Si una URL falla, el recolector la anota en noticias/estado_fuentes.json y sigue con las demás. Se pueden añadir feeds sin tocar el código. ventana_dias=30: las noticias verificadas se conservan entre ejecuciones hasta 30 días. (2026-12-07: tema exclusivo Trump; feeds de ciencia, tecnología, deportes y entretenimiento retirados; el recolector filtra por config/tema.json.)",
  "ventana_dias": 30,
  "max_items_por_feed": 40,
  "feeds": [
@@ -30,20 +30,6 @@
    "tipo": "medio",
    "categoria": "Salud",
    "url": "https://feeds.npr.org/1128/rss.xml"
-  },
-  {
-   "id": "npr-ciencia",
-   "medio": "NPR",
-   "tipo": "medio",
-   "categoria": "Ciencia",
-   "url": "https://feeds.npr.org/1007/rss.xml"
-  },
-  {
-   "id": "npr-tecnologia",
-   "medio": "NPR",
-   "tipo": "medio",
-   "categoria": "Tecnología",
-   "url": "https://feeds.npr.org/1019/rss.xml"
   },
   {
    "id": "cbs-main",
@@ -214,20 +200,6 @@
    "url": "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml"
   },
   {
-   "id": "nyt-ciencia",
-   "medio": "The New York Times",
-   "tipo": "medio",
-   "categoria": "Ciencia",
-   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml"
-  },
-  {
-   "id": "nyt-tecnologia",
-   "medio": "The New York Times",
-   "tipo": "medio",
-   "categoria": "Tecnología",
-   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
-  },
-  {
    "id": "bbc-eeuu",
    "medio": "BBC News",
    "tipo": "medio",
@@ -249,27 +221,6 @@
    "url": "https://feeds.bbci.co.uk/news/health/rss.xml"
   },
   {
-   "id": "bbc-ciencia",
-   "medio": "BBC News",
-   "tipo": "medio",
-   "categoria": "Ciencia",
-   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
-  },
-  {
-   "id": "bbc-tecnologia",
-   "medio": "BBC News",
-   "tipo": "medio",
-   "categoria": "Tecnología",
-   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
-  },
-  {
-   "id": "bbc-entretenimiento",
-   "medio": "BBC News",
-   "tipo": "medio",
-   "categoria": "Entretenimiento",
-   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
-  },
-  {
    "id": "guardian-eeuu",
    "medio": "The Guardian",
    "tipo": "medio",
@@ -282,13 +233,6 @@
    "tipo": "medio",
    "categoria": "Economía",
    "url": "https://www.theguardian.com/us/business/rss"
-  },
-  {
-   "id": "guardian-deportes",
-   "medio": "The Guardian",
-   "tipo": "medio",
-   "categoria": "Deportes",
-   "url": "https://www.theguardian.com/us/sport/rss"
   },
   {
    "id": "latimes",
@@ -381,27 +325,6 @@
    "tipo": "oficial",
    "categoria": "Economía",
    "url": "https://www.sec.gov/news/pressreleases.rss"
-  },
-  {
-   "id": "nasa",
-   "medio": "NASA",
-   "tipo": "oficial",
-   "categoria": "Ciencia",
-   "url": "https://www.nasa.gov/feed/"
-  },
-  {
-   "id": "usgs-sismos",
-   "medio": "USGS",
-   "tipo": "oficial",
-   "categoria": "Clima y desastres",
-   "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom"
-  },
-  {
-   "id": "eia",
-   "medio": "EIA (Energía)",
-   "tipo": "oficial",
-   "categoria": "Economía",
-   "url": "https://www.eia.gov/rss/todayinenergy.xml"
   }
  ]
 }
