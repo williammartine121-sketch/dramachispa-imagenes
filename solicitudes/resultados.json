@@ -1,180 +1,5 @@
 [
  {
-  "id": "wayne-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "wayne-wm-6",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "wayne-wm-7",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "wayne-wm-8",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "sbforest-wm-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:San Bernardino National Forest scenic overlook.jpg",
-  "etiquetas": [
-   "johnwayne"
-  ]
- },
- {
-  "id": "sbforest-wm-2",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Burned area in San Bernardino National Forest.jpg",
-  "etiquetas": [
-   "johnwayne"
-  ]
- },
- {
-  "id": "sbforest-wm-3",
-  "estado": "descargada",
-  "licencia": "CC BY 4.0"
- },
- {
-  "id": "sbforest-wm-4",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "sbforest-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "sbforest-wm-6",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "sbforest-wm-7",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "sbforest-wm-8",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:PineTreesInBigBear.JPG",
-  "etiquetas": [
-   "johnwayne"
-  ]
- },
- {
-  "id": "eisenkot-wm-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Gadi Eizenkot, November 2020 (GPOMN1 9040) (cropped).jpg",
-  "etiquetas": [
-   "israel"
-  ]
- },
- {
-  "id": "eisenkot-wm-2",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Gadi Eizenkot 2025.jpg",
-  "etiquetas": [
-   "israel"
-  ]
- },
- {
-  "id": "eisenkot-wm-3",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Gadi Eizenkot. I.jpg",
-  "etiquetas": [
-   "israel"
-  ]
- },
- {
-  "id": "eisenkot-wm-4",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Gadi Eisenkot (R H 3639).jpg",
-  "etiquetas": [
-   "israel"
-  ]
- },
- {
-  "id": "eisenkot-wm-5",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "eisenkot-wm-6",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Doron Amir and Gadi Eisenkot at the Cyber Negev competition 2022-04-05.jpg",
-  "etiquetas": [
-   "israel"
-  ]
- },
- {
-  "id": "eisenkot-wm-7",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 3.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Gadi Aizenkot 1978.jpg",
-  "etiquetas": [
-   "israel"
-  ]
- },
- {
-  "id": "eisenkot-wm-8",
-  "estado": "descargada",
-  "licencia": "CC BY 2.0"
- },
- {
-  "id": "waltz-wm-1",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "waltz-wm-2",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "waltz-wm-3",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "waltz-wm-4",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "waltz-wm-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "waltz-wm-6",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
   "id": "waltz-wm-7",
   "estado": "descargada",
   "licencia": "Public domain"
@@ -2181,5 +2006,142 @@
   "id": "mn-wm-8",
   "estado": "descargada",
   "licencia": "CC BY 3.0"
+ },
+ {
+  "id": "jwa-pd",
+  "estado": "busqueda",
+  "encontrados": 1
+ },
+ {
+  "id": "sbnf-pd",
+  "estado": "busqueda",
+  "encontrados": 16
+ },
+ {
+  "id": "jwa-ov",
+  "estado": "error_busqueda",
+  "motivo": "HTTP Error 504: Gateway Timeout"
+ },
+ {
+  "id": "navajo-pd",
+  "estado": "busqueda",
+  "encontrados": 1
+ },
+ {
+  "id": "navajo-ov",
+  "estado": "error_busqueda",
+  "motivo": "HTTP Error 504: Gateway Timeout"
+ },
+ {
+  "id": "windowrock-pd",
+  "estado": "busqueda",
+  "encontrados": 2
+ },
+ {
+  "id": "jwa-pd-1",
+  "estado": "error",
+  "motivo": "la respuesta no es una imagen"
+ },
+ {
+  "id": "sbnf-pd-1",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-3",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-4",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-5",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-6",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-7",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-8",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-9",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-10",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-11",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-12",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-13",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-14",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-15",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "sbnf-pd-16",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "navajo-pd-1",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "windowrock-pd-1",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Window Rock.jpg",
+  "etiquetas": [
+   "navajo",
+   "window rock",
+   "arizona"
+  ]
+ },
+ {
+  "id": "windowrock-pd-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
  }
 ]

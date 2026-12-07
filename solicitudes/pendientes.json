@@ -1,8 +1,14 @@
 [
- {"id":"jwa-pd","proveedor":"wikimedia_busqueda","ref":"John Wayne Airport Santa Ana California terminal","n":8,"etiquetas":["aeropuerto","john wayne","california","orange county"]},
- {"id":"sbnf-pd","proveedor":"wikimedia_busqueda","ref":"San Bernardino National Forest USDA Forest Service","n":8,"etiquetas":["bosque nacional","san bernardino","california"]},
- {"id":"jwa-ov","proveedor":"openverse_busqueda","ref":"John Wayne Airport Orange County California","n":4,"etiquetas":["aeropuerto","john wayne","california"]},
- {"id":"navajo-pd","proveedor":"wikimedia_busqueda","ref":"Navajo Code Talkers Marine Corps World War II National Archives","n":8,"etiquetas":["navajo","code talkers","segunda guerra mundial","marines"]},
- {"id":"navajo-ov","proveedor":"openverse_busqueda","ref":"Navajo Code Talkers","n":4,"etiquetas":["navajo","code talkers"]},
- {"id":"windowrock-pd","proveedor":"wikimedia_busqueda","ref":"Window Rock Arizona Navajo Nation tribal park monument","n":8,"etiquetas":["navajo","window rock","arizona"]}
+ {
+  "id": "jwa-pd-1",
+  "proveedor": "wikimedia",
+  "ref": "File:Top 500 airports by enplanements in the United States.webp",
+  "etiquetas": [
+   "aeropuerto",
+   "john wayne",
+   "california",
+   "orange county"
+  ],
+  "intentos": 1
+ }
 ]
