@@ -1,48 +1,7 @@
 [
  {
-  "slug": "schumer-no-reeleccion",
-  "variante": 1,
-  "foto": "fotos/schumer-oficial-2017.jpg",
-  "pos": "center 25%",
-  "breaking": false,
-  "archivo": true,
-  "kick": "Política · Senado",
-  "h": "Chuck Schumer anuncia que <em>no buscará la reelección</em> en 2028 tras más de 25 años en el Senado",
-  "credito": "📷 Foto de archivo: U.S. Senate Photographic Studio/Jeff McEvoy / Wikimedia Commons (dominio público). https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg",
-  "fuente": "NBC News · NPR · The Guardian · CBS News",
-  "fecha": "6 dic. 2026",
-  "urls_fuentes": [
-   "https://www.nbcnews.com/politics/politics-news/chuck-schumer-not-seek-re-election-2028-rcna613058",
-   "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028",
-   "https://www.theguardian.com/us-news/2026/dec/06/chuck-schumer-to-step-aside-in-2028-after-bid-to-oust-him-senate-democratic-leader",
-   "https://www.cbsnews.com/video/sen-chuck-schumer-wont-run-for-reelection-in-2028/"
-  ],
-  "categoria": "Política",
-  "texto": "🏛️ Cambio generacional en el Senado: Chuck Schumer no buscará la reelección en 2028.\n\nEl senador por Nueva York lo anunció el domingo 6 de diciembre, según NBC News y CBS News. Con ello cerrará más de un cuarto de siglo en el Senado y cerca de 50 años en cargos electos, de acuerdo con esos medios.\n\nSegún NPR, Schumer dijo que es momento de «pasar la estafeta» a la próxima generación. The Guardian señala que lo confirmó después de superar un intento de sacarlo como líder demócrata del Senado.\n\n¿Crees que es el momento de un relevo en el liderazgo demócrata? Cuéntanos 👇\n\n📰 Fuentes: NBC News, NPR, The Guardian y CBS News.\n📷 Foto de archivo: U.S. Senate Photographic Studio/Jeff McEvoy / Wikimedia Commons (dominio público). https://commons.wikimedia.org/wiki/File:Chuck_Schumer_official_photo.jpg\n#ChuckSchumer #Senado #EstadosUnidos #Noticias"
- },
- {
-  "slug": "empleos-noviembre",
-  "variante": 2,
-  "foto": "fotos/empleo-ov-1.jpg",
-  "pos": "center 40%",
-  "breaking": false,
-  "archivo": true,
-  "kick": "Economía · Empleo",
-  "h": "EE. UU. <em>perdió 6,000 empleos</em> en noviembre, al contrario de lo que esperaban los economistas",
-  "credito": "📷 Foto de archivo: Photo by DiscoA340Logo design by Chatham County Government / Openverse (dominio público). https://commons.wikimedia.org/w/index.php?curid=132635508",
-  "fuente": "The Guardian · CBS News · BLS",
-  "fecha": "4 dic. 2026",
-  "urls_fuentes": [
-   "https://www.theguardian.com/business/2026/dec/04/us-jobs-unemployment-november",
-   "https://www.cbsnews.com/news/november-jobs-report-us-hiring-unemployment-rate/",
-   "https://www.bls.gov/bls/"
-  ],
-  "categoria": "Economía",
-  "texto": "📉 La economía de EE. UU. perdió empleos en noviembre.\n\nSegún los datos del Departamento del Trabajo publicados el viernes 4 de diciembre, y recogidos por The Guardian y CBS News, el país perdió 6,000 puestos de trabajo. Es la primera vez que hay pérdidas desde julio, de acuerdo con The Guardian, y contrasta con lo que anticipaban los economistas.\n\nLa tasa de desempleo bajó ligeramente hasta 4.0 %, según el Departamento del Trabajo. Además, las cifras de los dos meses anteriores se revisaron a la baja por un total de 78,000 empleos menos, informó The Guardian.\n\nCBS News apunta que los empleadores podrían estar frenando las contrataciones por las tasas de interés elevadas y la inflación.\n\n¿Cómo ves el empleo en tu zona? Te leemos 👇\n\n📰 Fuentes: The Guardian, CBS News y la Oficina de Estadísticas Laborales (BLS).\n📷 Foto de archivo: Photo by DiscoA340Logo design by Chatham County Government / Openverse (dominio público). https://commons.wikimedia.org/w/index.php?curid=132635508\n#Empleo #Economía #EstadosUnidos #Noticias"
- },
- {
   "slug": "ice-san-antonio-disparo",
-  "variante": 3,
+  "variante": 1,
   "foto": "fotos/ice-operativo-texas.jpg",
   "pos": "center 40%",
   "breaking": false,
@@ -61,7 +20,7 @@
  },
  {
   "slug": "cdc-alerta-sarampion",
-  "variante": 4,
+  "variante": 2,
   "foto": "fotos/sarampion-wm-2.jpg",
   "pos": "center 30%",
   "breaking": false,
@@ -80,9 +39,9 @@
  },
  {
   "slug": "guatemala-alerta-embajada",
-  "variante": 1,
+  "variante": 3,
   "foto": "fotos/guatemala-wm-1.jpg",
-  "pos": "center 60%",
+  "pos": "center 75%",
   "breaking": false,
   "archivo": true,
   "kick": "Mundo · Guatemala",
@@ -99,7 +58,7 @@
  },
  {
   "slug": "nvidia-retrasa-informe",
-  "variante": 2,
+  "variante": 4,
   "foto": "fotos/huang-wm-3.jpg",
   "pos": "center 25%",
   "breaking": false,
@@ -118,7 +77,7 @@
  },
  {
   "slug": "john-wayne-bosque",
-  "variante": 3,
+  "variante": 1,
   "foto": "fotos/wayne-wm-1.jpg",
   "pos": "center 25%",
   "breaking": false,
@@ -137,7 +96,7 @@
  },
  {
   "slug": "eisenkot-gobierno-israel",
-  "variante": 4,
+  "variante": 2,
   "foto": "fotos/eisenkot-wm-5.jpg",
   "pos": "center 30%",
   "breaking": false,
@@ -157,7 +116,7 @@
  },
  {
   "slug": "waltz-secretario-prensa",
-  "variante": 1,
+  "variante": 3,
   "foto": "fotos/waltz-wm-1.jpg",
   "pos": "center 25%",
   "breaking": false,
@@ -178,7 +137,7 @@
  },
  {
   "slug": "billie-holiday-indulto",
-  "variante": 2,
+  "variante": 4,
   "foto": "fotos/holiday-wm-1.jpg",
   "pos": "center 25%",
   "breaking": false,
@@ -195,5 +154,44 @@
   ],
   "categoria": "Justicia",
   "texto": "🎷 La leyenda del jazz Billie Holiday recibió un indulto póstumo.\n\nSegún CBS News, el presidente Donald Trump concedió clemencia a decenas de personas esta semana, entre ellas Holiday y el golfista profesional Stephen Ames. La noticia se difundió el 4 de diciembre.\n\nNPR recuerda que la cantante fue sentenciada en 1947 a un año y un día de prisión por una condena federal por drogas. La BBC señala que el indulto llega casi 80 años después de su condena por posesión de narcóticos.\n\n¿Cuál es tu canción favorita de Billie Holiday? Te leemos 👇\n\n📰 Fuentes: BBC News, CBS News y NPR.\n📷 Foto de archivo: William P. Gottlieb / Wikimedia Commons (dominio público). https://commons.wikimedia.org/wiki/File:Portrait_of_Billie_Holiday_and_Mister,_Downbeat,_New_York,_N.Y.,_ca._Feb._1947_(LOC,_5020400274,_cropped).jpg\n#BillieHoliday #Jazz #Indulto #Noticias"
+ },
+ {
+  "slug": "kennedy-center-cierre",
+  "variante": 1,
+  "foto": "fotos/kennedy-wm-1.jpg",
+  "pos": "center 50%",
+  "breaking": false,
+  "archivo": true,
+  "kick": "Justicia · Cultura",
+  "h": "Juez permite que el <em>Centro Kennedy cierre por dos años</em> para renovaciones",
+  "credito": "📷 Foto de archivo: G. Edward Johnson / Wikimedia Commons, licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0). Original: https://commons.wikimedia.org/wiki/File:Kennedy_Center_barricade_Washington_DC_2026-09-21_08-59-25.jpg",
+  "fuente": "NBC News · CBS News · ABC News",
+  "fecha": "4 dic. 2026",
+  "urls_fuentes": [
+   "https://www.nbcnews.com/politics/trump-administration/judge-kennedy-center-trump-close-renovations-rcna598372",
+   "https://www.cbsnews.com/news/judge-kennedy-center-renovations-close/",
+   "https://abcnews.com/Politics/judge-allows-kennedy-center-closure-renovation-proceed/story?id=138669828"
+  ],
+  "categoria": "Justicia",
+  "texto": "🎭 Un juez federal dio luz verde para que el Centro Kennedy, en Washington D. C., cierre durante dos años.\n\nSegún NBC News, el fallo del 4 de diciembre permite que el edificio principal cierre por renovaciones, luego de que el director de la institución dijera que está «inseguro para su ocupación continua».\n\nCBS News informa que la junta de fideicomisarios votó de nuevo en septiembre para cerrar el edificio por dos años y hacer reparaciones. ABC News indica que, según el juez, la estructura de 55 años necesita reparaciones urgentes.\n\n¿Crees que el cierre es necesario? Dinos qué opinas 👇\n\n📰 Fuentes: NBC News, CBS News y ABC News.\n📷 Foto de archivo: G. Edward Johnson / Wikimedia Commons, licencia CC BY 4.0 (https://creativecommons.org/licenses/by/4.0). Original: https://commons.wikimedia.org/wiki/File:Kennedy_Center_barricade_Washington_DC_2026-09-21_08-59-25.jpg\n#CentroKennedy #WashingtonDC #Cultura #Noticias"
+ },
+ {
+  "slug": "roscoes-cierra",
+  "variante": 2,
+  "foto": "fotos/roscoes-wm-1.jpg",
+  "pos": "center 50%",
+  "breaking": false,
+  "archivo": true,
+  "kick": "EE. UU. · Los Ángeles",
+  "h": "Roscoe's House of Chicken 'n Waffles, <em>ícono de Los Ángeles</em>, anuncia su cierre",
+  "credito": "📷 Foto de archivo: Cbl62 (talk) / Wikimedia Commons (dominio público). https://commons.wikimedia.org/wiki/File:Roscoe%27s_Waffles_and_Chicken.JPG",
+  "fuente": "Los Angeles Times · The New York Times",
+  "fecha": "5 dic. 2026",
+  "urls_fuentes": [
+   "https://www.latimes.com/california/story/2026-12-05/roscoes-house-of-chicken-n-waffles-shutting-down-chain-announces",
+   "https://www.nytimes.com/2026/12/06/us/roscoes-house-chicken-waffles-closes.html"
+  ],
+  "categoria": "EE. UU.",
+  "texto": "🍗 Roscoe's House of Chicken 'n Waffles, emblemática cadena de comida soul de Los Ángeles, anunció su cierre.\n\nSegún Los Angeles Times, el anuncio se hizo el sábado 5 de diciembre. La cadena no explicó qué llevó al cierre, pero dijo que trabaja para reabrir.\n\nThe New York Times describe al restaurante, visitado por presidentes y músicos, como un símbolo de la cultura afroamericana y parada obligada de comida soul en la zona. Según el Times, estaba envuelto en un largo proceso de bancarrota y se quedó sin tiempo ni dinero.\n\n¿Cuál era tu pedido favorito en Roscoe's? Cuéntanos 👇\n\n📰 Fuentes: Los Angeles Times y The New York Times.\n📷 Foto de archivo: Cbl62 (talk) / Wikimedia Commons (dominio público). https://commons.wikimedia.org/wiki/File:Roscoe%27s_Waffles_and_Chicken.JPG\n#Roscoes #LosÁngeles #ComidaSoul #Noticias"
  }
 ]
