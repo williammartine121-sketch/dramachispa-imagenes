@@ -3,63 +3,405 @@
  "ventana_dias": 7,
  "max_items_por_feed": 40,
  "feeds": [
-  {"id": "npr-news", "medio": "NPR", "tipo": "medio", "categoria": "EE. UU.", "url": "https://feeds.npr.org/1001/rss.xml"},
-  {"id": "npr-politica", "medio": "NPR", "tipo": "medio", "categoria": "Política", "url": "https://feeds.npr.org/1014/rss.xml"},
-  {"id": "npr-economia", "medio": "NPR", "tipo": "medio", "categoria": "Economía", "url": "https://feeds.npr.org/1006/rss.xml"},
-  {"id": "npr-salud", "medio": "NPR", "tipo": "medio", "categoria": "Salud", "url": "https://feeds.npr.org/1128/rss.xml"},
-  {"id": "npr-ciencia", "medio": "NPR", "tipo": "medio", "categoria": "Ciencia", "url": "https://feeds.npr.org/1007/rss.xml"},
-  {"id": "npr-tecnologia", "medio": "NPR", "tipo": "medio", "categoria": "Tecnología", "url": "https://feeds.npr.org/1019/rss.xml"},
-  {"id": "cbs-main", "medio": "CBS News", "tipo": "medio", "categoria": "EE. UU.", "url": "https://www.cbsnews.com/latest/rss/main"},
-  {"id": "cbs-us", "medio": "CBS News", "tipo": "medio", "categoria": "EE. UU.", "url": "https://www.cbsnews.com/latest/rss/us"},
-  {"id": "cbs-politica", "medio": "CBS News", "tipo": "medio", "categoria": "Política", "url": "https://www.cbsnews.com/latest/rss/politics"},
-  {"id": "cbs-mundo", "medio": "CBS News", "tipo": "medio", "categoria": "Mundo", "url": "https://www.cbsnews.com/latest/rss/world"},
-  {"id": "cbs-dinero", "medio": "CBS News", "tipo": "medio", "categoria": "Economía", "url": "https://www.cbsnews.com/latest/rss/moneywatch"},
-  {"id": "abc-top", "medio": "ABC News", "tipo": "medio", "categoria": "EE. UU.", "url": "https://abcnews.go.com/abcnews/topstories"},
-  {"id": "abc-us", "medio": "ABC News", "tipo": "medio", "categoria": "EE. UU.", "url": "https://abcnews.go.com/abcnews/usheadlines"},
-  {"id": "abc-politica", "medio": "ABC News", "tipo": "medio", "categoria": "Política", "url": "https://abcnews.go.com/abcnews/politicsheadlines"},
-  {"id": "abc-mundo", "medio": "ABC News", "tipo": "medio", "categoria": "Mundo", "url": "https://abcnews.go.com/abcnews/internationalheadlines"},
-  {"id": "nbc-top", "medio": "NBC News", "tipo": "medio", "categoria": "EE. UU.", "url": "https://feeds.nbcnews.com/nbcnews/public/news"},
-  {"id": "nbc-politica", "medio": "NBC News", "tipo": "medio", "categoria": "Política", "url": "https://feeds.nbcnews.com/nbcnews/public/politics"},
-  {"id": "nbc-economia", "medio": "NBC News", "tipo": "medio", "categoria": "Economía", "url": "https://feeds.nbcnews.com/nbcnews/public/business"},
-  {"id": "nbc-salud", "medio": "NBC News", "tipo": "medio", "categoria": "Salud", "url": "https://feeds.nbcnews.com/nbcnews/public/health"},
-  {"id": "nbc-latino", "medio": "NBC News", "tipo": "medio", "categoria": "Latinos", "url": "https://feeds.nbcnews.com/nbcnews/public/latino"},
-  {"id": "cnn-top", "medio": "CNN", "tipo": "medio", "categoria": "EE. UU.", "url": "http://rss.cnn.com/rss/cnn_topstories.rss"},
-  {"id": "cnn-us", "medio": "CNN", "tipo": "medio", "categoria": "EE. UU.", "url": "http://rss.cnn.com/rss/cnn_us.rss"},
-  {"id": "cnn-dinero", "medio": "CNN", "tipo": "medio", "categoria": "Economía", "url": "http://rss.cnn.com/rss/money_latest.rss"},
-  {"id": "cnn-salud", "medio": "CNN", "tipo": "medio", "categoria": "Salud", "url": "http://rss.cnn.com/rss/cnn_health.rss"},
-  {"id": "wapo-nacional", "medio": "The Washington Post", "tipo": "medio", "categoria": "EE. UU.", "url": "https://feeds.washingtonpost.com/rss/national"},
-  {"id": "wapo-politica", "medio": "The Washington Post", "tipo": "medio", "categoria": "Política", "url": "https://feeds.washingtonpost.com/rss/politics"},
-  {"id": "wapo-negocios", "medio": "The Washington Post", "tipo": "medio", "categoria": "Economía", "url": "https://feeds.washingtonpost.com/rss/business"},
-  {"id": "nyt-us", "medio": "The New York Times", "tipo": "medio", "categoria": "EE. UU.", "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"},
-  {"id": "nyt-politica", "medio": "The New York Times", "tipo": "medio", "categoria": "Política", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"},
-  {"id": "nyt-negocios", "medio": "The New York Times", "tipo": "medio", "categoria": "Economía", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"},
-  {"id": "nyt-salud", "medio": "The New York Times", "tipo": "medio", "categoria": "Salud", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml"},
-  {"id": "nyt-ciencia", "medio": "The New York Times", "tipo": "medio", "categoria": "Ciencia", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml"},
-  {"id": "nyt-tecnologia", "medio": "The New York Times", "tipo": "medio", "categoria": "Tecnología", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"},
-  {"id": "nyt-deportes", "medio": "The New York Times", "tipo": "medio", "categoria": "Deportes", "url": "https://rss.nytimes.com/services/xml/rss/nyt/Sports.xml"},
-  {"id": "bbc-eeuu", "medio": "BBC News", "tipo": "medio", "categoria": "EE. UU.", "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"},
-  {"id": "bbc-negocios", "medio": "BBC News", "tipo": "medio", "categoria": "Economía", "url": "https://feeds.bbci.co.uk/news/business/rss.xml"},
-  {"id": "bbc-salud", "medio": "BBC News", "tipo": "medio", "categoria": "Salud", "url": "https://feeds.bbci.co.uk/news/health/rss.xml"},
-  {"id": "bbc-ciencia", "medio": "BBC News", "tipo": "medio", "categoria": "Ciencia", "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"},
-  {"id": "bbc-tecnologia", "medio": "BBC News", "tipo": "medio", "categoria": "Tecnología", "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"},
-  {"id": "bbc-entretenimiento", "medio": "BBC News", "tipo": "medio", "categoria": "Entretenimiento", "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"},
-  {"id": "guardian-eeuu", "medio": "The Guardian", "tipo": "medio", "categoria": "EE. UU.", "url": "https://www.theguardian.com/us-news/rss"},
-  {"id": "guardian-economia", "medio": "The Guardian", "tipo": "medio", "categoria": "Economía", "url": "https://www.theguardian.com/us/business/rss"},
-  {"id": "guardian-deportes", "medio": "The Guardian", "tipo": "medio", "categoria": "Deportes", "url": "https://www.theguardian.com/us/sport/rss"},
-  {"id": "usat-nacion", "medio": "USA Today", "tipo": "medio", "categoria": "EE. UU.", "url": "https://rssfeeds.usatoday.com/usatoday-NewsTopStories"},
-  {"id": "latimes", "medio": "Los Angeles Times", "tipo": "medio", "categoria": "EE. UU.", "url": "https://www.latimes.com/california/rss2.0.xml"},
-  {"id": "bls", "medio": "Oficina de Estadísticas Laborales (BLS)", "tipo": "oficial", "categoria": "Economía", "url": "https://www.bls.gov/feed/bls_latest.rss"},
-  {"id": "fed", "medio": "Reserva Federal", "tipo": "oficial", "categoria": "Economía", "url": "https://www.federalreserve.gov/feeds/press_all.xml"},
-  {"id": "dhs", "medio": "Departamento de Seguridad Nacional (DHS)", "tipo": "oficial", "categoria": "Inmigración", "url": "https://www.dhs.gov/news-releases/press-releases/rss.xml"},
-  {"id": "ice", "medio": "ICE", "tipo": "oficial", "categoria": "Inmigración", "url": "https://www.ice.gov/rss/news-releases"},
-  {"id": "uscis", "medio": "USCIS", "tipo": "oficial", "categoria": "Inmigración", "url": "https://www.uscis.gov/news/rss-feed/65099"},
-  {"id": "doj", "medio": "Departamento de Justicia", "tipo": "oficial", "categoria": "Justicia", "url": "https://www.justice.gov/news/rss?type=press_release&m=1"},
-  {"id": "casa-blanca", "medio": "Casa Blanca", "tipo": "oficial", "categoria": "Política", "url": "https://www.whitehouse.gov/news/feed/"},
-  {"id": "cdc", "medio": "CDC", "tipo": "oficial", "categoria": "Salud", "url": "https://tools.cdc.gov/api/v2/resources/media/132608.rss"},
-  {"id": "fda", "medio": "FDA", "tipo": "oficial", "categoria": "Salud", "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"},
-  {"id": "sec", "medio": "SEC", "tipo": "oficial", "categoria": "Economía", "url": "https://www.sec.gov/news/pressreleases.rss"},
-  {"id": "nasa", "medio": "NASA", "tipo": "oficial", "categoria": "Ciencia", "url": "https://www.nasa.gov/feed/"},
-  {"id": "usgs-sismos", "medio": "USGS", "tipo": "oficial", "categoria": "Clima y desastres", "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom"},
-  {"id": "eia", "medio": "EIA (Energía)", "tipo": "oficial", "categoria": "Economía", "url": "https://www.eia.gov/rss/todayinenergy.xml"}
+  {
+   "id": "npr-news",
+   "medio": "NPR",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://feeds.npr.org/1001/rss.xml"
+  },
+  {
+   "id": "npr-politica",
+   "medio": "NPR",
+   "tipo": "medio",
+   "categoria": "Política",
+   "url": "https://feeds.npr.org/1014/rss.xml"
+  },
+  {
+   "id": "npr-economia",
+   "medio": "NPR",
+   "tipo": "medio",
+   "categoria": "Economía",
+   "url": "https://feeds.npr.org/1006/rss.xml"
+  },
+  {
+   "id": "npr-salud",
+   "medio": "NPR",
+   "tipo": "medio",
+   "categoria": "Salud",
+   "url": "https://feeds.npr.org/1128/rss.xml"
+  },
+  {
+   "id": "npr-ciencia",
+   "medio": "NPR",
+   "tipo": "medio",
+   "categoria": "Ciencia",
+   "url": "https://feeds.npr.org/1007/rss.xml"
+  },
+  {
+   "id": "npr-tecnologia",
+   "medio": "NPR",
+   "tipo": "medio",
+   "categoria": "Tecnología",
+   "url": "https://feeds.npr.org/1019/rss.xml"
+  },
+  {
+   "id": "cbs-main",
+   "medio": "CBS News",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://www.cbsnews.com/latest/rss/main"
+  },
+  {
+   "id": "cbs-us",
+   "medio": "CBS News",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://www.cbsnews.com/latest/rss/us"
+  },
+  {
+   "id": "cbs-politica",
+   "medio": "CBS News",
+   "tipo": "medio",
+   "categoria": "Política",
+   "url": "https://www.cbsnews.com/latest/rss/politics"
+  },
+  {
+   "id": "cbs-mundo",
+   "medio": "CBS News",
+   "tipo": "medio",
+   "categoria": "Mundo",
+   "url": "https://www.cbsnews.com/latest/rss/world"
+  },
+  {
+   "id": "cbs-dinero",
+   "medio": "CBS News",
+   "tipo": "medio",
+   "categoria": "Economía",
+   "url": "https://www.cbsnews.com/latest/rss/moneywatch"
+  },
+  {
+   "id": "abc-top",
+   "medio": "ABC News",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://abcnews.go.com/abcnews/topstories"
+  },
+  {
+   "id": "abc-us",
+   "medio": "ABC News",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://abcnews.go.com/abcnews/usheadlines"
+  },
+  {
+   "id": "abc-politica",
+   "medio": "ABC News",
+   "tipo": "medio",
+   "categoria": "Política",
+   "url": "https://abcnews.go.com/abcnews/politicsheadlines"
+  },
+  {
+   "id": "abc-mundo",
+   "medio": "ABC News",
+   "tipo": "medio",
+   "categoria": "Mundo",
+   "url": "https://abcnews.go.com/abcnews/internationalheadlines"
+  },
+  {
+   "id": "nbc-top",
+   "medio": "NBC News",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/news"
+  },
+  {
+   "id": "nbc-politica",
+   "medio": "NBC News",
+   "tipo": "medio",
+   "categoria": "Política",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/politics"
+  },
+  {
+   "id": "nbc-economia",
+   "medio": "NBC News",
+   "tipo": "medio",
+   "categoria": "Economía",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/business"
+  },
+  {
+   "id": "nbc-salud",
+   "medio": "NBC News",
+   "tipo": "medio",
+   "categoria": "Salud",
+   "url": "https://feeds.nbcnews.com/nbcnews/public/health"
+  },
+  {
+   "id": "cnn-top",
+   "medio": "CNN",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "http://rss.cnn.com/rss/cnn_topstories.rss"
+  },
+  {
+   "id": "cnn-us",
+   "medio": "CNN",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "http://rss.cnn.com/rss/cnn_us.rss"
+  },
+  {
+   "id": "cnn-dinero",
+   "medio": "CNN",
+   "tipo": "medio",
+   "categoria": "Economía",
+   "url": "http://rss.cnn.com/rss/money_latest.rss"
+  },
+  {
+   "id": "cnn-salud",
+   "medio": "CNN",
+   "tipo": "medio",
+   "categoria": "Salud",
+   "url": "http://rss.cnn.com/rss/cnn_health.rss"
+  },
+  {
+   "id": "wapo-nacional",
+   "medio": "The Washington Post",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://feeds.washingtonpost.com/rss/national"
+  },
+  {
+   "id": "wapo-politica",
+   "medio": "The Washington Post",
+   "tipo": "medio",
+   "categoria": "Política",
+   "url": "https://feeds.washingtonpost.com/rss/politics"
+  },
+  {
+   "id": "wapo-negocios",
+   "medio": "The Washington Post",
+   "tipo": "medio",
+   "categoria": "Economía",
+   "url": "https://feeds.washingtonpost.com/rss/business"
+  },
+  {
+   "id": "nyt-us",
+   "medio": "The New York Times",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/US.xml"
+  },
+  {
+   "id": "nyt-politica",
+   "medio": "The New York Times",
+   "tipo": "medio",
+   "categoria": "Política",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Politics.xml"
+  },
+  {
+   "id": "nyt-negocios",
+   "medio": "The New York Times",
+   "tipo": "medio",
+   "categoria": "Economía",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Business.xml"
+  },
+  {
+   "id": "nyt-salud",
+   "medio": "The New York Times",
+   "tipo": "medio",
+   "categoria": "Salud",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Health.xml"
+  },
+  {
+   "id": "nyt-ciencia",
+   "medio": "The New York Times",
+   "tipo": "medio",
+   "categoria": "Ciencia",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Science.xml"
+  },
+  {
+   "id": "nyt-tecnologia",
+   "medio": "The New York Times",
+   "tipo": "medio",
+   "categoria": "Tecnología",
+   "url": "https://rss.nytimes.com/services/xml/rss/nyt/Technology.xml"
+  },
+  {
+   "id": "bbc-eeuu",
+   "medio": "BBC News",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://feeds.bbci.co.uk/news/world/us_and_canada/rss.xml"
+  },
+  {
+   "id": "bbc-negocios",
+   "medio": "BBC News",
+   "tipo": "medio",
+   "categoria": "Economía",
+   "url": "https://feeds.bbci.co.uk/news/business/rss.xml"
+  },
+  {
+   "id": "bbc-salud",
+   "medio": "BBC News",
+   "tipo": "medio",
+   "categoria": "Salud",
+   "url": "https://feeds.bbci.co.uk/news/health/rss.xml"
+  },
+  {
+   "id": "bbc-ciencia",
+   "medio": "BBC News",
+   "tipo": "medio",
+   "categoria": "Ciencia",
+   "url": "https://feeds.bbci.co.uk/news/science_and_environment/rss.xml"
+  },
+  {
+   "id": "bbc-tecnologia",
+   "medio": "BBC News",
+   "tipo": "medio",
+   "categoria": "Tecnología",
+   "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+  },
+  {
+   "id": "bbc-entretenimiento",
+   "medio": "BBC News",
+   "tipo": "medio",
+   "categoria": "Entretenimiento",
+   "url": "https://feeds.bbci.co.uk/news/entertainment_and_arts/rss.xml"
+  },
+  {
+   "id": "guardian-eeuu",
+   "medio": "The Guardian",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://www.theguardian.com/us-news/rss"
+  },
+  {
+   "id": "guardian-economia",
+   "medio": "The Guardian",
+   "tipo": "medio",
+   "categoria": "Economía",
+   "url": "https://www.theguardian.com/us/business/rss"
+  },
+  {
+   "id": "guardian-deportes",
+   "medio": "The Guardian",
+   "tipo": "medio",
+   "categoria": "Deportes",
+   "url": "https://www.theguardian.com/us/sport/rss"
+  },
+  {
+   "id": "latimes",
+   "medio": "Los Angeles Times",
+   "tipo": "medio",
+   "categoria": "EE. UU.",
+   "url": "https://www.latimes.com/california/rss2.0.xml"
+  },
+  {
+   "id": "bls",
+   "medio": "Oficina de Estadísticas Laborales (BLS)",
+   "tipo": "oficial",
+   "categoria": "Economía",
+   "url": "https://www.bls.gov/feed/bls_latest.rss"
+  },
+  {
+   "id": "fed",
+   "medio": "Reserva Federal",
+   "tipo": "oficial",
+   "categoria": "Economía",
+   "url": "https://www.federalreserve.gov/feeds/press_all.xml"
+  },
+  {
+   "id": "dhs",
+   "medio": "Departamento de Seguridad Nacional (DHS)",
+   "tipo": "oficial",
+   "categoria": "Inmigración",
+   "url": "https://www.dhs.gov/news-releases/press-releases/rss.xml",
+   "alternativas": [
+    "https://www.dhs.gov/news/rss.xml",
+    "https://www.dhs.gov/rss.xml",
+    "https://www.dhs.gov/news-releases/rss.xml"
+   ]
+  },
+  {
+   "id": "ice",
+   "medio": "ICE",
+   "tipo": "oficial",
+   "categoria": "Inmigración",
+   "url": "https://www.ice.gov/rss/news-releases",
+   "alternativas": [
+    "https://www.ice.gov/rss.xml",
+    "https://www.ice.gov/rss/news",
+    "https://www.ice.gov/news/releases/rss.xml"
+   ]
+  },
+  {
+   "id": "uscis",
+   "medio": "USCIS",
+   "tipo": "oficial",
+   "categoria": "Inmigración",
+   "url": "https://www.uscis.gov/news/rss-feed/65099",
+   "alternativas": [
+    "https://www.uscis.gov/news/rss-feed",
+    "https://www.uscis.gov/news/rss-feed/65100",
+    "https://www.uscis.gov/rss.xml"
+   ]
+  },
+  {
+   "id": "doj",
+   "medio": "Departamento de Justicia",
+   "tipo": "oficial",
+   "categoria": "Justicia",
+   "url": "https://www.justice.gov/news/rss?type=press_release&m=1"
+  },
+  {
+   "id": "casa-blanca",
+   "medio": "Casa Blanca",
+   "tipo": "oficial",
+   "categoria": "Política",
+   "url": "https://www.whitehouse.gov/news/feed/"
+  },
+  {
+   "id": "cdc",
+   "medio": "CDC",
+   "tipo": "oficial",
+   "categoria": "Salud",
+   "url": "https://tools.cdc.gov/api/v2/resources/media/132608.rss"
+  },
+  {
+   "id": "fda",
+   "medio": "FDA",
+   "tipo": "oficial",
+   "categoria": "Salud",
+   "url": "https://www.fda.gov/about-fda/contact-fda/stay-informed/rss-feeds/press-releases/rss.xml"
+  },
+  {
+   "id": "sec",
+   "medio": "SEC",
+   "tipo": "oficial",
+   "categoria": "Economía",
+   "url": "https://www.sec.gov/news/pressreleases.rss"
+  },
+  {
+   "id": "nasa",
+   "medio": "NASA",
+   "tipo": "oficial",
+   "categoria": "Ciencia",
+   "url": "https://www.nasa.gov/feed/"
+  },
+  {
+   "id": "usgs-sismos",
+   "medio": "USGS",
+   "tipo": "oficial",
+   "categoria": "Clima y desastres",
+   "url": "https://earthquake.usgs.gov/earthquakes/feed/v1.0/summary/significant_week.atom"
+  },
+  {
+   "id": "eia",
+   "medio": "EIA (Energía)",
+   "tipo": "oficial",
+   "categoria": "Economía",
+   "url": "https://www.eia.gov/rss/todayinenergy.xml"
+  }
  ]
 }

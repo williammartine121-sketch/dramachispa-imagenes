@@ -81,15 +81,26 @@ def parsear(xml_bytes, feed):
                     url = h.get("href"); break
         pub = fecha(t("pubDate", "published", "updated", "date"))
         resumen = limpiar(t("description", "summary", "content", "encoded"))
+        if titulo.upper().startswith("APOD"):  # imagen astronómica del día: no es noticia
+            continue
         if titulo and url and pub:
             salida.append({"titulo": titulo, "url": url.strip(), "publicado": pub, "resumen": resumen})
     return salida
 
 
 def bajar(feed):
-    req = urllib.request.Request(feed["url"], headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
-    with urllib.request.urlopen(req, timeout=25) as r:
-        return r.read(3_000_000)
+    """Prueba la URL principal y, si falla, las «alternativas» del feed (config/rss.json)."""
+    ultimo = None
+    for url in [feed["url"]] + feed.get("alternativas", []):
+        try:
+            req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/xml, text/xml, */*"})
+            with urllib.request.urlopen(req, timeout=25) as r:
+                datos = r.read(3_000_000)
+            ET.fromstring(datos)  # debe ser XML válido
+            return datos
+        except Exception as e:
+            ultimo = e
+    raise ultimo
 
 
 def grupo_de(feed, it):
@@ -104,8 +115,10 @@ def grupo_de(feed, it):
 def categoria_de(feed, it):
     texto = " " + (it["titulo"] + " " + it["resumen"][:160]).lower() + " "
     for cat, claves in CATS["palabras_clave"].items():
-        if any(c in texto for c in claves):
-            return cat
+        for c in claves:  # la clave con espacio final exige palabra completa («ice » no coincide con «justice»)
+            patron = r"(?<![a-z])" + re.escape(c.strip()) + (r"(?![a-z])" if c.endswith(" ") else "")
+            if re.search(patron, texto):
+                return cat
     return feed["categoria"]
 
 
