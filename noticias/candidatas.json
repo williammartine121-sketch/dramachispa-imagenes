@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-08T06:17+00:00",
+ "generado": "2026-12-08T08:10+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 129,
+ "verificadas": 130,
  "noticias": [
   {
    "id": "75ec4c98cf",
@@ -402,6 +402,34 @@
      "titulo": "New York Times will buy film website Letterboxd for $330 million",
      "resumen": "The Letterboxd deal is the latest in a series of acquisitions for the company, best known for its newspaper.",
      "publicado": "2026-12-07T15:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c2aa853681",
+   "titular_en": "Trump to celebrate Kennedy Center Honors across town while venue is closed for repairs",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-07T13:25+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/trump-administration/trump-kennedy-center-honors-venue-closed-repairs-rcna613262",
+     "titulo": "Trump to celebrate Kennedy Center Honors across town while venue is closed for repairs",
+     "resumen": "The Kennedy Center is closed for renovations, and its board is fighting to put Trump’s name on the building, but the president is set to celebrate this year’s honorees in an arena just blocks from the White House.",
+     "publicado": "2026-12-07T13:25+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6069104/trump-kennedy-center-honors",
+     "titulo": "Trump celebrates Kennedy Center Honors that was moved across town",
+     "resumen": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
+     "publicado": "2026-12-08T08:04+00:00"
     }
    ]
   },
@@ -3276,21 +3304,21 @@
    ]
   },
   {
-   "id": "e3a51da111",
-   "titular_en": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-08T06:08+00:00",
+   "id": "2f6227d614",
+   "titular_en": "Supreme Court will consider deportations of people to countries other than their own",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-08T07:41+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "BBC News",
-     "grupo": "bbc",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Retail giant Woolworths' websites down in Australia after new suspected cyberattack",
-     "resumen": "It comes days after the firm said a database with the information of 14 million customers was breached.",
-     "publicado": "2026-12-08T06:08+00:00"
+     "url": "https://abcnews.com/Politics/wireStory/supreme-court-deportations-people-countries-138745668",
+     "titulo": "Supreme Court will consider deportations of people to countries other than their own",
+     "resumen": "The U.S. Supreme Court will consider the legality of how the Trump administration deports people to countries other than their own",
+     "publicado": "2026-12-08T07:41+00:00"
     }
    ]
   },
@@ -3298,7 +3326,7 @@
    "id": "7280eb9ae3",
    "titular_en": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
    "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-08T05:01+00:00",
+   "primera_publicacion": "2026-12-08T06:54+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
@@ -3309,7 +3337,64 @@
      "url": "https://www.nytimes.com/2026/12/08/world/asia/pakistan-attack-reko-diq-mine.html",
      "titulo": "Can Pakistan Deliver on Its Pledge to Protect a Crucial Industry?",
      "resumen": "A brutal attack on the Reko Diq copper and gold mining project could undermine Pakistan’s efforts to attract foreign investments from the United States and others.",
-     "publicado": "2026-12-08T05:01+00:00"
+     "publicado": "2026-12-08T06:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e3a51da111",
+   "titular_en": "Retail giant Woolworths websites down after new suspected cyberattack",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T06:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Retail giant Woolworths websites down after new suspected cyberattack",
+     "resumen": "It comes days after the Australian firm said a database with the information of 14m customers was breached.",
+     "publicado": "2026-12-08T06:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "07244deaab",
+   "titular_en": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T06:32+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/business/media/spacex-ai-new-york-times.html",
+     "titulo": "The New York Times Sues SpaceX’s A.I. Unit for Copyright Infringement",
+     "resumen": "The lawsuit is the latest legal challenge by The Times over the unauthorized use of its news articles to develop and deploy generative A.I.",
+     "publicado": "2026-12-08T06:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d691385b4e",
+   "titular_en": "Man who witnesses said pushed burning car into gully and sparked massive Park fire is sentenced",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-08T06:16+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-07/man-who-sparked-massive-park-fire-is-sentenced-to-34-years-to-life",
+     "titulo": "Man who witnesses said pushed burning car into gully and sparked massive Park fire is sentenced",
+     "resumen": "Ronnie Dean Stout, 44, was found guilty of arson in July and has been sentenced to 34 years to life for sparking the Park fire.",
+     "publicado": "2026-12-08T06:16+00:00"
     }
    ]
   },
@@ -3751,6 +3836,25 @@
    ]
   },
   {
+   "id": "65109fd626",
+   "titular_en": "More than 10,000 homes built on flood-risk land this year",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T01:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c6eq41p88n0eo?at_medium=RSS&at_campaign=rss",
+     "titulo": "More than 10,000 homes built on flood-risk land this year",
+     "resumen": "Thousands of new homes have been built on flood zones this year, analysis by Ordnance Survey finds.",
+     "publicado": "2026-12-08T01:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "14dac958db",
    "titular_en": "Trump says Kennedy Center construction will start soon",
    "categoria": "Trump y la Casa Blanca",
@@ -3897,7 +4001,7 @@
      "tipo": "medio",
      "url": "https://www.bbc.co.uk/news/articles/cqpv9xw7dg8zo?at_medium=RSS&at_campaign=rss",
      "titulo": "'Not good' - Nvidia's top lawyer details finding out about Jensen Huang's affair with alleged spy",
-     "resumen": "Nvidia's top lawyer Tim Teter made a series of revelations when he was questioned by Congress last week about the Jensen Huang affair.",
+     "resumen": "Nvidia's general counsel Tim Teter made a series of revelations when he was questioned by Congress.",
      "publicado": "2026-12-08T01:09+00:00"
     }
    ]
@@ -3918,25 +4022,6 @@
      "titulo": "Meta Ends Confidentiality Agreements for Data Center Projects",
      "resumen": "Meta is joining Amazon and Microsoft in abandoning the nondisclosure agreements, as the companies face a backlash over the A.I. computing sites.",
      "publicado": "2026-12-08T01:06+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0045675579",
-   "titular_en": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T01:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Business/wireStory/california-jury-awards-man-211m-disability-discrimination-case-138740616",
-     "titulo": "California jury awards man $21.1M in disability discrimination case against In-N-Out",
-     "resumen": "A Southern California jury has awarded $21.1 million to a disabled man who applied for a job at In-N-Out, finding the chain discriminated against him",
-     "publicado": "2026-12-08T01:00+00:00"
     }
    ]
   },
@@ -4056,7 +4141,7 @@
   },
   {
    "id": "afd250cac5",
-   "titular_en": "We earn $290,000 - how our seesaw marriage has helped our careers",
+   "titular_en": "'Seesaw marriage': The couples who take turns focusing on their careers",
    "categoria": "Economía, ayudas e impuestos",
    "primera_publicacion": "2026-12-08T00:00+00:00",
    "nivel": "1_fuente",
@@ -4067,7 +4152,7 @@
      "grupo": "bbc",
      "tipo": "medio",
      "url": "https://www.bbc.co.uk/news/articles/cwp837n1v3yvo?at_medium=RSS&at_campaign=rss",
-     "titulo": "We earn $290,000 - how our seesaw marriage has helped our careers",
+     "titulo": "'Seesaw marriage': The couples who take turns focusing on their careers",
      "resumen": "So-called \"seesaw marriages\" see partners toggle who can focus entirely on their job ambitions.",
      "publicado": "2026-12-08T00:00+00:00"
     }
@@ -4621,6 +4706,25 @@
      "titulo": "Resident injured in violent Hollywood Hills home invasion, one of three L.A. break-ins in 24 hours",
      "resumen": "The suspects \"used bodily force\" when the resident came upon them, police said. By the time officers arrived, the suspects were gone.",
      "publicado": "2026-12-07T22:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8c62189af9",
+   "titular_en": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-07T22:16+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/07/us/politics/jd-vance-jensen-huang.html",
+     "titulo": "Vance Defends Jensen Huang and Calls on Congress to Strengthen Export Controls",
+     "resumen": "Vice President JD Vance, who has deep ties to Silicon Valley, played a key role in the reinstatement of Mr. Huang as the head of Nvidia.",
+     "publicado": "2026-12-07T22:16+00:00"
     }
    ]
   },
@@ -5689,25 +5793,6 @@
    ]
   },
   {
-   "id": "2fe68d70c7",
-   "titular_en": "Common Ground Live",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-07T17:58+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/video/common-ground-live-274781765901",
-     "titulo": "Common Ground Live",
-     "resumen": "Join NBC News for Common Ground Live, sponsored by Comcast. As a new Congress prepares to take office, can lawmakers find common ground? NBC News is bringing together voices from both sides of the aisle to explore how they can work together to address the issues that matter most to Americans.",
-     "publicado": "2026-12-07T17:58+00:00"
-    }
-   ]
-  },
-  {
    "id": "8b282b9e3d",
    "titular_en": "Gov.-elect Gina Hinojosa visits alma mater, accepts key to the city of Brownsville",
    "categoria": "Política de EE. UU.",
@@ -6141,25 +6226,6 @@
      "titulo": "Democrats' divisions are already emerging ahead of 2028 even as they celebrate 2026 wins",
      "resumen": "Democratic governors who gathered in North Carolina to celebrate their midterm election wins are optimistic but aware of the challenges ahead",
      "publicado": "2026-12-07T13:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c2aa853681",
-   "titular_en": "Trump to celebrate Kennedy Center Honors across town while venue is closed for repairs",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-07T13:25+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/trump-administration/trump-kennedy-center-honors-venue-closed-repairs-rcna613262",
-     "titulo": "Trump to celebrate Kennedy Center Honors across town while venue is closed for repairs",
-     "resumen": "The Kennedy Center is closed for renovations, and its board is fighting to put Trump’s name on the building, but the president is set to celebrate this year’s honorees in an arena just blocks from the White House.",
-     "publicado": "2026-12-07T13:25+00:00"
     }
    ]
   },
@@ -6654,25 +6720,6 @@
      "titulo": "He loved his public radio job. Then Alabama passed the 'Gulf of America' law",
      "resumen": "Will Dahlberg led Alabama public radio station WBHM until the state followed President Trump's lead and renamed the body of water on its southern shore.",
      "publicado": "2026-12-07T10:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0b9fb239d5",
-   "titular_en": "Holidays have you feeling bloated? Read this before reaching for supplements",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6048781/bloating-supplement-stomach-gas-research",
-     "titulo": "Holidays have you feeling bloated? Read this before reaching for supplements",
-     "resumen": "Gastroenterologists say social media has brought the common issue of bloating into the spotlight. Many ads and influencers praise supplements that promise better gut health and digestion.",
-     "publicado": "2026-12-07T10:00+00:00"
     }
    ]
   },
@@ -7494,25 +7541,6 @@
    ]
   },
   {
-   "id": "ad8c5e84fa",
-   "titular_en": "2 men arrested after 11-year-old girl dies crossing English Channel",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-06T17:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/2-men-arrested-after-11-year-girl-dies-138705825",
-     "titulo": "2 men arrested after 11-year-old girl dies crossing English Channel",
-     "resumen": "Police have arrested two men on suspicion of manslaughter after an 11-year-old girl died during what's believed to be a migrant boat crossing in the English Channel",
-     "publicado": "2026-12-06T17:12+00:00"
-    }
-   ]
-  },
-  {
    "id": "a2b0317c56",
    "titular_en": "Red Bull driver Max Verstappen wins Formula 1’s season-ending Abu Dhabi Grand Prix",
    "categoria": "Noticias de los estados",
@@ -7798,25 +7826,6 @@
    ]
   },
   {
-   "id": "7c0ea65ec7",
-   "titular_en": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
-     "titulo": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-     "resumen": "An actual opening date has yet to be set, but the train could potentially be in service next spring — presuming it passes a battery of tests and inspections.",
-     "publicado": "2026-12-06T11:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "9263789ce7",
    "titular_en": "El Niño's fury is hitting California with full force as most severe forecasts come true",
    "categoria": "Noticias de los estados",
@@ -7850,6 +7859,25 @@
      "url": "https://www.latimes.com/california/story/2026-12-06/noho-pasadena-rapid-bus-riders-drivers-eagle-rock",
      "titulo": "Lopez: On this L.A. boulevard, a big change is coming. Bus riders will love it. Drivers will fume",
      "resumen": "The Noho-Pasadena rapid bus will connect two valleys, and further divide two groups, especially in Eagle Rock.",
+     "publicado": "2026-12-06T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7c0ea65ec7",
+   "titular_en": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-06T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
+     "titulo": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
+     "resumen": "An actual opening date has yet to be set, but the train could potentially be in service next spring — presuming it passes a battery of tests and inspections.",
      "publicado": "2026-12-06T11:00+00:00"
     }
    ]
@@ -8596,6 +8624,25 @@
    ]
   },
   {
+   "id": "e846f8e569",
+   "titular_en": "Arellano: I knew Huntington Park's latest scandal was inevitable",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-05T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
+     "titulo": "Arellano: I knew Huntington Park's latest scandal was inevitable",
+     "resumen": "I want to tell political consultant Efren Martinez and City Councilmember-elect Graciela Ortiz how disappointed I am — because they both swore to me that this day would never come.",
+     "publicado": "2026-12-05T11:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "4f08340aa2",
    "titular_en": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead",
    "categoria": "Noticias de los estados",
@@ -8629,25 +8676,6 @@
      "url": "https://www.latimes.com/california/story/2026-12-05/anti-immigrant-crimes-increased-sharply-in-la-county-last-year",
      "titulo": "Anti-immigrant crimes increased sharply in L.A. County last year",
      "resumen": "Hate crimes involving anti-immigrant slurs, such as \"wetback\" and \"go back to your country,\" increased by 75% — the highest level ever.",
-     "publicado": "2026-12-05T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e846f8e569",
-   "titular_en": "Arellano: I knew Huntington Park's latest scandal was inevitable",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-05T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
-     "titulo": "Arellano: I knew Huntington Park's latest scandal was inevitable",
-     "resumen": "I want to tell political consultant Efren Martinez and City Councilmember-elect Graciela Ortiz how disappointed I am — because they both swore to me that this day would never come.",
      "publicado": "2026-12-05T11:00+00:00"
     }
    ]
@@ -9071,25 +9099,6 @@
    ]
   },
   {
-   "id": "f1517c7955",
-   "titular_en": "Rams hit by reality of their injury woes after Chiefs' defense shuts them down in primetime loss",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-04T22:23+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/rams-hit-reality-injury-woes-after-chiefs-defense-138678489",
-     "titulo": "Rams hit by reality of their injury woes after Chiefs' defense shuts them down in primetime loss",
-     "resumen": "Sean McVay and the Los Angeles Rams were able to disguise the true depth of their predicament while they reeled off five straight wins over lesser opponents during the previous six weeks",
-     "publicado": "2026-12-04T22:23+00:00"
-    }
-   ]
-  },
-  {
    "id": "8e9b0c9744",
    "titular_en": "110 House members and 19 senators will not return to their seats in Congress next term",
    "categoria": "Política de EE. UU.",
@@ -9219,25 +9228,6 @@
      "titulo": "Stock Market Today: Stocks Drop on Tech Sector Worries",
      "resumen": "The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.",
      "publicado": "2026-12-04T21:05+00:00"
-    }
-   ]
-  },
-  {
-   "id": "61e5bf4ffa",
-   "titular_en": "Chancellor confirms £1.2bn miners' pension cash move",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T20:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cm4gnvnw4890o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Chancellor confirms £1.2bn miners' pension cash move",
-     "resumen": "Michelle Welsh, Sherwood Forest MP, describes it as \"the last hurdle we needed to overcome\".",
-     "publicado": "2026-12-04T20:51+00:00"
     }
    ]
   },
@@ -9599,25 +9589,6 @@
      "titulo": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
      "resumen": "If you still have holiday shopping to do, the good news is you haven’t missed your chance to score some great deals. NBC’s Vicky Nguyen joins TODAY to share the retailers offering discounts, smart saving strategies, low-cost gift ideas and more.",
      "publicado": "2026-12-04T13:21+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5707ebe510",
-   "titular_en": "Congress Isn’t Done With Jensen Huang",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-04T12:55+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/04/business/dealbook/congress-nvidia-huang-testimony.html",
-     "titulo": "Congress Isn’t Done With Jensen Huang",
-     "resumen": "Lawmakers may haul Nvidia’s chief executive back for more questions about what he and the company knew about its chips being smuggled into China.",
-     "publicado": "2026-12-04T12:55+00:00"
     }
    ]
   },
@@ -10321,6 +10292,44 @@
      "titulo": "College football picks: No. 1 Georgia picked to beat No. 5 Texas again in SEC championship game",
      "resumen": "Six of the 10 Football Bowl Subdivision conference championship games Friday and Saturday will be rematches of regular-season meetings",
      "publicado": "2026-12-02T21:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6a7f61c78",
+   "titular_en": "What made Warren Buffett, the \"Oracle of Omaha,\" a once-in-a-lifetime investor?",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-02T21:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/warren-buffett-investing-strategy/",
+     "titulo": "What made Warren Buffett, the \"Oracle of Omaha,\" a once-in-a-lifetime investor?",
+     "resumen": "Buffett's Berkshire Hathaway returned 20% a year over the past six decades — almost double the S&P 500's performance. Here's how he did it.",
+     "publicado": "2026-12-02T21:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "736060ee07",
+   "titular_en": "Rep. Ayanna Pressley released from hospital after treatment for severe hypertension",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-02T18:58+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/rep-ayanna-pressley-hospitalized-after-debilitating-head-pain-138590366",
+     "titulo": "Rep. Ayanna Pressley released from hospital after treatment for severe hypertension",
+     "resumen": "Democratic congresswoman Ayanna Pressley of Massachusetts has been released from a hospital after being treated for acute severe high blood pressure",
+     "publicado": "2026-12-02T18:58+00:00"
     }
    ]
   }
