@@ -1,13 +1,3 @@
-[
- {
-  "id": "chips-pd-2",
-  "proveedor": "wikimedia",
-  "ref": "File:Installed fab capacity by region.webp",
-  "etiquetas": [
-   "semiconductores",
-   "chips",
-   "fabrica"
-  ],
-  "intentos": 1
- }
-]
+[{"id":"uscis-pd","proveedor":"wikimedia_busqueda","ref":"USCIS United States Citizenship and Immigration Services office","n":6,"etiquetas":["uscis","inmigracion"]},
+{"id":"eoir-pd","proveedor":"wikimedia_busqueda","ref":"immigration court Department of Justice United States","n":6,"etiquetas":["corte","inmigracion","eoir"]},
+{"id":"greencard-pd","proveedor":"wikimedia_busqueda","ref":"United States permanent resident card","n":5,"etiquetas":["uscis","tarjeta","inmigracion"]}]
