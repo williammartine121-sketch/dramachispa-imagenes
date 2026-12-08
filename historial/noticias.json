@@ -820,5 +820,76 @@
   "evergreen": null,
   "buffer_id": "6b17e804f8ddceb224c82507",
   "programada": "2026-12-08T10:58:00-06:00"
+ },
+ {
+  "fecha": "2026-12-08T07:21-06:00",
+  "titular": "Trump inicia la ampliación de TSMC en Arizona, según la Casa Blanca",
+  "fuentes": [
+   "https://www.whitehouse.gov/releases/2026/12/president-trump-delivers-historic-investment-in-american-technological-dominance-227b/"
+  ],
+  "foto": "fotos/phoenix-pd-1.jpg",
+  "variante": 1,
+  "categoria": "Trump y la Casa Blanca",
+  "evergreen": null,
+  "buffer_id": "6b1804660e7fb9834d403748",
+  "programada": "2026-12-08T17:46:00Z"
+ },
+ {
+  "fecha": "2026-12-08T07:21-06:00",
+  "titular": "Pearl Harbor cumple 85 años y muere uno de sus sobrevivientes",
+  "fuentes": [
+   "https://www.cbsnews.com/video/marking-attack-pearl-harbor-85-years-later/",
+   "https://www.washingtonpost.com/obituaries/2026/12/05/he-survived-pearl-harbor-later-rescued-four-sailors/",
+   "https://www.whitehouse.gov/ (proclama National Pearl Harbor Remembrance Day 2026)"
+  ],
+  "foto": "fotos/pearl-wm-1.jpg",
+  "variante": 2,
+  "categoria": "Seguridad y justicia",
+  "evergreen": null,
+  "buffer_id": "6b18046637d5e8c5125be37e",
+  "programada": "2026-12-08T18:34:00Z"
+ },
+ {
+  "fecha": "2026-12-08T07:21-06:00",
+  "titular": "Qué pasó con la ciudadanía por nacimiento tras el fallo de la Corte Suprema",
+  "fuentes": [
+   "https://www.npr.org/2026/06/30/nx-s1-5839358/birthright-citizenship-decision-scotus",
+   "https://whyy.org/articles/supreme-court-upholds-birthright-citizenship/",
+   "https://www.mprnews.org/story/2026/06/30/supreme-court-upholds-birthright-citizenship-rejecting-trumps-proposed-limits",
+   "https://abc7news.com/19419801/",
+   "https://news.bloomberglaw.com/immigration/supreme-court-strikes-down-trumps-birthright-citizenship-curbs"
+  ],
+  "foto": "fotos/scotus-pd-6.jpg",
+  "variante": 3,
+  "categoria": "Leyes y reformas migratorias",
+  "evergreen": "birthright-2026-06-30",
+  "buffer_id": "6b1804670e7fb9834d4037ef",
+  "programada": "2026-12-08T19:22:00Z"
+ },
+ {
+  "fecha": "2026-12-08T07:21-06:00",
+  "titular": "Si tocan tu puerta: no tienes que abrir sin una orden de un juez",
+  "fuentes": [
+   "https://www.aclu.org/know-your-rights/immigrants-rights"
+  ],
+  "foto": "fotos/ice-arresto-archivo.jpg",
+  "variante": 4,
+  "categoria": "Comunidad latina",
+  "evergreen": "derechos-puerta",
+  "buffer_id": "6b1804680e7fb9834d40393d",
+  "programada": "2026-12-08T20:10:00Z"
+ },
+ {
+  "fecha": "2026-12-08T07:21-06:00",
+  "titular": "Cómo ubicar a una persona detenida por ICE",
+  "fuentes": [
+   "https://locator.ice.gov/"
+  ],
+  "foto": "fotos/ice-operativo-texas.jpg",
+  "variante": 1,
+  "categoria": "ICE y deportaciones",
+  "evergreen": "ice-localizador",
+  "buffer_id": "6b180468399772a3f09f31d9",
+  "programada": "2026-12-08T20:58:00Z"
  }
 ]
