@@ -1,13 +1,191 @@
 {
- "generado": "2026-12-08T13:16+00:00",
+ "generado": "2026-12-08T17:16+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 130,
+ "verificadas": 135,
  "noticias": [
   {
+   "id": "8912367540",
+   "titular_en": "James Taylor's Massachusetts home destroyed by fire",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T16:28+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/GMA/Culture/singer-james-taylors-massachusetts-home-destroyed-fire/story?id=138755547",
+     "titulo": "James Taylor's Massachusetts home destroyed by fire",
+     "resumen": "The cause and origin of the fire are under investigation, officials said.",
+     "publicado": "2026-12-08T16:28+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/us/james-taylor-house-fire.html",
+     "titulo": "House of Singer James Taylor Destroyed by Fire in Massachusetts",
+     "resumen": "The Berkshires mansion was a complete loss, the authorities said. The singer, reared in North Carolina, has deep ties in the area.",
+     "publicado": "2026-12-08T16:32+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/james-taylor-massachusetts-house-fire/",
+     "titulo": "James Taylor's Massachusetts home suffers \"catastrophic damage\" in fire",
+     "resumen": "The Massachusetts home belonging to singer James Taylor was destroyed by fire late Monday night.",
+     "publicado": "2026-12-08T16:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb73433af6",
+   "titular_en": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T14:06+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "SEC",
+     "grupo": "sec",
+     "tipo": "oficial",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
+     "titulo": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
+     "resumen": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
+     "publicado": "2026-12-08T14:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cc9cb80ee0",
+   "titular_en": "Microsoft president warns AI is 'slipping beyond our control'",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T13:44+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253",
+     "titulo": "Microsoft president warns AI is 'slipping beyond our control'",
+     "resumen": "The Microsoft president warns that AI companies cannot be left to regulate themselves.",
+     "publicado": "2026-12-08T13:44+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/technology/2026/dec/08/microsoft-calls-for-ai-safety-laws-brad-smith",
+     "titulo": "Microsoft calls for urgent safety laws as it says AI is ‘slipping beyond our control’",
+     "resumen": "Tech company wants US Congress to pass sweeping laws by July 2027, saying ‘bold action’ needed to protect public AI is “veering off course” and “slipping beyond our control”, Microsoft has said, as it called on the US Congress to quickly pass sweeping AI safety laws by July 2027. The $3.4tn US tech company, which is one of the biggest investors in OpenAI and Anthropic and operates vast datacentres underpinning global",
+     "publicado": "2026-12-08T14:22+00:00"
+    },
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c5vg2zxnz743o?at_medium=RSS&at_campaign=rss",
+     "titulo": "World on borrowed time with AI safety, Microsoft warns",
+     "resumen": "Microsoft president Brad Smith says the world should not wait for \"something truly catastrophic\" before acting.",
+     "publicado": "2026-12-08T16:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "609ca8f1b2",
+   "titular_en": "Major Economic Indicators Latest Numbers",
+   "categoria": "Empleo",
+   "primera_publicacion": "2026-12-08T13:30+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "Oficina de Estadísticas Laborales (BLS)",
+     "grupo": "bls",
+     "tipo": "oficial",
+     "url": "https://www.bls.gov/bls/",
+     "titulo": "Major Economic Indicators Latest Numbers",
+     "resumen": "Consumer Price Index (CPI): +0.4% in Oct 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr ",
+     "publicado": "2026-12-08T13:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7a25dfa8d2",
+   "titular_en": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T13:19+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297",
+     "titulo": "Rep. Alexandria Ocasio-Cortez says she’s running for Senate, forgoing a presidential run",
+     "resumen": "Rep. Alexandria Ocasio-Cortez, D-N.Y., announced Tuesday she will run for Senate in 2028 to succeed Sen. Chuck Schumer, D-N.Y., two days after the longtime Democratic leader announced he won’t seek re-election.",
+     "publicado": "2026-12-08T13:19+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/",
+     "titulo": "AOC announces Senate run for Schumer’s seat, forgoing 2028 presidential run",
+     "resumen": "Rep. Alexandria Ocasio-Cortez of New York has been a leader among the Democrats’ young, progressive stars.",
+     "publicado": "2026-12-08T14:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b75bee7d6a",
+   "titular_en": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-08T12:10+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "SEC",
+     "grupo": "sec",
+     "tipo": "oficial",
+     "url": "https://www.sec.gov/newsroom/press-releases/2026-125-sec-charges-26-individuals-8-foreign-us-based-entities-ongoing-cross-border-effort-protect-american",
+     "titulo": "SEC Charges 26 Individuals and 8 Foreign and U.S.-based Entities in Ongoing Cross-Border Effort to Protect American Investors and Markets",
+     "resumen": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
+     "publicado": "2026-12-08T12:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f112c15d78",
+   "titular_en": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-08T12:00+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "Departamento de Justicia",
+     "grupo": "doj",
+     "tipo": "oficial",
+     "url": "https://www.justice.gov/opa/pr/three-defendants-charged-superseding-indictment-conspiring-divert-us-technology-china",
+     "titulo": "Three Defendants Charged in Superseding Indictment with Conspiring to Divert U.S. Technology to China",
+     "resumen": "A superseding indictment was unsealed today charging Shuwei “Sam” Shao for conspiring with Yih-Shyan “Wally” Liaw, Ruei-Tsang “Steven” Chang, and others to divert high-performance computer servers integrating sophisticated Nvidia technology to China, in violation of U.S. export controls laws. Liaw and Chang were previously charged in the Southern District of New York in March 2026 in United States v. Liaw, et al . , ",
+     "publicado": "2026-12-08T12:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "5d4859d373",
-   "titular_en": "German state elects first far-right premier since World War II",
+   "titular_en": "Far right takes power in a German state for first time since World War II",
    "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-08T10:57+00:00",
    "nivel": "2_fuentes",
@@ -18,8 +196,8 @@
      "grupo": "nbc",
      "tipo": "medio",
      "url": "https://www.nbcnews.com/world/germany/alternative-for-germany-afd-win-far-right-state-government-wwii-rcna613455",
-     "titulo": "German state elects first far-right premier since World War II",
-     "resumen": "The dissenting voice of a Holocaust survivor rang out Tuesday as lawmakers in the state of Saxony-Anhalt voted to elect a Alternative for Germany politician to run the region, the first time the far right would hold this position since World War II.",
+     "titulo": "Far right takes power in a German state for first time since World War II",
+     "resumen": "A far-right politician will lead a German state for the first time since World War II after he was voted in by lawmakers in Saxony-Anhalt on Tuesday.",
      "publicado": "2026-12-08T10:57+00:00"
     },
     {
@@ -28,7 +206,7 @@
      "tipo": "medio",
      "url": "https://www.npr.org/2026/12/08/g-s1-158050/germany-far-right-party",
      "titulo": "A far-right party will lead a German state for the first time since the Nazi era",
-     "resumen": "A far-right government will lead a German state for the first time since World War II. Regional lawmakers voted the Alternative for Germany party's candidate to be the governor of Saxony-Anhalt.",
+     "resumen": "A far-right leader will head a German state for the first time since World War II. The Alternative for Germany's Ulrich Siegmund won as governor of Saxony-Anhalt. Germany's chancellor called it \"a profound turning point.\"",
      "publicado": "2026-12-08T12:29+00:00"
     }
    ]
@@ -57,7 +235,44 @@
      "url": "https://www.theguardian.com/science/2026/dec/08/new-york-times-sues-elon-musks-ai-company-for-copyright-infringement",
      "titulo": "New York Times sues Elon Musk’s AI company for copyright infringement",
      "resumen": "Lawsuit against SpaceXSI seeks billions in damages and claims Grok chatbot ‘recites Times content verbatim’ The New York Times has sued Elon Musk’s ⁠artificial intelligence company, claiming it misused millions ⁠of the ​news organisation’s articles without permission to train its Grok chatbot. The lawsuit filed in San Francisco’s federal court on Monday requests billions of dollars in damages, claiming SpaceX Super I",
-     "publicado": "2026-12-08T11:01+00:00"
+     "publicado": "2026-12-08T14:52+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2026/12/08/ny-times-sues-ai-unit-musks-spacex-over-alleged-copyright-violations/",
+     "titulo": "N.Y. Times sues AI unit at Musk’s SpaceX over alleged copyright violations",
+     "resumen": "The newspaper has been locked in a separate copyright battle with OpenAI and Microsoft since 2023.",
+     "publicado": "2026-12-08T15:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5919a9b3ce",
+   "titular_en": "Utah prosecutors say they won’t retry a man who spent decades on death row for murder",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T03:46+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/utah-prosecutors-wont-retry-man-spent-decades-death-138740973",
+     "titulo": "Utah prosecutors say they won’t retry a man who spent decades on death row for murder",
+     "resumen": "A 71-year-old man who spent decades on death row for a 1985 killing will likely not be retried",
+     "publicado": "2026-12-08T03:46+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/utah-prosecutors-wont-retry-douglas-carter-decades-death-row/",
+     "titulo": "Utah prosecutors won't retry man who spent decades on death row",
+     "resumen": "A 71-year-old man who spent decades on death row for a 1985 killing will likely not be retried.",
+     "publicado": "2026-12-08T13:50+00:00"
     }
    ]
   },
@@ -86,6 +301,34 @@
      "titulo": "What counts as a measles death? US group says state officials should make the call",
      "resumen": "Some experts have wondered if CDC has kept lower tally at the behest of Trump’s health secretary, Robert F Kennedy Jr An organization of US disease trackers weighed in on Monday on the controversy over what counts as a measles death, providing a definition and saying state health officials should make the call. The Council of State and Territorial Epidemiologists (CSTE)’s definition may finally settle the question of",
      "publicado": "2026-12-08T13:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "160dcb7862",
+   "titular_en": "Man Sentenced for Igniting 2024 Park Fire, One of California’s Largest Blazes",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-07T22:33+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stout.html",
+     "titulo": "Man Sentenced for Igniting 2024 Park Fire, One of California’s Largest Blazes",
+     "resumen": "The district attorney in Butte County said the man’s “extreme recklessness and prior horrible record demanded the most severe penalty to bring justice to those who lost everything.”",
+     "publicado": "2026-12-07T22:33+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/california-man-park-fire-sentenced-arson",
+     "titulo": "California man sentenced to more than 30 years in prison for starting one of state’s largest wildfires",
+     "resumen": "Ronnie Dean Stout, reportedly frustrated with his broken down vehicle, pushed it over a ridge in flames A man who started one of California ’s largest wildfires when he got frustrated with his broken down vehicle and pushed it over a ridge in flames must serve more than three decades in prison, a judge has ruled. Ronnie Dean Stout was convicted of intentional arson in July for the 2024 Park fire that torched almost 4",
+     "publicado": "2026-12-08T14:35+00:00"
     }
    ]
   },
@@ -179,15 +422,6 @@
      "titulo": "Nasa publishes first images of the Universe from new space telescope",
      "resumen": "Take a look at the first photos captured by Nasa's super-powerful Nancy Grace Roman telescope of our Universe.",
      "publicado": "2026-12-07T21:42+00:00"
-    },
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6062505/nasa-roman-space-telescope-first-seven-images-cosmos",
-     "titulo": "First images from NASA's Roman Space Telescope capture the universe like never before",
-     "resumen": "NASA has released the first images from its Nancy Grace Roman Space Telescope during the American Geophysical Union annual meeting on Monday.",
-     "publicado": "2026-12-07T21:57+00:00"
     },
     {
      "medio": "CBS News",
@@ -323,34 +557,6 @@
    ]
   },
   {
-   "id": "395308e926",
-   "titular_en": "WATCH: Contemporary, stained-glass windows unveiled at Notre Dame",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T15:12+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/138722714/",
-     "titulo": "WATCH: Contemporary, stained-glass windows unveiled at Notre Dame",
-     "resumen": "The windows are the latest milestone of the famous cathedral's restoration since the 2019 massive fire. ABC News' Tom Soufi Burridge reports.",
-     "publicado": "2026-12-07T15:12+00:00"
-    },
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/world/france/notre-dame-unveils-vivid-modern-stained-glass-windows-heritage-fight-rcna613451",
-     "titulo": "Notre Dame unveils vivid stained-glass windows after heritage fight",
-     "resumen": "The purples, reds, yellows and other colors are as vivid as the rainbow as they join other windows in Notre Dame Cathedral.",
-     "publicado": "2026-12-08T08:34+00:00"
-    }
-   ]
-  },
-  {
    "id": "1b89eeee62",
    "titular_en": "‘The Odyssey’ Leads Golden Globe Nominations",
    "categoria": "Economía, ayudas e impuestos",
@@ -375,15 +581,6 @@
      "titulo": "The Odyssey leads Golden Globe nominations as Hollywood awards race kicks off",
      "resumen": "Zendaya, Anne Hathaway and Robert Pattinson are among the stars nominated for acting awards.",
      "publicado": "2026-12-07T15:58+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/unpacking-golden-globe-nominations-odyssey-leads-nods/",
-     "titulo": "Unpacking the Golden Globe nominations as \"The Odyssey\" leads with 9",
-     "resumen": "\"The Odyssey\" led this year's Golden Globe nominations with nine nods, including Best Drama. Also up for the award are \"All of a Sudden,\" \"Club Kid,\" \"Fjord,\" \"La Bola Negra\" and \"Possible Love.\" Clayton Davis, the chief awards editor at Variety, joins \"The Daily Report\" to discuss.",
-     "publicado": "2026-12-08T02:42+00:00"
     }
    ]
   },
@@ -453,7 +650,7 @@
    ]
   },
   {
-   "id": "dbec565819",
+   "id": "cb18b5d4be",
    "titular_en": "New York Times Co. to Buy Letterboxd for $330 Million",
    "categoria": "Economía, ayudas e impuestos",
    "primera_publicacion": "2026-12-07T14:26+00:00",
@@ -464,7 +661,7 @@
      "medio": "The New York Times",
      "grupo": "nyt",
      "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/07/business/new-york-times-letterboxd-330-million.html",
+     "url": "https://www.nytimes.com/2026/12/07/business/media/new-york-times-letterboxd-330-million.html",
      "titulo": "New York Times Co. to Buy Letterboxd for $330 Million",
      "resumen": "The Times said the platform would remain free for the millions of movie lovers who use it to share film reviews and recommendations.",
      "publicado": "2026-12-07T14:26+00:00"
@@ -514,6 +711,15 @@
      "titulo": "Trump celebrates Kennedy Center Honors that was moved across town",
      "resumen": "President Donald Trump was in the audience Monday to help celebrate five recipients of the 49th annual Kennedy Center Honors, held at Capital One Arena in Washington.",
      "publicado": "2026-12-08T08:04+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/style/melania-trump-gold-pantsuit-kennedy-center-honors.html",
+     "titulo": "Melania Trump Goes for Gold at the Kennedy Center Honors",
+     "resumen": "The first lady wore an unexpected shade to the Kennedy Center Honors.",
+     "publicado": "2026-12-08T14:44+00:00"
     }
    ]
   },
@@ -1048,34 +1254,6 @@
    ]
   },
   {
-   "id": "d0f7e007a2",
-   "titular_en": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-06T19:00+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/06/chuck-schumer-sidesteps-naming-preferred-successor-lead-senate-democrats/",
-     "titulo": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats",
-     "resumen": "The Senate Democratic leader's decision to retire in two years is likely to open the role to a wide field of contenders for the first time in decades.",
-     "publicado": "2026-12-06T19:00+00:00"
-    },
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/congress/chuck-schumer-lays-legislative-agenda-ahead-democratic-control-senate-rcna613427",
-     "titulo": "Chuck Schumer lays out legislative agenda for Senate Democrats",
-     "resumen": "The incoming majority leader cautioned he did not want to “overpromise,” saying he was skeptical Trump would go along with many of Democrats’ proposals.",
-     "publicado": "2026-12-08T02:31+00:00"
-    }
-   ]
-  },
-  {
    "id": "8fddb83a77",
    "titular_en": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
    "categoria": "Noticias de los estados",
@@ -1100,34 +1278,6 @@
      "titulo": "A skyscraper in Saudi Arabia’s capital is hit in attack claimed by Iran-backed Houthis",
      "resumen": "DOHA, Qatar — A skyscraper in Saudi Arabia’s capital was hit Sunday by Iran-backed Houthis based in neighboring Yemen, in the latest high-profile attack by the rebels in the most recent front in the Iran war.",
      "publicado": "2026-12-06T17:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d9fddf0744",
-   "titular_en": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-06T15:10+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
-     "titulo": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
-     "resumen": "Attorney General Todd Blanche said he did not believe “based on watching the hearing” that Nvidia CEO Jensen Huang or the company had broken any laws.",
-     "publicado": "2026-12-06T15:10+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/06/doj-has-no-evidence-that-nvidia-or-jensen-huang-broke-law-blanche-says/",
-     "titulo": "DOJ has no evidence that Nvidia or Jensen Huang broke the law, Blanche says",
-     "resumen": "The attorney general's assertion comes days after Huang faced a bipartisan grilling in the Senate over an affair with an executive who national security experts allege is a Chinese spy.",
-     "publicado": "2026-12-06T16:58+00:00"
     }
    ]
   },
@@ -1723,25 +1873,6 @@
      "titulo": "U.S. labor market unexpectedly shed 6,000 jobs in November",
      "resumen": "The latest jobs report signals that employers may be starting to hit the brakes on hiring as they grapple with elevated interest rates and inflation.",
      "publicado": "2026-12-04T18:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "609ca8f1b2",
-   "titular_en": "Major Economic Indicators Latest Numbers",
-   "categoria": "Empleo",
-   "primera_publicacion": "2026-12-04T13:31+00:00",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "Oficina de Estadísticas Laborales (BLS)",
-     "grupo": "bls",
-     "tipo": "oficial",
-     "url": "https://www.bls.gov/bls/",
-     "titulo": "Major Economic Indicators Latest Numbers",
-     "resumen": "Consumer Price Index (CPI): +0.4% in Oct 2026 News Release Historical Data Unemployment Rate: 4.0% in Nov 2026 News Release Historical Data Payroll Employment: -6,000(p) in Nov 2026 News Release Historical Data Average Hourly Earnings: +$0.08(p) in Nov 2026 News Release Historical Data Producer Price Index - Final Demand: +0.3%(p) in Oct 2026 News Release Historical Data Employment Cost Index (ECI): +0.8% in 3rd Qtr ",
-     "publicado": "2026-12-04T13:31+00:00"
     }
    ]
   },
@@ -2355,33 +2486,6 @@
      "titulo": "Supreme Court weighs laws for runaway youth",
      "resumen": "The Supreme Court is weighing whether parents in Washington can challenge the state's new laws for notification for runaway youth.",
      "publicado": "2026-12-07T18:00+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/07/supreme-court-trans-youth-washington",
-     "titulo": "US supreme court weighs challenge to trans youth protection law",
-     "resumen": "Supreme court hears arguments in case dealing with a Washington state law, trans youth and parental rights The supreme court heard arguments on Monday in a case that deals with transgender youth and parental rights, issues that have been increasingly scrutinized in courts and public policy. At issue is whether a group of parents and organizations have the legal right to sue over a 2023 Washington state law intended t",
-     "publicado": "2026-12-07T18:07+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/",
-     "titulo": "Supreme Court wrestles with parents’ right to challenge law involving runaway trans minors",
-     "resumen": "Justices seemed divided on how to move forward on the case, even though the conservative majority has in recent years sympathized with arguments that expanded parental rights.",
-     "publicado": "2026-12-07T21:59+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/08/us/politics/supreme-court-arizona-voter-registration.html",
-     "titulo": "Supreme Court to Hear Challenge to Arizona Voter Registration Laws",
-     "resumen": "The justices will consider whether federal law prohibits state voter I.D. rules and efforts to purge its voter rolls in the weeks before an election.",
-     "publicado": "2026-12-08T10:03+00:00"
     }
    ]
   },
@@ -3268,10 +3372,29 @@
    ]
   },
   {
+   "id": "bbc82080d6",
+   "titular_en": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T17:10+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cm3wg2131z7yo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Executive linked to Megaspeed charged with conspiring to divert Nvidia chips to China",
+     "resumen": "Megaspeed is a Singaporean firm at the heart of the ongoing scandal surrounding Nvidia.",
+     "publicado": "2026-12-08T17:10+00:00"
+    }
+   ]
+  },
+  {
    "id": "f94cbfed6c",
    "titular_en": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
    "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-08T13:06+00:00",
+   "primera_publicacion": "2026-12-08T17:08+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
@@ -3281,8 +3404,1205 @@
      "tipo": "medio",
      "url": "https://www.nytimes.com/2026/12/07/us/politics/nsa-encryption-ai.html",
      "titulo": "A.I. May Threaten Vital Tool for Digital Security, N.S.A. Fears",
-     "resumen": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet has incited alarm within the Trump administration.",
-     "publicado": "2026-12-08T13:06+00:00"
+     "resumen": "Recent discoveries by Anthropic and OpenAI in a common encryption standard on the internet have incited alarm within the Trump administration.",
+     "publicado": "2026-12-08T17:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "49ea49ddd1",
+   "titular_en": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T17:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/business/iran-attack-qatar-lng.html",
+     "titulo": "Attack on Qatari Gas Tanker Raises Fresh Alarms Over Risks in Gulf",
+     "resumen": "Qatar condemned Iran for the attack, which analysts fear could set back recent increases in the flow of liquefied natural gas from the Persian Gulf.",
+     "publicado": "2026-12-08T17:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c982634b21",
+   "titular_en": "Suspected killer caught with \"blood on his hands,\" DHS says",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-08T17:05+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/omaha-murder-childcare-worker-lauren-becker-terry-kanmacher/",
+     "titulo": "Suspected killer caught with \"blood on his hands,\" DHS says",
+     "resumen": "Terry Kanmacher was arrested at Minneapolis-St. Paul International Airport while attempting to return to France just hours after the murder in Omaha, according to law enforcement.",
+     "publicado": "2026-12-08T17:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "633d8d1028",
+   "titular_en": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-08T17:05+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/megaspeed-nvidia-ai-chips-servers-china.html",
+     "titulo": "U.S. Accuses Megaspeed of Illegally Diverting Nvidia Technology to China",
+     "resumen": "An indictment of an executive who worked on Megaspeed’s behalf is the first criminal charge since revelations of Nvidia’s chief executive’s affair with a woman suspected of being a Chinese intelligence asset.",
+     "publicado": "2026-12-08T17:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d1a6e7ac82",
+   "titular_en": "Cotton presses Bessent on data center loophole for Chinese firms",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T17:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/tom-cotton-us-data-centers-scott-bessent-china/",
+     "titulo": "Cotton presses Bessent on data center loophole for Chinese firms",
+     "resumen": "\"The location of a data center should not determine whether safeguards on advanced American technology apply,\" Sen. Tom Cotton wrote in a letter to Treasury Secretary Scott Bessent.",
+     "publicado": "2026-12-08T17:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c8d70b5415",
+   "titular_en": "Ocasio-Cortez’s Senate decision threatens to fracture progressive path to presidency",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T16:57+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/08/ocasio-cortezs-senate-decision-threatens-fracture-progressive-path-presidency/",
+     "titulo": "Ocasio-Cortez’s Senate decision threatens to fracture progressive path to presidency",
+     "resumen": "Rep. Alexandria Ocasio-Cortez (New York) was seen as a potential consensus candidate for progressives, if she ran in 2028.",
+     "publicado": "2026-12-08T16:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e47001f02b",
+   "titular_en": "Mamdani proposes tax hikes for NYC residents making more than $1 million",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T16:50+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/08/mamdani-proposes-tax-hikes-nyc-residents-making-more-than-1-million/",
+     "titulo": "Mamdani proposes tax hikes for NYC residents making more than $1 million",
+     "resumen": "The mayor said it’s “time to tax the rich” as he pushes to fund free child care and other government services.",
+     "publicado": "2026-12-08T16:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a63571b4bb",
+   "titular_en": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T16:48+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/us-sanctions-global-network-helped-transport-iranian-oil-138754461",
+     "titulo": "US sanctions global network it says helped transport Iranian oil in latest economic pressure tactic",
+     "resumen": "Treasury Secretary Scott Bessent has announced that a global network of so-called illicit shipping facilitators is the latest target of the Trump administration’s monthslong economic campaign against Iran",
+     "publicado": "2026-12-08T16:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ac07625ada",
+   "titular_en": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T16:47+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/fed-rate-hike-december-2026-economists-2027/",
+     "titulo": "Is the Federal Reserve likely to raise interest rates on Wednesday?",
+     "resumen": "With U.S. inflation remaining well above the Fed's annual 2% target, more interest-rate hikes could be in store next year, according to economists.",
+     "publicado": "2026-12-08T16:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a39d1aa0a",
+   "titular_en": "Here’s the latest.",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T16:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
+     "titulo": "Here’s the latest.",
+     "resumen": "",
+     "publicado": "2026-12-08T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a39d1aa0a",
+   "titular_en": "Here’s the latest.",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T16:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-the-latest",
+     "titulo": "Here’s the latest.",
+     "resumen": "",
+     "publicado": "2026-12-08T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f69efffc27",
+   "titular_en": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-08T16:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/frank-miller-creator-batman-dark-knight-returns-sin-city-dies-69-rcna613522",
+     "titulo": "Frank Miller, creator of ‘Batman: The Dark Knight Returns’ and ‘Sin City,’ dies at 69",
+     "resumen": "Frank Miller, the mind behind some of the most influential comic books in pop culture history, died Sunday in New York City, according to his family.",
+     "publicado": "2026-12-08T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7cb49a5a8b",
+   "titular_en": "Post voluntarily recalls 22 cereal products due to potential choking hazard",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T16:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/GMA/Food/post-voluntarily-recalls-22-cereal-products-due-potential/story?id=138749592",
+     "titulo": "Post voluntarily recalls 22 cereal products due to potential choking hazard",
+     "resumen": "Post Consumer Brands has issued a voluntary recall of 22 cereal products sold across the U.S. and Puerto Rico.",
+     "publicado": "2026-12-08T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a55ec0276f",
+   "titular_en": "Russia targeting U.K. banks could impact Americans, experts warn",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T16:41+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-war-target-london-finance-impact-americans/",
+     "titulo": "Russia targeting U.K. banks could impact Americans, experts warn",
+     "resumen": "Ukraine says Russia will target London as a global financial hub. Experts tell CBS News it already is, and it could impact \"ordinary American citizens.\"",
+     "publicado": "2026-12-08T16:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1cdd8b39fc",
+   "titular_en": "WATCH: Dolly Parton’s musical receives standing ovation on Broadway",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T16:36+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/138752779/",
+     "titulo": "WATCH: Dolly Parton’s musical receives standing ovation on Broadway",
+     "resumen": "The stars of “Dolly Parton: The Musical” celebrated the show’s preview opening night in New York City ahead of its official opening on Jan. 19.",
+     "publicado": "2026-12-08T16:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dd5412095f",
+   "titular_en": "Amazon is having a secret sale on toys: Shop Disney, Squishies and more",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T16:32+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/select/shopping/amazon-toy-sale-disney-echo-deal-of-the-day-2026-rcna613514",
+     "titulo": "Amazon is having a secret sale on toys: Shop Disney, Squishies and more",
+     "resumen": "Amazon is quietly running a toy sale with up to 40% off Disney toys, squishy craft kits, Echo Dot Kids and more. Shop our favorite deals before the holidays.",
+     "publicado": "2026-12-08T16:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e6d6ec35ac",
+   "titular_en": "Trump rule allows private equity, crypto into 401(k)s, in victory for Wall Street",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T16:31+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2026/12/08/critics-say-products-often-lack-transparency-are-riskier/",
+     "titulo": "Trump rule allows private equity, crypto into 401(k)s, in victory for Wall Street",
+     "resumen": "The rule comes at a moment of mounting losses for investors in private markets, highlighting the potential perils of such investments.",
+     "publicado": "2026-12-08T16:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c6f102c38f",
+   "titular_en": "Jie Cai \"Jacky\" Liang case provokes anguish, safety concerns for Asian Americans in NYC",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-08T16:10+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/jie-cai-jacky-liang-case-provokes-anguish-safety-concerns-for-asian-americans-in-nyc/",
+     "titulo": "Jie Cai \"Jacky\" Liang case provokes anguish, safety concerns for Asian Americans in NYC",
+     "resumen": "Asian American communities around the U.S. are calling for justice after Chinese immigrant Jie Cai \"Jacky\" Liang died following his brutal beating on a New York City subway platform. Asian Wave Alliance President Yiatin Chu shares her thoughts.",
+     "publicado": "2026-12-08T16:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "61567f8be2",
+   "titular_en": "How to stay healthy during cold and flu season as mystery illness strikes Americans",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T16:04+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/how-to-stay-healthy-during-cold-and-flu-season/",
+     "titulo": "How to stay healthy during cold and flu season as mystery illness strikes Americans",
+     "resumen": "Dr. Amesh Adalja shares his tips to stay healthy as various respiratory pathogens circulate.",
+     "publicado": "2026-12-08T16:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "25dd2bdfa6",
+   "titular_en": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T16:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
+     "titulo": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
+     "resumen": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
+     "publicado": "2026-12-08T16:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "70df2a00e4",
+   "titular_en": "How kids are spending their money",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T16:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/how-kids-are-spending-their-money/",
+     "titulo": "How kids are spending their money",
+     "resumen": "Greenlight CEO Tim Sheehan shares how kids in the U.S. save and spend their money.",
+     "publicado": "2026-12-08T16:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f24fc5dffc",
+   "titular_en": "The challenge to Arizona’s law must grapple with a 2013 precedent.",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-08T15:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/the-challenge-to-arizonas-law-must-grapple-with-a-2013-precedent",
+     "titulo": "The challenge to Arizona’s law must grapple with a 2013 precedent.",
+     "resumen": "The decision, from a more liberal court, was a lopsided rejection of the state’s approach to requiring proof of citizenship.",
+     "publicado": "2026-12-08T15:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ef704f3678",
+   "titular_en": "US supreme court weighs last-minute voter purges of suspected non-citizens",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-08T15:56+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
+     "titulo": "US supreme court weighs last-minute voter purges of suspected non-citizens",
+     "resumen": "If court allows Arizona law to go into effect, it would pave way for states to conduct error-prone purges of voters Supreme court – live updates The US supreme court is hearing a case Tuesday that could make it easier for states to kick people it suspects of being non-citizens off the voter rolls on the eve of an election. Republican National Committee v Mi Familia Vota deals with a challenge by the Democratic Nation",
+     "publicado": "2026-12-08T15:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6456b8d5df",
+   "titular_en": "California jury awards man $21.1m in In-N-Out disability discrimination case",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T15:51+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/in-n-out-california-disability-discrimination",
+     "titulo": "California jury awards man $21.1m in In-N-Out disability discrimination case",
+     "resumen": "‘We respectfully disagree with the jury’s verdict and will appeal,’ the company’s chief legal and business officer says A southern California jury has awarded $21.1m to a disabled man who applied for a job at In-N-Out after finding the hamburger chain discriminated against him because of his disability. The jury in San Bernardino county on Friday awarded Jonathan Williams $1.1m in damages for past and future emotiona",
+     "publicado": "2026-12-08T15:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4353b0978b",
+   "titular_en": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T15:48+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/08/g-s1-156810/ebola-death-burial-democratic-republic-of-congo",
+     "titulo": "A 27-year-old died of Ebola. In the chaotic aftermath, nothing seemed to go right",
+     "resumen": "The burial team arrives. But there is no coffin. The response to an Ebola death in the Democratic Republic of Congo tests people's patience.",
+     "publicado": "2026-12-08T15:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "88a49f6215",
+   "titular_en": "Call to speed up botched insulation repairs over fears it could take 10 years",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T15:47+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c699ekxd7kpzo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Call to speed up botched insulation repairs over fears it could take 10 years",
+     "resumen": "Just 2,227 properties have had repair works completed since the government launched a remediation programme last year.",
+     "publicado": "2026-12-08T15:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e60a986a5e",
+   "titular_en": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T15:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
+     "titulo": "FTSE 100 hits new all-time high; US trade deficit widens – as it happened",
+     "resumen": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling",
+     "publicado": "2026-12-08T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "af070b7f95",
+   "titular_en": "Millions nationwide likely don’t have proof of citizenship readily available.",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-08T15:43+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/millions-nationwide-likely-dont-have-proof-of-citizenship-readily-available",
+     "titulo": "Millions nationwide likely don’t have proof of citizenship readily available.",
+     "resumen": "",
+     "publicado": "2026-12-08T15:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c001df9f9a",
+   "titular_en": "A Grown-Up Gift for Yourself This Season: Kids’ Meals With a Side of Merch",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T15:28+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
+     "titulo": "A Grown-Up Gift for Yourself This Season: Kids’ Meals With a Side of Merch",
+     "resumen": "“Home Alone” socks. “Peanuts” and “Frosty” beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with adults.",
+     "publicado": "2026-12-08T15:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "507535c770",
+   "titular_en": "He decided to go back to college and wrestle at 45. Here's why.",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T15:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/he-decided-to-go-back-to-college-and-wrestle-at-45-heres-why/",
+     "titulo": "He decided to go back to college and wrestle at 45. Here's why.",
+     "resumen": "On a special Tuesday installment of Beg-Knows America, David Begnaud meets Brian Swinehart, who decided at 45 years old to return to college and fulfill his dream of being a wrestler.",
+     "publicado": "2026-12-08T15:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cfe0ec6f7b",
+   "titular_en": "U.S. fails to monitor deportees languishing in ‘third countries,’ report says",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-08T15:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/08/us-fails-monitor-deportees-languishing-third-countries-report-says/",
+     "titulo": "U.S. fails to monitor deportees languishing in ‘third countries,’ report says",
+     "resumen": "Senate Democrats say the Trump administration has failed to conduct oversight of a program to deport migrants to nations where they have no connections.",
+     "publicado": "2026-12-08T15:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "391d00da11",
+   "titular_en": "Coast Guard conducts over 10 cruise ship medevacs in past 60 days",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T15:13+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/coast-guard-cruise-ship-medical-evacuations/",
+     "titulo": "Coast Guard conducts over 10 cruise ship medevacs in past 60 days",
+     "resumen": "Medical evacuations from cruise ships can be dangerous for both Coast Guard officers and passengers, an official said.",
+     "publicado": "2026-12-08T15:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e604cfe561",
+   "titular_en": "Microsoft president calls for regulating advanced AI like nuclear technology",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T15:13+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/tech/security/microsoft-president-calls-regulating-ai-nuclear-technology-rcna613498",
+     "titulo": "Microsoft president calls for regulating advanced AI like nuclear technology",
+     "resumen": "The president of Microsoft has issued a stark warning about the dangers of advancing AI technology, calling for government restrictions.",
+     "publicado": "2026-12-08T15:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4c82dadfcc",
+   "titular_en": "David Corenswet says he felt John Tuggle's spirit while making \"Mr. Irrelevant\"",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T15:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/david-corenswet-says-he-felt-john-tuggles-spirit-while-making-mr-irrelevant/",
+     "titulo": "David Corenswet says he felt John Tuggle's spirit while making \"Mr. Irrelevant\"",
+     "resumen": "David Corenswet sits down with \"CBS Mornings\" to discuss his starring role as John Tuggle in \"Mr. Irrelevant.\"",
+     "publicado": "2026-12-08T15:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6519527a28",
+   "titular_en": "Where to get the latest CBS Mornings Deals",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T15:07+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/cbs-mornings-deals-120826/",
+     "titulo": "Where to get the latest CBS Mornings Deals",
+     "resumen": "It's Day 10 of CBS Mornings Deals' special series, 12 Days of Gifting, where we show viewers even more products at even lower prices. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
+     "publicado": "2026-12-08T15:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "59664a41ff",
+   "titular_en": "Jeanne Pruett, country music legend behind ‘Satin Sheets,’ dies at 91",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T15:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/jeanne-pruett-country-music-legend-satin-sheets-dies-91-rcna613487",
+     "titulo": "Jeanne Pruett, country music legend behind ‘Satin Sheets,’ dies at 91",
+     "resumen": "Jeanne Pruett, the country music legend behind “Satin Sheets,” died Saturday at her home in Franklin, Tennessee, from complications due to dementia, her representatives announced.",
+     "publicado": "2026-12-08T15:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8fd15f625b",
+   "titular_en": "Here’s the latest.",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T15:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
+     "titulo": "Here’s the latest.",
+     "resumen": "The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.",
+     "publicado": "2026-12-08T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8fd15f625b",
+   "titular_en": "Here’s the latest.",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T15:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/live/2026/12/08/us/aoc-senate-2028-president/aoc-senate-2028-president",
+     "titulo": "Here’s the latest.",
+     "resumen": "The New York congresswoman’s decision came two days after Senator Chuck Schumer said he would retire in 2028, and will have significant implications for her party’s presidential primary race.",
+     "publicado": "2026-12-08T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "135004833b",
+   "titular_en": "Christians Unite Against AI’s Potential Threats to Humanity",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T15:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
+     "titulo": "Christians Unite Against AI’s Potential Threats to Humanity",
+     "resumen": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
+     "publicado": "2026-12-08T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "47eebb67f9",
+   "titular_en": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T14:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/china-attack-satellite-space.html",
+     "titulo": "New Images of Attack Satellite Highlight China’s Rapid Space Advances",
+     "resumen": "China used the satellite to intercept a ballistic missile as Beijing catches up with the United States.",
+     "publicado": "2026-12-08T14:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "489277a56d",
+   "titular_en": "5 ways California’s mental health workforce is growing because of innovation",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T14:58+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CalMatters",
+     "grupo": "calmatters",
+     "tipo": "medio",
+     "url": "https://calmatters.org/health/2026/12/mental-health-jobs-takeaways/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "titulo": "5 ways California’s mental health workforce is growing because of innovation",
+     "resumen": "MindSite News and CalMatters published a special report on solutions to the unmet need for California mental health and substance use treatment providers. Here are key takeaways.",
+     "publicado": "2026-12-08T14:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "24a92a834e",
+   "titular_en": "Ex-FanDuel VIP host claims betting apps feast on addicts",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T14:50+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling/",
+     "titulo": "Ex-FanDuel VIP host claims betting apps feast on addicts",
+     "resumen": "FanDuel calls former VIP host disgruntled; says it invests in responsible gaming programs.",
+     "publicado": "2026-12-08T14:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5dbc5f78a5",
+   "titular_en": "Lawmakers allege feds downplayed \"Havana Syndrome\" symptoms",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T14:48+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/lawmakers-havana-syndrome-medical-report/",
+     "titulo": "Lawmakers allege feds downplayed \"Havana Syndrome\" symptoms",
+     "resumen": "A House committee on Tuesday accused U.S. intelligence agencies of engaging in a yearslong effort to downplay cases of \"Havana Syndrome,\" the mysterious symptoms reported by more than 1,400 federal officials.",
+     "publicado": "2026-12-08T14:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4ed1b29127",
+   "titular_en": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T14:48+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/nvidia-megaspeed-huang-china-mss.html",
+     "titulo": "Megaspeed, an Nvidia Customer, Had Multiple Contacts With China’s Spy Agency",
+     "resumen": "U.S. intelligence shows multiple people at Megaspeed, not just Alice Huang, were in contact with China’s Ministry of State Security, suggesting a deeper relationship than previously known.",
+     "publicado": "2026-12-08T14:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7d8fb040a7",
+   "titular_en": "Trial of soldier accused of using classified information to bet on Maduro raid to begin in N.Y.",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-08T14:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/trial-soldier-accused-using-classified-information-bet-maduro-raid-beg-rcna613384",
+     "titulo": "Trial of soldier accused of using classified information to bet on Maduro raid to begin in N.Y.",
+     "resumen": "The trial of a U.S. special forces soldier accused of using classified information to make prediction market bets on Venezuelan leader Nicolás Maduro’s capture is set to begin this week in a Manhattan courtroom.",
+     "publicado": "2026-12-08T14:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1075bd917e",
+   "titular_en": "Boy charged in subway attack \"wasn't being loved enough,\" neighbor says",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-08T14:43+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/neighbor-13-year-old-charged-nyc-subway-attack-wasnt-loved-enough/",
+     "titulo": "Boy charged in subway attack \"wasn't being loved enough,\" neighbor says",
+     "resumen": "The then-12-year-old, who has since turned 13, is now being charged with second-degree murder in family court.",
+     "publicado": "2026-12-08T14:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7282e4ceac",
+   "titular_en": "Noncitizen voting has become a fixation for Republicans, despite how rare it is.",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T14:39+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/-scotus-arizona-politics",
+     "titulo": "Noncitizen voting has become a fixation for Republicans, despite how rare it is.",
+     "resumen": "A federal review of nearly 50 million voter registrations this year found a tiny number of noncitizens, roughly .02 percent of all the names processed.",
+     "publicado": "2026-12-08T14:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c396b76411",
+   "titular_en": "Have an iPhone 15 or 16? File a claim by December 21 for up to $95.",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T14:35+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/apple-settlement-iphone-siri-claim/",
+     "titulo": "Have an iPhone 15 or 16? File a claim by December 21 for up to $95.",
+     "resumen": "Apple agreed to pay $250 million to settle claims that it misled customers about Siri's Apple Intelligence features.",
+     "publicado": "2026-12-08T14:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a0b3cb05a6",
+   "titular_en": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T14:35+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/business/economy/us-trade-deficit-ai-chips.html",
+     "titulo": "U.S. Trade Deficit Spikes in October, Defying Trump’s Goals",
+     "resumen": "The trade deficit continued its recent climb, as the country imports expensive A.I. chips to feed a data center boom",
+     "publicado": "2026-12-08T14:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3f5636d1fc",
+   "titular_en": "Ruby Franke admits to child abuse at parole board hearings",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T14:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/ruby-franke-admits-to-child-abuse-at-parole-board-hearings/",
+     "titulo": "Ruby Franke admits to child abuse at parole board hearings",
+     "resumen": "Ruby Franke, the former influencer and YouTuber convicted of child abuse, spoke at her parole board hearing Monday. Two of her children also spoke, urging the court to keep Franke in prison.",
+     "publicado": "2026-12-08T14:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a34bdca8ff",
+   "titular_en": "Democrats Want to Expand Medicaid. Here’s How Trump Made That Harder.",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T14:19+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
+     "titulo": "Democrats Want to Expand Medicaid. Here’s How Trump Made That Harder.",
+     "resumen": "Promises by incoming Democratic leaders in Georgia and other states to expand the program could be hampered by reduced federal funding and new work requirements.",
+     "publicado": "2026-12-08T14:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0d452cbfb3",
+   "titular_en": "The Secret Money Behind Trump’s D.C. Makeover",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T14:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
+     "titulo": "The Secret Money Behind Trump’s D.C. Makeover",
+     "resumen": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.",
+     "publicado": "2026-12-08T14:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "563068a78f",
+   "titular_en": "Here’s what the Supreme Court has said recently about other voting rules.",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-08T14:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/live/2026/12/08/us/supreme-court-voting-proof-citizenship/heres-what-the-supreme-court-has-said-recently-about-other-voting-rules",
+     "titulo": "Here’s what the Supreme Court has said recently about other voting rules.",
+     "resumen": "",
+     "publicado": "2026-12-08T14:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d04c5a0c8",
+   "titular_en": "Buffalo shooter faces possible death penalty in alleged New York hate crime",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-08T14:05+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/buffalo-shooter-new-york-hate-crime",
+     "titulo": "Buffalo shooter faces possible death penalty in alleged New York hate crime",
+     "resumen": "The attack is considered the worst hate-motivated shooting against Black people by a lone US gunman in 100 years A white supremacist who killed 10 Black people at a New York grocery store after spending months planning the attack hoped the attack would inspire others, a prosecutor said on Monday at a trial that could end with the death penalty. Payton Gendron, 23, is already serving a life prison sentence for murder ",
+     "publicado": "2026-12-08T14:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "33e5538ee5",
+   "titular_en": "How a government shutdown could impact military operations",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T14:04+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/how-a-government-shutdown-could-impact-military-operations/",
+     "titulo": "How a government shutdown could impact military operations",
+     "resumen": "Defense Secretary Pete Hegseth is getting ready to pause U.S. military aid for Ukraine and withdraw troops if the government shuts down, a memo says. CBS News senior national security correspondent Charlie D'Agata has more details.",
+     "publicado": "2026-12-08T14:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8bc603a185",
+   "titular_en": "Why state prisons are a moneymaker for some California DA’s",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T14:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CalMatters",
+     "grupo": "calmatters",
+     "tipo": "medio",
+     "url": "https://calmatters.org/newsletter/california-prison-prosecutors/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "titulo": "Why state prisons are a moneymaker for some California DA’s",
+     "resumen": "A new audit shows California High-Speed Rail Authority steered $1.3 million in outsourced legal work to the former CEO’s friend. In the immortal words of George Costanza, “Was that wrong?” AI giveth: California gained about $1 billion in state taxes from Anthropic’s IPO. AI taketh away: All the drama at Nvidia is driving down its […]",
+     "publicado": "2026-12-08T14:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1469375411",
+   "titular_en": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+   "categoria": "Empleo",
+   "primera_publicacion": "2026-12-08T14:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/08/labor-union-issue-ai-regulation-report",
+     "titulo": "Global labor unions call for AI regulation to tackle ‘significant risks’ to workers",
+     "resumen": "AI increases productivity, but its adoption to manage workers harms them and their employers, report says The world’s largest trade union federation representing 200 million workers around the world is calling for vigorous AI regulations and worker protections, arguing that the technology could rapidly become a threat to worker rights. The International Trade Union Confederation (ITUC), whose 349 global affiliates in",
+     "publicado": "2026-12-08T14:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "667b7f9d57",
+   "titular_en": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T13:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/08/g-s1-158058/chinese-chefs-us-death-sparks-outrage-in-china-as-asian-stars-pay-tribute",
+     "titulo": "Chinese chef's U.S. death sparks outrage in China as Asian stars pay tribute",
+     "resumen": "Many expressed concerns about racial discrimination and security in the U.S. Yeoh shared her condolences on Instagram, calling Liang a devoted father.",
+     "publicado": "2026-12-08T13:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "445d272839",
+   "titular_en": "'Don't go without', says council in festive food offer",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T13:56+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cmx27142y534o?at_medium=RSS&at_campaign=rss",
+     "titulo": "'Don't go without', says council in festive food offer",
+     "resumen": "Hot meals and free hampers are among the support on offer in Wolverhampton.",
+     "publicado": "2026-12-08T13:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "db5517c88d",
+   "titular_en": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T13:48+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/wall-street-global-markets-higher-early-tuesday-after-138746065",
+     "titulo": "Wall Street follows global markets higher early Tuesday after two-day AI sell-off",
+     "resumen": "Wall Street followed global markets higher early following a two-day sell-off of Nvidia and other artificial intelligence stocks that dragged Wall Street benchmarks lower",
+     "publicado": "2026-12-08T13:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e259961826",
+   "titular_en": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T13:42+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
+     "titulo": "Ocasio-Cortez Won’t Run for President in 2028. Where Will Progressives Turn?",
+     "resumen": "The New York representative announced plans to run for Senator Chuck Schumer’s seat in 2028. That leaves a void in the left wing of the presidential field.",
+     "publicado": "2026-12-08T13:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7f18bab7a0",
+   "titular_en": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-08T13:37+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
+     "titulo": "'Knock louder!' - Parcel delivery firms may face stricter rules",
+     "resumen": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
+     "publicado": "2026-12-08T13:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "98edc570f3",
+   "titular_en": "Iran live updates: Qatar condemns attack on LNG tanker in Strait of Hormuz",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T13:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
+     "titulo": "Iran live updates: Qatar condemns attack on LNG tanker in Strait of Hormuz",
+     "resumen": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
+     "publicado": "2026-12-08T13:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f79af02c73",
+   "titular_en": "What Did Jensen Huang Know, and When?",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-08T13:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/08/business/dealbook/nvidia-divisions-huang-teter.html",
+     "titulo": "What Did Jensen Huang Know, and When?",
+     "resumen": "Testimony by Tim Teter, Nvidia’s general counsel, raises fresh questions about what the company’s chief executive knew about chip smuggling into China.",
+     "publicado": "2026-12-08T13:12+00:00"
     }
    ]
   },
@@ -3401,25 +4721,6 @@
    ]
   },
   {
-   "id": "e60a986a5e",
-   "titular_en": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T12:57+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/business/live/2026/dec/08/ai-demand-china-trade-surplus-record-high-us-europe-oil-ftse-100-pound-latest-news-updates",
-     "titulo": "FTSE 100 hits new all-time high; AI demand drives China trade surplus to record – business live",
-     "resumen": "Rolling coverage of the latest economic and financial news AI is raising concerns over digital security: tell us how you are responding Other European stock indices are also higher this morning, lifting the pan-European Stoxx 600 up 0.45%. Dan Coatsworth, head of markets at AJ Bell , says European and Asian markets have a spring in their step: “This suggests investors are embracing the festive spirit and not dwelling",
-     "publicado": "2026-12-08T12:57+00:00"
-    }
-   ]
-  },
-  {
    "id": "7b3206210a",
    "titular_en": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
    "categoria": "Noticias de los estados",
@@ -3434,25 +4735,6 @@
      "url": "https://www.nbcnews.com/world/europe/what-alternative-germany-broke-firewall-far-right-rcna613471",
      "titulo": "What to know about the Alternative for Germany and how it broke the firewall against the far right",
      "resumen": "A victory on Tuesday for the Alternative for Germany party has triggered a major political change: For the first time since 1945 and the collapse of the Nazis, a far-right government will lead a German state.",
-     "publicado": "2026-12-08T12:55+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b48c70cb2c",
-   "titular_en": "Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-08T12:55+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/08/donald-trump-supreme-court-arizona-voter-restrictions-government-shutdowns-iran-latest-news-updates",
-     "titulo": "Supreme court to weigh Republican-backed Arizona voter restrictions – US politics live",
-     "resumen": "If the court backs the Arizona measure, states could purge voters considered to be non-citizens even close to elections, advocates warn US supreme court to weigh last-minute voter purges of suspected non-citizens Sign up for the Breaking News US email The president is awake and making social media posts about his ballroom project. On Truth Social, Donald Trump wrote this morning: The Ballroom that is being built at t",
      "publicado": "2026-12-08T12:55+00:00"
     }
    ]
@@ -3477,82 +4759,6 @@
    ]
   },
   {
-   "id": "ef5635af46",
-   "titular_en": "State Department payment tool hacked and Nvidia lawyer’s testimony revealed: Morning Rundown",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-08T12:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/us-news/state-department-shifts-tool-nvidia-lawyer-huang-morning-rundown-rcna613449",
-     "titulo": "State Department payment tool hacked and Nvidia lawyer’s testimony revealed: Morning Rundown",
-     "resumen": "The shutdown of a State Department payment tool threatens disruptions for overseas workers.",
-     "publicado": "2026-12-08T12:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9101f2e9fa",
-   "titular_en": "Microsoft Calls for Laws on ‘Most Dangerous’ AI Capabilities",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-08T12:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.today.com/video/microsoft-calls-for-laws-on-most-dangerous-ai-capabilities-274849349767",
-     "titulo": "Microsoft Calls for Laws on ‘Most Dangerous’ AI Capabilities",
-     "resumen": "Microsoft President Brad Smith said in a statement Tuesday that technology may “soon outpace effective human oversight,” and called for comprehensive and ambitious legislation in 2027. The tech giant proposed five steps it will outline for Congress, including legal limits on the use of AI capabilities.",
-     "publicado": "2026-12-08T12:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "24a92a834e",
-   "titular_en": "Ex-FanDuel VIP host claims betting apps feast on addicts",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T12:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/jontay-porter-fanduel-vip-host-gambling/",
-     "titulo": "Ex-FanDuel VIP host claims betting apps feast on addicts",
-     "resumen": "FanDuel calls former VIP host disgruntled; says it invests in responsible gaming programs.",
-     "publicado": "2026-12-08T12:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cc9cb80ee0",
-   "titular_en": "Microsoft president warns AI is 'slipping beyond our control'",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T12:31+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/GMA/News/microsoft-president-warns-ai-slipping-control/story?id=138743253",
-     "titulo": "Microsoft president warns AI is 'slipping beyond our control'",
-     "resumen": "The Microsoft president warns that AI companies cannot be left to regulate themselves.",
-     "publicado": "2026-12-08T12:31+00:00"
-    }
-   ]
-  },
-  {
    "id": "26f619be96",
    "titular_en": "Texas’ new Democratic attorney general names first Latina to key job",
    "categoria": "Comunidad latina",
@@ -3568,6 +4774,25 @@
      "titulo": "Texas’ new Democratic attorney general names first Latina to key job",
      "resumen": "The job of solicitor general has been a stepping stone for notables such as Republican Sen. Ted Cruz.",
      "publicado": "2026-12-08T12:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64a6ad0347",
+   "titular_en": "2 Teens Face Upgraded Murder Charges for Deadly Subway Attack",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-08T12:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.today.com/video/2-teens-face-upgraded-murder-charges-for-deadly-subway-attack-274848325917",
+     "titulo": "2 Teens Face Upgraded Murder Charges for Deadly Subway Attack",
+     "resumen": "Two teens involved in the beating death of New York City chef and Chinese immigrant “Jacky” Jie Cai Liang on a subway, are facing second-degree murder charges. If convicted, the 13-year-old suspect may only face a maximum sentence of 18 months because he didn’t turn 13 until a few days after the incident. A third teen is facing misdemeanor charges. TODAY’s Emilie Ikeda reports for TODAY.",
+     "publicado": "2026-12-08T12:27+00:00"
     }
    ]
   },
@@ -3591,25 +4816,6 @@
    ]
   },
   {
-   "id": "7f18bab7a0",
-   "titular_en": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-08T12:22+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cwrkgp42n6rpo?at_medium=RSS&at_campaign=rss",
-     "titulo": "'Knock louder!' - Parcel delivery firms may face stricter rules",
-     "resumen": "Regulator Ofcom says too many customers are experiencing difficulties with parcel deliveries.",
-     "publicado": "2026-12-08T12:22+00:00"
-    }
-   ]
-  },
-  {
    "id": "748fc081f2",
    "titular_en": "Nvidia Lawyer Testifies: ‘I Don’t Know What Jensen Was Thinking’",
    "categoria": "Noticias de los estados",
@@ -3629,82 +4835,6 @@
    ]
   },
   {
-   "id": "5dbc5f78a5",
-   "titular_en": "Lawmakers allege feds downplayed \"Havana syndrome\" symptoms",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-08T12:20+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/lawmakers-havana-syndrome-medical-report/",
-     "titulo": "Lawmakers allege feds downplayed \"Havana syndrome\" symptoms",
-     "resumen": "A House committee on Tuesday accused U.S. intelligence agencies of engaging in a yearslong effort to downplay cases of \"Havana syndrome,\" the mysterious symptoms reported by more than 1,400 federal officials.",
-     "publicado": "2026-12-08T12:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "135004833b",
-   "titular_en": "Christians Unite Against AI’s Potential Threats to Humanity",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T12:17+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/08/us/christianity-ai-humanity.html",
-     "titulo": "Christians Unite Against AI’s Potential Threats to Humanity",
-     "resumen": "Christians across traditions and political leanings are joining forces to defend humanity from A.I.’s potential threats and oppose granting A.I. agents the same legal rights as people.",
-     "publicado": "2026-12-08T12:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f6be0d9345",
-   "titular_en": "Germany's far-right AfD wins state leadership post for first time",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T12:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/germany-afd-ulrich-siegmund-saxony-anhalt-premier-victory-far-right/",
-     "titulo": "Germany's far-right AfD wins state leadership post for first time",
-     "resumen": "For the first time since WWII, a German state will have a far-right leader, as the AfD's Ulrich Siegmund secures the Saxony-Anhalt premiership.",
-     "publicado": "2026-12-08T12:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6e02f25f66",
-   "titular_en": "First Thing: ICE agent captured feigning outrage over Alex Pretti death to spy on activists",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-08T12:13+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/08/first-thing-ice-agent-captured-feigning-outrage-over-alex-pretti-death-to-spy-on-activists",
-     "titulo": "First Thing: ICE agent captured feigning outrage over Alex Pretti death to spy on activists",
-     "resumen": "Newly released audio sheds light on tactics used by Trump administration to infiltrate protests. Plus, stunning images of our universe from Nasa’s latest telescope Don’t already get First Thing in your inbox? Sign up here Good morning. A newly disclosed audio recording captures an undercover US immigration agent infiltrating an activist group in Minneapolis in March by pretending to be outraged about the killing of A",
-     "publicado": "2026-12-08T12:13+00:00"
-    }
-   ]
-  },
-  {
    "id": "60ab407820",
    "titular_en": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
    "categoria": "Economía, ayudas e impuestos",
@@ -3719,25 +4849,6 @@
      "url": "https://www.theguardian.com/business/2026/dec/08/kitkat-owner-nestle-investigates-cyber-attack-as-hackers-demand-80m",
      "titulo": "KitKat owner Nestlé investigates cyber-attack as hackers ‘demand $80m’",
      "resumen": "Criminals reportedly tell world’s biggest food maker it must pay ransom or face release of confidential files Business live – latest updates Nestlé is investigating a possible “cybersecurity incident”, after reports that hackers have demanded an $80m (£62m) ransom from the biggest food company in the world. The Swiss company came under attack by the hacking group Emperador, according to Cyberattaque.org. Continue rea",
-     "publicado": "2026-12-08T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4718e6d768",
-   "titular_en": "A Colorado law is helping dads take parental leave. A national policy could follow",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-08T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/08/colorado-nicu-law-dad-parental-leave",
-     "titulo": "A Colorado law is helping dads take parental leave. A national policy could follow",
-     "resumen": "Advocates say Colorado’s NICU leave policy could foster men’s involvement in caregiving and build support for nationwide paid leave Congressman Morgan McGarvey’s twins were born at just 26 weeks, weighing less than two pounds each. They needed oxygen, feeding tubes and constant monitoring. Neither he nor his wife could hold them. The next Sunday was Father’s Day. Someone dropped off cookies that said “Dad”, but McGar",
      "publicado": "2026-12-08T12:00+00:00"
     }
    ]
@@ -3800,6 +4911,25 @@
    ]
   },
   {
+   "id": "4d40195028",
+   "titular_en": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T11:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6068099/don-beyer-trump-arch-congress",
+     "titulo": "Rep. Don Beyer says Trump's arch funding upends 'a couple hundred years of precedent'",
+     "resumen": "The source of $300 million for Trump's Washington makeover is no longer a mystery. Rep. Don Beyer explains how Democrats could challenge the funding come January.",
+     "publicado": "2026-12-08T11:52+00:00"
+    }
+   ]
+  },
+  {
    "id": "d82712cd11",
    "titular_en": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
    "categoria": "Noticias de los estados",
@@ -3815,25 +4945,6 @@
      "titulo": "Lionel Messi taking future ‘year by year’ but commits to Inter Miami for 2027",
      "resumen": "Potential return to Argentina had been rumored Star says he struggled to find joy after father’s death MLS will play shortened ‘sprint’ season next year Refuting rumors that he could head home to play in Argentina early next year, Lionel Messi told ESPN on Monday that he ⁠will remain with Inter Miami for Major League Soccer’s “sprint season” in 2027. The league will begin a mini campaign on 19 February, with the MLS ",
      "publicado": "2026-12-08T11:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0d452cbfb3",
-   "titular_en": "The Secret Money Behind Trump’s D.C. Makeover",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-08T11:45+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/08/podcasts/the-daily/trump-tiktok-settlement-dc-renovation.html",
-     "titulo": "The Secret Money Behind Trump’s D.C. Makeover",
-     "resumen": "Money paid by defendants to settle federal lawsuits, including $300 million from TikTok, has been funneled into President Trump’s pet projects in the capital.",
-     "publicado": "2026-12-08T11:45+00:00"
     }
    ]
   },
@@ -3933,20 +5044,58 @@
    ]
   },
   {
-   "id": "cfe0ec6f7b",
-   "titular_en": "U.S. fails to monitor deportees languishing in ‘third countries,’ report says",
-   "categoria": "ICE y deportaciones",
+   "id": "f1e3b40f5b",
+   "titular_en": "8 months after mother bear was euthanized, cubs are released back into the wild",
+   "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-08T11:00+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
      "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/08/us-fails-monitor-deportees-languishing-third-countries-report-says/",
-     "titulo": "U.S. fails to monitor deportees languishing in ‘third countries,’ report says",
-     "resumen": "Senate Democrats say the Trump administration has failed to conduct oversight of a program to deport migrants to nations where they have no connections.",
+     "url": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
+     "titulo": "8 months after mother bear was euthanized, cubs are released back into the wild",
+     "resumen": "The bears, who spent months at the San Diego Humane Society's Ramona Wildlife Center after state wildlife officials euthanized their mother, Blondie, were released into the Angeles National Forest.",
+     "publicado": "2026-12-08T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "46fdad9205",
+   "titular_en": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
+     "titulo": "Damage from El Niño storm in SoCal approaches $1 billion: 'This is just the beginning'",
+     "resumen": "The damage estimates are still being tallied, but the latest almost $900-million calculation from Ventura County officials doesn't yet account for damage to private property in urban areas.",
+     "publicado": "2026-12-08T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "05802dff8a",
+   "titular_en": "Raman to be inaugurated Sunday, with public event on City Hall steps",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-08T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-08/raman-to-be-inaugurated-sunday-with-public-event-on-city-hall-steps",
+     "titulo": "Raman to be inaugurated Sunday, with public event on City Hall steps",
+     "resumen": "Nithya Raman doesn't take office until Monday, but the transition becomes all-but-official a day earlier when she is sworn in as the 44th Mayor of Los Angeles on the steps of City Hall.",
      "publicado": "2026-12-08T11:00+00:00"
     }
    ]
@@ -3985,63 +5134,6 @@
      "url": "https://www.latimes.com/california/story/2026-12-08/john-wayne-airport-renaming-democrats",
      "titulo": "Arellano: By renaming John Wayne Airport, Orange County showed Democrats how not to rule",
      "resumen": "The Wayne fiasco makes O.C. yet another cautionary tale of what happens when Democrats think they have the power to rule by diktat instead of concentrating on governing effectively.",
-     "publicado": "2026-12-08T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "46fdad9205",
-   "titular_en": "'Unprecedented' El Niño destruction approaches $1 billion in Ventura County. It's likely just the beginning",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-08/el-nino-destruction-1-billion-ventura-county",
-     "titulo": "'Unprecedented' El Niño destruction approaches $1 billion in Ventura County. It's likely just the beginning",
-     "resumen": "The damage estimates are still being tallied, but the latest almost $900-million calculation from Ventura County officials doesn't yet account for damage to private property in urban areas.",
-     "publicado": "2026-12-08T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "05802dff8a",
-   "titular_en": "Raman to be inaugurated Sunday, with public event on City Hall steps",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-08/raman-to-be-inaugurated-sunday-with-public-event-on-city-hall-steps",
-     "titulo": "Raman to be inaugurated Sunday, with public event on City Hall steps",
-     "resumen": "Nithya Raman doesn't take office until Monday, but the transition becomes all-but-official a day earlier when she is sworn in as the 44th Mayor of Los Angeles on the steps of City Hall.",
-     "publicado": "2026-12-08T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f1e3b40f5b",
-   "titular_en": "8 months after mother bear was euthanized, cubs are released back into the wild",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-08/8-months-after-mother-bear-was-euthanized-cubs-are-released-back-into-wild",
-     "titulo": "8 months after mother bear was euthanized, cubs are released back into the wild",
-     "resumen": "The bears, who spent months at the San Diego Humane Society's Ramona Wildlife Center after state wildlife officials euthanized their mother, Blondie, were released into the Angeles National Forest.",
      "publicado": "2026-12-08T11:00+00:00"
     }
    ]
@@ -4142,25 +5234,6 @@
    ]
   },
   {
-   "id": "ef704f3678",
-   "titular_en": "US supreme court to weigh last-minute voter purges of suspected non-citizens",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-08T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/08/supreme-court-arizona-laws-voter-purges",
-     "titulo": "US supreme court to weigh last-minute voter purges of suspected non-citizens",
-     "resumen": "If court allows Arizona law to go into effect, it would pave way for states to conduct error-prone purges of voters The US supreme court will hear a case on Tuesday that could make it easier for states to kick people it suspects of being non-citizens off of the voter rolls on the eve of an election. Republican National Committee v Mi Familia Vota deals with a challenge by the Democratic National Committee and voting ",
-     "publicado": "2026-12-08T11:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "646a140862",
    "titular_en": "Americans split on whether their quality of life will improve under new Congress, poll finds",
    "categoria": "Política de EE. UU.",
@@ -4176,6 +5249,25 @@
      "titulo": "Americans split on whether their quality of life will improve under new Congress, poll finds",
      "resumen": "Exclusive: People also want healthcare access, affordability and corruption addressed by new Congress, poll conducted for Guardian found The majority of Americans, across party lines, are united in their hope that the new Congress will address affordability and government corruption, but nearly half of those surveyed in a new poll said they are not confident that the change in leadership will make a difference in the",
      "publicado": "2026-12-08T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3140306fb9",
+   "titular_en": "Vance says Huang 'hasn't been' investigated for relationship with alleged Chinese spy",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T10:58+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/vance-huang-investigation-relationship-alleged-chinese-spy/story?id=138732870",
+     "titulo": "Vance says Huang 'hasn't been' investigated for relationship with alleged Chinese spy",
+     "resumen": "Vice President JD Vance said Monday that Nvidia CEO Jensen Huang has not been under investigation over his relationship with an alleged Chinese spy.",
+     "publicado": "2026-12-08T10:58+00:00"
     }
    ]
   },
@@ -4294,63 +5386,6 @@
    ]
   },
   {
-   "id": "e259961826",
-   "titular_en": "If Ocasio-Cortez Runs for NY Senate Seat, Who Will Progressives Turn to in 2028?",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-08T10:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/08/us/politics/aoc-senate-2028-progressive-democrats.html",
-     "titulo": "If Ocasio-Cortez Runs for NY Senate Seat, Who Will Progressives Turn to in 2028?",
-     "resumen": "With Senator Chuck Schumer’s retirement announcement, the New York representative could become the prohibitive favorite for an open Senate seat. That would leave a void in the left wing of the presidential field.",
-     "publicado": "2026-12-08T10:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c001df9f9a",
-   "titular_en": "Kid’s Meals Get an Adult Twist: Burgers, Fries and a Side of Merch",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-08T10:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/08/business/fast-food-holiday-meal-boxes-home-alone-peanuts.html",
-     "titulo": "Kid’s Meals Get an Adult Twist: Burgers, Fries and a Side of Merch",
-     "resumen": "“Home Alone” socks. “Peanuts” and “Frosty” beanies. Several fast-food chains are offering holiday-themed meal boxes that have become popular with grown-ups.",
-     "publicado": "2026-12-08T10:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a34bdca8ff",
-   "titular_en": "Democrats Promised to Expand Medicaid. Trump’s Cuts Complicate That.",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-08T10:01+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/08/us/democrats-state-medicaid-expansion-trump.html",
-     "titulo": "Democrats Promised to Expand Medicaid. Trump’s Cuts Complicate That.",
-     "resumen": "Promises by incoming Democratic leaders in Georgia and other states to expand Medicaid could be hampered by reduced federal funding and new work requirements.",
-     "publicado": "2026-12-08T10:01+00:00"
-    }
-   ]
-  },
-  {
    "id": "4b57a56bcc",
    "titular_en": "Why China’s Electric Cars Are So Popular in Europe",
    "categoria": "Economía, ayudas e impuestos",
@@ -4366,25 +5401,6 @@
      "titulo": "Why China’s Electric Cars Are So Popular in Europe",
      "resumen": "Italy tells the story: Fiat is 127 years old, but Leapmotor’s tiny T03, which arrived about 27 months ago, has quickly become the country’s best-selling electric vehicle.",
      "publicado": "2026-12-08T10:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "91a875e44a",
-   "titular_en": "A Supreme Court case tests the limits of a state's power over voter registration",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-08T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
-     "titulo": "A Supreme Court case tests the limits of a state's power over voter registration",
-     "resumen": "A Supreme Court case out of Arizona is testing the limits of states' power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
-     "publicado": "2026-12-08T10:00+00:00"
     }
    ]
   },
@@ -4427,6 +5443,25 @@
    ]
   },
   {
+   "id": "91a875e44a",
+   "titular_en": "A Supreme Court case tests the limits of a state's power over voter registration",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-08T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/08/nx-s1-6065568/supreme-court-rnc-mi-familia-vota-republican",
+     "titulo": "A Supreme Court case tests the limits of a state's power over voter registration",
+     "resumen": "A Supreme Court case out of Arizona is testing the limits of states' power to conduct mass purges of voter rolls and require U.S. citizenship documents when registering voters for federal elections.",
+     "publicado": "2026-12-08T10:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "392f792366",
    "titular_en": "This astronaut just ran the Memphis marathon from space",
    "categoria": "Noticias de los estados",
@@ -4441,6 +5476,25 @@
      "url": "https://www.washingtonpost.com/lifestyle/2026/12/08/this-astronaut-just-ran-memphis-marathon-space/",
      "titulo": "This astronaut just ran the Memphis marathon from space",
      "resumen": "A harness and bungee cords kept Anil Menon from floating away from his treadmill on the International Space Station.",
+     "publicado": "2026-12-08T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "008b0cb723",
+   "titular_en": "The senators jockeying to succeed Schumer as Democratic leader",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-08T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/08/senators-jockeying-succeed-schumer-democratic-leader/",
+     "titulo": "The senators jockeying to succeed Schumer as Democratic leader",
+     "resumen": "Schumer has held Democrats’ top Senate job for almost a decade. Democrats face a wide-open leadership race for the first time in decades.",
      "publicado": "2026-12-08T10:00+00:00"
     }
    ]
@@ -4636,6 +5690,25 @@
    ]
   },
   {
+   "id": "41192aee7b",
+   "titular_en": "Trump shares concept images of proposed Lincoln Memorial promenade",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T05:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/trump-shares-concept-images-proposed-lincoln-memorial-promenade/story?id=138717691",
+     "titulo": "Trump shares concept images of proposed Lincoln Memorial promenade",
+     "resumen": "The president said the proposal would make the Lincoln Memorial \"even more prominent.\"",
+     "publicado": "2026-12-08T05:59+00:00"
+    }
+   ]
+  },
+  {
    "id": "c5e7f5987b",
    "titular_en": "The Women Who Built Japan’s Economy Now Struggle to Get By",
    "categoria": "Economía, ayudas e impuestos",
@@ -4693,25 +5766,6 @@
    ]
   },
   {
-   "id": "70ae6ec8dd",
-   "titular_en": "Charges against teens accused in subway attack of NYC chef upgraded to murder",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T04:33+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/now/video/charges-against-teens-accused-in-subway-attack-of-nyc-chef-upgraded-to-murder-274829381585",
-     "titulo": "Charges against teens accused in subway attack of NYC chef upgraded to murder",
-     "resumen": "Charges were upgraded against a 17-year-old and a 13-year-old accused in the fatal subway beating of Liang Jie Cai. The 17-year-old is facing first-degree manslaughter, second-degree attempted murder, first-degree assault and related charges, while the 13-year-old with two counts of second-degree murder, first-degree manslaughter and other related charges. NBC News’ Marquise Francis reports.",
-     "publicado": "2026-12-08T04:33+00:00"
-    }
-   ]
-  },
-  {
    "id": "54cf69e5f4",
    "titular_en": "Charbonnet scores twice as Seahawks rout hapless Cowboys to tie for NFC wildcard spot",
    "categoria": "Noticias de los estados",
@@ -4746,25 +5800,6 @@
      "titulo": "Arkansas will suspend attorneys whose bar exam scores were manipulated in scandal",
      "resumen": "Dozens of attorneys whose Arkansas bar exams were manipulated to give them a passing grade will be suspended from practicing in the state",
      "publicado": "2026-12-08T04:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5919a9b3ce",
-   "titular_en": "Utah prosecutors say they won’t retry a man who spent decades on death row for murder",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T03:46+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/utah-prosecutors-wont-retry-man-spent-decades-death-138740973",
-     "titulo": "Utah prosecutors say they won’t retry a man who spent decades on death row for murder",
-     "resumen": "A 71-year-old man who spent decades on death row for a 1985 killing will likely not be retried",
-     "publicado": "2026-12-08T03:46+00:00"
     }
    ]
   },
@@ -4807,40 +5842,21 @@
    ]
   },
   {
-   "id": "5b4b18403d",
-   "titular_en": "Exclusive photos show French man charged with murdering Nebraska woman Lauren Becker",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T03:20+00:00",
+   "id": "55e2af9682",
+   "titular_en": "Democrats vow to investigate Trump’s use of TikTok funds for his projects",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-08T03:13+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "CBS News",
-     "grupo": "cbs",
+     "medio": "The Washington Post",
+     "grupo": "wapo",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/exclusive-photos-show-french-man-charged-murdering-nebraska-woman-lauren-becker/",
-     "titulo": "Exclusive photos show French man charged with murdering Nebraska woman Lauren Becker",
-     "resumen": "The Department of Homeland Security has exclusively shared with CBS News photos of the French national accused of murdering Nebraska woman Lauren Becker last month. CBS News national correspondent Lana Zak has more details.",
-     "publicado": "2026-12-08T03:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6661153acc",
-   "titular_en": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-08T03:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/07/chuck-schumer-jd-vance-iran-war-politics-latest-news-updates",
-     "titulo": "Nvidia’s $25m donation to White House ballroom ‘bears every hallmark of a pay-to-play scheme’, Democratic senator says - as it happened",
-     "resumen": "This live blog is now closed. Sign up for the Breaking News US email Since its founding days, the United States has been a story of growth, welcoming immigrants and expanding frontiers. But a report published last week suggested it may have reached a turning point, with a forecast that the US population is set to decline for only the second time since census records began in 1970. Researchers at the Brookings Institu",
-     "publicado": "2026-12-08T03:03+00:00"
+     "url": "https://www.washingtonpost.com/politics/2026/12/07/democrats-vow-investigate-trumps-use-tiktok-funds-his-projects/",
+     "titulo": "Democrats vow to investigate Trump’s use of TikTok funds for his projects",
+     "resumen": "Lawmakers questioned the legality of diverting $300 million from a federal settlement over children's privacy to fund the president's construction projects.",
+     "publicado": "2026-12-08T03:13+00:00"
     }
    ]
   },
@@ -4883,44 +5899,6 @@
    ]
   },
   {
-   "id": "00dc7528c3",
-   "titular_en": "Latest on government funding negotiations with deadline set for Friday",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-08T02:40+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/latest-government-funding-negotiations/",
-     "titulo": "Latest on government funding negotiations with deadline set for Friday",
-     "resumen": "New York Sen. Chuck Schumer will not seek reelection in 2028 after service in elected office for over 50 years. Meanwhile, Congress is facing the looming threat of a government shutdown this week, with funding set to expire on Friday. CBS News congressional correspondent Nikole Killion has more.",
-     "publicado": "2026-12-08T02:40+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2ec5087f7c",
-   "titular_en": "Suspects appear in court over deadly subway beating of Chinese immigrant",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-08T02:38+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/suspects-appear-court-alleged-deadly-subway-beating-chinese-immigrant/",
-     "titulo": "Suspects appear in court over deadly subway beating of Chinese immigrant",
-     "resumen": "Demands for justice grew around the U.S. this week after three young suspects allegedly beat a Chinese immigrant to death on a New York City subway platform. Two of the three suspects appeared in court on Monday; one was 12 years old at the time of the alleged attack. CBS News' Shanelle Kaul and Anna Schecter have more.",
-     "publicado": "2026-12-08T02:38+00:00"
-    }
-   ]
-  },
-  {
    "id": "659df2b334",
    "titular_en": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
    "categoria": "Política de EE. UU.",
@@ -4936,25 +5914,6 @@
      "titulo": "Navy Reports 14 Suicides and 124 Attempts on Carriers This Year",
      "resumen": "The disclosure to a Democratic senator by the acting Navy secretary is the most detailed account of suicide deaths and attempts during the war with Iran.",
      "publicado": "2026-12-08T02:06+00:00"
-    }
-   ]
-  },
-  {
-   "id": "511ad55ac7",
-   "titular_en": "WATCH: Veterans gather in Hawaii to mark 85 years since Pearl Harbor attack",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T02:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/138741284/",
-     "titulo": "WATCH: Veterans gather in Hawaii to mark 85 years since Pearl Harbor attack",
-     "resumen": "World War II veterans and Rosie the Riveters aged 97 to 105 reflect on the day - and what they hope will always be remembered. Martha Raddatz reports.",
-     "publicado": "2026-12-08T02:05+00:00"
     }
    ]
   },
@@ -5031,25 +5990,6 @@
      "titulo": "Why Even College-Educated Workers Are Falling Behind",
      "resumen": "An analysis of census data shows how the promise of a good life has waned for more college graduates, turning them into a new political force.",
      "publicado": "2026-12-08T01:52+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9d4bfdadbf",
-   "titular_en": "Ruby Franke tells parole board she treated her kids like prisoners",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-08T01:47+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/ruby-franke-utah-parole-board-hearing/",
-     "titulo": "Ruby Franke tells parole board she treated her kids like prisoners",
-     "resumen": "A Utah parole board is considering the release date for Ruby Franke, who dispensed online parenting advice before being convicted of abusing her children.",
-     "publicado": "2026-12-08T01:47+00:00"
     }
    ]
   },
@@ -5569,25 +6509,6 @@
   {
    "id": "e022dd3cc5",
    "titular_en": "12/7: CBS Evening News",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T23:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/120726-cbs-evening-news/",
-     "titulo": "12/7: CBS Evening News",
-     "resumen": "Suspects charged with murder in New York City beating death; destructive tornadoes batter the South.",
-     "publicado": "2026-12-07T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e022dd3cc5",
-   "titular_en": "12/7: CBS Evening News",
    "categoria": "Política de EE. UU.",
    "primera_publicacion": "2026-12-07T23:30+00:00",
    "nivel": "1_fuente",
@@ -5776,25 +6697,6 @@
    ]
   },
   {
-   "id": "930a9bdf47",
-   "titular_en": "Wife of man shot by ICE says she thought 'he was going to die'",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-07T22:55+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wife-man-shot-ice-thought-die/story?id=138734917",
-     "titulo": "Wife of man shot by ICE says she thought 'he was going to die'",
-     "resumen": "The wife of a man shot Friday by a federal immigration agent in San Antonio, in her first comments since the shooting, said she thought her husband was going to die.",
-     "publicado": "2026-12-07T22:55+00:00"
-    }
-   ]
-  },
-  {
    "id": "4a464ebcad",
    "titular_en": "California high-speed rail paid $1.3 million to attorney who boasted about his ties to its CEO",
    "categoria": "Noticias de los estados",
@@ -5833,21 +6735,21 @@
    ]
   },
   {
-   "id": "160dcb7862",
-   "titular_en": "Man Sentenced for Igniting 2024 Park Fire, One of California’s Largest Blazes",
+   "id": "eafdc1486e",
+   "titular_en": "Supreme Court leans toward parents in challenge of laws meant to help trans kids",
    "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-07T22:33+00:00",
+   "primera_publicacion": "2026-12-07T22:37+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "The New York Times",
-     "grupo": "nyt",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/07/us/california-wildfire-sentencing-ronnie-stout.html",
-     "titulo": "Man Sentenced for Igniting 2024 Park Fire, One of California’s Largest Blazes",
-     "resumen": "The district attorney in Butte County said the man’s “extreme recklessness and prior horrible record demanded the most severe penalty to bring justice to those who lost everything.”",
-     "publicado": "2026-12-07T22:33+00:00"
+     "url": "https://abcnews.com/Politics/supreme-court-leans-parents-challenge-laws-meant-trans/story?id=138730988",
+     "titulo": "Supreme Court leans toward parents in challenge of laws meant to help trans kids",
+     "resumen": "Supreme Court conservative majority signals it's prepared to side with parents challenging Washington laws meant to help kids who may be transgender at shelters.",
+     "publicado": "2026-12-07T22:37+00:00"
     }
    ]
   },
@@ -5985,25 +6887,6 @@
    ]
   },
   {
-   "id": "9c357b0e9c",
-   "titular_en": "Schumer's exit sparks Senate succession battle as AOC and others weigh bids",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-07T22:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/schumers-exit-sparks-senate-succession-battle-aoc-weigh/story?id=138734099",
-     "titulo": "Schumer's exit sparks Senate succession battle as AOC and others weigh bids",
-     "resumen": "Rep. Alexandria Ocasio-Cortez is widely seen as the front-runner.",
-     "publicado": "2026-12-07T22:03+00:00"
-    }
-   ]
-  },
-  {
    "id": "043704f850",
    "titular_en": "12/7: The Takeout with Major Garrett",
    "categoria": "Trump y la Casa Blanca",
@@ -6019,6 +6902,25 @@
      "titulo": "12/7: The Takeout with Major Garrett",
      "resumen": "Justice Department investigating Alice Huang, sources say; government using $300 million from TikTok settlement for Trump's D.C. makeover.",
      "publicado": "2026-12-07T22:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "31cb152de3",
+   "titular_en": "Supreme Court wrestles with parents’ right to challenge law involving runaway trans minors",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-07T21:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/07/supreme-court-wrestles-with-parents-right-challenge-law-involving-runaway-trans-minors/",
+     "titulo": "Supreme Court wrestles with parents’ right to challenge law involving runaway trans minors",
+     "resumen": "Justices seemed divided on how to move forward on the case, even though the conservative majority has in recent years sympathized with arguments that expanded parental rights.",
+     "publicado": "2026-12-07T21:59+00:00"
     }
    ]
   },
@@ -6042,25 +6944,6 @@
    ]
   },
   {
-   "id": "66d4aeebaa",
-   "titular_en": "Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-07T21:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/07/us/politics/schumer-senate-seat-aoc-potential-candidates.html",
-     "titulo": "Will Ocasio-Cortez Seek Schumer’s Seat? Here’s Who Else Might Run.",
-     "resumen": "If Representative Alexandria Ocasio-Cortez does not enter the race, the Democratic field may be crowded.",
-     "publicado": "2026-12-07T21:51+00:00"
-    }
-   ]
-  },
-  {
    "id": "42642f0251",
    "titular_en": "The best emergency supplies for people who live in apartments and other small spaces",
    "categoria": "Noticias de los estados",
@@ -6076,25 +6959,6 @@
      "titulo": "The best emergency supplies for people who live in apartments and other small spaces",
      "resumen": "If you’re short on storage, these compact emergency kits and products will fit into your apartment, tiny home or RV.",
      "publicado": "2026-12-07T21:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "10d695bf0c",
-   "titular_en": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T21:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/07/us/charles-o-rear-dead-microsoft-windows-xp-wallpaper.html",
-     "titulo": "Charles O’Rear, Whose Verdant Landscape Became the Backdrop for Windows XP, Dies",
-     "resumen": "His photograph of a bright green hillside in Northern California became ubiquitous in the 2000s as the desktop wallpaper for the Microsoft operating system. He was 84.",
-     "publicado": "2026-12-07T21:41+00:00"
     }
    ]
   },
@@ -6177,7 +7041,7 @@
   {
    "id": "0fa8da4ea9",
    "titular_en": "How AOC's rise could offer a roadmap for a new generation of political outsiders",
-   "categoria": "Noticias de los estados",
+   "categoria": "Política de EE. UU.",
    "primera_publicacion": "2026-12-07T21:33+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -6289,25 +7153,6 @@
    ]
   },
   {
-   "id": "98edc570f3",
-   "titular_en": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-07T21:06+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-ball-americas-court-araghchi-amid/?id=138715944",
-     "titulo": "Iran live updates: Ball in America's court, Araghchi says amid stalled peace talks",
-     "resumen": "President Donald Trump announced \"major combat operations\" against Iran on Feb. 28.",
-     "publicado": "2026-12-07T21:06+00:00"
-    }
-   ]
-  },
-  {
    "id": "4c6a1004e2",
    "titular_en": "Experimental GLP-1 drug is more powerful than Zepbound, Eli Lilly says",
    "categoria": "Noticias de los estados",
@@ -6329,7 +7174,7 @@
   {
    "id": "3e376ee493",
    "titular_en": "How one Kalshi user won $927,000 betting on Jensen Huang's return",
-   "categoria": "Noticias de los estados",
+   "categoria": "Economía, ayudas e impuestos",
    "primera_publicacion": "2026-12-07T21:04+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -6479,25 +7324,6 @@
    ]
   },
   {
-   "id": "d49bf06a9b",
-   "titular_en": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-07T20:07+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/07/us/arkansas-lawyers-bar-exam-scores-tampering-licenses.html",
-     "titulo": "Scores of Arkansas Lawyers With Altered Bar Results Will Lose Licenses",
-     "resumen": "A state court employee was accused of adjusting results on the bar exam. Now, the state’s Supreme Court plans to suspend the licenses of lawyers across the state, including the son of one of its members.",
-     "publicado": "2026-12-07T20:07+00:00"
-    }
-   ]
-  },
-  {
    "id": "1be51a28c7",
    "titular_en": "What we know about New York subway killing of chef Liang Jie Cai",
    "categoria": "Leyes y reformas migratorias",
@@ -6532,25 +7358,6 @@
      "titulo": "Vance urges greater focus on export controls after Nvidia grilling",
      "resumen": "The vice president said lawmakers should also be concerned about power concentrated among tech giants.",
      "publicado": "2026-12-07T20:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "89c2b32f73",
-   "titular_en": "Never Too Late: 54-year-old fulfills lifelong dream of learning gymnastics",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T19:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/never-too-late-54-year-old-fulfills-lifelong-dream-of-learning-gymnastics/",
-     "titulo": "Never Too Late: 54-year-old fulfills lifelong dream of learning gymnastics",
-     "resumen": "Stacey Puckett-Walker always wanted to learn gymnastics. On this installment of Never Too Late, the 54-year-old fulfills her lifelong dream. (Sponsored by Humana)",
-     "publicado": "2026-12-07T19:39+00:00"
     }
    ]
   },
@@ -6783,25 +7590,6 @@
    ]
   },
   {
-   "id": "25dd2bdfa6",
-   "titular_en": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-07T18:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/07/us/politics/elizabeth-warren-banking-committee-trump-huang.html",
-     "titulo": "Elizabeth Warren Is Back and Ready to Take On Trump and Corporate America",
-     "resumen": "The Democrat from Massachusetts is poised to lead the powerful Senate Banking Committee and dig into the risks of A.I. and the Trump administration’s rollback of regulations.",
-     "publicado": "2026-12-07T18:24+00:00"
-    }
-   ]
-  },
-  {
    "id": "b48b59e2fc",
    "titular_en": "Trump Accounts could get SpaceX shares within a week, Musk says",
    "categoria": "Trump y la Casa Blanca",
@@ -6897,25 +7685,6 @@
    ]
   },
   {
-   "id": "ce994c4c1f",
-   "titular_en": "Extended interview: Tourist describes \"surreal\" moment when he fought off crocodile in Mexico",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T17:04+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/extended-interview-tourist-describes-surreal-moment-when-he-fought-off-crocodile-in-mexico/",
-     "titulo": "Extended interview: Tourist describes \"surreal\" moment when he fought off crocodile in Mexico",
-     "resumen": "A Canadian tourist described the terrifying moment when he fought off a crocodile in Cozumel, an island off the Yucatán Peninsula in Mexico. \"I had a close-up, eyeball-to-eyeball look. Like, his eyeball was a foot from mine,\" Roland Marcotte told CBS News' Carter Evans.",
-     "publicado": "2026-12-07T17:04+00:00"
-    }
-   ]
-  },
-  {
    "id": "923f89bd7a",
    "titular_en": "‘We’re never gonna go home:’ How prosecuting prisoners became a moneymaker for California DAs",
    "categoria": "Noticias de los estados",
@@ -6931,25 +7700,6 @@
      "titulo": "‘We’re never gonna go home:’ How prosecuting prisoners became a moneymaker for California DAs",
      "resumen": "A little-known reimbursement system creates a perverse incentive for district attorneys to charge even minor violations.",
      "publicado": "2026-12-07T17:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eaa2490338",
-   "titular_en": "9 takeaways from our investigation into prison prosecutions",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-07T16:59+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/investigation/2026/12/takeaways-prison-prosecutions/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "9 takeaways from our investigation into prison prosecutions",
-     "resumen": "Prosecuting prisoners can become a moneymaker for California DAs.",
-     "publicado": "2026-12-07T16:59+00:00"
     }
    ]
   },
@@ -7144,6 +7894,44 @@
    ]
   },
   {
+   "id": "395308e926",
+   "titular_en": "WATCH: Contemporary, stained-glass windows unveiled at Notre Dame",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T15:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/138722714/",
+     "titulo": "WATCH: Contemporary, stained-glass windows unveiled at Notre Dame",
+     "resumen": "The windows are the latest milestone of the famous cathedral's restoration since the 2019 massive fire. ABC News' Tom Soufi Burridge reports.",
+     "publicado": "2026-12-07T15:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b65c99e9c2",
+   "titular_en": "I save £10k a year in childcare by crossing the border",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-07T14:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/ck0530r0j52go?at_medium=RSS&at_campaign=rss",
+     "titulo": "I save £10k a year in childcare by crossing the border",
+     "resumen": "One parent from Northern Ireland says she saves £10,000 a year by sending her child to a nursery in the Republic.",
+     "publicado": "2026-12-07T14:52+00:00"
+    }
+   ]
+  },
+  {
    "id": "44e52b0200",
    "titular_en": "Inside Look at Which Subscription Services Are Really Worth It",
    "categoria": "Economía, ayudas e impuestos",
@@ -7159,6 +7947,25 @@
      "titulo": "Inside Look at Which Subscription Services Are Really Worth It",
      "resumen": "There are subscriptions for just about everything these days, but how do you know which services are actually worth the price tag? NBC’s Brian Cheung joins TODAY to test some of the most popular subscriptions for food, entertainment and travel to determine which ones get you the most bang for your buck.",
      "publicado": "2026-12-07T14:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "34c04a815b",
+   "titular_en": "What to know about the 2027 Golden Globes host, nominees, more",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-07T14:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/2027-golden-globes-what-to-know/",
+     "titulo": "What to know about the 2027 Golden Globes host, nominees, more",
+     "resumen": "Christopher Nolan's \"The Odyssey\" leads the nominations for the 2027 Golden Globes, which will be hosted by comedian Nikki Glaser on Jan. 10, 2027.",
+     "publicado": "2026-12-07T14:18+00:00"
     }
    ]
   },
@@ -7197,25 +8004,6 @@
      "titulo": "Democrats' divisions are already emerging ahead of 2028 even as they celebrate 2026 wins",
      "resumen": "Democratic governors who gathered in North Carolina to celebrate their midterm election wins are optimistic but aware of the challenges ahead",
      "publicado": "2026-12-07T13:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ad0bbcee22",
-   "titular_en": "California counted its ballots faster in 2026 than in 2024. Here’s how we found that out.",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-07T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/show-your-work/2026/12/california-counted-its-ballots-faster-in-2026-heres-how-we-know/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "California counted its ballots faster in 2026 than in 2024. Here’s how we found that out.",
-     "resumen": "A CalMatters analysis found that California counted ballots faster in the 2026 midterm election than the election two years ago. Here’s how we collected and analyzed the numbers.",
-     "publicado": "2026-12-07T13:00+00:00"
     }
    ]
   },
@@ -7581,25 +8369,6 @@
    ]
   },
   {
-   "id": "035dcc9e86",
-   "titular_en": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-07T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/07/nx-s1-6067318/ai-california-legislation-ban",
-     "titulo": "'AI is not the 4th branch of government': A lawmaker wants to set limits",
-     "resumen": "\"AI is not the 4th branch of government,\" said the lawmaker behind the proposed amendment. The effort comes as lawmakers in the states and Congress have disclosed using AI to draft bills.",
-     "publicado": "2026-12-07T10:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "392d6e3bd8",
    "titular_en": "Former employees reveal the playbook aggressive skincare stores use to target shoppers",
    "categoria": "Economía, ayudas e impuestos",
@@ -7828,25 +8597,6 @@
    ]
   },
   {
-   "id": "676e20fb60",
-   "titular_en": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-07T07:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/trump-administration-barred-south-africa-g20-summit-florida-138715725",
-     "titulo": "Why the Trump administration has barred South Africa from the G20 summit in Florida",
-     "resumen": "South Africa's president and other government officials won't attend next week's Group of 20 summit in Florida after the Trump administration barred them",
-     "publicado": "2026-12-07T07:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "dc398a5e6c",
    "titular_en": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
    "categoria": "Economía, ayudas e impuestos",
@@ -7862,25 +8612,6 @@
      "titulo": "Shrinking tubs, higher prices: the climate crisis is the Grinch for Christmas chocolate",
      "resumen": "From Quality Street to Celebrations, Toblerone to Terry’s Chocolate Orange, cocoa price hikes have hit festive confectionery hard The Christmas tradition of diving into a box of Quality Street or Celebrations costs as much as double what it did only a few years ago, research shows, as tub sizes have shrunk dramatically and manufacturers face soaring costs to keep the festive treats on shelves. In the last five years,",
      "publicado": "2026-12-07T06:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "77d3ec8cd0",
-   "titular_en": "Bobby Petrino named UTEP head football coach",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-07T05:20+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Border Report",
-     "grupo": "borderreport",
-     "tipo": "medio",
-     "url": "https://www.borderreport.com/sports/sports-2/reports-utep-targeting-petrino-as-next-head-coach/",
-     "titulo": "Bobby Petrino named UTEP head football coach",
-     "resumen": "EL PASO, Texas (KTSM) -- It's official. Bobby Petrino will be the head football coach for the UTEP Miners. The university's football team social media accounts made the announcement Monday, Dec. 7., in the morning. The news comes after ESPN and other media outlets on Sunday reported that UTEP was \"targeting\" and moving toward hiring [...]",
-     "publicado": "2026-12-07T05:20+00:00"
     }
    ]
   },
@@ -8014,44 +8745,6 @@
      "titulo": "DOJ investigating Alice Huang for potential foreign agent violations: sources",
      "resumen": "The investigation is separate from a preexisting federal probe into possible violations of U.S. export control laws involving the transfer of artificial intelligence technology to China, the sources said.",
      "publicado": "2026-12-07T00:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cc8bbb1da9",
-   "titular_en": "12/6/2026: Sex, Lies and Microchips; Betting on the Game",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-07T00:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/60minutes-2026-12-06/",
-     "titulo": "12/6/2026: Sex, Lies and Microchips; Betting on the Game",
-     "resumen": "First, a look at the Jensen Huang, Nvidia and China controversy. Then, Jontay Porter on his sports betting scandal.",
-     "publicado": "2026-12-07T00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "73b43ff6f4",
-   "titular_en": "12/6: CBS Weekend News",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-06T23:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/120626-cbs-weekend-news/",
-     "titulo": "12/6: CBS Weekend News",
-     "resumen": "Tornadoes leave a path of destruction in several states; Chuck Schumer says he's not running for reelection in 2028.",
-     "publicado": "2026-12-06T23:30+00:00"
     }
    ]
   },
@@ -8227,6 +8920,25 @@
    ]
   },
   {
+   "id": "d0f7e007a2",
+   "titular_en": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-06T19:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/06/chuck-schumer-sidesteps-naming-preferred-successor-lead-senate-democrats/",
+     "titulo": "Chuck Schumer sidesteps naming a preferred successor to lead Senate Democrats",
+     "resumen": "The Senate Democratic leader's decision to retire in two years is likely to open the role to a wide field of contenders for the first time in decades.",
+     "publicado": "2026-12-06T19:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "845a16bca8",
    "titular_en": "The powerful figures and detail behind Man City deception - over 958 pages",
    "categoria": "Seguridad y justicia",
@@ -8341,44 +9053,6 @@
    ]
   },
   {
-   "id": "3e03cd6a5a",
-   "titular_en": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-06T16:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/nvidia-ceo-jensen-huang-us-truth-gop-rep/story?id=138701448",
-     "titulo": "Jensen Huang 'certainly didn't tell us the whole truth,' GOP Rep. Moolenaar says",
-     "resumen": "Michigan Republican Rep. John Moolenaar was among lawmakers who questioned Nvidia CEO Jensen Huang behind closed doors.",
-     "publicado": "2026-12-06T16:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2c0a665b03",
-   "titular_en": "A timeline of Chuck Schumer’s five-decade political career",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-06T15:55+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/06/timeline-chuck-schumers-five-decade-political-career/",
-     "titulo": "A timeline of Chuck Schumer’s five-decade political career",
-     "resumen": "The 76-year-old Schumer, who has been Senate Democratic leader for more than a decade, had prominent roles in the passage of the Brady bill and in securing money for New York’s recovery after 9/11.",
-     "publicado": "2026-12-06T15:55+00:00"
-    }
-   ]
-  },
-  {
    "id": "ef2a717b8e",
    "titular_en": "12/6: Face the Nation",
    "categoria": "Política de EE. UU.",
@@ -8398,21 +9072,21 @@
    ]
   },
   {
-   "id": "a79652f807",
-   "titular_en": "What Schumer’s retirement could mean for legislation — and working with Trump",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-06T15:30+00:00",
+   "id": "d9fddf0744",
+   "titular_en": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-06T15:10+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
+     "medio": "NBC News",
+     "grupo": "nbc",
      "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/06/what-schumers-retirement-could-mean-legislation-working-with-trump/",
-     "titulo": "What Schumer’s retirement could mean for legislation — and working with Trump",
-     "resumen": "The senator’s decision not to seek reelection largely frees the New York Democrat from the political concerns he may have had about facing voters in 2028",
-     "publicado": "2026-12-06T15:30+00:00"
+     "url": "https://www.nbcnews.com/politics/justice-department/attorney-general-todd-blanche-evidence-nvidia-ceo-jensen-huang-crimes-rcna613080",
+     "titulo": "Todd Blanche says he doesn’t believe Jensen Huang broke any laws",
+     "resumen": "Attorney General Todd Blanche said he did not believe “based on watching the hearing” that Nvidia CEO Jensen Huang or the company had broken any laws.",
+     "publicado": "2026-12-06T15:10+00:00"
     }
    ]
   },
@@ -8470,25 +9144,6 @@
      "titulo": "Business secretary warns against laws to slow AI development",
      "resumen": "Jonathan Reynolds says blocking progress in the sector would see the UK lose access to new models.",
      "publicado": "2026-12-06T14:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ca46b7b1bd",
-   "titular_en": "Trump shares rendering of transformed, neoclassical Kennedy Center",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-06T14:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/06/trump-shares-rendering-transformed-neoclassical-kennedy-center/",
-     "titulo": "Trump shares rendering of transformed, neoclassical Kennedy Center",
-     "resumen": "The image showed the modernist D.C. arts venue with hulking columns reminiscent of the president’s proposed White House ballroom.",
-     "publicado": "2026-12-06T14:30+00:00"
     }
    ]
   },
@@ -8569,6 +9224,25 @@
    ]
   },
   {
+   "id": "7c0ea65ec7",
+   "titular_en": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-06T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
+     "titulo": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
+     "resumen": "An actual opening date has yet to be set, but the train could potentially be in service next spring — presuming it passes a battery of tests and inspections.",
+     "publicado": "2026-12-06T11:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "9263789ce7",
    "titular_en": "El Niño's fury is hitting California with full force as most severe forecasts come true",
    "categoria": "Noticias de los estados",
@@ -8607,25 +9281,6 @@
    ]
   },
   {
-   "id": "7c0ea65ec7",
-   "titular_en": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-06/4-years-late-billions-over-budget-lax-skylink-people-movers-opening-may-be-near",
-     "titulo": "4 years late, LAX Skylink people mover opening may finally be near. 'Delays of this magnitude are not free'",
-     "resumen": "An actual opening date has yet to be set, but the train could potentially be in service next spring — presuming it passes a battery of tests and inspections.",
-     "publicado": "2026-12-06T11:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "edfef63021",
    "titular_en": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
    "categoria": "Noticias de los estados",
@@ -8640,25 +9295,6 @@
      "url": "https://www.latimes.com/science/story/2026-12-06/california-seabirds-starve-as-marine-heat-wave-el-nino-collide",
      "titulo": "Dead birds on beaches, pelicans far off course: Inside California's ocean heat crisis",
      "resumen": "A record marine heat wave and strong El Niño are starving the Pacific food web, washing dead birds ashore and sending survivors searching for food.",
-     "publicado": "2026-12-06T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c22ab5e8ca",
-   "titular_en": "America’s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-06T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/06/americas-execution-by-firing-squad-reveals-a-nation-high-on-bloodlust",
-     "titulo": "America’s execution by firing squad reveals a nation high on bloodlust | Francine Prose",
-     "resumen": "The midterms were encouraging, but for now we are still being governed by the vengeful, the bigoted and mean-spirited On 31 January 1945, Pte Edward “Eddie” Donald Slovik was executed for desertion by the US Army. That was the last time the military used a firing squad to kill one of its own until this Saturday, 5 December, when Nidal Malik Hasan – a former army major and psychiatrist – was shot for having murdered 1",
      "publicado": "2026-12-06T11:00+00:00"
     }
    ]
@@ -9063,25 +9699,6 @@
    ]
   },
   {
-   "id": "7d13729414",
-   "titular_en": "POV: At the Supreme Court, a small town's name transports a reporter back 4 decades",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-05T16:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "ap",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/pov-supreme-court-small-towns-transports-reporter-back-138690066",
-     "titulo": "POV: At the Supreme Court, a small town's name transports a reporter back 4 decades",
-     "resumen": "An Associated Press reporter covering a Supreme Court case was surprised by a reference to Colfax, Louisiana, during arguments in a Second Amendment case",
-     "publicado": "2026-12-05T16:34+00:00"
-    }
-   ]
-  },
-  {
    "id": "4286c16852",
    "titular_en": "Cryptocurrency prices tumble after NSA warns of AI cryptography threat",
    "categoria": "Economía, ayudas e impuestos",
@@ -9139,25 +9756,6 @@
    ]
   },
   {
-   "id": "e846f8e569",
-   "titular_en": "Arellano: I knew Huntington Park's latest scandal was inevitable",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-05T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
-     "titulo": "Arellano: I knew Huntington Park's latest scandal was inevitable",
-     "resumen": "I want to tell political consultant Efren Martinez and City Councilmember-elect Graciela Ortiz how disappointed I am — because they both swore to me that this day would never come.",
-     "publicado": "2026-12-05T11:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "4f08340aa2",
    "titular_en": "Swept away in an instant: Flash-flood, mudslide deaths highlight El Niño dangers ahead",
    "categoria": "Noticias de los estados",
@@ -9196,21 +9794,21 @@
    ]
   },
   {
-   "id": "015b76a64e",
-   "titular_en": "Keep AI under human control or risk extinction, Anthropic investor warns",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-05T10:59+00:00",
+   "id": "e846f8e569",
+   "titular_en": "Arellano: I knew Huntington Park's latest scandal was inevitable",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-05T11:00+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "BBC News",
-     "grupo": "bbc",
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
      "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c6wy48yv4xw7o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Keep AI under human control or risk extinction, Anthropic investor warns",
-     "resumen": "Billionaire Jaan Tallinn tells the BBC if governments do not act on Artifical Intelligence he expects \"human extinction in the next few years\".",
-     "publicado": "2026-12-05T10:59+00:00"
+     "url": "https://www.latimes.com/california/story/2026-12-05/operation-dirty-pool-huntington-park-scandal-charges-2026",
+     "titulo": "Arellano: I knew Huntington Park's latest scandal was inevitable",
+     "resumen": "I want to tell political consultant Efren Martinez and City Councilmember-elect Graciela Ortiz how disappointed I am — because they both swore to me that this day would never come.",
+     "publicado": "2026-12-05T11:00+00:00"
     }
    ]
   },
@@ -9310,8 +9908,8 @@
    ]
   },
   {
-   "id": "1be6b4a224",
-   "titular_en": "Memorial set for beloved Fiona the hippo at a Cincinnati park",
+   "id": "c90d12582d",
+   "titular_en": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
    "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-05T06:51+00:00",
    "nivel": "1_fuente",
@@ -9321,9 +9919,9 @@
      "medio": "ABC News",
      "grupo": "abc",
      "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/memorial-set-beloved-fiona-hippo-cincinnati-park-138685365",
-     "titulo": "Memorial set for beloved Fiona the hippo at a Cincinnati park",
-     "resumen": "Fiona the hippo is being remembered during a public memorial at a Cincinnati park",
+     "url": "https://abcnews.com/US/wireStory/livestream-military-execution-hasan-killing-13-people-media-138685244",
+     "titulo": "Even without a livestream, military execution of Hasan for killing 13 people is a media event",
+     "resumen": "The execution of Fort Hood shooter Nidal Hasan is a significant media event, even without a livestream",
      "publicado": "2026-12-05T06:51+00:00"
     }
    ]
@@ -9367,21 +9965,21 @@
    ]
   },
   {
-   "id": "1924e6cb55",
-   "titular_en": "Warren Buffett made billions - here's what you can learn from his approach to money",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-05T01:32+00:00",
+   "id": "d58d66d933",
+   "titular_en": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-05T02:41+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "BBC News",
-     "grupo": "bbc",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/ck879lwz3xl9o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Warren Buffett made billions - here's what you can learn from his approach to money",
-     "resumen": "Experts say there are things ordinary people can learn from Buffett's approach to money - even if you're not a professional investor.",
-     "publicado": "2026-12-05T01:32+00:00"
+     "url": "https://abcnews.com/US/wireStory/judge-strikes-trump-administration-policy-allows-detention-refugees-138681454",
+     "titulo": "Judge strikes down Trump administration policy that allows detention of refugees in country legally",
+     "resumen": "A federal judge has struck down a Trump administration policy that could lead to the detention of tens of thousands of refugees who are lawfully in the U.S. but have not yet received permanent residency",
+     "publicado": "2026-12-05T02:41+00:00"
     }
    ]
   },
@@ -9481,6 +10079,44 @@
    ]
   },
   {
+   "id": "459fb77d31",
+   "titular_en": "Former DHS Secretary Kristi Noem's divorce from husband of 34 years finalized",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-04T22:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/former-homeland-security-secretary-kristi-noems-divorce-husband-138678859",
+     "titulo": "Former DHS Secretary Kristi Noem's divorce from husband of 34 years finalized",
+     "resumen": "Former Homeland Security Secretary Kristi Noem's divorce from her husband of 34 years was finalized Thursday",
+     "publicado": "2026-12-04T22:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f1517c7955",
+   "titular_en": "Rams hit by reality of their injury woes after Chiefs' defense shuts them down in primetime loss",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-04T22:23+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/rams-hit-reality-injury-woes-after-chiefs-defense-138678489",
+     "titulo": "Rams hit by reality of their injury woes after Chiefs' defense shuts them down in primetime loss",
+     "resumen": "Sean McVay and the Los Angeles Rams were able to disguise the true depth of their predicament while they reeled off five straight wins over lesser opponents during the previous six weeks",
+     "publicado": "2026-12-04T22:23+00:00"
+    }
+   ]
+  },
+  {
    "id": "8e9b0c9744",
    "titular_en": "110 House members and 19 senators will not return to their seats in Congress next term",
    "categoria": "Política de EE. UU.",
@@ -9557,44 +10193,6 @@
    ]
   },
   {
-   "id": "dfe69008c7",
-   "titular_en": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T21:14+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cqgm340l8x41o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Nvidia shares tumble and US markets slide on ongoing AI concerns",
-     "resumen": "Several key issues in the tech and AI were weighing on investors, driving down key AI shares and broader US markets.",
-     "publicado": "2026-12-04T21:14+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d606ba462c",
-   "titular_en": "Stock Market Today: Stocks Drop on Tech Sector Worries",
-   "categoria": "Empleo",
-   "primera_publicacion": "2026-12-04T21:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/04/business/economy/stocks-job-market-tech.html",
-     "titulo": "Stock Market Today: Stocks Drop on Tech Sector Worries",
-     "resumen": "The markets were dragged down by Nvidia and other technology companies, with investors also jarred by weaker-than-expected labor market data.",
-     "publicado": "2026-12-04T21:05+00:00"
-    }
-   ]
-  },
-  {
    "id": "09bfda2697",
    "titular_en": "House Republicans look to extend stock trading restrictions to president, SCOTUS",
    "categoria": "Política de EE. UU.",
@@ -9629,63 +10227,6 @@
      "titulo": "Christine Lagarde Lands a New Job Running the Davos Forum",
      "resumen": "The World Economic Forum said Ms. Lagarde, the soon-to-be-former president of the European Central Bank, has been offered the top job, and will likely begin in March.",
      "publicado": "2026-12-04T18:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6903b530b7",
-   "titular_en": "FBI interviews former USAID officials about documents newly posted on agency website",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-04T17:42+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/04/g-s1-157072/fbi-usaid-website-trump-weaponization",
-     "titulo": "FBI interviews former USAID officials about documents newly posted on agency website",
-     "resumen": "The United States Agency for International Development website had been frozen since Trump dismantled the agency. New documents were just posted — and the FBI interviewed some of the staffers cited.",
-     "publicado": "2026-12-04T17:42+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f86731e2cf",
-   "titular_en": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T17:35+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/live/2026/12/04/us/jensen-huang-nvidia-trump/who-is-alice-huang-the-woman-in-the-middle-of-the-nvidia-spy-scandal",
-     "titulo": "Who is Alice Huang, the woman in the middle of the Nvidia spy scandal?",
-     "resumen": "",
-     "publicado": "2026-12-04T17:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a09686ecd3",
-   "titular_en": "Here’s the latest.",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T17:33+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/live/2026/12/04/business/jobs-report-economy/heres-the-pinned",
-     "titulo": "Here’s the latest.",
-     "resumen": "",
-     "publicado": "2026-12-04T17:33+00:00"
     }
    ]
   },
@@ -9747,25 +10288,6 @@
    ]
   },
   {
-   "id": "30e89647b2",
-   "titular_en": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T14:59+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c5y4jgzp8n3mo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Surprise 6,000 fall in US jobs in November ahead of Fed rate decision",
-     "resumen": "Economists had expected the economy to add 90,000 in the month.",
-     "publicado": "2026-12-04T14:59+00:00"
-    }
-   ]
-  },
-  {
    "id": "843e4cc333",
    "titular_en": "Paychecks in America aren’t keeping up with inflation",
    "categoria": "Economía, ayudas e impuestos",
@@ -9781,519 +10303,6 @@
      "titulo": "Paychecks in America aren’t keeping up with inflation",
      "resumen": "The U.S. economy lost 6,000 jobs in November, a troubling sign for the labor market after three steady months.",
      "publicado": "2026-12-04T13:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b43160d56f",
-   "titular_en": "Wall Street to launch all-night share trading",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T13:26+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c94gnlype6g8o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Wall Street to launch all-night share trading",
-     "resumen": "Round the clock trading will kick off this Sunday for five US stock exchanges, including the tech-heavy Nasdaq.",
-     "publicado": "2026-12-04T13:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b423983ed6",
-   "titular_en": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T13:21+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.today.com/video/it-s-not-too-late-to-save-on-holiday-gifts-where-to-find-deals-274650181649",
-     "titulo": "It’s Not Too Late to Save on Holiday Gifts: Where to Find Deals",
-     "resumen": "If you still have holiday shopping to do, the good news is you haven’t missed your chance to score some great deals. NBC’s Vicky Nguyen joins TODAY to share the retailers offering discounts, smart saving strategies, low-cost gift ideas and more.",
-     "publicado": "2026-12-04T13:21+00:00"
-    }
-   ]
-  },
-  {
-   "id": "31da097c26",
-   "titular_en": "Would filling space with orbital data centers ruin the night sky?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/orbital-data-centers-spacex-sky-costs/",
-     "titulo": "Would filling space with orbital data centers ruin the night sky?",
-     "resumen": "\"Data centers in space would be visible from everybody's backyard,\" one expert said of plans to vastly increase the number of low-orbit satellites.",
-     "publicado": "2026-12-04T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a91ef63331",
-   "titular_en": "Why unhappy US consumers are spending $17.5m every minute",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/business/2026/dec/04/us-consumer-spending-economy",
-     "titulo": "Why unhappy US consumers are spending $17.5m every minute",
-     "resumen": "The psychology of money and spending is complicated, so the reason for the gap is complex Americans have never felt worse about the economy, but that hasn’t stopped a rush of spending this holiday season. Consumer sentiment, as measured by the University of Michigan’s consumer survey, has reached its lowest levels since it was first measured in the 1960s. Consumers say they are particularly down about inflation. Gas ",
-     "publicado": "2026-12-04T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1e601d858b",
-   "titular_en": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/business/2026/dec/04/world-economy-ai-stock-market-middle-east-oecd",
-     "titulo": "World’s economy faces threat of AI-driven market crash and fallout from Middle East war, OECD warns",
-     "resumen": "Organisation says energy price shocks sparked by Iran war and possible stock market crash could cut global growth The global economy is at growing risk of an AI-related stock market crash and the fallout from the war in the Middle East, the Organisation for Economic Co-operation and Development has warned. Against a febrile backdrop in markets, the Paris-based group of leading industrialised nations said the world ec",
-     "publicado": "2026-12-04T10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e3e2f51220",
-   "titular_en": "John Bolton to be sentenced for sending classified material to relatives",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-04T07:56+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/trump-adviser-john-bolton-sentenced-sending-classified-material-138656273",
-     "titulo": "John Bolton to be sentenced for sending classified material to relatives",
-     "resumen": "Former Trump administration national security adviser John Bolton faces a possible prison sentence when a federal judge sentences him Friday for sending classified information to relatives",
-     "publicado": "2026-12-04T07:56+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0e1a3d99e8",
-   "titular_en": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-04T07:28+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/justice-department-withdraws-subpoenas-los-angeles-county-election-138646228",
-     "titulo": "Justice Department withdraws subpoenas for Los Angeles County election officials in criminal probe",
-     "resumen": "Los Angeles elections officials are no longer required to testify in a federal criminal investigation",
-     "publicado": "2026-12-04T07:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4889cba095",
-   "titular_en": "Irish trivia game Boreen goes global as players take a trip down memory lane",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T05:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/world/2026/dec/04/irish-trivia-game-boreen-global-quiz",
-     "titulo": "Irish trivia game Boreen goes global as players take a trip down memory lane",
-     "resumen": "Free daily quiz, originally designed for a group of friends, has spawned versions in England, Scotland and US It’s named after an Irish word for a small rural road. But the online game Boreen now stretches around the world, paved with nostalgia. Oisín McKnight created the trivia game in October for a handful of Irish friends and just over six weeks later it has hundreds of thousands of adherents and has spawned versi",
-     "publicado": "2026-12-04T05:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "062f6ec875",
-   "titular_en": "Analysis: India’s parliamentary expansion draws scrutiny over gerrymandering and gains for Modi",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-04T04:42+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/analysis-indias-parliamentary-expansion-draws-scrutiny-gerrymandering-gains-138655549",
-     "titulo": "Analysis: India’s parliamentary expansion draws scrutiny over gerrymandering and gains for Modi",
-     "resumen": "Prime Minister Narendra Modi has initiated a significant electoral overhaul in India, aiming to expand Parliament and redraw voting boundaries before the 2029 general election",
-     "publicado": "2026-12-04T04:42+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e171f0c710",
-   "titular_en": "Mississippi lawmakers approve new state Supreme Court voting districts",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-04T01:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/mississippi-lawmakers-approve-new-state-supreme-court-voting-138649279",
-     "titulo": "Mississippi lawmakers approve new state Supreme Court voting districts",
-     "resumen": "Mississippi's Republican-led Legislature has approved new voting districts for the state Supreme Court",
-     "publicado": "2026-12-04T01:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4cb0092f5b",
-   "titular_en": "Why people see totally different social media comments",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-04T00:14+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cwn70dlxn31vo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Why people see totally different social media comments",
-     "resumen": "Why do Facebook and Instagram show different comments to different people and does it matter?",
-     "publicado": "2026-12-04T00:14+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0c362e4c8f",
-   "titular_en": "1 in 3 Americans skip medical care because of costs, survey finds",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-03T22:54+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/health-care-costs-gallup-west-health-survey/",
-     "titulo": "1 in 3 Americans skip medical care because of costs, survey finds",
-     "resumen": "Millions of Americans are forced into difficult trade-offs, such as cutting back on food or skipping bill payments, to afford health care, a recent poll suggests.",
-     "publicado": "2026-12-03T22:54+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c417062a00",
-   "titular_en": "Trump grants 63 pardons, commutations -- including Clean Air Act violators",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-03T22:49+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/trump-grants-pardons-commutations-63-individuals/story?id=138646331",
-     "titulo": "Trump grants 63 pardons, commutations -- including Clean Air Act violators",
-     "resumen": "The White House did not immediately provide a full list of individuals pardoned.",
-     "publicado": "2026-12-03T22:49+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0bcd346e50",
-   "titular_en": "Jared Kushner calls 'Princes and Thieves' 'fiction' in a defamation suit against Simon & Schuster",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-03T22:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/jared-kushner-calls-princes-thieves-fiction-defamation-suit-138649531",
-     "titulo": "Jared Kushner calls 'Princes and Thieves' 'fiction' in a defamation suit against Simon & Schuster",
-     "resumen": "Jared Kushner has sued Simon & Schuster and author Matthew Cole over a book that alleges he used his role as a Middle East negotiator to enrich himself",
-     "publicado": "2026-12-03T22:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e74eebe77f",
-   "titular_en": "The Onion takes over sponsorship of college football’s Holiday Bowl",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-03T21:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/us-news/onion-takes-sponsorship-college-footballs-holiday-bowl-rcna612688",
-     "titulo": "The Onion takes over sponsorship of college football’s Holiday Bowl",
-     "resumen": "Satirical news outlet The Onion will sponsor college football’s Holiday Bowl in San Diego later this month, both parties “sincerely, genuinely, and unironically” announced Thursday.",
-     "publicado": "2026-12-03T21:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1cdbab26bb",
-   "titular_en": "NSA urges tech industry to prep for \"post-quantum\" security threats",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-03T20:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/nsa-post-quantum-security-ai-quantum-computing/",
-     "titulo": "NSA urges tech industry to prep for \"post-quantum\" security threats",
-     "resumen": "America's adversaries are already harvesting encrypted data to decrypt it once quantum computing becomes available, National Security Agency warns.",
-     "publicado": "2026-12-03T20:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "65f1d3565b",
-   "titular_en": "In an election where Democrats made big gains, the South Dakota Senate was the exception",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-03T19:22+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/election-democrats-made-big-gains-south-dakota-senate-138642490",
-     "titulo": "In an election where Democrats made big gains, the South Dakota Senate was the exception",
-     "resumen": "In an election in which Democrats made big gains nationally, there is one state legislative chamber that stands out as the exception",
-     "publicado": "2026-12-03T19:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5af5fc276e",
-   "titular_en": "LIVE: ABC News Live",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-03T18:52+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/41463246/",
-     "titulo": "LIVE: ABC News Live",
-     "resumen": "24/7 coverage of breaking news and live events",
-     "publicado": "2026-12-03T18:52+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8ad3a1420c",
-   "titular_en": "Bitcoin is tanking amid quantum computing risks. Here's why.",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-03T17:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/bitcoin-cryptography-ai-nsa-warning/",
-     "titulo": "Bitcoin is tanking amid quantum computing risks. Here's why.",
-     "resumen": "Bitcoin tumbled to a two-year low on Thursday after a cybersecurity warning from the National Security Agency.",
-     "publicado": "2026-12-03T17:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4c7dac1ff0",
-   "titular_en": "Recount begins in Ohio county where results from over 2,500 ballots went uncounted",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-03T16:37+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/recount-begins-ohio-county-results-2500-ballots-uncounted-138636950",
-     "titulo": "Recount begins in Ohio county where results from over 2,500 ballots went uncounted",
-     "resumen": "A recount ordered by Ohio’s elections chief has begun in a county that discovered votes from more than 2,500 ballots were excluded from its final tally",
-     "publicado": "2026-12-03T16:37+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4d0a701b47",
-   "titular_en": "Nvidia chip smuggling cases \"died inside Commerce,\" source says",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-03T15:50+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/lutnick-commerce-nvidia-chip-smuggling-cases-fbi/",
-     "titulo": "Nvidia chip smuggling cases \"died inside Commerce,\" source says",
-     "resumen": "As Nvidia chip smuggling cases \"died inside Commerce,\" a source said, department investigators turned to the FBI.",
-     "publicado": "2026-12-03T15:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8aecfb5b03",
-   "titular_en": "Crypto prices plunge over concerns that AI could undermine digital security",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-03T15:35+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/tech/crypto/bitcoin-crypto-prices-plunge-ai-concerns-rcna612585",
-     "titulo": "Crypto prices plunge over concerns that AI could undermine digital security",
-     "resumen": "The prices of major cryptocurrencies plunged Thursday as investors reacted to warnings from U.S. security officials about advances in artificial intelligence.",
-     "publicado": "2026-12-03T15:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a6f797ce6b",
-   "titular_en": "Huang's testimony contrasts with past remarks on China and chips",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-03T13:25+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/jensen-huang-house-testimony-china-megaspeed-chips/",
-     "titulo": "Huang's testimony contrasts with past remarks on China and chips",
-     "resumen": "Here's what Nvidia CEO Jensen Huang is saying now and what he said then about China, chip smuggling, U.S. national security and more.",
-     "publicado": "2026-12-03T13:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "67642edd46",
-   "titular_en": "Russian diesel tankers blocked from entering New Jersey port",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-03T12:37+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/russian-diesel-trump-putin-deal-tankers-blocked-new-jersey-sherrill/",
-     "titulo": "Russian diesel tankers blocked from entering New Jersey port",
-     "resumen": "New Jersey turns away two Russian diesel tankers as the governor blasts Trump's deal with Putin to ship the fuel \"corrupt and illegal.\"",
-     "publicado": "2026-12-03T12:37+00:00"
-    }
-   ]
-  },
-  {
-   "id": "db2f1f47d8",
-   "titular_en": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-03T08:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/tech/tech-news/tech-giants-statement-upgrade-encryption-ai-advances-anthropic-nsa-rcna612556",
-     "titulo": "‘Do not ignore this’: Tech giants issue urgent call to upgrade security over AI threat",
-     "resumen": "Some of the world’s most powerful tech companies have issued an extraordinary late-night warning for the world to adopt a more advanced form of encryption “as soon as possible” amid fears the current methods might be compromised by advances in AI.",
-     "publicado": "2026-12-03T08:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ea87e79c03",
-   "titular_en": "What the embattled Nvidia CEO plans to tell senators",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-03T03:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/business/corporations/jensen-huang-nvidia-senate-opening-statement-rcna612532",
-     "titulo": "What the embattled Nvidia CEO plans to tell senators",
-     "resumen": "Nvidia CEO Jensen Huang plans to tell senators that he “never provided sensitive or confidential information” to Alice Huang.",
-     "publicado": "2026-12-03T03:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b79fe205df",
-   "titular_en": "Jensen Huang ditches leather jacket in surprise GTC appearance",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-03T00:29+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/jensen-huang-gtc-dc-appearance-leather-jacket/",
-     "titulo": "Jensen Huang ditches leather jacket in surprise GTC appearance",
-     "resumen": "Jensen Huang wore a dark cotton jacket to the Nvidia developer conference on Wednesday. Here's how colleagues reacted.",
-     "publicado": "2026-12-03T00:29+00:00"
     }
    ]
   }
