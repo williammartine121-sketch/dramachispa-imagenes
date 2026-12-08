@@ -891,5 +891,72 @@
   "evergreen": "ice-localizador",
   "buffer_id": "6b180468399772a3f09f31d9",
   "programada": "2026-12-08T20:58:00Z"
+ },
+ {
+  "fecha": "2026-12-08T11:26-06:00",
+  "titular": "AOC anuncia que buscará el Senado en 2028 y descarta la presidencia",
+  "fuentes": [
+   "https://www.nbcnews.com/politics/2028-election/alexandria-ocasio-cortez-running-senate-forgoing-presidential-run-rcna613297",
+   "https://www.washingtonpost.com/politics/2026/12/08/aoc-announces-senate-run-schumers-seat-forgoing-2028-presidential-run/"
+  ],
+  "foto": "fotos/capitolio-wm-4.jpg",
+  "variante": 2,
+  "categoria": "Política de EE. UU.",
+  "evergreen": null,
+  "buffer_id": "6b183db6db024893293c31c9",
+  "programada": "2026-12-08T17:45:00Z"
+ },
+ {
+  "fecha": "2026-12-08T11:26-06:00",
+  "titular": "Sarampión: ¿quién decide qué cuenta como una muerte? Los estados, dice un grupo",
+  "fuentes": [
+   "https://abcnews.com/US/wireStory/state-health-officials-make-call-measles-deaths-us-138740854",
+   "https://www.theguardian.com/us-news/2026/dec/08/what-counts-as-a-measles-death-us-group-says-state-officials-should-make-the-call"
+  ],
+  "foto": "fotos/cdc-pd-1.jpg",
+  "variante": 3,
+  "categoria": "Noticias de los estados",
+  "evergreen": null,
+  "buffer_id": "6b183dc8939e747331d7f275",
+  "programada": "2026-12-08T18:33:00Z"
+ },
+ {
+  "fecha": "2026-12-08T11:26-06:00",
+  "titular": "Cómo consultar el estado de tu caso migratorio en línea y gratis",
+  "fuentes": [
+   "https://egov.uscis.gov/"
+  ],
+  "foto": "fotos/liberty-pd-3.jpg",
+  "variante": 4,
+  "categoria": "Leyes y reformas migratorias",
+  "evergreen": "uscis-estado-caso",
+  "buffer_id": "6b183dc9939e747331d7f2cb",
+  "programada": "2026-12-08T19:21:00Z"
+ },
+ {
+  "fecha": "2026-12-08T11:26-06:00",
+  "titular": "Cómo funciona un proceso de deportación en la corte de inmigración",
+  "fuentes": [
+   "https://www.justice.gov/eoir"
+  ],
+  "foto": "fotos/buffalo-wm-2.jpg",
+  "variante": 1,
+  "categoria": "ICE y deportaciones",
+  "evergreen": "proceso-remocion#antecedentes",
+  "buffer_id": "6b183dc9939e747331d7f317",
+  "programada": "2026-12-08T20:09:00Z"
+ },
+ {
+  "fecha": "2026-12-08T11:26-06:00",
+  "titular": "Qué hace ICE: sus tres áreas principales",
+  "fuentes": [
+   "https://www.ice.gov/about-ice"
+  ],
+  "foto": "fotos/ice-vehiculo-wm-8.jpg",
+  "variante": 2,
+  "categoria": "ICE y deportaciones",
+  "evergreen": "ice-estructura#antecedentes",
+  "buffer_id": "6b183dcadb024893293c39c6",
+  "programada": "2026-12-08T20:57:00Z"
  }
 ]
