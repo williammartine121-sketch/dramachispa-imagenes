@@ -1,3 +1,24 @@
-[{"id":"uscis-pd","proveedor":"wikimedia_busqueda","ref":"USCIS United States Citizenship and Immigration Services office","n":6,"etiquetas":["uscis","inmigracion"]},
-{"id":"eoir-pd","proveedor":"wikimedia_busqueda","ref":"immigration court Department of Justice United States","n":6,"etiquetas":["corte","inmigracion","eoir"]},
-{"id":"greencard-pd","proveedor":"wikimedia_busqueda","ref":"United States permanent resident card","n":5,"etiquetas":["uscis","tarjeta","inmigracion"]}]
+[
+ {
+  "id": "eoir-pd-2",
+  "proveedor": "wikimedia",
+  "ref": "File:Sworn Statement of Witnesses verifying Departure Statement of Wong Kim Ark.gif",
+  "etiquetas": [
+   "corte",
+   "inmigracion",
+   "eoir"
+  ],
+  "intentos": 1
+ },
+ {
+  "id": "greencard-pd-10",
+  "proveedor": "wikimedia",
+  "ref": "File:Green Card nika volek.gif",
+  "etiquetas": [
+   "uscis",
+   "tarjeta",
+   "inmigracion"
+  ],
+  "intentos": 1
+ }
+]
