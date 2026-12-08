@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-07T22:47+00:00",
+ "generado": "2026-12-08T02:17+00:00",
  "feeds": {
   "npr-news": {
    "ok": true,
@@ -118,12 +118,12 @@
   },
   "wapo-negocios": {
    "ok": true,
-   "items": 11,
+   "items": 12,
    "error": null
   },
   "nyt-us": {
    "ok": true,
-   "items": 21,
+   "items": 28,
    "error": null
   },
   "nyt-politica": {
@@ -197,9 +197,9 @@
    "error": null
   },
   "doj": {
-   "ok": false,
-   "items": 0,
-   "error": "HTTPError: HTTP Error 400: Bad Request"
+   "ok": true,
+   "items": 25,
+   "error": null
   },
   "casa-blanca": {
    "ok": true,
