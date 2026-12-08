@@ -1,170 +1,5 @@
 [
  {
-  "id": "mdcourt-pd-1",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Franklin County Court House from the SW 1.jpg",
-  "etiquetas": [
-   "tribunal",
-   "columbus",
-   "ohio",
-   "franklin county"
-  ]
- },
- {
-  "id": "ohcourt-pd-2",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-3",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-4",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Franklin Cty Gvt Center.jpg",
-  "etiquetas": [
-   "tribunal",
-   "columbus",
-   "ohio",
-   "franklin county"
-  ]
- },
- {
-  "id": "ohcourt-pd-5",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-6",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Columbus, OH - Franklin County Courthouse.jpg",
-  "etiquetas": [
-   "tribunal",
-   "columbus",
-   "ohio",
-   "franklin county"
-  ]
- },
- {
-  "id": "ohcourt-pd-7",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY-SA 4.0",
-  "proveedor": "wikimedia",
-  "ref": "File:1887 Franklin County Courthouse cornerstone.jpg",
-  "etiquetas": [
-   "tribunal",
-   "columbus",
-   "ohio",
-   "franklin county"
-  ]
- },
- {
-  "id": "ohcourt-pd-8",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-9",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-10",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-11",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-12",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-13",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-14",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-15",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "ohcourt-pd-16",
-  "estado": "descargada",
-  "licencia": "Public domain"
- },
- {
-  "id": "dol-pd-1",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 5.jpg",
-  "etiquetas": [
-   "departamento del trabajo",
-   "empleo",
-   "washington"
-  ]
- },
- {
-  "id": "dol-pd-2",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 9.jpg",
-  "etiquetas": [
-   "departamento del trabajo",
-   "empleo",
-   "washington"
-  ]
- },
- {
-  "id": "dol-pd-3",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 8.jpg",
-  "etiquetas": [
-   "departamento del trabajo",
-   "empleo",
-   "washington"
-  ]
- },
- {
-  "id": "dol-pd-4",
-  "estado": "rechazada",
-  "motivo": "licencia CC BY 2.0",
-  "proveedor": "wikimedia",
-  "ref": "File:Frances Perkins Building of the United States Department of Labor in Washington, D.C. - 7.jpg",
-  "etiquetas": [
-   "departamento del trabajo",
-   "empleo",
-   "washington"
-  ]
- },
- {
   "id": "dol-pd-5",
   "estado": "rechazada",
   "motivo": "licencia CC BY 2.0",
@@ -2404,5 +2239,136 @@
   "id": "greencard-pd-10",
   "estado": "error",
   "motivo": "la respuesta no es una imagen"
+ },
+ {
+  "id": "mmr-pd",
+  "estado": "busqueda",
+  "encontrados": 0
+ },
+ {
+  "id": "cdc-pd",
+  "estado": "busqueda",
+  "encontrados": 8
+ },
+ {
+  "id": "n400-pd",
+  "estado": "busqueda",
+  "encontrados": 10
+ },
+ {
+  "id": "cdc-pd-1",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cdc-pd-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cdc-pd-3",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY 2.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Pam Mushati (35432417065).jpg",
+  "etiquetas": [
+   "cdc",
+   "salud"
+  ]
+ },
+ {
+  "id": "cdc-pd-4",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 2.5",
+  "proveedor": "wikimedia",
+  "ref": "File:CDC HDR I.jpg",
+  "etiquetas": [
+   "cdc",
+   "salud"
+  ]
+ },
+ {
+  "id": "cdc-pd-5",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cdc-pd-6",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cdc-pd-7",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "cdc-pd-8",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "n400-pd-1",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "n400-pd-2",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "n400-pd-3",
+  "estado": "descargada",
+  "licencia": "CC0"
+ },
+ {
+  "id": "n400-pd-4",
+  "estado": "descargada",
+  "licencia": "CC0"
+ },
+ {
+  "id": "n400-pd-5",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "n400-pd-6",
+  "estado": "rechazada",
+  "motivo": "licencia No restrictions",
+  "proveedor": "wikimedia",
+  "ref": "File:Robert H. Bollman, Certificate of Naturalization, document - DPLA - 0e57319295ec977c9a560c01d82ac997.jpg",
+  "etiquetas": [
+   "uscis",
+   "ciudadania",
+   "documento"
+  ]
+ },
+ {
+  "id": "n400-pd-7",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "n400-pd-8",
+  "estado": "rechazada",
+  "motivo": "licencia CC BY-SA 4.0",
+  "proveedor": "wikimedia",
+  "ref": "File:Summersby naturalisation certificate.jpg",
+  "etiquetas": [
+   "uscis",
+   "ciudadania",
+   "documento"
+  ]
+ },
+ {
+  "id": "n400-pd-9",
+  "estado": "descargada",
+  "licencia": "Public domain"
+ },
+ {
+  "id": "n400-pd-10",
+  "estado": "descargada",
+  "licencia": "Public domain"
  }
 ]
