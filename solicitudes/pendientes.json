@@ -1,24 +1,3 @@
-[
- {
-  "id": "eoir-pd-2",
-  "proveedor": "wikimedia",
-  "ref": "File:Sworn Statement of Witnesses verifying Departure Statement of Wong Kim Ark.gif",
-  "etiquetas": [
-   "corte",
-   "inmigracion",
-   "eoir"
-  ],
-  "intentos": 1
- },
- {
-  "id": "greencard-pd-10",
-  "proveedor": "wikimedia",
-  "ref": "File:Green Card nika volek.gif",
-  "etiquetas": [
-   "uscis",
-   "tarjeta",
-   "inmigracion"
-  ],
-  "intentos": 1
- }
-]
+[{"id":"mmr-pd","proveedor":"wikimedia_busqueda","ref":"measles mumps rubella MMR vaccine vial","n":5,"etiquetas":["sarampion","vacuna"]},
+{"id":"cdc-pd","proveedor":"wikimedia_busqueda","ref":"Centers for Disease Control and Prevention headquarters Atlanta","n":4,"etiquetas":["cdc","salud"]},
+{"id":"n400-pd","proveedor":"wikimedia_busqueda","ref":"naturalization certificate United States document","n":5,"etiquetas":["uscis","ciudadania","documento"]}]
