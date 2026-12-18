@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-18T02:43+00:00",
+ "generado": "2026-12-18T09:28+00:00",
  "feeds": {
   "npr-news": {
    "ok": true,
@@ -123,12 +123,12 @@
   },
   "nyt-us": {
    "ok": true,
-   "items": 40,
+   "items": 37,
    "error": null
   },
   "nyt-politica": {
    "ok": true,
-   "items": 33,
+   "items": 29,
    "error": null
   },
   "nyt-negocios": {
@@ -212,9 +212,9 @@
    "error": null
   },
   "fda": {
-   "ok": true,
-   "items": 20,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "HTTPError: HTTP Error 401: Unauthorized"
   },
   "sec": {
    "ok": true,

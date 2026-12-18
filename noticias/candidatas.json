@@ -1,10 +1,261 @@
 {
- "generado": "2026-12-18T02:43+00:00",
+ "generado": "2026-12-18T09:28+00:00",
  "ventana_dias": 30,
- "feeds_ok": 44,
+ "feeds_ok": 43,
  "feeds_total": 48,
- "verificadas": 311,
+ "verificadas": 320,
  "noticias": [
+  {
+   "id": "f1bbc44a7e",
+   "titular_en": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T08:00+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/luigi-mangione-sentencing",
+     "titulo": "Luigi Mangione to appear in Manhattan federal court for sentencing",
+     "resumen": "Prosecutors ask for life sentence after Mangione pleaded guilty to fatally shooting UnitedHealthcare CEO in 2024 Luigi Mangione is scheduled to appear at Manhattan federal court on Friday for his sentencing in the killing of UnitedHealthcare CEO Brian Thompson. Prosecutors had asked judge Margaret Garnett to impose a life sentence, while Mangione’s defense requested a prison term of no more than 25 years. Continue re",
+     "publicado": "2026-12-18T08:00+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6081535/luigi-mangione-to-be-sentenced-in-federal-court-over-health-care-executives-killing",
+     "titulo": "Luigi Mangione to be sentenced in federal court over health care executive's killing",
+     "resumen": "Luigi Mangione, the 28-year-old who admitted to stalking and killing a health care executive on a Manhattan street, is being sentenced in federal court.",
+     "publicado": "2026-12-18T09:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e2f9f6ad66",
+   "titular_en": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T04:38+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
+     "titulo": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
+     "resumen": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
+     "publicado": "2026-12-18T04:38+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/latest-us-military-strike-boat-accused-smuggling-drugs-139027286",
+     "titulo": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
+     "resumen": "The U.S. military says it killed three people Thursday in a lethal strike on a small boat in the Caribbean Sea, the latest attack in the Trump administration’s ongoing campaign against alleged drug traffickers in Latin America",
+     "publicado": "2026-12-18T07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a44f159fe9",
+   "titular_en": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T03:04+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/elizabeth-holmes-seeks-to-vacate-conviction",
+     "titulo": "Elizabeth Holmes seeks to vacate fraud conviction, alleging prosecutors concealed evidence",
+     "resumen": "Theranos founder was sentenced to more than 11 years in prison for defrauding investors of her blood-testing firm Elizabeth Holmes, the disgraced Theranos founder, is seeking to vacate her fraud conviction, alleging that prosecutors concealed evidence favorable to her defense, according to a Thursday court filing. In 2022, Holmes was sentenced to more than 11 years in prison for defrauding investors of her blood test",
+     "publicado": "2026-12-18T03:04+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/elizabeth-holmes-asks-court-vacate-fraud-conviction-claims/story?id=139025686",
+     "titulo": "Elizabeth Holmes asks court to vacate fraud conviction, be released from prison",
+     "resumen": "Former Theranos CEO Elizabeth Holmes is asking for her fraud conviction and prison sentence to be vacated, according to a motion filed by her attorney on Thursday.",
+     "publicado": "2026-12-18T03:11+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
+     "titulo": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
+     "resumen": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
+     "publicado": "2026-12-18T03:32+00:00"
+    },
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cqx2ee6evd8eo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Elizabeth Holmes seeks to overturn fraud conviction saying evidence was concealed",
+     "resumen": "Lawyers for the disgraced former Theranos CEO have alleged evidence \"central to Holmes' defence\" was \"suppressed\" by prosecutors.",
+     "publicado": "2026-12-18T07:48+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/elizabeth-holmes-seeks-prison-release-alleges-government-suppressed-ev-rcna615281",
+     "titulo": "Elizabeth Holmes seeks prison release, alleges government suppressed evidence",
+     "resumen": "Theranos founder Elizabeth Holmes is asking to vacate her conviction and be freed after accessing what her attorneys described as critical data that is central to her defense, according to court documents filed Thursday.",
+     "publicado": "2026-12-18T08:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8365ddfc08",
+   "titular_en": "D.C. Files Suit to Block Last-Minute Approvals of Trump Projects",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T02:45+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
+     "titulo": "D.C. Files Suit to Block Last-Minute Approvals of Trump Projects",
+     "resumen": "In a lawsuit filed Thursday, the city aimed to block a federal planning board from rushing votes authorizing three projects.",
+     "publicado": "2026-12-18T02:45+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/dc-sues-block-trumps-minute-push-reshape-nations/story?id=139026733",
+     "titulo": "DC sues to block last-minute push to approve Trump projects before new Congress",
+     "resumen": "The District of Columbia has filed a lawsuit seeking to block a scheduled New Year’s Eve vote on some of the Trump administration’s proposed D.C development projects.",
+     "publicado": "2026-12-18T03:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fc6f3d8dcd",
+   "titular_en": "California Adopts Ban on Quartz Countertop Production",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T02:22+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html",
+     "titulo": "California Adopts Ban on Quartz Countertop Production",
+     "resumen": "The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.",
+     "publicado": "2026-12-18T02:22+00:00"
+    },
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-17/california-advances-quartz-countertop-ban-to-fight-silicosis-epidemic",
+     "titulo": "To protect workers from deadly disease, California advances quartz countertop ban",
+     "resumen": "Faced with an epidemic of workers developing an incurable lung disease from cutting quartz countertops, California regulators voted to approve a first-in-the-nation ban on the fabrication of this popular household product.",
+     "publicado": "2026-12-18T02:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "aca7ea77c4",
+   "titular_en": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T02:00+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
+     "titulo": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
+     "resumen": "California governor to move ahead with plans even as state supreme court pushes back on hundreds of other commutations Gavin Newsom said Thursday he is moving forward with commutations for 166 people with death sentences while urging the state supreme court to allow him to grant commutations to nearly 400 others condemned to capital punishment. The office of the outgoing California Democratic governor laid out his pl",
+     "publicado": "2026-12-18T02:00+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/california-governor-commute-166-death-sentences-awaiting-court-139023662",
+     "titulo": "California governor says he will commute 166 death sentences while awaiting court decision on others",
+     "resumen": "California Gov. Gavin Newsom says he still plans to commute 166 death sentences to life in prison without parole even as he battles with the state Supreme Court over his ability to commute hundreds of others",
+     "publicado": "2026-12-18T07:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "63db7cb266",
+   "titular_en": "Judicial council reprimands judge and says her conduct may warrant impeachment",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T01:38+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/judicial-council-reprimands-texas-federal-judge-conduct-warrant-139024953",
+     "titulo": "Judicial council reprimands judge and says her conduct may warrant impeachment",
+     "resumen": "A judicial council has reprimanded a federal judge in Texas for abandoning her duties",
+     "publicado": "2026-12-18T01:38+00:00"
+    },
+    {
+     "medio": "The Texas Tribune",
+     "grupo": "texastribune",
+     "tipo": "medio",
+     "url": "https://feeds.texastribune.org/link/16799/17572056/texas-federal-judge-reprimand-impeachment",
+     "titulo": "Judicial council reprimands Texas federal judge, says her conduct may warrant impeachment",
+     "resumen": "U.S. District Judge Ada Brown, who was reprimanded for abandoning her docket, could be removed from the bench in a rare proceeding.",
+     "publicado": "2026-12-18T02:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "288a06e170",
+   "titular_en": "Why Texas Tech quarterback is suing NCAA to play in college football playoffs",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T00:05+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/why-texas-tech-quarterback-is-suing-ncaa-play-college-football-playoffs/",
+     "titulo": "Why Texas Tech quarterback is suing NCAA to play in college football playoffs",
+     "resumen": "23-year-old Texas Tech quarterback Thomas Castellanos is suing the NCAA to get back on the field before the college football playoffs begin this weekend. Jason Allen has more.",
+     "publicado": "2026-12-18T00:05+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/texas-judge-clears-texas-tech-qb-thomas-castellanos-139017761",
+     "titulo": "Texas judge clears the way for Texas Tech QB Thomas Castellanos to play in College Football Playoff game",
+     "resumen": "Texas judge clears the way for Texas Tech QB Thomas Castellanos to play in College Football Playoff game",
+     "publicado": "2026-12-18T07:28+00:00"
+    }
+   ]
+  },
   {
    "id": "b61a844b16",
    "titular_en": "Richard Glossip gets time served, probation in '97 killing",
@@ -29,7 +280,35 @@
      "url": "https://www.nytimes.com/2026/12/17/us/richard-glossip-death-row-inmate-sentence.html",
      "titulo": "Richard Glossip, Former Death Row Inmate, Gets Time Served and Probation",
      "resumen": "An Oklahoma judge credited Mr. Glossip for the years he already served in the killing of a motel owner in 1997 and suspended the rest of a 35-year sentence, ensuring he will not return to prison.",
-     "publicado": "2026-12-18T02:32+00:00"
+     "publicado": "2026-12-18T03:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0588d9fac0",
+   "titular_en": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-17T23:38+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
+     "titulo": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
+     "resumen": "Inspector general’s office said on Tuesday that the two air traffic controllers had been fired Two ⁠air traffic controllers who were on duty but not present during a deadly ground collision at ⁠New York’s LaGuardia ⁠airport ​in March were not fired, a union representing them said on Thursday. The inspector general’s office said ⁠on Tuesday the two had been fired, citing a 28 September letter from the transportation s",
+     "publicado": "2026-12-17T23:38+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/2-laguardia-controllers-suspended-fired-leaving-early-crash-139024886",
+     "titulo": "2 LaGuardia controllers were suspended, not fired, for leaving early before crash",
+     "resumen": "Two air traffic controllers were suspended and not fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night of a fatal jet crash",
+     "publicado": "2026-12-18T02:21+00:00"
     }
    ]
   },
@@ -100,10 +379,10 @@
      "medio": "ABC News",
      "grupo": "abc",
      "tipo": "medio",
-     "url": "https://abcnews.com/US/15-year-suspect-fatal-nyc-subway-beating-chef/story?id=139001915",
-     "titulo": "1 suspect in fatal NYC subway beating of chef ordered released from custody",
-     "resumen": "One of three teenage suspects arrested and charged in connection with the New York City subway beating death of Jie Cia \"Jacky\" Liang appeared in family court Thursday.",
-     "publicado": "2026-12-18T02:15+00:00"
+     "url": "https://abcnews.com/US/wireStory/judge-releases-15-year-girl-arrested-after-nyc-139020314",
+     "titulo": "Judge releases the 15-year-old girl arrested after the NYC subway beating that killed Liang Jiecai",
+     "resumen": "A judge has ordered the release of a 15-year-old girl arrested after the New York City subway beating that led to the death of Chinese cook Liang Jiecai",
+     "publicado": "2026-12-18T07:26+00:00"
     }
    ]
   },
@@ -111,7 +390,7 @@
    "id": "b7d79cdea3",
    "titular_en": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution",
    "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-17T20:52+00:00",
+   "primera_publicacion": "2026-12-17T20:58+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
@@ -122,7 +401,7 @@
      "url": "https://abcnews.com/Politics/wireStory/house-ethics-panel-refers-gop-rep-andy-ogles-139017961",
      "titulo": "House ethics panel refers GOP Rep. Andy Ogles for possible prosecution",
      "resumen": "The House ethics panel says it has referred GOP Rep. Andy Ogles for possible prosecution after finding evidence of potential crimes",
-     "publicado": "2026-12-17T20:52+00:00"
+     "publicado": "2026-12-17T20:58+00:00"
     },
     {
      "medio": "CBS News",
@@ -185,7 +464,7 @@
   {
    "id": "a28be09066",
    "titular_en": "5 charged in massive scheme to sell access to U.S. national security clearances",
-   "categoria": "Noticias de los estados",
+   "categoria": "Política de EE. UU.",
    "primera_publicacion": "2026-12-17T18:50+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -207,6 +486,108 @@
      "titulo": "DOJ charges 5 in alleged corruption scheme to sell security clearances",
      "resumen": "The Department of Justice has charged five people, including two U.S. Navy employees, in an alleged scheme to sell access to security clearances. CBS News' Sarah Lynch reports.",
      "publicado": "2026-12-18T01:27+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/justice-department-charges-5-alleged-scheme-sell-us-139023243",
+     "titulo": "Justice Department charges 5 in alleged scheme to sell US security clearances",
+     "resumen": "The Justice Department says two U.S. Navy employees sold high-level security clearances to over 1,000 people, allowing them access to classified information",
+     "publicado": "2026-12-18T07:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "148d7f7a0a",
+   "titular_en": "Congress passes bill to ban Chinese vehicles in U.S.",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-17T18:46+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/",
+     "titulo": "Congress passes bill to ban Chinese vehicles in U.S.",
+     "resumen": "The Connected Vehicle Security Act of 2026 would ban connected Chinese cars from the U.S. until at least 2042.",
+     "publicado": "2026-12-17T18:46+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/business/congress-china-car-ban-trump.html",
+     "titulo": "Congress Sends Bill Banning Chinese Cars to Trump",
+     "resumen": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
+     "publicado": "2026-12-17T19:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "504eeda121",
+   "titular_en": "Texas saw slowest population growth since 1988 amid immigration crackdown",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-17T18:43+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Texas Tribune",
+     "grupo": "texastribune",
+     "tipo": "medio",
+     "url": "https://feeds.texastribune.org/link/16799/17571801/texas-population-growth-slowed-2026",
+     "titulo": "Texas saw slowest population growth since 1988 amid immigration crackdown",
+     "resumen": "Texas gained more residents than any other state, despite more people leaving the state than moving here. Nationally, population growth also slowed.",
+     "publicado": "2026-12-17T18:43+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/us-population-grew-slowest-rate-recorded-amid-trumps-139015944",
+     "titulo": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+     "resumen": "The U.S. Census Bureau says the U.S. population grew at the slowest yearly rate ever recorded amid President Donald Trump’s immigration crackdown",
+     "publicado": "2026-12-18T07:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9f3801a8cc",
+   "titular_en": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-17T18:37+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-bill-trump-veto-blanche-court.html",
+     "titulo": "Blanche Vows to Fight New Epstein Law in Court If Trump Veto Is Overridden",
+     "resumen": "Such a battle could be the first of many legal fights between the Trump administration and the incoming Congress over legislative efforts to limit or require specific actions by the Justice Department.",
+     "publicado": "2026-12-17T18:37+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+     "titulo": "Blanche says DOJ will challenge new Epstein files law in court",
+     "resumen": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
+     "publicado": "2026-12-17T19:02+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/national-security/2026/12/17/blanche-says-interview-doj-will-fight-epstein-legislation-court/",
+     "titulo": "Blanche says in interview DOJ will fight Epstein legislation in court",
+     "resumen": "In a wide-ranging interview with reporters, Blanche offered a sweeping defense of the Justice Department he leads.",
+     "publicado": "2026-12-17T22:13+00:00"
     }
    ]
   },
@@ -718,34 +1099,6 @@
    ]
   },
   {
-   "id": "659cc3ba0f",
-   "titular_en": "Trump administration is ending temporary deportation protections for Sudanese nationals",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-17T07:52+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/trump-administration-ending-temporary-deportation-protections-sudanese-nationals-138984826",
-     "titulo": "Trump administration is ending temporary deportation protections for Sudanese nationals",
-     "resumen": "President Donald Trump’s administration is ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to legally work in the United States for nearly three decades",
-     "publicado": "2026-12-17T07:52+00:00"
-    },
-    {
-     "medio": "Border Report",
-     "grupo": "borderreport",
-     "tipo": "medio",
-     "url": "https://www.borderreport.com/border-report-tour/immigration/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/",
-     "titulo": "Trump administration is ending temporary deportation protections for Sudanese nationals",
-     "resumen": "President Donald Trump’s administration said Wednesday it was ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to work legally in the United States for nearly three decades.",
-     "publicado": "2026-12-17T23:40+00:00"
-    }
-   ]
-  },
-  {
    "id": "4183ee3fd6",
    "titular_en": "Owner of Massachusetts assisted-living company indicted over fire that killed 10",
    "categoria": "Seguridad y justicia",
@@ -770,34 +1123,6 @@
      "titulo": "Assisted Living Home Owner Charged With Manslaughter After Deadly Fire",
      "resumen": "A devastating blaze killed 10 people at Gabriel House in Fall River, Mass., last year. The owner plans to plead not guilty, his lawyer said.",
      "publicado": "2026-12-17T20:46+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6cc61f5d93",
-   "titular_en": "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-17T07:37+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/16/us/politics/congress-air-safety-bill.html",
-     "titulo": "Congress Passes Air Traffic Safety Bill to Prevent Midair Collisions",
-     "resumen": "The legislation, coming nearly two years after a fatal midair crash just outside Washington, directs new technology and risk-mitigation standards to reduce the chance of similar accidents.",
-     "publicado": "2026-12-17T07:37+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/",
-     "titulo": "Congress passes bill to ban Chinese vehicles in U.S.",
-     "resumen": "The Connected Vehicle Security Act of 2026 would ban connected Chinese cars from the U.S. until at least 2042.",
-     "publicado": "2026-12-17T18:46+00:00"
     }
    ]
   },
@@ -905,6 +1230,34 @@
    ]
   },
   {
+   "id": "9ffa0ba8b0",
+   "titular_en": "Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-17T01:10+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/investigations/2026/12/16/trump-confirms-interest-historic-red-cross-headquarters-possibly-library-museum/",
+     "titulo": "Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’",
+     "resumen": "In an interview with The Washington Post, President Donald Trump said he is also looking at whether the property near the White House could be used for an expansion of the West Wing.",
+     "publicado": "2026-12-17T01:10+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/trump-weighs-turning-red-cross-building-dc-presidential-139014933",
+     "titulo": "Trump weighs turning Red Cross building in DC into a presidential library museum bearing his name",
+     "resumen": "President Donald Trump says he is considering adding the historic American Red Cross headquarters near the White House to his projects in Washington",
+     "publicado": "2026-12-18T07:28+00:00"
+    }
+   ]
+  },
+  {
    "id": "1bca782e06",
    "titular_en": "Howard Lutnick prepares to face tough questions from senators as Nvidia scandal threatens Trump’s agenda",
    "categoria": "Trump y la Casa Blanca",
@@ -949,31 +1302,22 @@
      "publicado": "2026-12-17T19:30+00:00"
     },
     {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/takeaways-from-howard-lutnicks-senate-testimony-over-the-nvidia-chip-schedule/",
-     "titulo": "Takeaways from Howard Lutnick's Senate testimony over the Nvidia chip schedule",
-     "resumen": "Commerce Secretary Howard Lutnick faced tense questioning from senators Thursday over his handling of export controls on powerful Nvidia chips. CBS News' Major Garrett, Nikole Killion, Ed O'Keefe, Josh Boswell and Sam Vinograd have more.",
-     "publicado": "2026-12-17T23:03+00:00"
-    },
-    {
      "medio": "The New York Times",
      "grupo": "nyt",
      "tipo": "medio",
      "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-nvidia-testimony-congress.html",
-     "titulo": "Howard Lutnick to Face Senate Grilling About Nvidia and Jensen Huang",
+     "titulo": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
      "resumen": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
      "publicado": "2026-12-17T23:09+00:00"
     },
     {
-     "medio": "ABC News",
-     "grupo": "abc",
+     "medio": "CBS News",
+     "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://abcnews.com/Politics/live-updates/howard-lutnick-testimony-live-updates/?id=138951567",
-     "titulo": "Lutnick testimony updates: Lutnick deflects blame in hearing on Nvidia chips",
-     "resumen": "Sen. Tim Scott called on Bessent and Greer to testify in the future.",
-     "publicado": "2026-12-18T02:12+00:00"
+     "url": "https://www.cbsnews.com/news/breaking-down-lutnicks-claims-during-his-congressional-testimony-on-nvidia-chip-scandal/",
+     "titulo": "Breaking down Lutnick's claims from testimony on chip scandal",
+     "resumen": "There were fiery exchanges and competing claims over what happened inside Commerce Secretary Howard Lutnick's enforcement agency.",
+     "publicado": "2026-12-18T01:40+00:00"
     }
    ]
   },
@@ -1030,6 +1374,51 @@
      "titulo": "Trump vetoes new Epstein files measure, risking override by Congress",
      "resumen": "The House plans to vote Thursday morning on an override, which would require a two-thirds majority in both chambers.",
      "publicado": "2026-12-17T06:12+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/trump-vetoes-epstein-files-bill/",
+     "titulo": "Trump vetoes Epstein files bill",
+     "resumen": "At the last minute, President Trump vetoed a bipartisan bill that would force the release of more information around sex offender Jeffrey Epstein's case.",
+     "publicado": "2026-12-17T13:31+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
+     "titulo": "House overrides Trump’s veto of Epstein bill – video",
+     "resumen": "Lawmakers in the US House of Representatives have voted to override Donald Trump’s last-minute veto of a bill compelling the release of additional files related to the late convicted sex offender Jeffrey Epstein. Trump’s veto, issued late on Wednesday night, sparked bipartisan criticism, lawmakers from both parties urging US Congress to vote to override it. The bill would require the Department of Justice to release ",
+     "publicado": "2026-12-17T17:27+00:00"
+    },
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Here's what's next for Trump after the House overrides his Epstein veto",
+     "resumen": "The US House of Representatives has voted 415-5 to block President Donald Trump's veto of a bill to release more Epstein files. The BBC's North America editor Sarah Smith explains.",
+     "publicado": "2026-12-17T17:48+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency",
+     "titulo": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+     "resumen": "After the president's late night veto on Wednesday, lawmakers vowed to override his decision. They easily reached a two-thirds majority in both chambers.",
+     "publicado": "2026-12-17T19:04+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/epstein-files-trump-veto-bill-congress.html",
+     "titulo": "What to Know About Trump’s Epstein Files Veto and Efforts to Override It",
+     "resumen": "The House and Senate voted on Thursday to override President Trump’s decision to block the release of more files on the sex offender Jeffrey Epstein.",
+     "publicado": "2026-12-17T20:15+00:00"
     }
    ]
   },
@@ -1319,51 +1708,6 @@
      "titulo": "Supreme Court to hear bid to toss $83M judgment against Trump in E. Jean Carroll case",
      "resumen": "A jury in 2024 sided with the writer and longtime advice columnist in her lawsuit against Donald Trump, finding that he defamed her.",
      "publicado": "2026-12-16T18:37+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/supreme-court-trump-e-jean-carroll/",
-     "titulo": "Supreme Court to review DOJ appeal of Trump's E. Jean Carroll case",
-     "resumen": "The Supreme Court will consider the Justice Department's appeal of an $83.3 million defamation judgment against President Trump won by the writer E. Jean Carroll.",
-     "publicado": "2026-12-16T23:27+00:00"
-    },
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/17/g-s1-159899/up-first-newsletter-jeffrey-epstein-transparency-bill-trump-e-jean-carroll-howard-lutnick",
-     "titulo": "Trump vetoes Epstein bill. And, SCOTUS to hear DOJ's appeal of E. Jean Carroll's case",
-     "resumen": "President Trump's veto came just before the transparency bill would have become law. And, Trump says the U.S. should replace him as the lawsuit's defendant because he made the statements as president.",
-     "publicado": "2026-12-17T12:13+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/16/us/politics/trump-epstein-bill.html",
-     "titulo": "Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law",
-     "resumen": "The measure would compel the release of new files from the Jeffrey Epstein investigation. Lawmakers vowed to swiftly override the veto.",
-     "publicado": "2026-12-17T16:45+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/video/2026/dec/17/house-overrides-trumps-veto-of-epstein-bill-video",
-     "titulo": "House overrides Trump’s veto of Epstein bill – video",
-     "resumen": "Lawmakers in the US House of Representatives have voted to override Donald Trump’s last-minute veto of a bill compelling the release of additional files related to the late convicted sex offender Jeffrey Epstein. Trump’s veto, issued late on Wednesday night, sparked bipartisan criticism, lawmakers from both parties urging US Congress to vote to override it. The bill would require the Department of Justice to release ",
-     "publicado": "2026-12-17T17:27+00:00"
-    },
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/videos/cm4gnnwg22qvo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Here's what's next for Trump after the House overrides his Epstein veto",
-     "resumen": "The US House of Representatives has voted 415-5 to block President Donald Trump's veto of a bill to release more Epstein files. The BBC's North America editor Sarah Smith explains.",
-     "publicado": "2026-12-17T17:48+00:00"
     }
    ]
   },
@@ -1383,6 +1727,34 @@
      "titulo": "SEC Charges Investment Adviser RTW with Repeat Beneficial Ownership Reporting Violations During Contested Director Election",
      "resumen": "The Securities and Exchange Commission today announced settled charges against RTW Investments LP, a registered investment adviser, for failing to disclose significant beneficial ownership positions in Masimo Corporation that it acquired for the purpose…",
      "publicado": "2026-12-16T14:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f20563a0e0",
+   "titular_en": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-16T13:08+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
+     "titulo": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
+     "resumen": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
+     "publicado": "2026-12-16T13:08+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.today.com/video/philanthropist-mackenzie-scott-gifts-1-billion-to-feeding-america-275360325938",
+     "titulo": "Philanthropist MacKenzie Scott Gifts $1 Billion to Feeding America",
+     "resumen": "Feeding America, the largest network of hunger-relief groups in the U.S., announced a $1 billion gift from billionaire philanthropist MacKenzie Scott. It is the largest donation in the nonprofit’s history.",
+     "publicado": "2026-12-16T13:22+00:00"
     }
    ]
   },
@@ -1671,34 +2043,6 @@
    ]
   },
   {
-   "id": "f97f6691f5",
-   "titular_en": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-16T03:19+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/2-laguardia-controllers-fired-leaving-early-night-jet-138960447",
-     "titulo": "2 controllers were fired for leaving early on night jet struck truck, memo shows",
-     "resumen": "Two air traffic controllers have been fired for leaving the tower at New York’s LaGuardia Airport an hour early on the night that an Air Canada jet smashed into a fire truck crossing the runway, killing both pilots",
-     "publicado": "2026-12-16T03:19+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/laguardia-crash-air-traffic-controllers",
-     "titulo": "LaGuardia traffic controllers not fired for leaving early on night of deadly crash, union says",
-     "resumen": "Inspector general’s office said on Tuesday that the two air traffic controllers had been fired Two ⁠air traffic controllers who were on duty but not present during a deadly ground collision at ⁠New York’s LaGuardia ⁠airport ​in March were not fired, a union representing them said on Thursday. The inspector general’s office said ⁠on Tuesday the two had been fired, citing a 28 September letter from the transportation s",
-     "publicado": "2026-12-17T23:38+00:00"
-    }
-   ]
-  },
-  {
    "id": "cffdd9d95c",
    "titular_en": "Stolen U-Haul with remains of 15 people inside found in Los Angeles area",
    "categoria": "Noticias de los estados",
@@ -1751,34 +2095,6 @@
      "titulo": "Parents of baby girl killed by pet raccoon in Florida daycare say they are ‘heartbroken’",
      "resumen": "The parents of a 4-month-old who was mauled and killed by a raccoon at a Florida daycare on Monday said in a statement they are “heartbroken over losing our beautiful baby girl.”",
      "publicado": "2026-12-17T19:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "02fa109916",
-   "titular_en": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-16T00:12+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/15/us/politics/nvidia-chief-affairs-testimony.html",
-     "titulo": "Jensen Huang, Nvidia CEO, Admitted Sex With More Foreign Women, Prompting Concerns",
-     "resumen": "The chief executive of Nvidia disclosed more affairs last week, raising questions about apparent discrepancies under oath to congressional committees.",
-     "publicado": "2026-12-16T00:12+00:00"
-    },
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/business/corporations/jensen-huang-admitted-sex-foreign-nationals-closed-testimony-rcna614878",
-     "titulo": "Jensen Huang admitted to sex with more foreign nationals in closed testimony, reports say",
-     "resumen": "Embattled Nvidia CEO Jensen Huang admitted to more extramarital relationships with foreign nationals in closed-door congressional testimony last week, two reports said.",
-     "publicado": "2026-12-16T13:59+00:00"
     }
    ]
   },
@@ -1957,43 +2273,6 @@
      "titulo": "Witkoff, Kushner oversee Russia-Ukraine prisoner exchange",
      "resumen": "Ukraine and Russia agreed to the largest exchange since the war began.",
      "publicado": "2026-12-16T16:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5adea237f1",
-   "titular_en": "MacKenzie Scott gifts $1 billion to Feeding America's hunger relief network",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-15T19:41+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/mackenzie-scott-gifts-1-billion-feeding-americas-hunger-138950427",
-     "titulo": "MacKenzie Scott gifts $1 billion to Feeding America's hunger relief network",
-     "resumen": "Feeding America, the largest domestic network of hunger-relief groups in the United States, is receiving a $1 billion gift from the philanthropist MacKenzie Scott",
-     "publicado": "2026-12-15T19:41+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/15/us/feeding-america-mackenzie-scott-donation.html",
-     "titulo": "MacKenzie Scott Gives Record $1 Billion to Feeding America",
-     "resumen": "The philanthropist’s gift is the largest donation ever received by the hunger relief and food rescue organization, which is seeing rising demand for food assistance.",
-     "publicado": "2026-12-16T13:08+00:00"
-    },
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.today.com/video/philanthropist-mackenzie-scott-gifts-1-billion-to-feeding-america-275360325938",
-     "titulo": "Philanthropist MacKenzie Scott Gifts $1 Billion to Feeding America",
-     "resumen": "Feeding America, the largest network of hunger-relief groups in the U.S., announced a $1 billion gift from billionaire philanthropist MacKenzie Scott. It is the largest donation in the nonprofit’s history.",
-     "publicado": "2026-12-16T13:22+00:00"
     }
    ]
   },
@@ -7535,6 +7814,614 @@
    ]
   },
   {
+   "id": "da7edd1271",
+   "titular_en": "Grand Theft Auto VI release boosts UK retail sales",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-18T09:26+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/ckvg22dl1nq2o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Grand Theft Auto VI release boosts UK retail sales",
+     "resumen": "Black Friday discounts also helped to boost demand, and sales volumes rose 0.3% in November from the previous month.",
+     "publicado": "2026-12-18T09:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b432460515",
+   "titular_en": "Rep. Ro Khanna, D-Calif., co-sponsor of new Epstein law, on what comes next",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-18T09:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6082829/rep-ro-khanna-d-calif-co-sponsor-of-new-epstein-law-on-what-comes-next",
+     "titulo": "Rep. Ro Khanna, D-Calif., co-sponsor of new Epstein law, on what comes next",
+     "resumen": "Congress overrode the president's veto of a bill meant to force the release of more Epstein files. NPR's Steve Inskeep speaks with a co-sponsor of the law, Rep. Ro Khanna (D-CA).",
+     "publicado": "2026-12-18T09:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "56850f3923",
+   "titular_en": "Morning news brief",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T09:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/18/nx-s1-6075972/morning-news-brief",
+     "titulo": "Morning news brief",
+     "resumen": "Commerce Secretary Lutnick faced tough questions in Senate, Congress overrides President's veto of Epstein law, Mangione to be sentenced in federal court over killing of healthcare executive",
+     "publicado": "2026-12-18T09:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "84a7b03d65",
+   "titular_en": "‘What the heck is soda?’ Two generations of basketball stars on coming to America",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T09:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/18/rik-smits-dominique-malonga-international-basketball-nba-wnba",
+     "titulo": "‘What the heck is soda?’ Two generations of basketball stars on coming to America",
+     "resumen": "Four decades apart, Rik Smits and Dominique Malonga crossed the Atlantic to play basketball. Both had plenty to learn about life in the United States Though he stood nearly 6ft 10in by the age of 14, Rik Smits had never considered playing basketball as a kid. It just wasn’t the thing to do in the Netherlands, where he was born and raised. Even though his mother played on a club team, Smits was more focused on soccer,",
+     "publicado": "2026-12-18T09:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "486f796158",
+   "titular_en": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T09:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/football/2026/dec/18/jack-harrison-new-england-revolution-mls-cup-leeds",
+     "titulo": "‘Leeds was a big learning point’: Jack Harrison on being valued and aiming high in MLS",
+     "resumen": "The revitalized winger has been at the heart of the New England Revolution’s inspired run to their first MLS Cup final since 2014 Upon signing with the New England Revolution this summer, Jack Harrison stated his hopes to add the team to the Boston area’s stable of title-winners. Surely he couldn’t have expected his first chance to follow through on that ambition to come so soon. In July, the Revs bolstered a squad a",
+     "publicado": "2026-12-18T09:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fbbdfa4c78",
+   "titular_en": "California pastor charged with using church funds for Tesla cars, beachfront home",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-18T08:55+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/california-pastor-charged-church-funds-tesla-cars-beachfront-139019881",
+     "titulo": "California pastor charged with using church funds for Tesla cars, beachfront home",
+     "resumen": "A Southern California church leader who called himself a “New Age Moses” was arrested for allegedly using $2 million solicited from congregants and ministry donors to rent a beachfront home and finance luxury vehicles, Las Vegas hotel rooms and pricey ...",
+     "publicado": "2026-12-18T08:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "16e6f196d6",
+   "titular_en": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T08:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/football/2026/dec/18/nick-cushing-arsenal-women-wsl",
+     "titulo": "Nick Cushing may not set pulses raising but is a safe-hands choice for Arsenal | Tom Garry",
+     "resumen": "Incoming coach does not offer a sea-change in direction or style, but WSL honour roll is brimful of silverware From the moment it became clear Arsenal were searching for a head coach, Nick Cushing was on the top of their wishlist for one key reason: Women’s Super League experience. His CV features six major trophies and extensive exposure to major domestic cup finals and made Arsenal believe he can deliver the silver",
+     "publicado": "2026-12-18T08:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "08f28be6d9",
+   "titular_en": "Japan Declares Its Deflationary Days Over",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-18T07:50+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/business/boj-interest-rate-hike.html",
+     "titulo": "Japan Declares Its Deflationary Days Over",
+     "resumen": "The Bank of Japan raised interest rates on Friday, as a sustained wave of higher prices has ended the country’s long battle with falling prices.",
+     "publicado": "2026-12-18T07:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "81fee7b537",
+   "titular_en": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T07:33+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/vote-drawdown-50-year-peacekeeping-force-lebanon-139029136",
+     "titulo": "UN to vote on drawdown of nearly 50-year peacekeeping force in Lebanon",
+     "resumen": "The United Nations Security Council is voting on a resolution that would allow the U.N. peacekeeping force in Lebanon to continue some of its work along the volatile Lebanese-Israeli border while it wraps up a nearly 50-year mission",
+     "publicado": "2026-12-18T07:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8c9d3317bd",
+   "titular_en": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T07:31+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
+     "titulo": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
+     "resumen": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
+     "publicado": "2026-12-18T07:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bbf4db7c91",
+   "titular_en": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T07:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/trump-delay-50-tariffs-canadian-vehicles-us-ambassador-139018826",
+     "titulo": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says",
+     "resumen": "U.S. Ambassador to Canada Pete Hoekstra says the Trump administration could delay its Jan. 1 deadline for raising tariffs on Canadian vehicles to 50% if the two countries make sufficient progress in trade negotiations",
+     "publicado": "2026-12-18T07:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e86131a649",
+   "titular_en": "Christopher Browne named new acting secretary of Smithsonian Institution",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T07:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/christopher-browne-named-new-acting-secretary-smithsonian-institution-139018621",
+     "titulo": "Christopher Browne named new acting secretary of Smithsonian Institution",
+     "resumen": "Christopher Browne is set to become the acting secretary of the Smithsonian Institution",
+     "publicado": "2026-12-18T07:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "62db310a6c",
+   "titular_en": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T07:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/trumps-nominations-2-top-military-posts-fail-ap-139018215",
+     "titulo": "Trump's nominations for 2 top military posts are likely to fail, AP sources say",
+     "resumen": "President Donald Trump’s nominations for two of the nation’s top military posts are unlikely to pass the Senate before Republicans cede control to Democrats in less than three weeks",
+     "publicado": "2026-12-18T07:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3834c679d8",
+   "titular_en": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-18T07:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/deliberations-resume-friday-trial-us-soldier-won-400k-139018214",
+     "titulo": "Deliberations resume Friday at trial of US soldier who won $400K betting on Maduro's ouster",
+     "resumen": "A jury has begun deliberating the fate of a U.S. Special Forces soldier who was arrested on insider trading charges after he made over $400,000 by betting that former Venezuelan President Nicolás Maduro would be ousted by the end of January",
+     "publicado": "2026-12-18T07:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "16cc29dfd4",
+   "titular_en": "James Taylor speaks for the first time about the 'shocking news' that fire destroyed his home",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-18T07:26+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/james-taylor-speaks-time-shocking-news-fire-destroyed-139021301",
+     "titulo": "James Taylor speaks for the first time about the 'shocking news' that fire destroyed his home",
+     "resumen": "James Taylor has spoken for the first time about learning the “shocking news” that a fire destroyed his family's home on a sprawling property in western Massachusetts this month",
+     "publicado": "2026-12-18T07:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "14df3533ac",
+   "titular_en": "Deciphering what might be in a new round of Epstein files is no easy task",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T07:25+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/deciphering-new-round-epstein-files-easy-task-139022217",
+     "titulo": "Deciphering what might be in a new round of Epstein files is no easy task",
+     "resumen": "The latest Jeffrey Epstein transparency law could result in the release of additional records related to the deceased sex abuser after it was enacted over a veto by President Donald Trump",
+     "publicado": "2026-12-18T07:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f32b20250c",
+   "titular_en": "Juvenile justice systems in view as New York courts press ahead in deadly subway beating case",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T07:24+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/juvenile-justice-systems-view-new-york-courts-press-139022549",
+     "titulo": "Juvenile justice systems in view as New York courts press ahead in deadly subway beating case",
+     "resumen": "New York state courts are moving forward with cases against three youths charged in connection with an incident in which a Chinese chef was fatally beaten in a subway station",
+     "publicado": "2026-12-18T07:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b656cc6989",
+   "titular_en": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T07:21+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/former-intelligence-official-tulsi-gabbard-breaks-trump-veto-139025680",
+     "titulo": "Former intelligence official Tulsi Gabbard breaks with Trump over his veto of Epstein files",
+     "resumen": "Tulsi Gabbard, who served as President Donald Trump's director of national intelligence until May, says Congress “did the right thing” by overriding Trump's veto of a bill to release more Jeffrey Epstein files",
+     "publicado": "2026-12-18T07:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "767f79a28f",
+   "titular_en": "Hundreds put on nightly holiday flashlight shows for pediatric patients at a Detroit-area hospital",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T07:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/hundreds-put-nightly-holiday-flashlight-shows-pediatric-patients-139028674",
+     "titulo": "Hundreds put on nightly holiday flashlight shows for pediatric patients at a Detroit-area hospital",
+     "resumen": "The Moonbeams for Sweet Dreams tradition is back lighting up the night sky outside a suburban Detroit hospital",
+     "publicado": "2026-12-18T07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d18a03c97d",
+   "titular_en": "Justin Timberlake says he experienced abuse as a toddler",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T06:05+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/justin-timberlake-says-experienced-abuse-toddler-rcna615282",
+     "titulo": "Justin Timberlake says he experienced abuse as a toddler",
+     "resumen": "In Apple TV’s new docuseries about Justin Timberlake, the pop star said he was abused when he was a toddler, describing it as “an incident that sent a shock-wave through our family.”",
+     "publicado": "2026-12-18T06:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "33dff89805",
+   "titular_en": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-18T06:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/dhs-deportations-contracts-whistleblower.html",
+     "titulo": "Democrats Say Homeland Security Steered $1.4 Billion to Noem Supporter’s Firms",
+     "resumen": "House Democrats said a whistle-blower had revealed favoritism and incompetence in contracts to buy used jets and to help immigrants “self-deport.”",
+     "publicado": "2026-12-18T06:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a1666c73f8",
+   "titular_en": "'Judge me on the cost of living' says PM",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T06:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/videos/cr15eed3kzyeo?at_medium=RSS&at_campaign=rss",
+     "titulo": "'Judge me on the cost of living' says PM",
+     "resumen": "The prime minister pointed to policies like capping bus fares and removing standing charges from gas bills to help reduce the cost of living.",
+     "publicado": "2026-12-18T06:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7932818fe3",
+   "titular_en": "Brock Purdy and 49ers overpower Chargers in seventh straight win",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T05:51+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/18/san-francisco-49ers-los-angeles-chargers-brock-purdy",
+     "titulo": "Brock Purdy and 49ers overpower Chargers in seventh straight win",
+     "resumen": "San Francisco 49ers 31-21 Los Angeles Chargers MVP-favorite QB throws for three touchdowns NFC West champions improve to 13-1 Brock Purdy threw for three touchdowns, giving him a career-high 32 on the season, and the NFC West champion San Francisco 49ers beat the Los Angeles Chargers 31-21 on Thursday night. With their seventh straight win, the Niners notched their third 13-1 start in franchise history on the same So",
+     "publicado": "2026-12-18T05:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b05031dbfd",
+   "titular_en": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T05:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/kushner-and-witkoff-russia-ukraine",
+     "titulo": "Kushner and Witkoff’s fanciful claim of neutrality reveals all that is wrong in approach to Russia",
+     "resumen": "International diplomacy is not akin to a property deal and Trump’s envoys can easily acknowledge Russia’s invasion Steve Witkoff and Jared Kushner were in their element on the Belarus-Ukraine border this week as they oversaw a US-brokered exchange of about 3,400 Ukrainian and Russian prisoners . Witkoff, appointed as Donald Trump’s special envoy, had, after all, recently praised Vladimir Putin as a great humanitarian",
+     "publicado": "2026-12-18T05:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cc37e0a8c8",
+   "titular_en": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T04:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
+     "titulo": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
+     "resumen": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
+     "publicado": "2026-12-18T04:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "80d4ea5c25",
+   "titular_en": "Plane reported missing in New Hampshire found abandoned in Canada",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T04:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
+     "titulo": "Plane reported missing in New Hampshire found abandoned in Canada",
+     "resumen": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
+     "publicado": "2026-12-18T04:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b81b4014c0",
+   "titular_en": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T03:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
+     "titulo": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
+     "resumen": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
+     "publicado": "2026-12-18T03:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6e78c8089",
+   "titular_en": "California Church Leader Spent $2 Million in Donations on Himself, U.S. Says",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T03:20+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/us/huntington-beach-church-fraud.html",
+     "titulo": "California Church Leader Spent $2 Million in Donations on Himself, U.S. Says",
+     "resumen": "Federal prosecutors said a Southern California preacher who called himself the New Age Moses paid for Teslas, Las Vegas hotels and luxury rentals while preaching a modest lifestyle.",
+     "publicado": "2026-12-18T03:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a8be9dca3d",
+   "titular_en": "Missing New Hampshire Pilot Has Left the U.S., Police Say",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T02:57+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html",
+     "titulo": "Missing New Hampshire Pilot Has Left the U.S., Police Say",
+     "resumen": "After a two-day search in the woods, the New Hampshire State Police said the pilot, who was under federal supervision for wire and passport fraud convictions, had left the country.",
+     "publicado": "2026-12-18T02:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dc151c25e8",
+   "titular_en": "Sea lion winds up miles away from ocean on a couch at a California home",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T02:56+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-17/sea-lion-winds-up-miles-away-from-ocean-on-couch-at-california-home",
+     "titulo": "Sea lion winds up miles away from ocean on a couch at a California home",
+     "resumen": "An adult sea lion was safely captured after he caused a road closure Thursday morning, then wandered into a Contra Costa County backyard, where he was seen lounging on a glossy red couch.",
+     "publicado": "2026-12-18T02:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb75ac07df",
+   "titular_en": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T02:51+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/live/2026/dec/17/donald-trump-vote-epstein-files-congress-reaction-howard-lutnick-ai-latest-news-updates",
+     "titulo": "Epstein survivors sue DOJ and Todd Blanche as bill becomes law; Trump doubles down on decision to veto – as it happened",
+     "resumen": "This live blog is now closed. Full report: US House and Senate override Trump’s veto of Epstein bill to make it law without his approval Sign up for the Breaking News US email The House debate on overriding Donald Trump ’s 11th-hour veto of a bill that would have accelerated the release of additional files held by his administration related to Jeffrey Epstein will kick off at 9am ET . That will be followed by the vot",
+     "publicado": "2026-12-18T02:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d095ce68ef",
+   "titular_en": "USS George H.W. Bush's deployment extended amid Iran war",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T02:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/",
+     "titulo": "USS George H.W. Bush's deployment extended amid Iran war",
+     "resumen": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S. officials said.",
+     "publicado": "2026-12-18T02:44+00:00"
+    }
+   ]
+  },
+  {
    "id": "3507720244",
    "titular_en": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
    "categoria": "Economía, ayudas e impuestos",
@@ -7549,25 +8436,6 @@
      "url": "https://www.nytimes.com/2026/12/17/business/media/evan-gershkovich-wsj-russia-the-atlantic.html",
      "titulo": "Evan Gershkovich, U.S. Journalist Imprisoned in Russia, Joins The Atlantic",
      "resumen": "The reporter wrote a memoir after he was detained while on assignment for The Wall Street Journal.",
-     "publicado": "2026-12-18T02:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1c761df2af",
-   "titular_en": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T02:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/business/elizabeth-holmes-theranos-fraud-conviction-motion.html",
-     "titulo": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
-     "resumen": "The entrepreneur, who founded the blood-testing start-up Theranos, was convicted of four counts of defrauding investors in 2022.",
      "publicado": "2026-12-18T02:41+00:00"
     }
    ]
@@ -7592,97 +8460,21 @@
    ]
   },
   {
-   "id": "d095ce68ef",
-   "titular_en": "USS George H.W. Bush's deployment extended amid Iran war",
-   "categoria": "Noticias de los estados",
+   "id": "f408204acf",
+   "titular_en": "Video of ICE officer being kicked in face went viral. Now L.A. man is target of federal charges",
+   "categoria": "ICE y deportaciones",
    "primera_publicacion": "2026-12-18T02:30+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "CBS News",
-     "grupo": "cbs",
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/uss-george-hw-bushs-aircraft-carrier-deployment-extended-iran-war/",
-     "titulo": "USS George H.W. Bush's deployment extended amid Iran war",
-     "resumen": "The Pentagon has extended the USS George H.W. Bush aircraft carrier's deployment again, after already spending over eight months at sea, multiple U.S. officials said.",
+     "url": "https://www.latimes.com/california/story/2026-12-17/video-la-man-kicked-ice-officer-in-face-federal-charges",
+     "titulo": "Video of ICE officer being kicked in face went viral. Now L.A. man is target of federal charges",
+     "resumen": "Federal prosecutors said in a written statement that Ignasio Luna-Nava, 21, was arrested Thursday on a two-count federal grand jury indictment.",
      "publicado": "2026-12-18T02:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cc37e0a8c8",
-   "titular_en": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T02:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-turning-point-epstein.html",
-     "titulo": "Conservatives at Turning Point Gathering Say They are Disappointed with Trump",
-     "resumen": "The first day of the annual convention was supposed to focus on uniting Republicans, but it unfolded as President Trump fought with his own party over the Epstein files.",
-     "publicado": "2026-12-18T02:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b3170116fd",
-   "titular_en": "Major last-mile shipper abruptly suspends US shipments amid holiday peak",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T02:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/major-mile-shipper-abruptly-suspends-us-shipments-amid/story?id=139024627",
-     "titulo": "Major last-mile shipper abruptly suspends US shipments amid holiday peak",
-     "resumen": "A last-mile shipping company called UniUni has temporarily suspended new U.S. shipments until further notice, according to a notice to retailers.",
-     "publicado": "2026-12-18T02:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fc6f3d8dcd",
-   "titular_en": "California Adopts Ban on Quartz Countertop Production",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T02:22+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html",
-     "titulo": "California Adopts Ban on Quartz Countertop Production",
-     "resumen": "The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.",
-     "publicado": "2026-12-18T02:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8365ddfc08",
-   "titular_en": "D.C. Files Suit to Block Last-Minute Approvals of Trump Projects",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T02:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-dc-projects-lawsuit.html",
-     "titulo": "D.C. Files Suit to Block Last-Minute Approvals of Trump Projects",
-     "resumen": "In a lawsuit filed Thursday, the city aimed to block a federal planning board from rushing votes authorizing three projects.",
-     "publicado": "2026-12-18T02:15+00:00"
     }
    ]
   },
@@ -7720,25 +8512,6 @@
      "url": "https://www.washingtonpost.com/politics/2026/12/17/dc-sues-stop-special-meeting-intended-rush-trump-projects/",
      "titulo": "D.C. sues to stop special meeting intended to rush Trump projects",
      "resumen": "The District is aiming to thwart a last-minute push to expedite Trump’s construction projects in Washington before Democrats gain new power to block them.",
-     "publicado": "2026-12-18T02:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "aca7ea77c4",
-   "titular_en": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-18T02:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/gavin-newsom-commute-166-death-sentences",
-     "titulo": "Gavin Newsom to commute 166 death sentences while waiting for court ruling",
-     "resumen": "California governor to move ahead with plans even as state supreme court pushes back on hundreds of other commutations Gavin Newsom said Thursday he is moving forward with commutations for 166 people with death sentences while urging the state supreme court to allow him to grant commutations to nearly 400 others condemned to capital punishment. The office of the outgoing California Democratic governor laid out his pl",
      "publicado": "2026-12-18T02:00+00:00"
     }
    ]
@@ -7816,25 +8589,6 @@
      "titulo": "Man made up story of attack by Black assailant to hide college graduation lie",
      "resumen": "Police in Alabama believe a man fabricated a story about being attacked by a Black assailant to avoid telling his family he wasn't graduating from college",
      "publicado": "2026-12-18T01:40+00:00"
-    }
-   ]
-  },
-  {
-   "id": "63db7cb266",
-   "titular_en": "Judicial council reprimands judge and says her conduct may warrant impeachment",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-18T01:38+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/judicial-council-reprimands-texas-federal-judge-conduct-warrant-139024953",
-     "titulo": "Judicial council reprimands judge and says her conduct may warrant impeachment",
-     "resumen": "A judicial council has reprimanded a federal judge in Texas for abandoning her duties",
-     "publicado": "2026-12-18T01:38+00:00"
     }
    ]
   },
@@ -8162,6 +8916,25 @@
    ]
   },
   {
+   "id": "03c63dd3fb",
+   "titular_en": "We have never seen this many cyber-attacks. This is why they're happening",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-18T00:32+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+     "titulo": "We have never seen this many cyber-attacks. This is why they're happening",
+     "resumen": "There has been an explosion in hacking in the last two months, hitting services and big brands alike.",
+     "publicado": "2026-12-18T00:32+00:00"
+    }
+   ]
+  },
+  {
    "id": "085ad68ac5",
    "titular_en": "Former SoCal teacher used spycams to record girls undressing, authorities say",
    "categoria": "Noticias de los estados",
@@ -8257,25 +9030,6 @@
    ]
   },
   {
-   "id": "45d55f898e",
-   "titular_en": "Trump pollster finds reinstating ACA subsidies could be a winning move for GOP, Axios reports",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T00:10+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/trump-pollster-finds-reinstating-aca-subsidies-could-be-a-winning-move-for-gop-axios-reports/",
-     "titulo": "Trump pollster finds reinstating ACA subsidies could be a winning move for GOP, Axios reports",
-     "resumen": "A new survey from President Trump's longtime pollster, Tony Fabrizio, shows the GOP would gain support if the government reinstated enhanced Affordable Care Act subsidies, according to a new report from Axios. Axios White House reporter and CBS News contributor Marc Caputo joins \"The Takeout\" to discuss.",
-     "publicado": "2026-12-18T00:10+00:00"
-    }
-   ]
-  },
-  {
    "id": "efafe0b4b7",
    "titular_en": "Woman accused of shooting at Rihanna's home asked ChatGPT's advice on attack, court transcript says",
    "categoria": "Seguridad y justicia",
@@ -8291,25 +9045,6 @@
      "titulo": "Woman accused of shooting at Rihanna's home asked ChatGPT's advice on attack, court transcript says",
      "resumen": "Ivanna Ortiz asked ChatGPT for help finding Rihanna's address and sought advice on surviving a shootout before allegedly opening fire on the singer's Los Angeles home earlier this year, according to grand jury records unsealed Thursday.",
      "publicado": "2026-12-18T00:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "288a06e170",
-   "titular_en": "Why Texas Tech quarterback is suing NCAA to play in college football playoffs",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T00:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/why-texas-tech-quarterback-is-suing-ncaa-play-college-football-playoffs/",
-     "titulo": "Why Texas Tech quarterback is suing NCAA to play in college football playoffs",
-     "resumen": "23-year-old Texas Tech quarterback Thomas Castellanos is suing the NCAA to get back on the field before the college football playoffs begin this weekend. Jason Allen has more.",
-     "publicado": "2026-12-18T00:05+00:00"
     }
    ]
   },
@@ -8466,6 +9201,25 @@
    ]
   },
   {
+   "id": "d44e2af3a1",
+   "titular_en": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-17T23:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/border-report-tour/immigration/trump-administration-is-ending-temporary-deportation-protections-for-sudanese-nationals/",
+     "titulo": "Trump administration is ending temporary deportation protections for Sudanese nationals",
+     "resumen": "President Donald Trump’s administration said Wednesday it was ending a temporary status that had protected nearly 1,800 nationals of Sudan from deportation and allowed them to work legally in the United States for nearly three decades.",
+     "publicado": "2026-12-17T23:40+00:00"
+    }
+   ]
+  },
+  {
    "id": "f1cd07d911",
    "titular_en": "Trump Faces a Festivus of Republican Grievances",
    "categoria": "Trump y la Casa Blanca",
@@ -8481,6 +9235,82 @@
      "titulo": "Trump Faces a Festivus of Republican Grievances",
      "resumen": "For years, Republicans have done everything he wanted. No longer.",
      "publicado": "2026-12-17T23:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f3334c579c",
+   "titular_en": "12/17: CBS Evening News",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-17T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/121726-cbs-evening-news/",
+     "titulo": "12/17: CBS Evening News",
+     "resumen": "Congress rejects Trump with Epstein files vote; Howard Lutnick defiant in Senate grilling.",
+     "publicado": "2026-12-17T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f3334c579c",
+   "titular_en": "12/17: CBS Evening News",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-17T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/121726-cbs-evening-news/",
+     "titulo": "12/17: CBS Evening News",
+     "resumen": "Congress rejects Trump with Epstein files vote; Howard Lutnick defiant in Senate grilling.",
+     "publicado": "2026-12-17T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f3334c579c",
+   "titular_en": "12/17: CBS Evening News",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-17T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/121726-cbs-evening-news/",
+     "titulo": "12/17: CBS Evening News",
+     "resumen": "Congress rejects Trump with Epstein files vote; Howard Lutnick defiant in Senate grilling.",
+     "publicado": "2026-12-17T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f3334c579c",
+   "titular_en": "12/17: CBS Evening News",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-17T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/121726-cbs-evening-news/",
+     "titulo": "12/17: CBS Evening News",
+     "resumen": "Congress rejects Trump with Epstein files vote; Howard Lutnick defiant in Senate grilling.",
+     "publicado": "2026-12-17T23:30+00:00"
     }
    ]
   },
@@ -8538,25 +9368,6 @@
      "titulo": "Lutnick faces calls to quit as he rejects blame for Nvidia chip smuggling in fiery hearing",
      "resumen": "The US commerce secretary said senators were citing \"fake news\" while one Republican told him: \"You're hurting your country.\"",
      "publicado": "2026-12-17T23:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6c9cd24994",
-   "titular_en": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T23:11+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/trump-veto-epstein-files-act",
-     "titulo": "Trump once again becomes his own worst enemy with inexplicable Epstein veto",
-     "resumen": "Instead of quietly letting it pass, US president set himself up for historic override by both House and Senate US politics – live Some of Donald Trump’s decisions are on brand. Others defy conventional wisdom and turn out to be ahead of the game. Even his most baffling moves can usually be explained by self-interest. But lately the US president appears to be motivated by political masochism. He attacked Iran despite ",
-     "publicado": "2026-12-17T23:11+00:00"
     }
    ]
   },
@@ -8713,25 +9524,6 @@
    ]
   },
   {
-   "id": "a8be9dca3d",
-   "titular_en": "Missing New Hampshire Pilot Has Left the U.S., Police Say",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-17T22:23+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/new-hampshire-pilot-missing-andrew-mahn.html",
-     "titulo": "Missing New Hampshire Pilot Has Left the U.S., Police Say",
-     "resumen": "After a two-day search in the woods, the New Hampshire State Police said the pilot, who was under federal supervision for wire and passport fraud convictions, had left the country.",
-     "publicado": "2026-12-17T22:23+00:00"
-    }
-   ]
-  },
-  {
    "id": "c7b3bda67a",
    "titular_en": "The California Supreme Court is defying norms in Newsom’s push to clear death row",
    "categoria": "Seguridad y justicia",
@@ -8766,6 +9558,25 @@
      "titulo": "Gina Hinojosa commits to screwworm eradication in visit to sterile fly production facility",
      "resumen": "The fly production facility, located at Moore Air Base, is expected to begin operating in April with the ability to produce 300 million sterile flies per week.",
      "publicado": "2026-12-17T22:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a7f442a7b4",
+   "titular_en": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-17T22:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/congress-approves-18-billion-repairs-backlog-national-parks-139016965",
+     "titulo": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
+     "resumen": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands",
+     "publicado": "2026-12-17T22:18+00:00"
     }
    ]
   },
@@ -9302,25 +10113,6 @@
    ]
   },
   {
-   "id": "dbc23376b5",
-   "titular_en": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T20:14+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/federal-vaccine-advisers-rfk",
-     "titulo": "Federal advisory group’s meeting with new members critical of vaccines sparks concern",
-     "resumen": "Though meeting was held to fulfill legal obligations, experts voiced reservations over qualifications of some appointees A federal vaccine advisory commission met with a new slate of vaccine-critical members on Thursday. The commission held four meetings in as many hours, attempting to fulfill a legal requirement that the group meet four times per year. Continue reading...",
-     "publicado": "2026-12-17T20:14+00:00"
-    }
-   ]
-  },
-  {
    "id": "1412e93d44",
    "titular_en": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
    "categoria": "Frontera y Patrulla Fronteriza",
@@ -9336,25 +10128,6 @@
      "titulo": "Howard Lutnick’s testimony leaves senators frustrated, but Wall Street relieved",
      "resumen": "Commerce Sec. Howard Lutnick struck a defiant tone at a Senate panel on Nvidia chip-smuggling, blaming Scott Bessent and Jamieson Greer for delaying key rules.",
      "publicado": "2026-12-17T20:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a7f442a7b4",
-   "titular_en": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-17T20:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/congress-approves-18-billion-repairs-backlog-national-parks-139016965",
-     "titulo": "Congress approves $1.8 billion for repairs backlog at national parks and public lands",
-     "resumen": "Congress has passed a bill restoring a dedicated source of funding to reduce a growing backlog of repairs and maintenance at national parks, forests and other public lands",
-     "publicado": "2026-12-17T20:08+00:00"
     }
    ]
   },
@@ -9412,25 +10185,6 @@
      "titulo": "WATCH: Woman paralyzed for 12 years walks again using new robotic exoskeleton",
      "resumen": "Jessica Tawil and clinical researcher and board-certified neurologic physical therapist Josh Breighner discuss how a hands-free robotic exoskeleton called Eve is helping people with paralysis walk.",
      "publicado": "2026-12-17T19:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5e01427fff",
-   "titular_en": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T19:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/football/2026/dec/17/matt-turner-interview-mls-cup-usmnt-new-england-revolution",
-     "titulo": "‘Decisions were made’: Matt Turner on the dream of winning MLS Cup and his USMNT snubs",
-     "resumen": "The New England Revolution goalkeeper is back at the club where he made his name, playing better than ever even with his international career in limbo New England Revolution goalkeeper Matt Turner sat alone in a cramped, subterranean office at BC Place in Vancouver, dutifully meeting a procession of media members. It’s the kind of car-wash-style setup common to big events – Turner and his Revs will seek their first M",
-     "publicado": "2026-12-17T19:41+00:00"
     }
    ]
   },
@@ -9551,7 +10305,7 @@
   {
    "id": "5034262829",
    "titular_en": "State Dept. cable warned of \"systemic\" diversion of Nvidia chips",
-   "categoria": "Noticias de los estados",
+   "categoria": "Política de EE. UU.",
    "primera_publicacion": "2026-12-17T19:14+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -9627,7 +10381,7 @@
   {
    "id": "601acd675a",
    "titular_en": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
-   "categoria": "Noticias de los estados",
+   "categoria": "Economía, ayudas e impuestos",
    "primera_publicacion": "2026-12-17T18:50+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -9640,44 +10394,6 @@
      "titulo": "Tech stocks gain $1.5 trillion in value after Lutnick says ‘unlikely’ Nvidia chips went directly to China",
      "resumen": "U.S. stocks surged Thursday after testimony from Commerce Secretary Howard Lutnick appeared to relieve some of the public pressure on Nvidia and its embattled CEO, Jensen Huang.",
      "publicado": "2026-12-17T18:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8f618e132c",
-   "titular_en": "Image of Trump’s face on National Park Service annual pass to be replaced",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T18:46+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/17/national-park-service-trump-image-replaced",
-     "titulo": "Image of Trump’s face on National Park Service annual pass to be replaced",
-     "resumen": "Image of fire look-out tower at a Colorado national forest to replace photo of Trump on ‘America the Beautiful’ pass An image of a fire look-out tower in Colorado’s Medicine Bow-Routt national forest has been selected to replace an image on the National Park Service’s annual “America the Beautiful” pass that last year featured a photograph of Donald Trump. The rollback of Trump’s image, which had been set alongside a",
-     "publicado": "2026-12-17T18:46+00:00"
-    }
-   ]
-  },
-  {
-   "id": "504eeda121",
-   "titular_en": "Texas saw slowest population growth since 1988 amid immigration crackdown",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-17T18:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Texas Tribune",
-     "grupo": "texastribune",
-     "tipo": "medio",
-     "url": "https://feeds.texastribune.org/link/16799/17571801/texas-population-growth-slowed-2026",
-     "titulo": "Texas saw slowest population growth since 1988 amid immigration crackdown",
-     "resumen": "Texas gained more residents than any other state, despite more people leaving the state than moving here. Nationally, population growth also slowed.",
-     "publicado": "2026-12-17T18:43+00:00"
     }
    ]
   },
@@ -9872,25 +10588,6 @@
    ]
   },
   {
-   "id": "82a071c6ab",
-   "titular_en": "Raskin blasts Blanche and Patel over Jensen Huang investigation; demands briefing",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-17T18:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/raskin-blasts-blanche-patel-jensen-huang-investigation-demands/story?id=138989344",
-     "titulo": "Raskin blasts Blanche and Patel over Jensen Huang investigation; demands briefing",
-     "resumen": "The Democrat claims the DOJ \"buried\" the case.",
-     "publicado": "2026-12-17T18:24+00:00"
-    }
-   ]
-  },
-  {
    "id": "82c436f6a0",
    "titular_en": "SpaceX gears up for first Florida launch of Super Heavy rocket",
    "categoria": "Noticias de los estados",
@@ -9925,25 +10622,6 @@
      "titulo": "WATCH: The 'Avengers: Doomsday' cast reveal stories from the set",
      "resumen": "Robert Downey Jr. returns to the Marvel Cinematic Universe as the villainous Doctor Doom, along with a star-studded cast of \"Avengers,\" \"X-Men\" and \"Fantastic Four\" members.",
      "publicado": "2026-12-17T18:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ea51c19158",
-   "titular_en": "New procrastination research reveals why we do it — and how to prevent it",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T18:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/health/mental-health/procrastination-study-instant-gratification-deadlines-how-improve-rcna615028",
-     "titulo": "New procrastination research reveals why we do it — and how to prevent it",
-     "resumen": "Researchers at NYU developed a mathematical model to explore why we procrastinate, how perfectionism can result in delayed tasks and why certain habits could help.",
-     "publicado": "2026-12-17T18:05+00:00"
     }
    ]
   },
@@ -10152,25 +10830,6 @@
      "url": "https://feeds.texastribune.org/link/16799/17571847/panhandle-texas-discounted-childcare-teachers",
      "titulo": "As public schools struggle to retain teachers in rural Texas, some Panhandle districts may have found a childcare solution",
      "resumen": "Children as young as 6 weeks old are eligible for affordable early childhood education in rural areas, where education experts say it’s needed most.",
-     "publicado": "2026-12-17T17:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "670b6d3855",
-   "titular_en": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T17:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/football/2026/dec/17/brad-friedel-shrewsbury-career-interview",
-     "titulo": "‘Football was the one that I was willing to take all the risks for’: Brad Friedel on his long path to Shrewsbury",
-     "resumen": "Former USA goalkeeper on a rich and varied career, internal politics at Spurs and his new sporting director role And you’ve confirmed you’re happy to stay here for 30 years, right? The one-liner is intended as a comedic callback to earlier in an engaging conversation with Shrewsbury’s recently appointed sporting director, Brad Friedel. However, his response offers insight into his commitment to the League Two club. “",
      "publicado": "2026-12-17T17:00+00:00"
     }
    ]
@@ -10571,557 +11230,6 @@
      "titulo": "Flowers Foods recalls bread in 12 states over aluminum fragments in loaves",
      "resumen": "Batches of Dave’s Killer Bread, Country Kitchen and a number of other brands are being recalled “out of an abundance of caution,” the company said.",
      "publicado": "2026-12-17T15:05+00:00"
-    }
-   ]
-  },
-  {
-   "id": "836ce6cfca",
-   "titular_en": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T15:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/the-election-is-over-the-justice-department-is-still-seeking-sensitive-voter-data.html",
-     "titulo": "Trump’s Justice Department Is Still Seeking Sensitive Voter Data From States",
-     "resumen": "The push reflects President Trump’s fixation on voter fraud, which stems from his false claims that noncitizen voting is widespread and that the 2020 election had been “rigged” against him.",
-     "publicado": "2026-12-17T15:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2870d00640",
-   "titular_en": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T15:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/russia-sabotage-europe.html",
-     "titulo": "Russia Steps Up Sabotage in Europe Amid Setbacks in Ukraine",
-     "resumen": "A new report says Moscow wants to spread the war across Europe to undercut military support for Ukraine.",
-     "publicado": "2026-12-17T15:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "367f791b99",
-   "titular_en": "Schiff drafting bill to require disclosure of donations for Trump projects",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T14:45+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/17/schiff-drafting-bill-require-disclosure-donations-trump-projects/",
-     "titulo": "Schiff drafting bill to require disclosure of donations for Trump projects",
-     "resumen": "Democrats have said that the White House is wrongly steering funds toward construction favored by President Donald Trump.",
-     "publicado": "2026-12-17T14:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fe6eb786e2",
-   "titular_en": "Letitia James probing Nvidia over Jensen Huang, Megaspeed",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-17T14:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-megaspeed-new-york-investigation/",
-     "titulo": "Letitia James probing Nvidia over Jensen Huang, Megaspeed",
-     "resumen": "The AG's office subpoenaed Nvidia in November for documents that could help determine what the company knew about Huang's actions.",
-     "publicado": "2026-12-17T14:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9c4f21d235",
-   "titular_en": "US applications for jobless benefits fall to 181,000, matching a 2026 low",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-17T14:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/us-applications-jobless-benefits-fall-181000-matching-2026-139002252",
-     "titulo": "US applications for jobless benefits fall to 181,000, matching a 2026 low",
-     "resumen": "The number of Americans filing for unemployment benefits tumbled to a 2026 low last week as layoffs remain rare",
-     "publicado": "2026-12-17T14:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "66a635ab8e",
-   "titular_en": "Google to pay $1 billion over kids' privacy, offer AI-free search",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-17T14:21+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/google-ftc-settlement-1-billion-kids-privacy-schools-ai-search/",
-     "titulo": "Google to pay $1 billion over kids' privacy, offer AI-free search",
-     "resumen": "The search giant will let students use Google Search without AI, after previously saying schools opting out of AI would lose the search function.",
-     "publicado": "2026-12-17T14:21+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8c38c4cf65",
-   "titular_en": "What’s in the Epstein Bill Trump Vetoed?",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T14:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-veto-epstein-files-bill.html",
-     "titulo": "What’s in the Epstein Bill Trump Vetoed?",
-     "resumen": "The existing law did not allow lawsuits alleging improper handling of Epstein files, and it did not have penalties for noncompliance.",
-     "publicado": "2026-12-17T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a8cde5b0fd",
-   "titular_en": "TikTok fined €1.9bn and told to stop 'addictive features'",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T14:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cqe8770kw60go?at_medium=RSS&at_campaign=rss",
-     "titulo": "TikTok fined €1.9bn and told to stop 'addictive features'",
-     "resumen": "The social media platform said it strongly disagreed with the decision and would be appealing.",
-     "publicado": "2026-12-17T14:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7112dc7bfe",
-   "titular_en": "You asked data brokers to delete your info. We found out if they did",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T14:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/newsletter/data-broker-personal-information/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "You asked data brokers to delete your info. We found out if they did",
-     "resumen": "CalMatters readers helped us test whether a new California online privacy law is working by sharing what happened when they used a state tool to demand data brokers delete information about them. Today we have an update on the results. Thank you for reading, and for contributing. We also have two important stories today on […]",
-     "publicado": "2026-12-17T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8143500aa1",
-   "titular_en": "Pilots were warned of bad weather before fatal Florida jet crash",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T13:52+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c51k99vy4dgjo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Pilots were warned of bad weather before fatal Florida jet crash",
-     "resumen": "A new report also reveals the Learjet was plummeting at more than 50,000 feet per minute seconds before the crash.",
-     "publicado": "2026-12-17T13:52+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b5d5f7cf33",
-   "titular_en": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T13:47+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/trump-epstein-files-veto-reaction.html",
-     "titulo": "Trump’s Veto of Epstein Files Bill Draws Immediate Bipartisan Condemnation",
-     "resumen": "The president’s decision was criticized by prominent Democratic and Republican lawmakers, many of whom vowed to overturn the veto.",
-     "publicado": "2026-12-17T13:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b4874a74c8",
-   "titular_en": "Trump expected to meet with new Israeli prime minister, sources say",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T13:45+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/trump-israeli-prime-minister-gadi-eisenkot-expected-meeting-florida/",
-     "titulo": "Trump expected to meet with new Israeli prime minister, sources say",
-     "resumen": "President Trump is expected to meet with Israeli Prime Minister Gadi Eisenkot next week at his Mar-a-Lago resort, multiple sources say.",
-     "publicado": "2026-12-17T13:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b57d83f77c",
-   "titular_en": "What's happening to UK interest rates and what does it mean for mortgages?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-17T13:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c3dky111m40o?at_medium=RSS&at_campaign=rss",
-     "titulo": "What's happening to UK interest rates and what does it mean for mortgages?",
-     "resumen": "The interest rate set by the Bank of England affects mortgage, loan and savings rates for millions.",
-     "publicado": "2026-12-17T13:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "93f113c65c",
-   "titular_en": "House fails to pass key annual defense policy bill",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-17T13:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/house-fails-pass-key-annual-defense-policy-bill/story?id=138995385",
-     "titulo": "House fails to pass key annual defense policy bill",
-     "resumen": "A top Republican warned of \"consequences\" for troops and other priorities.",
-     "publicado": "2026-12-17T13:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "23346dcdcc",
-   "titular_en": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-17T13:38+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/tearful-farewells-echo-senate-republicans-brace-life-minority-138996756",
-     "titulo": "Tearful farewells echo through Senate as Republicans brace for life in the minority",
-     "resumen": "Tearful farewells are ringing out in the U.S. Senate as Republicans wind down their time in the majority",
-     "publicado": "2026-12-17T13:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6a383742a3",
-   "titular_en": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-17T13:16+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/technology/2026/dec/17/tiktok-record-eu-fine-impact-app-social-media-european-commission",
-     "titulo": "TikTok hit with record €1.9bn EU fine over impact of ‘slot machine-like’ app",
-     "resumen": "European Commission orders Chinese-owned social media company to change ‘addictive design’ to protect users The European Commission has fined TikTok a record €1.91bn (£1.59bn) for its “addictive design” and ordered the social media company to make changes to its app. The EU executive body said the Chinese-owned platform had neglected the harmful impact of its “addictive design” on users, especially minors and vulnera",
-     "publicado": "2026-12-17T13:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "76b16df750",
-   "titular_en": "Newsom called out ‘massive failures’ in mental health. Will his own policies endure?",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T13:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/health/mental-health/2026/12/newsom-mental-health-laws/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "Newsom called out ‘massive failures’ in mental health. Will his own policies endure?",
-     "resumen": "Gov. Gavin Newsom overhauled California's mental health system with laws that increased insurance requirements, expanded conservatorship and boosted funding.",
-     "publicado": "2026-12-17T13:05+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b98a0e1856",
-   "titular_en": "Lopez: Kill the gas tax and charge drivers by the mile? Here's why I've got problems with that",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-17T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-17/kill-gas-tax-charge-drivers-by-mile-heres-why-ive-got-problems-with-that",
-     "titulo": "Lopez: Kill the gas tax and charge drivers by the mile? Here's why I've got problems with that",
-     "resumen": "Why not hit up massive Big Oil profits to fund road repairs, instead of digging deeper into drivers' pockets?",
-     "publicado": "2026-12-17T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f6e5a8de3d",
-   "titular_en": "How we tested the state’s data deletion request tool to see how data brokers responded",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/show-your-work/2026/12/how-we-tested-the-states-data-deletion-request-tool-to-see-how-data-brokers-responded/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "How we tested the state’s data deletion request tool to see how data brokers responded",
-     "resumen": "CalMatters led a group of volunteers in an effort to test the state's data deletion request tool and gauge how data brokers responded. We found that not all data brokers took action with those requests.",
-     "publicado": "2026-12-17T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "06aac8f486",
-   "titular_en": "Dozens of data brokers broke California’s privacy law",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/economy/technology/2026/12/dozens-of-data-brokers-broke-californias-privacy-law/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "Dozens of data brokers broke California’s privacy law",
-     "resumen": "You told data brokers to delete your personal information. We found out which ones complied.",
-     "publicado": "2026-12-17T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3a25d2d3e5",
-   "titular_en": "San Diego County is transforming from a conservative stronghold to a liberal ‘force field’",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/commentary/2026/12/san-diego-county-conservative-liberal-transformation/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "San Diego County is transforming from a conservative stronghold to a liberal ‘force field’",
-     "resumen": "A new politics is taking hold in California, changing life not just in its most cosmopolitan enclaves but also its once-sleepy, conservative communities.",
-     "publicado": "2026-12-17T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d3413e5dd4",
-   "titular_en": "‘Everyone has egg on their face’: Newsom’s death penalty options narrow at Supreme Court",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-17T12:55+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/justice/2026/12/death-penalty-commutations-supreme-court/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "‘Everyone has egg on their face’: Newsom’s death penalty options narrow at Supreme Court",
-     "resumen": "A shorthanded California Supreme Court complicates Gov. Gavin Newsom's effort to commute the sentences of all 548 condemned state prisoners. He waited more than a year to fill one vacancy.",
-     "publicado": "2026-12-17T12:55+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9894196e98",
-   "titular_en": "Churches turn into Christmas assembly lines to pack meals for children in need",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T12:50+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/churches-turn-christmas-assembly-lines-pack-meals-children-139000079",
-     "titulo": "Churches turn into Christmas assembly lines to pack meals for children in need",
-     "resumen": "Thousands of volunteers recently gathered with the goal of packing a million meals for children facing chronic malnutrition around the world",
-     "publicado": "2026-12-17T12:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "204c9ee296",
-   "titular_en": "Why Trump looms large over today’s Lutnick hearing",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T12:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/17/lutnick-will-try-keep-trump-his-side/",
-     "titulo": "Why Trump looms large over today’s Lutnick hearing",
-     "resumen": "Trump has so far stood by Lutnick as he became the focal point of congressional scrutiny over the government’s handling of chip exports. But other Cabinet secretaries have fallen out of his good graces after publicly disappointing the president.",
-     "publicado": "2026-12-17T12:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eebbcd270e",
-   "titular_en": "WATCH: Chemical plant fire outside Houston triggers massive emergency response",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T12:19+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/138989023/",
-     "titulo": "WATCH: Chemical plant fire outside Houston triggers massive emergency response",
-     "resumen": "Residents were ordered to shelter in place for a time. No injuries have been reported.",
-     "publicado": "2026-12-17T12:19+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8e73916437",
-   "titular_en": "WATCH: Video shows suspects climb ladder to gain access to Los Angeles home",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T12:18+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/138989163/",
-     "titulo": "WATCH: Video shows suspects climb ladder to gain access to Los Angeles home",
-     "resumen": "Burglars can be seen peering through the windows of the home. It comes as the homeowner speaks out about the incident.",
-     "publicado": "2026-12-17T12:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "330c15844d",
-   "titular_en": "UK will abolish Parliament’s unelected 700-year-old House of Lords as part of reforms",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-17T12:14+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/uk-abolish-parliaments-unelected-700-year-house-lords-139000097",
-     "titulo": "UK will abolish Parliament’s unelected 700-year-old House of Lords as part of reforms",
-     "resumen": "The UK will abolish Parliament’s unelected 700-year-old House of Lords as part of Andy Burnham’s political reforms",
-     "publicado": "2026-12-17T12:14+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4e07d1be50",
-   "titular_en": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-17T12:10+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/san-francisco-apartment-hunt-housing-costs.html",
-     "titulo": "While Hunting for a San Francisco Apartment, Optimism Quickly Turned to Despair",
-     "resumen": "Cassandra Matter needed a new place to live just as demand and rents began to skyrocket. Her optimism quickly turned to despair.",
-     "publicado": "2026-12-17T12:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "61f399e236",
-   "titular_en": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-17T12:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c63rg228pjrpo?at_medium=RSS&at_campaign=rss",
-     "titulo": "My £83 a year pension forecast was a shock - it's never too late to start saving",
-     "resumen": "The BBC hears from women playing \"pension catch-up\", starting to make or increasing their contributions later in life.",
-     "publicado": "2026-12-17T12:02+00:00"
     }
    ]
   }
