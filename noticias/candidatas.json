@@ -1,10 +1,94 @@
 {
- "generado": "2026-12-19T19:47+00:00",
+ "generado": "2026-12-19T22:58+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 321,
+ "verificadas": 324,
  "noticias": [
+  {
+   "id": "815c91246e",
+   "titular_en": "Vance defiant as hecklers try to overtake Turning Point speech",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T21:28+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/vance-defiant-hecklers-try-overtake-turning-point-speech/",
+     "titulo": "Vance defiant as hecklers try to overtake Turning Point speech",
+     "resumen": "The vice president is seeking to build his own following as President Donald Trump tests MAGA's loyalty.",
+     "publicado": "2026-12-19T21:28+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention",
+     "titulo": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
+     "resumen": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for the Republican party. Following devastating Republican defea",
+     "publicado": "2026-12-19T22:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b2e8b8a51",
+   "titular_en": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T19:38+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380",
+     "titulo": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
+     "resumen": "Severe weather is expected to impact the Eastern U.S. in the days leading up to Christmas",
+     "publicado": "2026-12-19T19:38+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "titulo": "Potential cross-country storm threatens holiday travel ahead of Christmas",
+     "resumen": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country",
+     "publicado": "2026-12-19T21:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3db2aaee21",
+   "titular_en": "Blanche says DOJ will challenge new Epstein files law in court",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-19T13:16+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
+     "titulo": "Blanche says DOJ will challenge new Epstein files law in court",
+     "resumen": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
+     "publicado": "2026-12-19T13:16+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/what-know-about-epstein-files-transparency-act-ii/",
+     "titulo": "What the new Epstein files law does",
+     "resumen": "The Epstein Files Transparency Act II gives states and victims a new way to obtain documents related to the investigation of the late Jeffrey Epstein’s crimes.",
+     "publicado": "2026-12-19T21:14+00:00"
+    }
+   ]
+  },
   {
    "id": "2278d5f4c8",
    "titular_en": "A measure honoring the WNBA champs has too much ‘DEI’ for Ted Cruz | Arwa Madhawi",
@@ -30,6 +114,53 @@
      "titulo": "Senate passes resolution honoring WNBA champs after objections from Ted Cruz",
      "resumen": "The Texas Republican tried to block the resolution honoring the Golden State Valkyries on Thursday, saying it was “advancing DEI.” Friday it passed unanimously.",
      "publicado": "2026-12-19T19:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4c95df050c",
+   "titular_en": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-19T12:00+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "Departamento de Justicia",
+     "grupo": "doj",
+     "tipo": "oficial",
+     "url": "https://www.justice.gov/opa/pr/nigerian-national-charged-three-counts-naturalization-fraud",
+     "titulo": "Nigerian National Charged with Three Counts of Naturalization Fraud",
+     "resumen": "A federal grand jury in the Northern District of Georgia returned a three-count criminal indictment charging Oluwole Dominic Olomo, a Nigerian National, with one count of unlawful procurement of naturalization and two counts of unlawful procurement of naturalization by an ineligible person, announced the Justice Department.",
+     "publicado": "2026-12-19T12:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c80a7b45b7",
+   "titular_en": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-19T04:05+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
+     "titulo": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
+     "resumen": "More than 4,400 Somalis without green cards could be forced to leave the country.",
+     "publicado": "2026-12-19T04:05+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat",
+     "titulo": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+     "resumen": "Secretary of State Marco Rubio issued an order that labeled a cohort of Somali refugees in the U.S. as a foreign policy threat. The move targets more than 4,400 Somali nationals for deportation.",
+     "publicado": "2026-12-19T21:00+00:00"
     }
    ]
   },
@@ -174,71 +305,6 @@
    ]
   },
   {
-   "id": "4b35dddc92",
-   "titular_en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-18T23:54+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
-     "resumen": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
-     "publicado": "2026-12-18T23:54+00:00"
-    },
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/nightly-news/video/luigi-mangione-sentenced-to-35-years-in-killing-of-unitedhealthcare-ceo-275558469863",
-     "titulo": "Luigi Mangione sentenced to 35 years in killing of UnitedHealthcare CEO",
-     "resumen": "Mangione was sentenced in federal court for charges related to the cold-blooded execution of United Healthcare CEO Brian Thompson. Thompson’s family called the sentence ‘deeply disappointing.’ NBC News’ Stephanie Gosk reports.",
-     "publicado": "2026-12-19T01:09+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/luigi-mangione-sentenced-killing-unitedhealthcare-ceo/story?id=139006090",
-     "titulo": "Luigi Mangione sentenced to 35 years for killing of UnitedHealthcare CEO",
-     "resumen": "After admitting to stalking and killing UnitedHealthcare CEO Brian Thompson, Luigi Mangione will learn on Friday whether he could spend the rest of his life in prison.",
-     "publicado": "2026-12-19T13:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3f37f4178c",
-   "titular_en": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-18T23:44+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
-     "titulo": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
-     "resumen": "Luigi Mangione scrapped a prepared statement during his sentencing Friday for the fatal shooting of a health insurance executive and told the court he gunned down Brian Thompson because he believed the industry had grown too powerful.",
-     "publicado": "2026-12-18T23:44+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/live-updates/luigi-mangione-awaiting-federal-sentencing-inside-nyc-courtroom/",
-     "titulo": "What happened in federal court as Luigi Mangione was sentenced",
-     "resumen": "Luigi Mangione was sentenced to 35 years in prison Friday after pleading guilty to federal stalking charges and admitting to killing UnitedHealthcare CEO Brian Thompson.",
-     "publicado": "2026-12-18T23:55+00:00"
-    }
-   ]
-  },
-  {
    "id": "15309736b1",
    "titular_en": "Trump says he will meet with North Korean leader Kim Jong Un in 2027",
    "categoria": "Trump y la Casa Blanca",
@@ -366,6 +432,34 @@
      "titulo": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
      "resumen": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
      "publicado": "2026-12-18T21:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ea0e73c61f",
+   "titular_en": "First lawsuits filed seeking more Epstein records under new law",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T20:48+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
+     "titulo": "First lawsuits filed seeking more Epstein records under new law",
+     "resumen": "At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President Trump's veto of the law.",
+     "publicado": "2026-12-18T20:48+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/oklahoma-becomes-first-state-sue-doj-records-under-new-epstein-files-law/",
+     "titulo": "Oklahoma becomes first state to sue DOJ for records under new Epstein files law",
+     "resumen": "Attorney General Gentner Drummond said his office has a duty to investigate any allegations of crimes against Oklahoma women that are mentioned in the documents.",
+     "publicado": "2026-12-19T21:15+00:00"
     }
    ]
   },
@@ -961,34 +1055,6 @@
    ]
   },
   {
-   "id": "b80c2983af",
-   "titular_en": "Blanche says in interview DOJ will fight Epstein legislation in court",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-17T22:13+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/national-security/2026/12/17/blanche-says-interview-doj-will-fight-epstein-legislation-court/",
-     "titulo": "Blanche says in interview DOJ will fight Epstein legislation in court",
-     "resumen": "In a wide-ranging interview with reporters, Attorney General Todd Blanche offered a sweeping defense of the Justice Department.",
-     "publicado": "2026-12-17T22:13+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/blanche-says-justice-department-will-challenge-new-epstein-files-bill-in-court/",
-     "titulo": "Blanche says DOJ will challenge new Epstein files law in court",
-     "resumen": "The Justice Department plans to mount legal challenges against a new law aimed at forcing the release of more Epstein files, Attorney General Todd Blanche said.",
-     "publicado": "2026-12-19T13:16+00:00"
-    }
-   ]
-  },
-  {
    "id": "a0fd3e0d49",
    "titular_en": "At Historic Pace, the Trump Administration Is Racking Up Big Wins on Security, Trade, Energy, and More",
    "categoria": "Trump y la Casa Blanca",
@@ -1532,15 +1598,6 @@
      "publicado": "2026-12-17T17:48+00:00"
     },
     {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/interactive/2026/12/17/how-every-house-member-voted-override-trumps-veto-epstein-bill/",
-     "titulo": "How Congress voted on overriding Trump’s veto of Epstein bill",
-     "resumen": "See how your Congress members voted on overriding the president’s veto of a bill aimed at releasing more Epstein files.",
-     "publicado": "2026-12-17T19:57+00:00"
-    },
-    {
      "medio": "CBS News",
      "grupo": "cbs",
      "tipo": "medio",
@@ -1548,15 +1605,6 @@
      "titulo": "House and Senate override Trump's veto of bill to release more Epstein files",
      "resumen": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
      "publicado": "2026-12-18T01:38+00:00"
-    },
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/18/g-s1-160229/up-first-newsletter-epstein-bill-veto-luigi-mangione-jacky-liang-lutnick-testimony",
-     "titulo": "Congress overrides Trump's Epstein bill veto. And, Luigi Mangione faces sentencing",
-     "resumen": "Congress voted to override a veto and pass a bill to compel the release of more Epstein documents. And, Luigi Mangione could face life in prison for the killing of Brian Thompson.",
-     "publicado": "2026-12-18T12:24+00:00"
     },
     {
      "medio": "The Guardian",
@@ -7635,6 +7683,291 @@
    ]
   },
   {
+   "id": "8c1ca65926",
+   "titular_en": "Denials climb for ‘Einstein visa’ that Melania Trump used",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-19T22:35+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2026/12/19/denials-climb-einstein-visa-that-melania-trump-used/",
+     "titulo": "Denials climb for ‘Einstein visa’ that Melania Trump used",
+     "resumen": "The approval rate for the highly desirable visa dipped to 28 percent from 75 percent during the end of the Biden presidency.",
+     "publicado": "2026-12-19T22:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5bcfa73918",
+   "titular_en": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T22:31+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+     "titulo": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+     "resumen": "Snow, wind and severe thunderstorms could snarl air and road traffic for millions in central and eastern U.S. starting Tuesday.",
+     "publicado": "2026-12-19T22:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e835afd27f",
+   "titular_en": "Tense moments at Turning Point USA's 'America Fest'",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T22:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081640/tense-moments-at-turning-point-usas-america-fest",
+     "titulo": "Tense moments at Turning Point USA's 'America Fest'",
+     "resumen": "Tense moments for Vice President JD Vance when he spoke at Turning Point USA's annual America Fest conference, where thousands of young conservatives are meeting to discuss the future of the Republican party.",
+     "publicado": "2026-12-19T22:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8094947a9d",
+   "titular_en": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T22:20+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
+     "titulo": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
+     "resumen": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
+     "publicado": "2026-12-19T22:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0d126e2e64",
+   "titular_en": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T22:19+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
+     "titulo": "Republicans divided on Vance at Turning Point USA's AmericaFest",
+     "resumen": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
+     "publicado": "2026-12-19T22:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b80f166384",
+   "titular_en": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T22:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/watch-mike-waltz-talks-trump-administrations-plans-in-cuba/",
+     "titulo": "Watch: Mike Waltz talks Trump administration's plans in Cuba",
+     "resumen": "Ambassador to the United Nations Mike Waltz sat down with CBS News' Aaron MacLean on the \"School of War\" podcast to discuss the Trump administration's plans in Cuba amid reports that U.S. troops are being sent to Guantanamo Bay for training. Waltz is set to become the new White House press secretary starting in January. Watch the full exchange.",
+     "publicado": "2026-12-19T22:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "43ff8fe4f5",
+   "titular_en": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-19T21:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/long-wins-ltd-commerce-state-department-chip-smuggling-blacklist/",
+     "titulo": "Diplomats sounded alarms before firm added to chip smuggling blacklist",
+     "resumen": "The Commerce Department added Long Wins Ltd. to its so-called Entity List the day after Secretary Howard Lutnick was grilled about the agency's failure to blacklist companies accused of helping China obtain pivotal AI technology.",
+     "publicado": "2026-12-19T21:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "236ba6d217",
+   "titular_en": "JD Vance Is Jeered During Speech at Conservative Conference",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T21:48+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+     "titulo": "JD Vance Is Jeered During Speech at Conservative Conference",
+     "resumen": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+     "publicado": "2026-12-19T21:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "672fcec76a",
+   "titular_en": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T21:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/18/travel/christmas-movies-hallmark-connecticut.html",
+     "titulo": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
+     "resumen": "Almost two dozen Christmas movies, a popular genre, have been filmed in Connecticut since 2014. Would the towns used as movie locations in the romances live up to the fantasy? A reporter went to find out.",
+     "publicado": "2026-12-19T21:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fffd1f0170",
+   "titular_en": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T21:32+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2026/12/19/ny-governor-veto-nations-strictest-ban-algorithmic-pricing/",
+     "titulo": "N.Y. governor to veto nation’s strictest ban on algorithmic pricing",
+     "resumen": "The bill aimed to ban companies from charging users different prices based on their shopping history or personal characteristics.",
+     "publicado": "2026-12-19T21:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "caacafdd2a",
+   "titular_en": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T21:24+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
+     "titulo": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
+     "resumen": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
+     "publicado": "2026-12-19T21:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "55f9f2e94b",
+   "titular_en": "Woman who went missing ahead of family cruise found dead in retention pond",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-19T20:57+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/woman-missing-ahead-family-cruise-found-dead-florida/story?id=139064944",
+     "titulo": "Woman who went missing ahead of family cruise found dead in retention pond",
+     "resumen": "Nancy Keck, 76, was found dead inside her vehicle in a retention pond near Lake Monroe on Friday, days after she was last seen, police said.",
+     "publicado": "2026-12-19T20:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c73e3a7467",
+   "titular_en": "Lake Superior Shipwreck From 1880 Is Found Intact",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T20:46+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
+     "titulo": "Lake Superior Shipwreck From 1880 Is Found Intact",
+     "resumen": "The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.",
+     "publicado": "2026-12-19T20:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e20a552feb",
+   "titular_en": "Four men arrested in connection with shooting that killed Florida camper",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-19T20:21+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2026/12/19/four-men-arrested-connection-with-shooting-that-killed-florida-camper/",
+     "titulo": "Four men arrested in connection with shooting that killed Florida camper",
+     "resumen": "None of the men has been charged in the killing of Carey Washington “Wash” Vinson, who died on Nov. 22.",
+     "publicado": "2026-12-19T20:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0ab0e54e57",
+   "titular_en": "'Random, unprovoked' attack in West Hollywood leaves tourist with bloody injuries, officials say",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T19:49+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-19/random-unprovoked-attack-in-west-hollywood-leaves-tourist-with-bloody-injuries-officials-say",
+     "titulo": "'Random, unprovoked' attack in West Hollywood leaves tourist with bloody injuries, officials say",
+     "resumen": "A man was attacked in broad daylight in West Hollywood on Friday in what officials say \"appears to be [a] random, unprovoked\" assault, according to the Los Angeles County Sheriff's Department. A witness said the victim was a tourist. No one has been arrested.",
+     "publicado": "2026-12-19T19:49+00:00"
+    }
+   ]
+  },
+  {
    "id": "2e4882eaec",
    "titular_en": "Holiday Catalogs Don’t Have Prices. Why?",
    "categoria": "Economía, ayudas e impuestos",
@@ -7688,25 +8021,6 @@
      "titulo": "F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway",
      "resumen": "Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.",
      "publicado": "2026-12-19T18:57+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0b2e8b8a51",
-   "titular_en": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T18:36+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/massive-storm-threatens-travel-ahead-christmas-eastern-half-139063380",
-     "titulo": "A massive storm threatens travel ahead of Christmas across the Eastern half of the US",
-     "resumen": "Severe weather is expected to impact the Eastern U.S. in the days leading up to Christmas",
-     "publicado": "2026-12-19T18:36+00:00"
     }
    ]
   },
@@ -7783,6 +8097,25 @@
      "titulo": "Woman diagnosed with rare, painful condition after \"weird\" rash",
      "resumen": "Krista Sasek began experiencing strange symptoms in August 2025. It took months to learn why — and to make them stop.",
      "publicado": "2026-12-19T17:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "621c9b09c0",
+   "titular_en": "4 arrested in connection with fatal shooting of teen camping with friends",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-19T17:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/3-arrested1-sought-connection-fatal-shooting-teen-camping/story?id=139054581",
+     "titulo": "4 arrested in connection with fatal shooting of teen camping with friends",
+     "resumen": "The victim, 19-year-old Carey Washington \"Wash\" Vinson, was camping with friends when he was struck by gunfire near the Blackwater River in Florida.",
+     "publicado": "2026-12-19T17:45+00:00"
     }
    ]
   },
@@ -7959,7 +8292,7 @@
   },
   {
    "id": "443efc1c0a",
-   "titular_en": "U.S. Senate confirms recently-defeated Justice James Sullivan to federal bench",
+   "titular_en": "U.S. Senate confirms recently defeated Justice James Sullivan to federal bench",
    "categoria": "Trump y la Casa Blanca",
    "primera_publicacion": "2026-12-19T16:42+00:00",
    "nivel": "1_fuente",
@@ -7970,7 +8303,7 @@
      "grupo": "texastribune",
      "tipo": "medio",
      "url": "https://feeds.texastribune.org/link/16799/17572939/texas-justice-james-sullivan-us-senate-trump",
-     "titulo": "U.S. Senate confirms recently-defeated Justice James Sullivan to federal bench",
+     "titulo": "U.S. Senate confirms recently defeated Justice James Sullivan to federal bench",
      "resumen": "The Republican jurist lost his seat on the Texas Supreme Court in November. Days later, Trump nominated him to the U.S. District Court.",
      "publicado": "2026-12-19T16:42+00:00"
     }
@@ -8011,6 +8344,25 @@
      "titulo": "Saturday Sessions: Kat Edmonson sings \"Christmas Time is Here\"",
      "resumen": "Kat Edmonson's hit jazz albums and airy vocals have earned her awards and renown. Her album \"Have Your Merry Christmas With Me\" is a heartfelt, cozy soundtrack to the holiday season. Here's Kat Edmonson with \"Christmas Time is Here.\"",
      "publicado": "2026-12-19T16:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "204bacd946",
+   "titular_en": "WATCH: DOT expects busiest holiday air travel season in 20 years",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T16:32+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139061427/",
+     "titulo": "WATCH: DOT expects busiest holiday air travel season in 20 years",
+     "resumen": "Travelers should be prepared to deal with messy winter weather, which can lead to delays or cancelations.",
+     "publicado": "2026-12-19T16:32+00:00"
     }
    ]
   },
@@ -8091,63 +8443,6 @@
    ]
   },
   {
-   "id": "10ed2061b9",
-   "titular_en": "Teaching kids about gratitude in a season of gift-giving",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T16:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/teaching-kids-about-gratitude-in-a-season-of-gift-giving/",
-     "titulo": "Teaching kids about gratitude in a season of gift-giving",
-     "resumen": "Dr. Kimberly Alexander of the Child Mind Institute explains how parents can help their children practice gratitude in a season of gift-giving.",
-     "publicado": "2026-12-19T16:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "64704a3b8f",
-   "titular_en": "Exclusive discounts from CBS Mornings Deals",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T16:09+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/cbs-mornings-deals-121926/",
-     "titulo": "Exclusive discounts from CBS Mornings Deals",
-     "resumen": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
-     "publicado": "2026-12-19T16:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "bf8b7ece11",
-   "titular_en": "Another wartime Christmas in Ukraine",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T16:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/another-wartime-christmas-in-ukraine/",
-     "titulo": "Another wartime Christmas in Ukraine",
-     "resumen": "It has been nearly five years since Russia's invasion of Ukraine began. Aidan Stretch spoke with citizens of Kyiv about wartime conditions as a temporary holiday ceasefire nears.",
-     "publicado": "2026-12-19T16:05+00:00"
-    }
-   ]
-  },
-  {
    "id": "4d4879ce77",
    "titular_en": "Trump administration reportedly moves to send Israel $7bn in offensive weapons",
    "categoria": "Trump y la Casa Blanca",
@@ -8182,6 +8477,25 @@
      "titulo": "The Senate is working through the weekend",
      "resumen": "Both chambers had planned to wrap work by Friday, but several issues remain unresolved.",
      "publicado": "2026-12-19T15:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "68ef272366",
+   "titular_en": "WATCH: Toys you can still order in time for Christmas",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T15:43+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139059735/",
+     "titulo": "WATCH: Toys you can still order in time for Christmas",
+     "resumen": "Lifestyle and parenting expert Amanda Mushro shares some great toys you can still order in time for Christmas.",
+     "publicado": "2026-12-19T15:43+00:00"
     }
    ]
   },
@@ -8224,25 +8538,6 @@
    ]
   },
   {
-   "id": "634e33d308",
-   "titular_en": "Several charged in connection with fatal campsite shooting",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-19T15:31+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/several-charged-in-connection-with-fatal-campsite-shooting/",
-     "titulo": "Several charged in connection with fatal campsite shooting",
-     "resumen": "After initially saying there would be no charges filed, investigators have arrested three men and are looking for a fourth in connection with the fatal shooting of a 19-year-old college student at a campsite in Florida. Tom Hanson reports.",
-     "publicado": "2026-12-19T15:31+00:00"
-    }
-   ]
-  },
-  {
    "id": "81d006a116",
    "titular_en": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
    "categoria": "Seguridad y justicia",
@@ -8277,25 +8572,6 @@
      "titulo": "Holiday travel troubles",
      "resumen": "Millions will travel to visit loved ones this holiday season. Kris Van Cleave has more on travel conditions, plus John Elliott has the forecast.",
      "publicado": "2026-12-19T15:21+00:00"
-    }
-   ]
-  },
-  {
-   "id": "838341c4dc",
-   "titular_en": "Ukraine charges suspect for car bomb that killed military commander",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T15:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/ukraine-car-bomb-suspect-charged-russia/",
-     "titulo": "Ukraine charges suspect for car bomb that killed military commander",
-     "resumen": "The Security Service of Ukraine said in a statement that the suspect planted the car bomb on the orders of Russian intelligence services.",
-     "publicado": "2026-12-19T15:02+00:00"
     }
    ]
   },
@@ -8547,6 +8823,25 @@
    ]
   },
   {
+   "id": "6ab5237ba3",
+   "titular_en": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T12:37+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081057/week-in-politics-congress-overrides-trump-epstein-veto-lutnick-grilled-on-nvidia",
+     "titulo": "Week in Politics: Congress overrides Trump Epstein veto; Lutnick grilled on Nvidia",
+     "resumen": "Congress overrode President Trump's veto of the Epstein Files Transparency Act, after he accused them of having the \"Epstein yips.\" And Commerce Secretary Howard Lutnick had a rough hearing on Nvidia.",
+     "publicado": "2026-12-19T12:37+00:00"
+    }
+   ]
+  },
+  {
    "id": "2bf3baafbd",
    "titular_en": "Consumer expert Katie Thomas on what holiday spending says about the economy",
    "categoria": "Economía, ayudas e impuestos",
@@ -8656,25 +8951,6 @@
      "url": "https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
      "titulo": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
      "resumen": "Alex Pretti’s killer has been charged, but in Minneapolis victims and advocates say the Trump administration has helped other officials involved in Operation Metro Surge avoid accountability A year after Minneapolis became the epicenter of Trump’s mass deportation surge, the city is still lurching toward a reckoning with a campaign of violence that left two US citizens dead, a Venezuelan man shot, dozens of protester",
-     "publicado": "2026-12-19T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9f5388bf9b",
-   "titular_en": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-19T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/lgbtq-immigrant-third-country-deportations",
-     "titulo": "‘Psychological torture’: the vulnerable, legal immigrants pulled into Trump’s chaotic third-country deportations",
-     "resumen": "Despite protections, LGBTQ+ people have been transported to Mexico, and onward to countries they fled for very real threats of persecution, with no apparent legal framework It started out as an ordinary fall evening for Laura Castro, eating takeout and catching up with a friend while parked by the river in downtown Dallas, Texas. It was October 2025 and Trump’s mass deportations were in full swing. But Castro, a tran",
      "publicado": "2026-12-19T12:00+00:00"
     }
    ]
@@ -9003,25 +9279,6 @@
    ]
   },
   {
-   "id": "36d6d4a689",
-   "titular_en": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/",
-     "titulo": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
-     "resumen": "For the president, who has built a political brand centered on winning, the growing losses since the midterms could prove difficult.",
-     "publicado": "2026-12-19T10:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "1fe0a14a73",
    "titular_en": "How Jensen Huang worked his way into Trump’s inner circle",
    "categoria": "Trump y la Casa Blanca",
@@ -9036,6 +9293,25 @@
      "url": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/",
      "titulo": "How Jensen Huang worked his way into Trump’s inner circle",
      "resumen": "A mutually beneficial relationship blossomed, then became a major liability for the president.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36d6d4a689",
+   "titular_en": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/",
+     "titulo": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
+     "resumen": "For the president, who has built a political brand centered on winning, the growing losses since the midterms could prove difficult.",
      "publicado": "2026-12-19T10:00+00:00"
     }
    ]
@@ -9170,6 +9446,25 @@
      "titulo": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
      "resumen": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird. The British ambassador to Washington’s candid assessment of Donald Trump, revealed in a leaked cable home, is in some ways grimly amusing: a portrait of a man flapping and squawking as power drains away from him, still constitutionally incapab",
      "publicado": "2026-12-19T08:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "01cc2e428d",
+   "titular_en": "National wildlife refuge 'decimated' by border wall construction, protesters say",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-19T07:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/border-report-tour/the-border-wall/national-wildlife-refuge-decimated-by-border-wall-construction-protesters-say/",
+     "titulo": "National wildlife refuge 'decimated' by border wall construction, protesters say",
+     "resumen": "Protesters from over a dozen nonprofit organizations, plus residents and some local leaders held a rally on the northern edge of Santa Ana National Wildlife Refuge on Friday, while federal border wall contractors put up new steel bollards through the other end of the refuge.",
+     "publicado": "2026-12-19T07:52+00:00"
     }
    ]
   },
@@ -9383,63 +9678,6 @@
    ]
   },
   {
-   "id": "3cfc61e3b0",
-   "titular_en": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T05:11+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554",
-     "titulo": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
-     "resumen": "Syracuse University’s Margaret Talev talks with Moderator of Meet the Press Kristen Welker about midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots for Democratic Senator-elect Annie Andrews in South Carolina. The focus groups were produced by Syracuse University and the research firms Engagious and Sago, observed b",
-     "publicado": "2026-12-19T05:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2bd499cd33",
-   "titular_en": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T04:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/pentagon-ramps-military-planning-potential-operation-targeting-cuba/story?id=139050930",
-     "titulo": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
-     "resumen": "High-level Pentagon officials held a meeting this week to review and update plans related to a potential military operation targeting Cuba, two U.S. officials said.",
-     "publicado": "2026-12-19T04:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": "68f1d4cc35",
-   "titular_en": "WATCH: Holiday travel tips for flying and driving during the busiest season in 20 years",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T04:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139052658/",
-     "titulo": "WATCH: Holiday travel tips for flying and driving during the busiest season in 20 years",
-     "resumen": "With air travel expected to be the busiest in 20 years, travel expert Colleen Kelly shares tips for flying, packing a carry-on kit, handling delays and navigating the roads this holiday season.",
-     "publicado": "2026-12-19T04:30+00:00"
-    }
-   ]
-  },
-  {
    "id": "4582c34bf2",
    "titular_en": "FAA lifts partial ground stop at LAX after reported radar issue",
    "categoria": "Noticias de los estados",
@@ -9455,63 +9693,6 @@
      "titulo": "FAA lifts partial ground stop at LAX after reported radar issue",
      "resumen": "Scheduled commercial aircraft were not affected and by 8 p.m. operations at LAX were normal, according to an airport spokesperson.",
      "publicado": "2026-12-19T04:29+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6cd3e038e7",
-   "titular_en": "MLS Cup: Vancouver Whitecaps beat New England Revolution 1-0 to win title – as it happened",
-   "categoria": "Empleo",
-   "primera_publicacion": "2026-12-19T04:28+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/football/live/2026/dec/18/mls-cup-vancouver-whitecaps-new-england-revolution-live-updates-score",
-     "titulo": "MLS Cup: Vancouver Whitecaps beat New England Revolution 1-0 to win title – as it happened",
-     "resumen": "Substitute Mathías Laborda nets winner Thomas Müller wins 14th league title of career Match report: Whitecaps reach the mountaintop After a solid rendition of the US anthem met with a tepid reception in Vancouver, the crowd is singing along with the Canadian anthem. Yes, it’s 9 p.m. ET (6 p.m. PT), and the game has not started. But the players are in the tunnel, so … maybe soon? Continue reading...",
-     "publicado": "2026-12-19T04:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c80a7b45b7",
-   "titular_en": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-19T04:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/politics/trump-somalis-deportations.html",
-     "titulo": "State Dept. Moves to Deport Thousands of Somali Refugees, Calling Them a Threat",
-     "resumen": "More than 4,400 Somalis without green cards could be forced to leave the country.",
-     "publicado": "2026-12-19T04:05+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8094947a9d",
-   "titular_en": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-19T03:32+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/mike-waltz-cuba-venezuela/",
-     "titulo": "Waltz: If U.S. intervenes in Cuba, its people \"will be far better\"",
-     "resumen": "Asked how the administration is weighing the prospect of a military operation in Cuba, Waltz said \"it's not just military action,\" pointing to the charges against Raúl Castro.",
-     "publicado": "2026-12-19T03:32+00:00"
     }
    ]
   },
@@ -9953,6 +10134,25 @@
    ]
   },
   {
+   "id": "4b35dddc92",
+   "titular_en": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-18T23:54+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/ck1l00re22gyo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Luigi Mangione sentenced to more than 35 years in prison for killing healthcare CEO",
+     "resumen": "Before the sentence, Brian Thompson's family offered tearful testimony and Mangione gave a detailed apology in the targeted killing.",
+     "publicado": "2026-12-18T23:54+00:00"
+    }
+   ]
+  },
+  {
    "id": "6d1dd4df7b",
    "titular_en": "CEO's widow reveals last text he sent before he was killed",
    "categoria": "Seguridad y justicia",
@@ -9987,6 +10187,25 @@
      "titulo": "U.S. Adds Dozens of Companies to Trade Blacklist",
      "resumen": "The Trump administration, facing criticism for not policing A.I. exports, restricted 47 targets. They included companies related to Megaspeed, a firm involved in the Nvidia scandal.",
      "publicado": "2026-12-18T23:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3f37f4178c",
+   "titular_en": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T23:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/luigi-mangione-went-script-court-said-evil-line-reasoning-led-kill-ins-rcna615432",
+     "titulo": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
+     "resumen": "Luigi Mangione scrapped a prepared statement during his sentencing Friday for the fatal shooting of a health insurance executive and told the court he gunned down Brian Thompson because he believed the industry had grown too powerful.",
+     "publicado": "2026-12-18T23:44+00:00"
     }
    ]
   },
@@ -10333,25 +10552,6 @@
    ]
   },
   {
-   "id": "14f6532e4d",
-   "titular_en": "Hinojosa Vows to Cooperate on Extradition of Agent in Pretti Killing",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-18T22:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/hinojosa-ice-agent-extradition-alex-pretti.html",
-     "titulo": "Hinojosa Vows to Cooperate on Extradition of Agent in Pretti Killing",
-     "resumen": "Governor-elect Gina Hinojosa of Texas, a Democrat, said she would work with Minnesota if the federal agent charged with murdering Alex Pretti is arrested in her state.",
-     "publicado": "2026-12-18T22:12+00:00"
-    }
-   ]
-  },
-  {
    "id": "c4c0e431b9",
    "titular_en": "NBC News Exclusive: How the CIA missed years of fraud and lies by a former top official",
    "categoria": "Seguridad y justicia",
@@ -10542,25 +10742,6 @@
    ]
   },
   {
-   "id": "64efdb55d3",
-   "titular_en": "Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-18T21:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/richard-allen-murder-convition-verdict-overturned.html",
-     "titulo": "Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls",
-     "resumen": "The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.",
-     "publicado": "2026-12-18T21:34+00:00"
-    }
-   ]
-  },
-  {
    "id": "6b6ef9063b",
    "titular_en": "The Tug of War Between A.I. and Interest Rates in Your 401(k)",
    "categoria": "Economía, ayudas e impuestos",
@@ -10713,25 +10894,6 @@
    ]
   },
   {
-   "id": "ea0e73c61f",
-   "titular_en": "First lawsuits filed seeking more Epstein records under new law",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T20:48+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/epstein-files-law-trump-veto-lawsuits/",
-     "titulo": "First lawsuits filed seeking more Epstein records under new law",
-     "resumen": "At least three lawsuits invoking the Epstein Files Transparency Act II have been filed in the wake of House and Senate votes overriding President Trump's veto of the law.",
-     "publicado": "2026-12-18T20:48+00:00"
-    }
-   ]
-  },
-  {
    "id": "38a4b6f670",
    "titular_en": "ICE reviews case of detained nurse Ann Lawani amid mounting calls for her release",
    "categoria": "ICE y deportaciones",
@@ -10861,177 +11023,6 @@
      "titulo": "4 states sue AI companies to halt \"high-risk AI models\"",
      "resumen": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
      "publicado": "2026-12-18T20:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2a8d7af21c",
-   "titular_en": "Air traffic controller alleges FAA's AI rollout endangers flyers",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T20:17+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
-     "titulo": "Air traffic controller alleges FAA's AI rollout endangers flyers",
-     "resumen": "The system, rolled out nationwide in November, is meant to reduce flight delays. The FAA says it thoroughly investigates all safety reports.",
-     "publicado": "2026-12-18T20:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "21104845c5",
-   "titular_en": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T20:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
-     "titulo": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
-     "resumen": "In an interview with CBS News' Bob Costa, House Speaker Mike Johnson also said Trump isn't upset with House Republicans, who voted to override his veto of the bill to release the remaining Epstein files.",
-     "publicado": "2026-12-18T20:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fc063e7b7e",
-   "titular_en": "9 Ways Science Is Under Siege",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T20:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-     "titulo": "9 Ways Science Is Under Siege",
-     "resumen": "President Trump has shaken the American research engine to its core.",
-     "publicado": "2026-12-18T20:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2a7e4ee450",
-   "titular_en": "Why your emergency fund doesn't belong in your checking account",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T20:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/18/why-your-emergency-fund-doesnt-belong-your-checking-account/",
-     "titulo": "Why your emergency fund doesn't belong in your checking account",
-     "resumen": "Emergency savings should be accessible when you need it, but not so accessible that it is used for everyday expenses.",
-     "publicado": "2026-12-18T20:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b81b4014c0",
-   "titular_en": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T19:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/lawsuit-trump-admin-ram-through-dc-golf-course-new-years-eve/",
-     "titulo": "Suit accuses Trump admin. of trying to \"ram through\" D.C. golf course",
-     "resumen": "The city of Washington, D.C., is suing to block the federal government from greenlighting a slate of projects championed by President Trump at a New Year's Eve meeting.",
-     "publicado": "2026-12-18T19:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": "15f7183e0d",
-   "titular_en": "L.A. Mayor Raman targets graffiti and roadside dumping in new executive order",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T19:48+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-18/mayor-raman-targets-graffiti-dumped-couches-in-new-order",
-     "titulo": "L.A. Mayor Raman targets graffiti and roadside dumping in new executive order",
-     "resumen": "Los Angeles Mayor Nithya Raman said her new initiative will be introduced as a test in select areas, and could eventually be rolled out more widely.",
-     "publicado": "2026-12-18T19:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4a0e4616e1",
-   "titular_en": "Former 'Scrubs' producer convicted of sexually assaulting women he lured to his home",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T19:46+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-18/sex-crimes-trial-scrubs-producer-verdict",
-     "titulo": "Former 'Scrubs' producer convicted of sexually assaulting women he lured to his home",
-     "resumen": "Hollywood mogul Eric Weinberg faced multiple charges that accused him of luring several women to his home for photo shoots before forcing himself on them.",
-     "publicado": "2026-12-18T19:46+00:00"
-    }
-   ]
-  },
-  {
-   "id": "caa6ba7952",
-   "titular_en": "Billionaire blocks Santa from landing in iconic ski town: ‘I’m about to be Scrooge’",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T19:45+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/18/cloudflare-ceo-matthew-prince-blocks-santa-landing-park-city/",
-     "titulo": "Billionaire blocks Santa from landing in iconic ski town: ‘I’m about to be Scrooge’",
-     "resumen": "The Utah native said Santa can't use his Town Lift Plaza property thanks to an insurance dispute with Park City Mountain owner Vail Resorts.",
-     "publicado": "2026-12-18T19:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f53a327973",
-   "titular_en": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T19:45+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/football/2026/dec/18/roberto-martinez-usmnt-coaching-job",
-     "titulo": "Roberto Martínez is polite, pleasant and an uninspiring choice to lead the USMNT",
-     "resumen": "The former Belgium and Portugal coach has a high-profile résumé, but there’s little evidence suggesting he’s the best man to take these players to the next level Look, he’s a nice man. Everybody seems to like him. He comes across as a guy who would be good to his family. Chances are he makes for a good neighbor who doesn’t rattle his garbage cans out to the street in the middle of the night, and who brings them back ",
-     "publicado": "2026-12-18T19:45+00:00"
     }
    ]
   }
