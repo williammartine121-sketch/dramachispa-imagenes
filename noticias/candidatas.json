@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-19T04:59+00:00",
+ "generado": "2026-12-19T10:42+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 320,
+ "verificadas": 319,
  "noticias": [
   {
    "id": "1297040a99",
@@ -21,6 +21,34 @@
      "titulo": "Fact Sheet: Trump Administration Terminates Refugee Status for Somali Nationals",
      "resumen": "PROTECTING AMERICANS FROM NATIONAL SECURITY AND PUBLIC SAFETY THREATS: President Donald J. Trump is taking decisive action to protect American communities, confront national security threats, crack down on crime, and stop those exploiting American taxpayers and costing our country billions of dollars. Tonight, the State Department announced a sweeping action that sets the stage for the Department of […] The post Fact",
      "publicado": "2026-12-19T02:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e93e2483c8",
+   "titular_en": "Judge orders Trump administration to reinstate grants targeting blue state",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T01:09+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
+     "titulo": "Judge orders Trump administration to reinstate grants targeting blue state",
+     "resumen": "A federal judge ordered the Trump administration on Friday to reinstate a portion of some $7 billion in grants that were targeted for termination in states that voted against President Donald Trump in 2024.",
+     "publicado": "2026-12-19T01:09+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
+     "titulo": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
+     "resumen": "The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.",
+     "publicado": "2026-12-19T05:26+00:00"
     }
    ]
   },
@@ -189,6 +217,15 @@
      "titulo": "US soldier found guilty of wire fraud in $400,000 bet on Maduro's ouster",
      "resumen": "Gannon Ken Van Dyke was acquitted on four other charges, including using confidential information unlawfully to bet on the Venezuelan leader's capture.",
      "publicado": "2026-12-19T00:12+00:00"
+    },
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/news/us-soldier-who-bet-400k-on-maduros-capture-found-guilty-of-wire-fraud/",
+     "titulo": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
+     "resumen": "The 38-year-old soldier, who was stationed at Fort Bragg, was accused of using classified information to make the prediction market bet and was arrested in April.",
+     "publicado": "2026-12-19T07:16+00:00"
     }
    ]
   },
@@ -792,34 +829,6 @@
    ]
   },
   {
-   "id": "fc6f3d8dcd",
-   "titular_en": "California Adopts Ban on Quartz Countertop Production",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T02:22+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/us/politics/california-quartz-counters-ban.html",
-     "titulo": "California Adopts Ban on Quartz Countertop Production",
-     "resumen": "The Trump administration had pushed the state not to end production practices that have been linked to a fatal lung disease in workers.",
-     "publicado": "2026-12-18T02:22+00:00"
-    },
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-17/california-advances-quartz-countertop-ban-to-fight-silicosis-epidemic",
-     "titulo": "To protect workers from deadly disease, California advances quartz countertop ban",
-     "resumen": "Faced with an epidemic of workers developing an incurable lung disease from cutting quartz countertops, California regulators voted to approve a first-in-the-nation ban on the fabrication of this popular household product.",
-     "publicado": "2026-12-18T02:43+00:00"
-    }
-   ]
-  },
-  {
    "id": "486de32ea4",
    "titular_en": "D.C. attorney general sues to block key vote on Trump’s proposed construction projects",
    "categoria": "Trump y la Casa Blanca",
@@ -1109,34 +1118,6 @@
    ]
   },
   {
-   "id": "504eeda121",
-   "titular_en": "Texas saw slowest population growth since 1988 amid immigration crackdown",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-17T18:43+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The Texas Tribune",
-     "grupo": "texastribune",
-     "tipo": "medio",
-     "url": "https://feeds.texastribune.org/link/16799/17571801/texas-population-growth-slowed-2026",
-     "titulo": "Texas saw slowest population growth since 1988 amid immigration crackdown",
-     "resumen": "Texas gained more residents than any other state, despite more people leaving the state than moving here. Nationally, population growth also slowed.",
-     "publicado": "2026-12-17T18:43+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/us-population-grew-slowest-rate-recorded-amid-trumps-139015944",
-     "titulo": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-     "resumen": "The U.S. Census Bureau says the U.S. population grew at the slowest yearly rate ever recorded amid President Donald Trump’s immigration crackdown",
-     "publicado": "2026-12-18T07:28+00:00"
-    }
-   ]
-  },
-  {
    "id": "28b4fa3d07",
    "titular_en": "Talarico meets Pope Leo following controversial comments about Jesus and ICE",
    "categoria": "ICE y deportaciones",
@@ -1161,15 +1142,6 @@
      "titulo": "Talarico meets with Pope Leo at the Vatican and praises his leadership on migrants",
      "resumen": "Texas Sen.-elect James Talarico says it was the “highest honor” to meet with Pope Leo XIV at the Vatican",
      "publicado": "2026-12-17T20:52+00:00"
-    },
-    {
-     "medio": "Border Report",
-     "grupo": "borderreport",
-     "tipo": "medio",
-     "url": "https://www.borderreport.com/news/talarico-parises-popes-leadership-on-migrants/",
-     "titulo": "Talarico praises pope's leadership on migrants",
-     "resumen": "U.S. Sen.-elect James Talarico, D-Texas, said Thursday it was the “highest honor” to meet with Pope Leo XIV, whom he praised for his moral leadership on immigration during an encounter at the Vatican.",
-     "publicado": "2026-12-17T23:08+00:00"
     }
    ]
   },
@@ -1518,15 +1490,6 @@
      "titulo": "Senators Skewer Howard Lutnick on Nvidia, Chips and China",
      "resumen": "Commerce Secretary Howard Lutnick faced a grilling from the Senate on Thursday over his treatment of Nvidia and technology sales his department oversees.",
      "publicado": "2026-12-17T23:09+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-     "titulo": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
-     "resumen": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
-     "publicado": "2026-12-18T01:41+00:00"
     }
    ]
   },
@@ -1647,6 +1610,34 @@
      "titulo": "President Trump’s Strong Leadership Delivers Billions in Deals for Americans at G20 Miami",
      "resumen": "DELIVERING EXTRAORDINARY DEALS TO STRENGTHEN AMERICAN JOBS AND U.S. LEADERSHIP: President Donald J. Trump concluded G20 Miami, where he completed historic trade deals to increase American exports and remove barriers to market access; secured nearly $700 billion in new commercial deals—including more than $620 billion ahead of the summit and nearly $78 billion in new opportunities—for […] The post President Trump’s St",
      "publicado": "2026-12-16T20:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "261a383d2a",
+   "titular_en": "Former Arkansas court official expected to plead not guilty in bar exam scandal",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-16T19:03+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/former-arkansas-court-official-expected-plead-guilty-bar-138983029",
+     "titulo": "Former Arkansas court official expected to plead not guilty in bar exam scandal",
+     "resumen": "A former Arkansas court official accused of tampering with bar exam scores plans to plead not guilty",
+     "publicado": "2026-12-16T19:03+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html",
+     "titulo": "Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension",
+     "resumen": "It was the latest turn in a scandal over an alleged bar exam rigging scheme that has thrown the state’s legal system into chaos and divided its highest court.",
+     "publicado": "2026-12-18T20:37+00:00"
     }
    ]
   },
@@ -1988,34 +1979,6 @@
      "titulo": "'Unsettling': 15 bodies found inside stolen U-Haul truck in Los Angeles County",
      "resumen": "The truck, which also contained cremated remains, was found still running in an alley behind a home in Torrance, California, on Friday.",
      "publicado": "2026-12-16T17:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6bbd375ea5",
-   "titular_en": "Chipotle to remove nonstick grill covers after consumer backlash on social media",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-15T23:24+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/business/consumer/chipotle-pulls-teflon-grill-covers-backlash-rcna614761",
-     "titulo": "Chipotle to remove nonstick grill covers after consumer backlash on social media",
-     "resumen": "Chipotle Mexican Grill is removing a Teflon grill top coating after consumers on social media raised concerns about the material’s safety.",
-     "publicado": "2026-12-15T23:24+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/health/2026/12/17/chipotle-moves-away-nonstick-grills-after-pfas-backlash/",
-     "titulo": "Chipotle moves away from nonstick grill surfaces after PFAS backlash",
-     "resumen": "Chipotle customers protested after the company said it planned to use nonstick cooking surfaces.",
-     "publicado": "2026-12-17T10:00+00:00"
     }
    ]
   },
@@ -2537,13 +2500,22 @@
      "publicado": "2026-12-15T00:03+00:00"
     },
     {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
+     "titulo": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
+     "resumen": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
+     "publicado": "2026-12-18T01:41+00:00"
+    },
+    {
      "medio": "The New York Times",
      "grupo": "nyt",
      "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/17/business/economy/chips-china-russia-nvidia.html",
-     "titulo": "Chip Makers Have Dodged Accountability for Years. Will Nvidia Be Different?",
-     "resumen": "The United States has long restricted exports to its rivals. But chips continue to end up in the hands of China and Russia, with little penalty.",
-     "publicado": "2026-12-17T14:44+00:00"
+     "url": "https://www.nytimes.com/2026/12/17/business/economy/lutnick-stalled-chip-crackdowns.html",
+     "titulo": "Lutnick Seen to Have Stalled Chip Smuggling Crackdowns Before Nvidia Scandal",
+     "resumen": "Commerce Secretary Howard Lutnick is claiming credit for pursuing chip smuggling cases he once seemed inclined to ignore.",
+     "publicado": "2026-12-18T02:34+00:00"
     }
    ]
   },
@@ -7670,6 +7642,652 @@
    ]
   },
   {
+   "id": "b3b171f528",
+   "titular_en": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T10:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
+     "titulo": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
+     "resumen": "Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.",
+     "publicado": "2026-12-19T10:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4dfd1da961",
+   "titular_en": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T10:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/style/avengers-doomsday-dune-part-three-double-feature.html",
+     "titulo": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
+     "resumen": "Screenings were selling out for the simultaneous release of two blockbusters, “Avengers: Doomsday” and “Dune: Part Three.”",
+     "publicado": "2026-12-19T10:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a609808cda",
+   "titular_en": "F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T10:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/joseph-salvati-dead.html",
+     "titulo": "F.B.I. Knew He Was Innocent, but Let Him Go to Prison for 30 Years Anyway",
+     "resumen": "Joe Salvati has died at 94. He was awarded $29 million in damages for F.B.I. agents’ handling of his case.",
+     "publicado": "2026-12-19T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf9e993bf2",
+   "titular_en": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T10:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/business/toys-3-d-printers-wigglitz.html",
+     "titulo": "How Chinese 3-D Printers Helped Propel a Utah Couple’s Toy Company",
+     "resumen": "The figurines, called Wigglitz, were named collectible of the year. The company that makes them leads a long-awaited rise in low-cost 3-D print farms in the United States.",
+     "publicado": "2026-12-19T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2e4882eaec",
+   "titular_en": "Holiday Catalogs Don’t Have Prices. Why?",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T10:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/business/shopping-catalogs-prices-codes.html",
+     "titulo": "Holiday Catalogs Don’t Have Prices. Why?",
+     "resumen": "Retailers like Amazon and Target are printing QR codes rather than prices, making it difficult for shoppers to know whether they are getting a bargain.",
+     "publicado": "2026-12-19T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "948e7db986",
+   "titular_en": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T10:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/justice-department-trump-blanche.html",
+     "titulo": "At the Justice Dept., the Client Is Always Right. The Client Is Still Donald Trump.",
+     "resumen": "Nothing quite so starkly demonstrated President Trump’s hands-on approach more than his determination to defeat legal challenges to his growing list of pet construction projects.",
+     "publicado": "2026-12-19T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "46d413ef87",
+   "titular_en": "In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-19T10:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/road-rage-self-defense-federal-agents.html",
+     "titulo": "In Road Rage Killing, Anger Fell on the Officer. Then Came the Video.",
+     "resumen": "In the shooting of Olivia Kim Quinn, opinions quickly coalesced against the Border Patrol officer. But stark footage changed some minds.",
+     "publicado": "2026-12-19T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4980d15ecb",
+   "titular_en": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
+     "titulo": "Former employees say OpenAI and Anthropic prioritized winning over safety",
+     "resumen": "In lawsuit filings, former employees detailed how company leadership relaxed their safety commitments and revealed new information about OpenAI's hack on Hugging Face.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5cdebe6b4e",
+   "titular_en": "Impeaching Bill Clinton seemed to backfire on Republicans. At least, at first.",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2026/12/19/impeaching-bill-clinton-seemed-backfire-republicans-least-first/",
+     "titulo": "Impeaching Bill Clinton seemed to backfire on Republicans. At least, at first.",
+     "resumen": "The impeachment didn't dent Clinton's popularity, and it might have helped Democrats pick up five House seats. It also might have helped make George W. Bush president.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4971c6130b",
+   "titular_en": "Radical new therapy for Type 1 diabetes gets its first human test",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/health/2026/12/19/first-patient-gets-experimental-gene-therapy-type-1-diabetes/",
+     "titulo": "Radical new therapy for Type 1 diabetes gets its first human test",
+     "resumen": "The one-time treatment delivers its genetic instructions inside trillions of modified viruses.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fe0a14a73",
+   "titular_en": "How Jensen Huang worked his way into Trump’s inner circle",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/",
+     "titulo": "How Jensen Huang worked his way into Trump’s inner circle",
+     "resumen": "A mutually beneficial relationship blossomed, then became a major liability for the president.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36d6d4a689",
+   "titular_en": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/",
+     "titulo": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
+     "resumen": "For the president, who has built a political brand centered on winning, the growing losses since the midterms could prove difficult.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "952df2efc0",
+   "titular_en": "How to fly first-class without first-class money",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2026/12/19/how-fly-first-class-without-first-class-money/",
+     "titulo": "How to fly first-class without first-class money",
+     "resumen": "Certain strategies can help you score a premium-cabin seat on a flight for less than you think.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "256013a1fa",
+   "titular_en": "3 smart moves to copy from Warren Buffett’s $160 billion will",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2026/12/19/here-are-3-things-copy-warren-buffetts-160-billion-will/",
+     "titulo": "3 smart moves to copy from Warren Buffett’s $160 billion will",
+     "resumen": "The surprisingly simple way Buffett wanted his wife’s $100 million invested.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ae1b7fc74b",
+   "titular_en": "The many surprising freebies at your local library",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2026/12/19/many-surprising-freebies-your-local-library/",
+     "titulo": "The many surprising freebies at your local library",
+     "resumen": "Looking for a certain gardening tool? A museum pass? Some tutoring in another language? Your public library might have what you need — at no cost.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5664a0e3db",
+   "titular_en": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/business/victorias-secret-hillary-super-business-model.html",
+     "titulo": "Victoria’s Secret Is Moving Forward by Looking Back. Are Shoppers Buying It?",
+     "resumen": "Under Hillary Super, the lingerie brand is attempting a gymnastic feat: returning to its roots while disavowing them.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f198a7f63c",
+   "titular_en": "How States Pick the Showcase Christmas Trees for Their Capitols",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/state-capitol-christmas-trees-michigan.html",
+     "titulo": "How States Pick the Showcase Christmas Trees for Their Capitols",
+     "resumen": "State governments have learned the hard way that choosing the wrong conifer for their capitol can lead to ridicule. Michigan vets its options carefully.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e5af83d68f",
+   "titular_en": "A Surprise Deal for a New Arena in Dallas Leaves Unanswered Questions",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/dallas-mavericks-arena-deal.html",
+     "titulo": "A Surprise Deal for a New Arena in Dallas Leaves Unanswered Questions",
+     "resumen": "The Dallas Mavericks and the city of Dallas reached an unexpected agreement to keep the team in downtown. But economists and some city leaders have raised concerns about the proposal.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3463ddac08",
+   "titular_en": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+     "titulo": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+     "resumen": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0160379874",
+   "titular_en": "Late Christmas shopping surge 'essential' says retail association",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T09:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Late Christmas shopping surge 'essential' says retail association",
+     "resumen": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
+     "publicado": "2026-12-19T09:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "72e27fa254",
+   "titular_en": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T08:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/19/angry-bird-wounded-bear-trump-putin-world-war",
+     "titulo": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
+     "resumen": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird. The British ambassador to Washington’s candid assessment of Donald Trump, revealed in a leaked cable home, is in some ways grimly amusing: a portrait of a man flapping and squawking as power drains away from him, still constitutionally incapab",
+     "publicado": "2026-12-19T08:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "01cc2e428d",
+   "titular_en": "National wildlife refuge 'decimated' by border wall construction, protesters say",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-19T07:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/border-report-tour/the-border-wall/national-wildlife-refuge-decimated-by-border-wall-construction-protesters-say/",
+     "titulo": "National wildlife refuge 'decimated' by border wall construction, protesters say",
+     "resumen": "Protesters from over a dozen nonprofit organizations, plus residents and some local leaders held a rally on the northern edge of Santa Ana National Wildlife Refuge on Friday, while federal border wall contractors put up new steel bollards through the other end of the refuge.",
+     "publicado": "2026-12-19T07:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5362c2de5d",
+   "titular_en": "Is it still affordable to study in Bristol?",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T07:20+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Is it still affordable to study in Bristol?",
+     "resumen": "Students explain how they cope with life one of the UK's least affordable places to rent.",
+     "publicado": "2026-12-19T07:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f288504b46",
+   "titular_en": "Hinojosa would 'absolutely' cooperate with extraditing federal agent to Minnesota",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-19T07:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/border-report-tour/immigration/hinojosa-would-absolutely-cooperate-with-extraditing-federal-agent-to-minnesota/",
+     "titulo": "Hinojosa would 'absolutely' cooperate with extraditing federal agent to Minnesota",
+     "resumen": "Jesus Ochoa has a nationwide warrant out for his arrest in connection with Alex Pretti's death.",
+     "publicado": "2026-12-19T07:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c820f598db",
+   "titular_en": "TSA suspends program allowing non-ticketed visitors through airport security",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-19T07:17+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/news/tsa-suspends-program-allowing-non-ticketed-visitors-through-airport-security/",
+     "titulo": "TSA suspends program allowing non-ticketed visitors through airport security",
+     "resumen": "Gateside by TSA PreCheck was designed to give people without airline tickets an opportunity to accompany friends and family through airport security.",
+     "publicado": "2026-12-19T07:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bb5274ea5e",
+   "titular_en": "2 Mexican nationals with past criminal records arrested, face immigration charges",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-19T07:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/border-report-tour/border-crime/2-mexican-nationals-with-past-criminal-records-arrested-face-immigration-charges/",
+     "titulo": "2 Mexican nationals with past criminal records arrested, face immigration charges",
+     "resumen": "EL PASO, Texas (KTSM) -- Two Mexican nationals with criminal records and multiple prior removals from the United States have been arrested, according to the U.S. Attorney's Office for the Western District of Texas. Eduardo Rodriguez-Bautista was arrested on Dec. 13 near the Paso Del Norte Portof Entry in El Paso. Rodriguez-Bautista, an undocumented immigrant [...]",
+     "publicado": "2026-12-19T07:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3d0677e5a9",
+   "titular_en": "Flat owners complain about 'unfair' service charges",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-19T07:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Flat owners complain about 'unfair' service charges",
+     "resumen": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
+     "publicado": "2026-12-19T07:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "51a60706a0",
+   "titular_en": "A look inside the Rhode Island factory that creates the White House ornament",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T06:38+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/inside-rhode-island-factory-creates-white-house-ornament-139056376",
+     "titulo": "A look inside the Rhode Island factory that creates the White House ornament",
+     "resumen": "A Rhode Island factory that employs artisans has been making the official White House ornament for 45 years",
+     "publicado": "2026-12-19T06:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9857ab6224",
+   "titular_en": "Summit targets screwworm threat to New Mexico agriculture",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-19T06:38+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/news/environment/summit-targets-screwworm-threat-to-new-mexico-agriculture/",
+     "titulo": "Summit targets screwworm threat to New Mexico agriculture",
+     "resumen": "U.S. Rep. Gabe Vasquez hosted a summit in Santa Teresa, New Mexico, on December 18 to coordinate a multi-agency response to the New World screwworm outbreak and advocate for increased federal resources.",
+     "publicado": "2026-12-19T06:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e51227027",
+   "titular_en": "Why NeeDoh squishies have made 'every month like Christmas' for small toy stores",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T06:36+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/needoh-squishies-made-month-christmas-small-toy-stores-139056285",
+     "titulo": "Why NeeDoh squishies have made 'every month like Christmas' for small toy stores",
+     "resumen": "NeeDoh squishies are high on many Christmas wish lists for the second year in a row",
+     "publicado": "2026-12-19T06:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "08b75f4398",
+   "titular_en": "SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-19T06:14+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-18/newport-beach-police-officer-tracked-ex-wife-daughter-flock-cameras-prosecutors-allege",
+     "titulo": "SoCal police officer tracked his ex with Flock cameras for two years, prosecutors say",
+     "resumen": "Erik Geoffroy has been charged with six felony counts of computer access and fraud for alleged use of the Newport Beach Police Department's Flock account to track his wife mid-divorce.",
+     "publicado": "2026-12-19T06:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f6d0765b04",
+   "titular_en": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T06:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/commentisfree/2026/dec/19/donald-trump-white-house-democrats-jon-ossoff",
+     "titulo": "With every new misstep, Trump is handing the White House to the Democrats. Is anyone ready to take it? | Steve Bloomfield",
+     "resumen": "Georgia’s Jon Ossoff has potential, but the sooner a strong candidate emerges, the better. Just because the Democrats should win doesn’t mean they will This should be a great time for the Democrats. Last month they won the midterms in a landslide, they are favourites to take back the White House in two years’ time – and Donald Trump keeps finding new ways to detonate his approval rating . His late-night decision this",
+     "publicado": "2026-12-19T06:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "53fa02e0e3",
+   "titular_en": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-19T05:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/nvidia-matter-pillar-ai-industry-wall-street-us-139056207",
+     "titulo": "Why does Nvidia matter? It's a pillar of the AI industry, Wall Street and the US economy",
+     "resumen": "As Nvidia now confronts a growing scandal over China’s access to its technology, the company’s fortunes have implications for 401(k) accounts nationwide and the American economy itself",
+     "publicado": "2026-12-19T05:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3cfc61e3b0",
+   "titular_en": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T05:11+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/meet-the-press/video/how-trump-voters-and-low-propensity-voters-turned-out-for-democrats-in-deep-red-states-275586629554",
+     "titulo": "How Trump voters and low-propensity voters turned out for Democrats in deep red states",
+     "resumen": "Syracuse University’s Margaret Talev talks with Moderator of Meet the Press Kristen Welker about midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots for Democratic Senator-elect Annie Andrews in South Carolina. The focus groups were produced by Syracuse University and the research firms Engagious and Sago, observed b",
+     "publicado": "2026-12-19T05:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "2bd499cd33",
    "titular_en": "Pentagon ramps up military planning for potential operation targeting Cuba: Officials",
    "categoria": "Noticias de los estados",
@@ -8050,25 +8668,6 @@
    ]
   },
   {
-   "id": "e93e2483c8",
-   "titular_en": "Judge orders Trump administration to reinstate grants targeting blue state",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T01:09+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/trump-administration/judge-orders-trump-administration-reinstate-grants-blue-states-rcna615437",
-     "titulo": "Judge orders Trump administration to reinstate grants targeting blue state",
-     "resumen": "A federal judge ordered the Trump administration on Friday to reinstate a portion of some $7 billion in grants that were targeted for termination in states that voted against President Donald Trump in 2024.",
-     "publicado": "2026-12-19T01:09+00:00"
-    }
-   ]
-  },
-  {
    "id": "c808231503",
    "titular_en": "Trump tries to settle spat between Lutnick, Bessent over Nvidia scandal",
    "categoria": "Trump y la Casa Blanca",
@@ -8374,7 +8973,7 @@
   },
   {
    "id": "5562a88cd4",
-   "titular_en": "Facing corruption charges, Huntington Park's Graciela Ortiz to be sworn in amid 'pool party protest'",
+   "titular_en": "Huntington Park council member accused of corruption faces wrath at her swearing-in",
    "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-19T00:03+00:00",
    "nivel": "1_fuente",
@@ -8385,8 +8984,8 @@
      "grupo": "latimes",
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-18/huntington-park-graciela-ortiz-sworn-in-pool-protest",
-     "titulo": "Facing corruption charges, Huntington Park's Graciela Ortiz to be sworn in amid 'pool party protest'",
-     "resumen": "The protest comes on the heels of the swearing-in ceremony for Hunting Park City Councilmember-elect Graciela Ortiz, one of four suspects accused of draining $9 million from a $24 million community pool project.",
+     "titulo": "Huntington Park council member accused of corruption faces wrath at her swearing-in",
+     "resumen": "Protesters voice opposition at the swearing-in of Huntington Park Councilmember Graciela Ortiz, one of four suspects accused of draining $9 million from a $24-million community pool project.",
      "publicado": "2026-12-19T00:03+00:00"
     }
    ]
@@ -8716,7 +9315,7 @@
   },
   {
    "id": "be6256de60",
-   "titular_en": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away",
+   "titular_en": "Ohio mom charged with killing two girls accused of shooting one as she fled",
    "categoria": "Seguridad y justicia",
    "primera_publicacion": "2026-12-18T23:02+00:00",
    "nivel": "1_fuente",
@@ -8727,28 +9326,9 @@
      "grupo": "nbc",
      "tipo": "medio",
      "url": "https://www.nbcnews.com/news/us-news/ohio-mom-charged-killing-2-girls-fight-daughter-accused-firing-one-was-rcna615424",
-     "titulo": "Ohio mom charged with killing 2 girls in fight with daughter is accused of firing at one who was running away",
+     "titulo": "Ohio mom charged with killing two girls accused of shooting one as she fled",
      "resumen": "An Ohio woman accused of fatally shooting two girls involved in a fight with her daughter struck one in the back as the girl ran away, a prosecutor said Friday.",
      "publicado": "2026-12-18T23:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0160379874",
-   "titular_en": "Late Christmas shopping surge 'essential' says retail association",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T23:01+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cm879702nqwvo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Late Christmas shopping surge 'essential' says retail association",
-     "resumen": "The Scottish Retail Consortium says trading has been hit by the cost of living crisis.",
-     "publicado": "2026-12-18T23:01+00:00"
     }
    ]
   },
@@ -9019,27 +9599,27 @@
    ]
   },
   {
-   "id": "8c3b7f7909",
-   "titular_en": "How low-propensity voters and Trump voters turned out for Democrats in deep red states",
+   "id": "7fde5c3513",
+   "titular_en": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
    "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T21:55+00:00",
+   "primera_publicacion": "2026-12-18T21:54+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "NBC News",
-     "grupo": "nbc",
+     "medio": "The Guardian",
+     "grupo": "guardian",
      "tipo": "medio",
-     "url": "https://www.nbcnews.com/meet-the-press/video/how-low-propensity-voters-and-trump-voters-turned-out-for-democrats-in-deep-red-states-275545157804",
-     "titulo": "How low-propensity voters and Trump voters turned out for Democrats in deep red states",
-     "resumen": "Syracuse University’s Margaret Talev presents midterm election focus groups of Trump voters in Kansas who voted for Democratic Senator-elect Adam Hamilton, and irregular voters who cast their ballots for Democratic Senator-elect Annie Andrews in South Carolina. The focus groups were produced by Syracuse University and the research firms Engagious and Sago, observed by NBC News.",
-     "publicado": "2026-12-18T21:55+00:00"
+     "url": "https://www.theguardian.com/us-news/2026/dec/18/howard-lutnick-senate-testimony-analysis",
+     "titulo": "And the award for passing the buck goes to … Howard Lutnick’s Nvidia testimony",
+     "resumen": "The US commerce secretary’s pugnacious performance at a Senate panel may have pleased Trump but left critics cold Howard Lutnick did enough to stay in favour with the one man who matters. The commerce secretary defended himself “very well”, Donald Trump told journalist Maria Bartiromo during a business forum, adding: “I can’t imagine he’ll need a pardon.” But his testimony on Thursday to the Senate banking committee ",
+     "publicado": "2026-12-18T21:54+00:00"
     }
    ]
   },
   {
    "id": "766087950b",
-   "titular_en": "Rihanna testified she was inches from bullet hole in shooting of her L.A. home",
+   "titular_en": "Rihanna testified she was inches from bullet hole in shooting of her home",
    "categoria": "Seguridad y justicia",
    "primera_publicacion": "2026-12-18T21:53+00:00",
    "nivel": "1_fuente",
@@ -9050,7 +9630,7 @@
      "grupo": "nbc",
      "tipo": "medio",
      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/rihanna-testified-was-inches-bullet-hole-shooting-l-home-rcna615402",
-     "titulo": "Rihanna testified she was inches from bullet hole in shooting of her L.A. home",
+     "titulo": "Rihanna testified she was inches from bullet hole in shooting of her home",
      "resumen": "Rihanna told a Los Angeles grand jury that a bullet came dangerously close to her in a shooting at her home months earlier.",
      "publicado": "2026-12-18T21:53+00:00"
     }
@@ -9167,25 +9747,6 @@
      "titulo": "Court Overturns Conviction of Indiana Man Accused of Killing 2 Teen Girls",
      "resumen": "The Indiana Court of Appeals ordered a new trial for Richard Allen, who was convicted in the 2017 murders of Liberty German, 14, and Abigail Williams, 13.",
      "publicado": "2026-12-18T21:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9300250b84",
-   "titular_en": "Gas bills to rise by £237 a year from January",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T21:26+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cqe9k90ky08do?at_medium=RSS&at_campaign=rss",
-     "titulo": "Gas bills to rise by £237 a year from January",
-     "resumen": "Isle of Man Energy tariffs are due to go up 26.5% in the new year.",
-     "publicado": "2026-12-18T21:26+00:00"
     }
    ]
   },
@@ -9380,25 +9941,6 @@
    ]
   },
   {
-   "id": "6980a5f972",
-   "titular_en": "Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-18T20:37+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/arkansas-chief-justice-karen-baker.html",
-     "titulo": "Arkansas Supreme Court Chief Justice Karen Baker Appeals Suspension",
-     "resumen": "It was the latest turn in a scandal over an alleged bar exam rigging scheme that has thrown the state’s legal system into chaos and divided its highest court.",
-     "publicado": "2026-12-18T20:37+00:00"
-    }
-   ]
-  },
-  {
    "id": "bd6b3f3394",
    "titular_en": "What to Know About ‘Dunesday,’ the Parallel Releases of ‘Dune’ and ‘Avengers’",
    "categoria": "Economía, ayudas e impuestos",
@@ -9565,25 +10107,6 @@
      "url": "https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
      "titulo": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
      "resumen": "In an interview with CBS News' Bob Costa, House Speaker Mike Johnson also said Trump isn't upset with House Republicans, who voted to override his veto of the bill to release the remaining Epstein files.",
-     "publicado": "2026-12-18T20:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a9f06677e0",
-   "titular_en": "The holidays are here and so are flu and Covid",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T20:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/health/cold-and-flu/holiday-season-flu-covid-spreading-rcna615366",
-     "titulo": "The holidays are here and so are flu and Covid",
-     "resumen": "The holiday season is in full swing and, with it, two uninvited guests: a fast, early surge in flu cases and a new Covid variant.",
      "publicado": "2026-12-18T20:12+00:00"
     }
    ]
@@ -9817,25 +10340,6 @@
    ]
   },
   {
-   "id": "da7b67dfdc",
-   "titular_en": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-18T19:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/liang-jiecai-protests-chinese-americans.html",
-     "titulo": "‘It Just Exploded’: Big Turnout in Liang Jiecai Protests Stuns Activists",
-     "resumen": "Organizers hoped for 30 rallies to call for justice in the killing of Mr. Liang, a Chinese immigrant chef. They got more than 100, all over the country.",
-     "publicado": "2026-12-18T19:24+00:00"
-    }
-   ]
-  },
-  {
    "id": "6d8e016b3f",
    "titular_en": "'Birds not of a feather': Turkey spotted hanging out with wild peacocks in Arcadia",
    "categoria": "Historias de migrantes",
@@ -9927,6 +10431,25 @@
      "titulo": "Trump sides with Russia and AI in a global summit",
      "resumen": "What happened this week under the Trump administration.",
      "publicado": "2026-12-18T18:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e49e3cff42",
+   "titular_en": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T18:57+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/18/podcasts/the-daily/lutnick-hearing-nvidia-testimony-congress-senate.html",
+     "titulo": "Defiance and Blame: The Commerce Secretary Goes Before Congress",
+     "resumen": "Howard Lutnick’s testimony exposed Trump administration infighting, raised questions about conflicts of interest and left lawmakers demanding answers.",
+     "publicado": "2026-12-18T18:57+00:00"
     }
    ]
   },
@@ -10098,25 +10621,6 @@
      "titulo": "Guardian publishes US government records on RFK Jr’s trip to Samoa",
      "resumen": "Kennedy said his 2019 Samoa trip ‘had nothing to do with vaccines’. Now his testimony is subject of Senate inquiry RFK Jr said a tragedy in Samoa created a ‘natural experiment’, then tried to exploit it Robert F Kennedy Jr traveled to Samoa in May and June 2019, when he was chair and chief legal counsel of one of the world’s leading anti-vaccine groups, Children’s Health Defense. Months later, a measles outbreak kill",
      "publicado": "2026-12-18T17:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4e29b9d63a",
-   "titular_en": "One State Tests a Tough New Limit on Being Too Drunk to Drive",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-18T17:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/california-blood-alcohol-limit.html",
-     "titulo": "One State Tests a Tough New Limit on Being Too Drunk to Drive",
-     "resumen": "A new bill proposes lowering California’s legal limit to .05 from .08. Previous efforts in other states have failed amid pushback from the hospitality and alcohol industries.",
-     "publicado": "2026-12-18T17:51+00:00"
     }
    ]
   },
@@ -10388,8 +10892,8 @@
   },
   {
    "id": "4fd06f967e",
-   "titular_en": "'A battle we will be in': Texas governor-elect warns of long fight against screwworm in Edinburg",
-   "categoria": "Política de EE. UU.",
+   "titular_en": "Texas Gov.-elect Hinojosa warns of long 'battle' against screwworm",
+   "categoria": "Frontera y Patrulla Fronteriza",
    "primera_publicacion": "2026-12-18T16:14+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -10399,7 +10903,7 @@
      "grupo": "borderreport",
      "tipo": "medio",
      "url": "https://www.borderreport.com/news/a-battle-we-will-be-in-texas-governor-elect-warns-of-long-fight-against-screwworm-in-edinburg/",
-     "titulo": "'A battle we will be in': Texas governor-elect warns of long fight against screwworm in Edinburg",
+     "titulo": "Texas Gov.-elect Hinojosa warns of long 'battle' against screwworm",
      "resumen": "EDINBURG, Texas (ValleyCentral) — As New World screwworm cases continue to rise across the Rio Grande Valley, local ranchers face added challenges protecting their livestock, including more frequent cattle inspections and rising labor costs. State leaders are looking to a sterile fly production facility under construction in Hidalgo County as part of a broader effort [...]",
      "publicado": "2026-12-18T16:14+00:00"
     }
@@ -10440,25 +10944,6 @@
      "titulo": "Sparks fly during wild L.A. police chase, ending with crash into taco truck",
      "resumen": "A dangerous, fiery police pursuit unfolded Wednesday night in Los Angeles after a robbery suspect out of Glendale, California, hit speeds of more than 100 miles per hour after losing two tires to a spike strip.",
      "publicado": "2026-12-18T16:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "bfd1f8c4c3",
-   "titular_en": "Bee Network fares frozen for whole of 2027",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T15:54+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cm5y11nd32xko?at_medium=RSS&at_campaign=rss",
-     "titulo": "Bee Network fares frozen for whole of 2027",
-     "resumen": "Mayor Bev Craig says the freeze will make a \"big difference\" for people struggling with the cost of living.",
-     "publicado": "2026-12-18T15:54+00:00"
     }
    ]
   },
@@ -10516,25 +11001,6 @@
      "titulo": "Nvidia Scandal Jolts a Dormant Congress Into a Muscular Stance",
      "resumen": "After two years of ceding power to President Trump, Republicans in the waning days of their power appear newly interested in aggressive oversight.",
      "publicado": "2026-12-18T15:46+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5019fce07c",
-   "titular_en": "The Biggest Trump Moves That Have Slowed U.S. Population Growth",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-18T15:42+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/census-population-trump-immigration.html",
-     "titulo": "The Biggest Trump Moves That Have Slowed U.S. Population Growth",
-     "resumen": "His administration has dramatically limited legal immigration — all but ending asylum and tightening visa requirements.",
-     "publicado": "2026-12-18T15:42+00:00"
     }
    ]
   },
@@ -10611,481 +11077,6 @@
      "titulo": "Inside Colossal Biosciences’ Push to Revive Extinct Species",
      "resumen": "Government documents and other records show how Colossal Biosciences, a start-up that says it can solve Earth’s extinction crisis, sidestepped regulatory oversight.",
      "publicado": "2026-12-18T15:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d21591f39f",
-   "titular_en": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T15:26+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override",
-     "titulo": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-     "resumen": "The Kentucky Republican was praised by colleagues on both sides of the aisle for his efforts to release the files in the Jeffrey Epstein case.",
-     "publicado": "2026-12-18T15:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "862adc6426",
-   "titular_en": "Anthropic's Daniela Amodei now richest self-made woman in U.S.",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T15:16+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/daniela-amodei-net-worth-anthropic-richest-self-made-woman/",
-     "titulo": "Anthropic's Daniela Amodei now richest self-made woman in U.S.",
-     "resumen": "The president and co-founder of the AI company behind Claude is now worth more than $33 billion, according to Bloomberg's Billionaires Index.",
-     "publicado": "2026-12-18T15:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ba4b1fdb74",
-   "titular_en": "The Surprising Prices of Medical Procedures",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T15:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/video/us/100000011326846/the-surprising-prices-of-medical-procedures.html",
-     "titulo": "The Surprising Prices of Medical Procedures",
-     "resumen": "A 2020 law that shielded patients from surprise medical bills also created an arbitration system that medical providers have used to seek sky-high payments. Our health reporter Sarah Kliff explains her and her colleague Margot Sanger-Katz’s new investigation.",
-     "publicado": "2026-12-18T15:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6bbed05d1b",
-   "titular_en": "Judge who blocked Trump’s golf course draws new suit over D.C. projects",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T15:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/18/judge-who-blocked-trumps-golf-course-draws-new-suit-over-dc-projects/",
-     "titulo": "Judge who blocked Trump’s golf course draws new suit over D.C. projects",
-     "resumen": "U.S. District Judge Ana Reyes will review whether the White House can set a special Dec. 31 meeting to expedite Trump’s projects.",
-     "publicado": "2026-12-18T15:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e0577e84fb",
-   "titular_en": "Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-18T14:48+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/sports/wnba/ted-cruz-blocks-wnba-championship-resolution-advancing-dei-rcna615323",
-     "titulo": "Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’",
-     "resumen": "Sen. Ted Cruz, R-Texas, blocked a resolution Thursday to honor the 2026 WNBA champions, the Golden State Valkyries.",
-     "publicado": "2026-12-18T14:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0d61317afe",
-   "titular_en": "As tribes fight prediction markets in court, a handful see a business opportunity",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-18T14:33+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/tribes-fight-prediction-markets-court-handful-business-opportunity-139036160",
-     "titulo": "As tribes fight prediction markets in court, a handful see a business opportunity",
-     "resumen": "Tribal nations appeared united in opposition to the prediction markets industry, which they say violates federal and tribal gambling law and threatens their casino revenue",
-     "publicado": "2026-12-18T14:33+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c3f5dacbca",
-   "titular_en": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T14:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk",
-     "titulo": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-     "resumen": "A longtime air traffic controller alleges the FAA's rushed implementation of a new AI-enhanced software system puts air travelers at risk. The whistleblower went public in a letter to Congress today.",
-     "publicado": "2026-12-18T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a97388f708",
-   "titular_en": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-18T14:01+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt",
-     "titulo": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-     "resumen": "Luca Guadagnino's film shrewdly packages this AI tale as a tech-bro frat-house comedy — replete with coding, gaming, trash talk and testosterone.",
-     "publicado": "2026-12-18T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "064df9e86d",
-   "titular_en": "The Deadline to Spend Your F.S.A. Money May Be Looming",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T14:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/your-money/flexible-spending-accounts-leftover-money.html",
-     "titulo": "The Deadline to Spend Your F.S.A. Money May Be Looming",
-     "resumen": "Flexible spending accounts allow workers to use pretax money on medical costs. But many people don’t spend all the money in their accounts by the deadline.",
-     "publicado": "2026-12-18T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "01e02f7d8e",
-   "titular_en": "D.C. sues to stop special meeting intended to rush Trump projects",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T13:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/17/dc-sues-stop-special-meeting-intended-rush-trump-projects/",
-     "titulo": "D.C. sues to stop special meeting intended to rush Trump projects",
-     "resumen": "The District is aiming to thwart a last-minute push to expedite Trump’s construction projects in Washington before Democrats gain new power to block them.",
-     "publicado": "2026-12-18T13:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "42986ae64e",
-   "titular_en": "Remembering artist, writer and filmmaker Frank Miller",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T13:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6083906/remembering-artist-writer-and-filmmaker-frank-miller",
-     "titulo": "Remembering artist, writer and filmmaker Frank Miller",
-     "resumen": "Miller, who died Dec. 6, wrote influential series for both the Marvel and DC Comics franchises. His credits include Sin City, The Amazing Spider-Man and Daredevil . Originally broadcast in 2005.",
-     "publicado": "2026-12-18T13:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8c9d3317bd",
-   "titular_en": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T13:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/strong-rebuke-trumps-epstein-veto-preview-influence-wane-139029318",
-     "titulo": "Rebuke of Trump's Epstein veto is a preview how his influence may wane as a lame duck",
-     "resumen": "Congress has overwhelmingly overridden President Donald Trump's veto that sought to block the release of Jeffrey Epstein files",
-     "publicado": "2026-12-18T13:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e6045eabd9",
-   "titular_en": "The organization Charlie Kirk founded looks to a post-Trump future",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T13:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/18/nx-s1-6084845/charlie-kirk-americafest-post-trump-future",
-     "titulo": "The organization Charlie Kirk founded looks to a post-Trump future",
-     "resumen": "An uneasy time for Turning Point USA's annual event for young conservatives, as Trump suffers setbacks in Washington.",
-     "publicado": "2026-12-18T13:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "43a3dabcc4",
-   "titular_en": "Newsom wanted to be a healthcare governor. Now Becerra has to pay for it",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-18T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/health/2026/12/newsom-healthcare-legacy-becerra-budget/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "Newsom wanted to be a healthcare governor. Now Becerra has to pay for it",
-     "resumen": "Newsom steered California through COVID-19, helped undocumented immigrants get health insurance, and promised lower insulin prices. But state costs also doubled under his leadership.",
-     "publicado": "2026-12-18T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ccd29a5ed3",
-   "titular_en": "Newsom’s homelessness task force hasn’t cleared an encampment since 2025",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/housing/homelessness/2026/12/newsom-safe-taskforce-stall/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "Newsom’s homelessness task force hasn’t cleared an encampment since 2025",
-     "resumen": "Gov. Gavin Newsom’s SAFE task force promised to clear homeless camps and get people into shelter last year. After four months of clean-ups, it went silent.",
-     "publicado": "2026-12-18T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9c9614ed79",
-   "titular_en": "California’s new booster seat law aims to keep older kids safe: ‘Kids are not small adults’",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/health/2026/12/booster-seat-law-california/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "California’s new booster seat law aims to keep older kids safe: ‘Kids are not small adults’",
-     "resumen": "A new law includes a five-step test to determine if it’s safe for kids ages 8 to 15 or who meet the height requirements to ride in a car without a booster seat.",
-     "publicado": "2026-12-18T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "19c1bc9f19",
-   "titular_en": "California educators’ dense, indecipherable jargon alienates parents and voters",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/commentary/2026/12/educators-jargon-alienate-california-parents/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "California educators’ dense, indecipherable jargon alienates parents and voters",
-     "resumen": "Educators' chronic habit of speaking and writing in a language of their own is Xavier Becerra's problem. He will be appointing a new schools chief.",
-     "publicado": "2026-12-18T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1063c5db65",
-   "titular_en": "Justin Timberlake tells documentary he was abused as a toddler",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T12:49+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cw05334vvlv8o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Justin Timberlake tells documentary he was abused as a toddler",
-     "resumen": "A TV series about the pop star and actor says the abuse took place at a Baptist day care centre.",
-     "publicado": "2026-12-18T12:49+00:00"
-    }
-   ]
-  },
-  {
-   "id": "32a176bd26",
-   "titular_en": "WATCH: Baby goes home for Christmas after 88 days in hospital NICU",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T12:32+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139032795/",
-     "titulo": "WATCH: Baby goes home for Christmas after 88 days in hospital NICU",
-     "resumen": "A New Jersey couple received an early Christmas present this week after their daughter was discharged from a hospital neonatal intensive care unit after 88 days.",
-     "publicado": "2026-12-18T12:32+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3ab3fd568d",
-   "titular_en": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T12:20+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c9n70004py6ko?at_medium=RSS&at_campaign=rss",
-     "titulo": "Cartel of building firms overcharged for schools and hospitals, regulator says",
-     "resumen": "An illegal cartel in the construction industry rigged bids for public projects, the Competition and Markets Authority has found.",
-     "publicado": "2026-12-18T12:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e6324236bd",
-   "titular_en": "How does parental leave affect consumption habits?",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/sections/planet-money/2026/12/18/nx-s1-6081713/how-does-parental-leave-affect-consumption-habits",
-     "titulo": "How does parental leave affect consumption habits?",
-     "resumen": "How do babies change their parent's consumption habits? A new paper takes a look at what their baby might mean for their spending.",
-     "publicado": "2026-12-18T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8a37e25173",
-   "titular_en": "The Epstein documents the incoming Oversight Committee chair is requesting",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-18T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/18/epstein-documents-incoming-oversight-committee-chair-is-requesting/",
-     "titulo": "The Epstein documents the incoming Oversight Committee chair is requesting",
-     "resumen": "In a letter to Attorney General Todd Blanche, Democratic Rep. Robert Garcia said the Justice Department “has repeatedly refused to comply with its legal obligations to produce the Epstein files.”",
-     "publicado": "2026-12-18T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4b7249f615",
-   "titular_en": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T11:54+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/business/coreweave-ai-debt.html",
-     "titulo": "CoreWeave Is Propping Up the A.I. Boom. What if It Collapses?",
-     "resumen": "CoreWeave’s founders turned a “hobby,” as one put it, into an empire of data centers that feed Microsoft, OpenAI, Nvidia and others. It’s now teetering atop a mountain of debt.",
-     "publicado": "2026-12-18T11:54+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eca4d20db2",
-   "titular_en": "WATCH: Passenger jet nearly collides with van on runway in Australia",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T11:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139022364/",
-     "titulo": "WATCH: Passenger jet nearly collides with van on runway in Australia",
-     "resumen": "Officials say the driver got lost trying to deliver a package to the airport's fire station.",
-     "publicado": "2026-12-18T11:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b529b870b4",
-   "titular_en": "WATCH: This real-life Dr. Doom is no villain",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T11:32+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139032253/",
-     "titulo": "WATCH: This real-life Dr. Doom is no villain",
-     "resumen": "Dr. Jena Doom dedicates her life's work to fighting childhood stress and teaching children how to build their own superpowers to navigate the world around them.",
-     "publicado": "2026-12-18T11:32+00:00"
     }
    ]
   }
