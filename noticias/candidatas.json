@@ -1,10 +1,38 @@
 {
- "generado": "2026-12-19T22:58+00:00",
+ "generado": "2026-12-20T01:51+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 324,
+ "verificadas": 323,
  "noticias": [
+  {
+   "id": "88c63e172a",
+   "titular_en": "Vance heckled in speech before conservative activists",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T23:47+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/vance-heckled-in-speech-before-conservative-activists-275601989560",
+     "titulo": "Vance heckled in speech before conservative activists",
+     "resumen": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday, a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president. NBC News’ Kelly O’Donnell reports.",
+     "publicado": "2026-12-19T23:47+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
+     "titulo": "JD Vance Is Jeered During Speech at Conservative Conference",
+     "resumen": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
+     "publicado": "2026-12-20T00:28+00:00"
+    }
+   ]
+  },
   {
    "id": "815c91246e",
    "titular_en": "Vance defiant as hecklers try to overtake Turning Point speech",
@@ -30,6 +58,15 @@
      "titulo": "Vance fights through jeers and boos to give populist speech at Turning Point convention",
      "resumen": "Organizers reportedly play pre-recorded cheers as critics disrupt remarks at event founded by late Charlie Kirk JD Vance was met with a mix of cheers and loud boos at Turning Point USA’s annual convention in Phoenix, Arizona, on Saturday, fueling further speculation about the viability of his likely presidential bid as he focused on promoting his vision for the Republican party. Following devastating Republican defea",
      "publicado": "2026-12-19T22:38+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/vance-spars-hecklers-addresses-turning-point-usa-crowd/story?id=139065474",
+     "titulo": "Vance spars with hecklers as he addresses Turning Point USA crowd",
+     "resumen": "A speech intended as a \"rallying cry for young Americans\" turned into chaos as soon as Vice President JD Vance went on stage at a Turning Point USA event Saturday.",
+     "publicado": "2026-12-20T00:45+00:00"
     }
    ]
   },
@@ -58,6 +95,15 @@
      "titulo": "Potential cross-country storm threatens holiday travel ahead of Christmas",
      "resumen": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system could bring rain and snow throughout the country",
      "publicado": "2026-12-19T21:50+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/powerful-storm-system-threatens-holiday-travel-rush-275599941844",
+     "titulo": "Powerful storm system threatens holiday travel rush",
+     "resumen": "A powerful cross-country storm system is threatening to disrupt the holiday travel rush just in time for Christmas week. NBC News’ Ryan Chandler reports.",
+     "publicado": "2026-12-20T00:13+00:00"
     }
    ]
   },
@@ -233,9 +279,9 @@
      "grupo": "nyt",
      "tipo": "medio",
      "url": "https://www.nytimes.com/2026/12/19/us/politics/trump-court-energy-grants.html",
-     "titulo": "Judge Orders Trump Administration to Restore Billions in Grants to Blue States",
-     "resumen": "The Energy Department said in court filings that the funding was cut because it was going to states that did not vote for President Trump. The grants were worth over $7 billion.",
-     "publicado": "2026-12-19T16:58+00:00"
+     "titulo": "Judge Orders Trump Administration to Restore Over $1 Billion in Federal Grants",
+     "resumen": "The reinstated funding is part of more than $7 billion in grants that the Energy Department said it cut because the money was going to states that did not vote for President Trump.",
+     "publicado": "2026-12-19T22:55+00:00"
     }
    ]
   },
@@ -394,6 +440,15 @@
      "titulo": "US soldier who bet $400K on Maduro's capture found guilty of wire fraud",
      "resumen": "The 38-year-old soldier, who was stationed at Fort Bragg, was accused of using classified information to make the prediction market bet and was arrested in April.",
      "publicado": "2026-12-19T07:16+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket",
+     "titulo": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+     "resumen": "Gannon Van Dyke faces up to 20 years in federal prison for a single count of wire fraud after using classified information to profit from bets on a prediction market platform.",
+     "publicado": "2026-12-20T00:38+00:00"
     }
    ]
   },
@@ -930,6 +985,15 @@
      "titulo": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
      "resumen": "The U.S. military says it killed three people Thursday in a lethal strike on a small boat in the Caribbean Sea, the latest attack in the Trump administration’s ongoing campaign against alleged drug traffickers in Latin America",
      "publicado": "2026-12-18T07:20+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+     "titulo": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
+     "resumen": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating alo",
+     "publicado": "2026-12-19T22:47+00:00"
     }
    ]
   },
@@ -1210,34 +1274,6 @@
      "titulo": "Congress Sends Bill Banning Chinese Cars to Trump",
      "resumen": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
      "publicado": "2026-12-17T19:21+00:00"
-    }
-   ]
-  },
-  {
-   "id": "504eeda121",
-   "titular_en": "Texas saw slowest population growth since 1988 amid immigration crackdown",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-17T18:43+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The Texas Tribune",
-     "grupo": "texastribune",
-     "tipo": "medio",
-     "url": "https://feeds.texastribune.org/link/16799/17571801/texas-population-growth-slowed-2026",
-     "titulo": "Texas saw slowest population growth since 1988 amid immigration crackdown",
-     "resumen": "Texas gained more residents than any other state, despite more people leaving the state than moving here. Nationally, population growth also slowed.",
-     "publicado": "2026-12-17T18:43+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/us-population-grew-slowest-rate-recorded-amid-trumps-139015944",
-     "titulo": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
-     "resumen": "The U.S. Census Bureau says the U.S. population grew at the slowest yearly rate ever recorded amid President Donald Trump’s immigration crackdown",
-     "publicado": "2026-12-18T07:28+00:00"
     }
    ]
   },
@@ -1601,10 +1637,10 @@
      "medio": "CBS News",
      "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/epstein-bill-house-overrides-trump-veto/",
-     "titulo": "House and Senate override Trump's veto of bill to release more Epstein files",
-     "resumen": "The Republican-led House and Senate rebuked President Trump, voting to override his veto of legislation that would compel the release of more files on Jeffrey Epstein.",
-     "publicado": "2026-12-18T01:38+00:00"
+     "url": "https://www.cbsnews.com/video/congress-defies-trump-over-epstein-files-bill/",
+     "titulo": "Congress defies Trump over Epstein files bill",
+     "resumen": "The House and Senate voted to override President Trump's veto of a bill to release additional information in the case of Jeffrey Epstein.",
+     "publicado": "2026-12-18T14:54+00:00"
     },
     {
      "medio": "The Guardian",
@@ -1623,34 +1659,6 @@
      "titulo": "Congress overrides Trump veto of 2nd Epstein Files Transparency Act",
      "resumen": "With the override votes, the bill now becomes law.",
      "publicado": "2026-12-19T00:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6109b426db",
-   "titular_en": "House ethics investigators recommend censure, $600,000 fine for Rep. Henry Cuellar",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-16T20:42+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The Texas Tribune",
-     "grupo": "texastribune",
-     "tipo": "medio",
-     "url": "https://feeds.texastribune.org/link/16799/17571334/texas-henry-cuellar-house-ethics-censure-fine-azerbaijan-trump-pardon",
-     "titulo": "House ethics investigators recommend censure, $600,000 fine for Rep. Henry Cuellar",
-     "resumen": "Trump’s pardon ended a federal bribery case against Cuellar and his wife. A House ethics panel says payments from Azerbaijan-linked entities and a Mexican bank still broke House rules.",
-     "publicado": "2026-12-16T20:42+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/wireStory/ethics-panel-recommends-censure-600k-fine-democratic-rep-138987242",
-     "titulo": "Ethics panel recommends censure and $600K fine for Democratic Rep. Henry Cuellar",
-     "resumen": "A House subcommittee has found substantial reason to believe Democratic Rep. Henry Cuellar of Texas violated House rules by accepting more than $600,000 in impermissible gifts",
-     "publicado": "2026-12-16T22:14+00:00"
     }
    ]
   },
@@ -2572,10 +2580,10 @@
      "medio": "CBS News",
      "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/live-updates/howard-lutnick-senate-hearing-nvidia-chips-jensen-huang/",
-     "titulo": "Lutnick deflects blame for Nvidia chip scandal at Senate hearing",
-     "resumen": "Commerce Secretary Howard Lutnick mounted a spirited defense of his handling of chip exports under questioning from senators.",
-     "publicado": "2026-12-18T01:41+00:00"
+     "url": "https://www.cbsnews.com/video/new-questions-after-lutnick-shifts-blame-for-nvidia-chip-smuggling-scandal/",
+     "titulo": "New questions after Lutnick shifts blame for Nvidia chip smuggling scandal",
+     "resumen": "Commerce Secretary Howard Lutnick testified about his part in the Nvidia chip smuggling scandal.",
+     "publicado": "2026-12-18T14:57+00:00"
     }
    ]
   },
@@ -7683,6 +7691,177 @@
    ]
   },
   {
+   "id": "68ef272366",
+   "titular_en": "WATCH: Toys you can still order in time for Christmas",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T01:46+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139059735/",
+     "titulo": "WATCH: Toys you can still order in time for Christmas",
+     "resumen": "Lifestyle and parenting expert Amanda Mushro shares some great toys you can still order in time for Christmas.",
+     "publicado": "2026-12-20T01:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b74eee770e",
+   "titular_en": "Thousands of anti-government protesters rally in Tel Aviv",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T01:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/israel-anti-government-protest-tel-aviv-netanyahu-eisenkot/",
+     "titulo": "Thousands of anti-government protesters rally in Tel Aviv",
+     "resumen": "Thousands of right-wing anti-government protesters gathered on Saturday night in central Tel Aviv for their largest rally yet since new Israeli Prime Minister Gadi Eisenkot took office earlier this month.",
+     "publicado": "2026-12-20T01:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5cdebe6b4e",
+   "titular_en": "Did impeaching Bill Clinton backfire on Republicans?",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-20T01:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2026/12/19/impeaching-bill-clinton-seemed-backfire-republicans-least-first/",
+     "titulo": "Did impeaching Bill Clinton backfire on Republicans?",
+     "resumen": "The impeachment didn't dent Clinton's popularity, and it might have helped Democrats pick up five House seats. It also might have made George W. Bush president.",
+     "publicado": "2026-12-20T01:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b3226ce5b6",
+   "titular_en": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-20T00:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
+     "titulo": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
+     "resumen": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
+     "publicado": "2026-12-20T00:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c73e3a7467",
+   "titular_en": "Lake Superior Shipwreck From 1880 Is Found Intact",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T00:42+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
+     "titulo": "Lake Superior Shipwreck From 1880 Is Found Intact",
+     "resumen": "The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.",
+     "publicado": "2026-12-20T00:42+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e40e12e3ae",
+   "titular_en": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-19T23:56+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/ice-prepares-for-nationwide-arrests-somali-refugees-following-rubio-directive/",
+     "titulo": "ICE prepares for nationwide arrests of Somali refugees following Rubio directive",
+     "resumen": "ICE has asked officials at U.S. Citizenship and Immigration Services for a list of Somali immigrants who could be targeted for arrest and deportation under a directive issued by Secretary of State Marco Rubio.",
+     "publicado": "2026-12-19T23:56+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b5986139a1",
+   "titular_en": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T23:39+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "titulo": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "resumen": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
+     "publicado": "2026-12-19T23:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "80d4ea5c25",
+   "titular_en": "Plane reported missing in NH found in Canada, pilot may be in Russia",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T23:37+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/missing-new-hampshire-plane-found-canada-police/",
+     "titulo": "Plane reported missing in NH found in Canada, pilot may be in Russia",
+     "resumen": "What began as a search for a potentially crashed plane in a remote area of New Hampshire has turned into an international investigation into the whereabouts of a pilot previously convicted of federal fraud charges.",
+     "publicado": "2026-12-19T23:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ea876c44d7",
+   "titular_en": "Snow, high tides headed to Southern California during Christmas week. Expect travel disruptions",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T23:24+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-19/snow-high-tides-headed-to-southern-california-during-christmas-week",
+     "titulo": "Snow, high tides headed to Southern California during Christmas week. Expect travel disruptions",
+     "resumen": "Strong storms, 70 mph winds, mountain snow and extreme king tides threaten Southern California travel over Christmas week, with Amtrak service suspended.",
+     "publicado": "2026-12-19T23:24+00:00"
+    }
+   ]
+  },
+  {
    "id": "8c1ca65926",
    "titular_en": "Denials climb for ‘Einstein visa’ that Melania Trump used",
    "categoria": "Leyes y reformas migratorias",
@@ -7816,25 +7995,6 @@
    ]
   },
   {
-   "id": "236ba6d217",
-   "titular_en": "JD Vance Is Jeered During Speech at Conservative Conference",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T21:48+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
-     "titulo": "JD Vance Is Jeered During Speech at Conservative Conference",
-     "resumen": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
-     "publicado": "2026-12-19T21:48+00:00"
-    }
-   ]
-  },
-  {
    "id": "672fcec76a",
    "titular_en": "Touring Connecticut’s ‘Hallmark Country’ of Christmas Movie Locations",
    "categoria": "Economía, ayudas e impuestos",
@@ -7888,44 +8048,6 @@
      "titulo": "Vance urges conservatives to ‘keep the faith’ while facing boos in Phoenix speech",
      "resumen": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
      "publicado": "2026-12-19T21:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": "55f9f2e94b",
-   "titular_en": "Woman who went missing ahead of family cruise found dead in retention pond",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-19T20:57+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/woman-missing-ahead-family-cruise-found-dead-florida/story?id=139064944",
-     "titulo": "Woman who went missing ahead of family cruise found dead in retention pond",
-     "resumen": "Nancy Keck, 76, was found dead inside her vehicle in a retention pond near Lake Monroe on Friday, days after she was last seen, police said.",
-     "publicado": "2026-12-19T20:57+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c73e3a7467",
-   "titular_en": "Lake Superior Shipwreck From 1880 Is Found Intact",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T20:46+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/19/us/tom-boy-shipwreck-lake-superior.html",
-     "titulo": "Lake Superior Shipwreck From 1880 Is Found Intact",
-     "resumen": "The ship, a 50-foot schooner, was discovered at the bottom of the lake 145 years after a storm caused it to sink. It was the captain’s ninth shipwreck.",
-     "publicado": "2026-12-19T20:46+00:00"
     }
    ]
   },
@@ -8196,25 +8318,6 @@
    ]
   },
   {
-   "id": "b3226ce5b6",
-   "titular_en": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T17:01+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/19/us/politics/stephen-katie-miller-trump.html",
-     "titulo": "Stephen and Katie Miller Host the Trump Elite Behind the Gates",
-     "resumen": "“Probably 60 percent of D.C. affirmatively hates us,’’ said Attorney General Todd Blanche, explaining why the Millers’ military base home has become a Trump green zone and social hub.",
-     "publicado": "2026-12-19T17:01+00:00"
-    }
-   ]
-  },
-  {
    "id": "f2ba49b737",
    "titular_en": "Rochester, N.Y., Sues Trump Over Renaming of Lake Ontario",
    "categoria": "Trump y la Casa Blanca",
@@ -8253,44 +8356,6 @@
    ]
   },
   {
-   "id": "29f4d21aeb",
-   "titular_en": "This NYC Indian restaurant won a Michelin star in its first year",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T16:48+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/this-nyc-indian-restaurant-won-a-michelin-star-in-its-first-year/",
-     "titulo": "This NYC Indian restaurant won a Michelin star in its first year",
-     "resumen": "NYC fine-dining Indian mainstay Junoon opened in 2010 and earned a Michelin star within its first year. Chef Akshay Bhardwaj looks back on Junoon's history and reflects on his own journey.",
-     "publicado": "2026-12-19T16:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9552945eb4",
-   "titular_en": "Mentalist Oz Pearlman talks new special, \"Magic of the Mind\"",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T16:48+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/mentalist-oz-pearlman-talks-new-special-magic-of-the-mind/",
-     "titulo": "Mentalist Oz Pearlman talks new special, \"Magic of the Mind\"",
-     "resumen": "Mentalist and magician Oz Pearlman is known for his ability to appear to read minds. Pearlman talks about his new special, \"Magic of the Mind.\"",
-     "publicado": "2026-12-19T16:48+00:00"
-    }
-   ]
-  },
-  {
    "id": "443efc1c0a",
    "titular_en": "U.S. Senate confirms recently defeated Justice James Sullivan to federal bench",
    "categoria": "Trump y la Casa Blanca",
@@ -8325,25 +8390,6 @@
      "titulo": "Trio of earthquakes rattle the Los Angeles area Saturday",
      "resumen": "One quake was in Simi Valley, another was off the coast of Rancho Palos Verdes, and a third was off the coast of Manhattan Beach.",
      "publicado": "2026-12-19T16:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "de16c8d63a",
-   "titular_en": "Saturday Sessions: Kat Edmonson sings \"Christmas Time is Here\"",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T16:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/saturday-sessions-kat-edmonson-sings-christmas-time-is-here/",
-     "titulo": "Saturday Sessions: Kat Edmonson sings \"Christmas Time is Here\"",
-     "resumen": "Kat Edmonson's hit jazz albums and airy vocals have earned her awards and renown. Her album \"Have Your Merry Christmas With Me\" is a heartfelt, cozy soundtrack to the holiday season. Here's Kat Edmonson with \"Christmas Time is Here.\"",
-     "publicado": "2026-12-19T16:39+00:00"
     }
    ]
   },
@@ -8477,25 +8523,6 @@
      "titulo": "The Senate is working through the weekend",
      "resumen": "Both chambers had planned to wrap work by Friday, but several issues remain unresolved.",
      "publicado": "2026-12-19T15:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "68ef272366",
-   "titular_en": "WATCH: Toys you can still order in time for Christmas",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T15:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139059735/",
-     "titulo": "WATCH: Toys you can still order in time for Christmas",
-     "resumen": "Lifestyle and parenting expert Amanda Mushro shares some great toys you can still order in time for Christmas.",
-     "publicado": "2026-12-19T15:43+00:00"
     }
    ]
   },
@@ -8937,25 +8964,6 @@
    ]
   },
   {
-   "id": "604719044d",
-   "titular_en": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-19T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/ice-raids-minneapolis-justice",
-     "titulo": "A year after ICE killings in Minneapolis shocked the US, justice remains elusive",
-     "resumen": "Alex Pretti’s killer has been charged, but in Minneapolis victims and advocates say the Trump administration has helped other officials involved in Operation Metro Surge avoid accountability A year after Minneapolis became the epicenter of Trump’s mass deportation surge, the city is still lurching toward a reckoning with a campaign of violence that left two US citizens dead, a Venezuelan man shot, dozens of protester",
-     "publicado": "2026-12-19T12:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "441bd2091e",
    "titular_en": "As in-laws take their property, these widows have no time to mourn",
    "categoria": "Noticias de los estados",
@@ -9241,25 +9249,6 @@
    ]
   },
   {
-   "id": "5cdebe6b4e",
-   "titular_en": "Did impeaching Bill Clinton backfire on Republicans?",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-19T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/19/impeaching-bill-clinton-seemed-backfire-republicans-least-first/",
-     "titulo": "Did impeaching Bill Clinton backfire on Republicans?",
-     "resumen": "The impeachment didn't dent Clinton's popularity, and it might have helped Democrats pick up five House seats. It also might have made George W. Bush president.",
-     "publicado": "2026-12-19T10:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "4971c6130b",
    "titular_en": "Radical new therapy for Type 1 diabetes gets its first human test",
    "categoria": "Noticias de los estados",
@@ -9279,25 +9268,6 @@
    ]
   },
   {
-   "id": "1fe0a14a73",
-   "titular_en": "How Jensen Huang worked his way into Trump’s inner circle",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/",
-     "titulo": "How Jensen Huang worked his way into Trump’s inner circle",
-     "resumen": "A mutually beneficial relationship blossomed, then became a major liability for the president.",
-     "publicado": "2026-12-19T10:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "36d6d4a689",
    "titular_en": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
    "categoria": "Trump y la Casa Blanca",
@@ -9312,6 +9282,25 @@
      "url": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/",
      "titulo": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
      "resumen": "For the president, who has built a political brand centered on winning, the growing losses since the midterms could prove difficult.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1fe0a14a73",
+   "titular_en": "How Jensen Huang worked his way into Trump’s inner circle",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/",
+     "titulo": "How Jensen Huang worked his way into Trump’s inner circle",
+     "resumen": "A mutually beneficial relationship blossomed, then became a major liability for the president.",
      "publicado": "2026-12-19T10:00+00:00"
     }
    ]
@@ -9446,25 +9435,6 @@
      "titulo": "Angry bird and wounded bear: Trump and Putin may just be at their most dangerous | Gaby Hinsliff",
      "resumen": "Two thin-skinned autocrats, both increasingly unpredictable. It’s a recipe for a chaotic world where any misstep could mean global war Not so much a lame duck as an angry bird. The British ambassador to Washington’s candid assessment of Donald Trump, revealed in a leaked cable home, is in some ways grimly amusing: a portrait of a man flapping and squawking as power drains away from him, still constitutionally incapab",
      "publicado": "2026-12-19T08:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "01cc2e428d",
-   "titular_en": "National wildlife refuge 'decimated' by border wall construction, protesters say",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-19T07:52+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Border Report",
-     "grupo": "borderreport",
-     "tipo": "medio",
-     "url": "https://www.borderreport.com/border-report-tour/the-border-wall/national-wildlife-refuge-decimated-by-border-wall-construction-protesters-say/",
-     "titulo": "National wildlife refuge 'decimated' by border wall construction, protesters say",
-     "resumen": "Protesters from over a dozen nonprofit organizations, plus residents and some local leaders held a rally on the northern edge of Santa Ana National Wildlife Refuge on Friday, while federal border wall contractors put up new steel bollards through the other end of the refuge.",
-     "publicado": "2026-12-19T07:52+00:00"
     }
    ]
   },
@@ -10324,25 +10294,6 @@
    ]
   },
   {
-   "id": "4c58833fd7",
-   "titular_en": "Appeals Court Dismisses Harvard International Students Case",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T23:17+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/harvard-international-students.html",
-     "titulo": "Appeals Court Dismisses Harvard International Students Case",
-     "resumen": "President Trump sought to block Harvard from hosting students from abroad. A federal appeals court said the matter was moot because the president’s order, signed in 2025, had expired.",
-     "publicado": "2026-12-18T23:17+00:00"
-    }
-   ]
-  },
-  {
    "id": "a740649d11",
    "titular_en": "Pentagon task force called for war colleges to study Trump’s political foes",
    "categoria": "Trump y la Casa Blanca",
@@ -11023,6 +10974,82 @@
      "titulo": "4 states sue AI companies to halt \"high-risk AI models\"",
      "resumen": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
      "publicado": "2026-12-18T20:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a8d7af21c",
+   "titular_en": "Air traffic controller alleges FAA's AI rollout endangers flyers",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-18T20:17+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
+     "titulo": "Air traffic controller alleges FAA's AI rollout endangers flyers",
+     "resumen": "The system, rolled out nationwide in November, is meant to reduce flight delays. The FAA says it thoroughly investigates all safety reports.",
+     "publicado": "2026-12-18T20:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "21104845c5",
+   "titular_en": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T20:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
+     "titulo": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
+     "resumen": "In an interview with CBS News' Bob Costa, House Speaker Mike Johnson also said Trump isn't upset with House Republicans, who voted to override his veto of the bill to release the remaining Epstein files.",
+     "publicado": "2026-12-18T20:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fc063e7b7e",
+   "titular_en": "9 Ways Science Is Under Siege",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-18T20:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
+     "titulo": "9 Ways Science Is Under Siege",
+     "resumen": "President Trump has shaken the American research engine to its core.",
+     "publicado": "2026-12-18T20:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2a7e4ee450",
+   "titular_en": "Why your emergency fund doesn't belong in your checking account",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-18T20:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2026/12/18/why-your-emergency-fund-doesnt-belong-your-checking-account/",
+     "titulo": "Why your emergency fund doesn't belong in your checking account",
+     "resumen": "Emergency savings should be accessible when you need it, but not so accessible that it is used for everyday expenses.",
+     "publicado": "2026-12-18T20:00+00:00"
     }
    ]
   }
