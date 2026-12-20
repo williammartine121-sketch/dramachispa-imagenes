@@ -1,9 +1,9 @@
 {
- "generado": "2026-12-20T01:51+00:00",
+ "generado": "2026-12-20T07:58+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 323,
+ "verificadas": 324,
  "noticias": [
   {
    "id": "88c63e172a",
@@ -29,7 +29,63 @@
      "url": "https://www.nytimes.com/2026/12/19/us/politics/vance-turning-point-speech-tensions-interruptions.html",
      "titulo": "JD Vance Is Jeered During Speech at Conservative Conference",
      "resumen": "Vice President JD Vance spoke on Saturday at Turning Point USA’s annual gathering, where he was met with repeated interruptions and hit back at his Republican critics.",
-     "publicado": "2026-12-20T00:28+00:00"
+     "publicado": "2026-12-20T05:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b5986139a1",
+   "titular_en": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-19T23:39+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
+     "titulo": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
+     "resumen": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
+     "publicado": "2026-12-19T23:39+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/20/nx-s1-6086718/israels-biggest-protest-eisenkot",
+     "titulo": "Thousands gather for Israel's biggest protest yet since Prime Minister Eisenkot took office",
+     "resumen": "Thousands of anti-government protesters in Israel blocked a major highway and lit bonfires on Saturday night in their largest rally yet since Prime Minister Gadi Eisenkot took office earlier this month, while authorities stepped up warnings against protest violence targeting Arab citizens.",
+     "publicado": "2026-12-20T06:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bf915c45c3",
+   "titular_en": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-19T21:31+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/3-people-survive-us-military-strike-alleged-drug-139065385",
+     "titulo": "3 people survive US military strike on alleged drug-smuggling vessel in eastern Pacific",
+     "resumen": "The U.S. military says its latest attack on a small vessel in the eastern Pacific Ocean has left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America",
+     "publicado": "2026-12-19T21:31+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
+     "titulo": "US strikes on alleged drug boats kill four people in Caribbean while three survive in Pacific",
+     "resumen": "The two attacks are the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says it killed four people in a lethal strike on a small boat in the Caribbean Sea on Saturday, while a separate attack on a vessel in the eastern Pacific Ocean left three survivors. Both strikes were part of the Trump administration’s campaign against alleged drug traffickers in Latin America",
+     "publicado": "2026-12-19T22:47+00:00"
     }
    ]
   },
@@ -104,6 +160,34 @@
      "titulo": "Powerful storm system threatens holiday travel rush",
      "resumen": "A powerful cross-country storm system is threatening to disrupt the holiday travel rush just in time for Christmas week. NBC News’ Ryan Chandler reports.",
      "publicado": "2026-12-20T00:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "11b80da7a2",
+   "titular_en": "4 arrests made in deadly campsite shooting",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-19T17:47+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
+     "titulo": "4 arrests made in deadly campsite shooting",
+     "resumen": "Four people have been arrested in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.",
+     "publicado": "2026-12-19T17:47+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/new-arrests-in-connection-with-deadly-campground-shooting-275599941780",
+     "titulo": "New arrests in connection with deadly campground shooting",
+     "resumen": "Four men were arrested in connection with a shooting that led to the death of 19-year-old Carey Vinson at a Florida campground last month. NBC News’ Liz Kreutz reports.",
+     "publicado": "2026-12-19T23:43+00:00"
     }
    ]
   },
@@ -641,6 +725,34 @@
    ]
   },
   {
+   "id": "0a69b5a487",
+   "titular_en": "Ethics panel refers Rep. Cory Mills to DOJ over unexplained $450,000",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-18T16:10+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/cory-mills-house-ethics-committee-justice-department-criminal-investigation/",
+     "titulo": "Ethics panel refers Rep. Cory Mills to DOJ over unexplained $450,000",
+     "resumen": "The House Ethics Committee said GOP Rep. Cory Mills of Florida engaged in a \"wide range of misconduct\" across his campaign, congressional career and personal life.",
+     "publicado": "2026-12-18T16:10+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/18/ethics-panel-refers-rep-cory-mills-doj-over-mysterious-payments-after-inquiry/",
+     "titulo": "Ethics panel refers Rep. Cory Mills to DOJ over mysterious payments after inquiry",
+     "resumen": "Rep. Cory Mills, who is leaving Congress in January, has faced scrutiny for a variety of legal and ethics concerns during his two-term tenure.",
+     "publicado": "2026-12-18T18:56+00:00"
+    }
+   ]
+  },
+  {
    "id": "222bcc7a87",
    "titular_en": "Senate passes first new farm bill since 2018, sending it to Trump",
    "categoria": "Trump y la Casa Blanca",
@@ -961,43 +1073,6 @@
    ]
   },
   {
-   "id": "e2f9f6ad66",
-   "titular_en": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T04:38+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/us-strike-alleged-drug-boat-caribbean/",
-     "titulo": "3 killed in latest U.S. strike on alleged drug boat in Caribbean",
-     "resumen": "The attack brings the death toll in the U.S. military's drug boat strikes in Latin America to more than 250 people since the Trump administration began targeting those it calls \"narco-terrorists\" in September 2025.",
-     "publicado": "2026-12-18T04:38+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/latest-us-military-strike-boat-accused-smuggling-drugs-139027286",
-     "titulo": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
-     "resumen": "The U.S. military says it killed three people Thursday in a lethal strike on a small boat in the Caribbean Sea, the latest attack in the Trump administration’s ongoing campaign against alleged drug traffickers in Latin America",
-     "publicado": "2026-12-18T07:20+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors",
-     "titulo": "US strike on alleged drug vessel in Pacific Ocean leaves three survivors",
-     "resumen": "The attack is the latest in the Trump administration’s deadly campaign against alleged drug traffickers The US military says its latest attack on a small vessel in the eastern Pacific Ocean left three survivors, marking another strike in the Trump administration’s campaign against alleged drug traffickers in Latin America. US Southern Command said in a statement Saturday that the low profile vessel was “operating alo",
-     "publicado": "2026-12-19T22:47+00:00"
-    }
-   ]
-  },
-  {
    "id": "1c761df2af",
    "titular_en": "Elizabeth Holmes Files Motion to Vacate Theranos Fraud Conviction",
    "categoria": "Economía, ayudas e impuestos",
@@ -1155,15 +1230,6 @@
      "publicado": "2026-12-17T20:58+00:00"
     },
     {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/18/ethics-panel-refers-rep-cory-mills-doj-over-mysterious-payments-after-inquiry/",
-     "titulo": "Ethics panel refers Rep. Cory Mills to DOJ over mysterious payments after inquiry",
-     "resumen": "Rep. Cory Mills, who is leaving Congress in January, has faced scrutiny for a variety of legal and ethics concerns during his two-term tenure.",
-     "publicado": "2026-12-18T18:56+00:00"
-    },
-    {
      "medio": "NPR",
      "grupo": "npr",
      "tipo": "medio",
@@ -1222,34 +1288,6 @@
    ]
   },
   {
-   "id": "a28be09066",
-   "titular_en": "5 charged in massive scheme to sell access to U.S. national security clearances",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-17T18:50+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/justice-department/5-charged-massive-scheme-sell-access-us-national-security-clearances-rcna615145",
-     "titulo": "5 charged in massive scheme to sell access to U.S. national security clearances",
-     "resumen": "Federal prosecutors said Thursday they had unraveled a massive scheme to sell access to America’s national security clearance apparatus.",
-     "publicado": "2026-12-17T18:50+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/justice-department-charges-5-alleged-scheme-sell-us-139023243",
-     "titulo": "Justice Department charges 5 in alleged scheme to sell US security clearances",
-     "resumen": "The Justice Department says two U.S. Navy employees sold high-level security clearances to over 1,000 people, allowing them access to classified information",
-     "publicado": "2026-12-18T07:24+00:00"
-    }
-   ]
-  },
-  {
    "id": "148d7f7a0a",
    "titular_en": "Congress passes bill to ban Chinese vehicles in U.S.",
    "categoria": "Política de EE. UU.",
@@ -1274,6 +1312,34 @@
      "titulo": "Congress Sends Bill Banning Chinese Cars to Trump",
      "resumen": "The legislation would keep cars from Chinese companies out of the United States until at least 2042 in an attempt to protect domestic automakers.",
      "publicado": "2026-12-17T19:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "504eeda121",
+   "titular_en": "Texas saw slowest population growth since 1988 amid immigration crackdown",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-17T18:43+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Texas Tribune",
+     "grupo": "texastribune",
+     "tipo": "medio",
+     "url": "https://feeds.texastribune.org/link/16799/17571801/texas-population-growth-slowed-2026",
+     "titulo": "Texas saw slowest population growth since 1988 amid immigration crackdown",
+     "resumen": "Texas gained more residents than any other state, despite more people leaving the state than moving here. Nationally, population growth also slowed.",
+     "publicado": "2026-12-17T18:43+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/us-population-grew-slowest-rate-recorded-amid-trumps-139015944",
+     "titulo": "The US population grew at the slowest rate ever recorded amid Trump's immigration crackdown",
+     "resumen": "The U.S. Census Bureau says the U.S. population grew at the slowest yearly rate ever recorded amid President Donald Trump’s immigration crackdown",
+     "publicado": "2026-12-18T07:28+00:00"
     }
    ]
   },
@@ -1543,34 +1609,6 @@
    ]
   },
   {
-   "id": "9ffa0ba8b0",
-   "titular_en": "Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-17T01:10+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/investigations/2026/12/16/trump-confirms-interest-historic-red-cross-headquarters-possibly-library-museum/",
-     "titulo": "Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’",
-     "resumen": "In an interview with The Washington Post, President Donald Trump said he is also looking at whether the property near the White House could be used for an expansion of the West Wing.",
-     "publicado": "2026-12-17T01:10+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/trump-weighs-turning-red-cross-building-dc-presidential-139014933",
-     "titulo": "Trump weighs turning Red Cross building in DC into a presidential library museum bearing his name",
-     "resumen": "President Donald Trump says he is considering adding the historic American Red Cross headquarters near the White House to his projects in Washington",
-     "publicado": "2026-12-18T07:28+00:00"
-    }
-   ]
-  },
-  {
    "id": "1bca782e06",
    "titular_en": "Howard Lutnick prepares to face tough questions from senators as Nvidia scandal threatens Trump’s agenda",
    "categoria": "Trump y la Casa Blanca",
@@ -1801,15 +1839,6 @@
      "titulo": "Mississippi Man Sentenced to Prison for Tax Evasion",
      "resumen": "A Mississippi man was sentenced today to 24 months in prison for evading the payment of more than $2 million in federal income taxes.",
      "publicado": "2026-12-16T12:00+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/luigi-mangione-sentenced-to-over-35-years-in-prison/",
-     "titulo": "Luigi Mangione sentenced to over 35 years in prison",
-     "resumen": "Luigi Mangione was sentenced to 35 years and five months in prison for charges related to the killing of UnitedHealthcare CEO Brian Thompson.",
-     "publicado": "2026-12-19T15:23+00:00"
     }
    ]
   },
@@ -2339,34 +2368,6 @@
      "titulo": "The Trump Route for International Peace and Prosperity Accords Declaration",
      "resumen": "We, the undersigned, recognize the importance of building lasting peace, cooperation, and prosperity across the South Caucasus and Central Asia, and between Asia and Europe. We honor the courage of Armenia and Azerbaijan in choosing peace, which has made this moment possible. We respect the sovereignty, independence, territorial integrity, and internationally recognized borders of each […] The post The Trump Route fo",
      "publicado": "2026-12-15T16:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1be51a28c7",
-   "titular_en": "What we know about New York subway killing of chef Liang Jie Cai",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-15T14:13+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cj5y175vxe9ko?at_medium=RSS&at_campaign=rss",
-     "titulo": "What we know about New York subway killing of chef Liang Jie Cai",
-     "resumen": "Three teenagers have been charged over the fatal beating of the Chinese immigrant on a subway platform.",
-     "publicado": "2026-12-15T14:13+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/nyc-community-family-mourns-jacky-liang-man-killed-in-subway-attack/",
-     "titulo": "NYC community, family mourns Jacky Liang, man killed in subway attack",
-     "resumen": "Funeral attendees gathered to mourn Jacky Liang, the man who died after being fatally beaten in a New York City subway station.",
-     "publicado": "2026-12-19T15:27+00:00"
     }
    ]
   },
@@ -7691,6 +7692,291 @@
    ]
   },
   {
+   "id": "964ca4029c",
+   "titular_en": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-20T07:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/congress-approves-sweeping-overhaul-college-sports-sending-trump-139070339",
+     "titulo": "Congress approves sweeping overhaul of college sports, sending it to Trump",
+     "resumen": "The Senate has approved a sweeping overhaul of college sports, sending the legislation to President Donald Trump's desk for his signature",
+     "publicado": "2026-12-20T07:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0abacf05fa",
+   "titular_en": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-20T07:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/senate-confirms-100-trump-nominees-republican-majoritys-final-139069975",
+     "titulo": "Senate confirms more than 100 Trump nominees in one of the Republican majority's final acts",
+     "resumen": "The Senate has confirmed a package of more than 100 of President Donald Trump’s executive branch nominees",
+     "publicado": "2026-12-20T07:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6a030b7862",
+   "titular_en": "BBQ was used to heat home, fire service says",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-20T07:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/ckg5rjlgnj69o?at_medium=RSS&at_campaign=rss",
+     "titulo": "BBQ was used to heat home, fire service says",
+     "resumen": "Fires involving portable heaters are also on the rise, according to an officer based in Hull.",
+     "publicado": "2026-12-20T07:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1bfd273225",
+   "titular_en": "Bills battle past Bears to clinch AFC East as Seahawks fight back to clip Eagles",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T07:22+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/20/nfl-roundup-buffalo-bills-chicago-bears-josh-allen-seahawks-eagles",
+     "titulo": "Bills battle past Bears to clinch AFC East as Seahawks fight back to clip Eagles",
+     "resumen": "Buffalo rally from 14 points down to win 34-28 Bills secure eighth consecutive playoff berth Seahawks boost playoff hopes with 25-17 win Josh Allen threw four touchdown passes and the Bills rallied from a 14-point first-half deficit to beat the Chicago Bears 34-28 on Saturday night and clinch Buffalo’s sixth AFC East title in seven years. DJ Moore caught two touchdown passes, including a go-ahead four-yard catch to p",
+     "publicado": "2026-12-20T07:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8a5f1a6f8b",
+   "titular_en": "4 charged in deadly campsite shooting of Florida State student",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-20T07:16+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/charges-deadly-campsite-shooting-florida-state-student-rcna615564",
+     "titulo": "4 charged in deadly campsite shooting of Florida State student",
+     "resumen": "Four men were charged Friday in connection with last month’s shooting death of 19-year-old Florida State University student Carey Vinson, who was on a camping trip.",
+     "publicado": "2026-12-20T07:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0a8c441bce",
+   "titular_en": "US Senate sends landmark college sports overhaul to Trump’s desk",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-20T07:08+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/20/us-senate-protect-college-sports-act-international-athletes-ncaa",
+     "titulo": "US Senate sends landmark college sports overhaul to Trump’s desk",
+     "resumen": "Senate votes 71-27 to send legislation to Trump Bill restricts transfers and reins in booster spending International athletes capped at 20% from 2029 The Senate has approved a sweeping overhaul of college sports, dramatically reshaping the playing field by establishing national rules governing athlete compensation and transfers with a landmark intervention for an industry that has struggled to regulate itself. The 71",
+     "publicado": "2026-12-20T07:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "03e2618768",
+   "titular_en": "Congress Gives Final Approval to Landmark College Sports Bill",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-20T06:51+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/20/us/politics/college-sports-act-passes-senate.html",
+     "titulo": "Congress Gives Final Approval to Landmark College Sports Bill",
+     "resumen": "The Senate passed the legislation, clearing it for President Trump’s signature, in an effort to stem what lawmakers described as chaos in the world of college sports.",
+     "publicado": "2026-12-20T06:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ce257c7cc9",
+   "titular_en": "The food banks relieving Christmas anxiety",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-20T06:47+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cm792pgxzq83o?at_medium=RSS&at_campaign=rss",
+     "titulo": "The food banks relieving Christmas anxiety",
+     "resumen": "A food bank says it is \"incredibly busy this year, it seems to get worse around Christmas time\".",
+     "publicado": "2026-12-20T06:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "50c195a3e1",
+   "titular_en": "Serbia seeks international help in explosives blast probe",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T06:37+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/serbia-explosion-factory-tnt-sabotage/",
+     "titulo": "Serbia seeks international help in explosives blast probe",
+     "resumen": "Serbian officials have not ruled out sabotage as a possible explanation for the explosion.",
+     "publicado": "2026-12-20T06:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "447b225ed2",
+   "titular_en": "‘I want that get-back’: Haney dominates Paro to unify titles then calls out Garcia",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T06:05+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/20/devin-haney-liam-paro-fight-report-welterweight-unification-ryan-garcia",
+     "titulo": "‘I want that get-back’: Haney dominates Paro to unify titles then calls out Garcia",
+     "resumen": "Haney wins by scores of 119-108, 118-109 and 117-110 American unifies WBO and IBF welterweight titles Australian dropped by right uppercut in fifth round Read Bryan Graham’s full round-by-round report Devin Haney knocked down Australia’s Liam Paro in the fifth round and cruised to a 12-round unanimous decision on Saturday night in San Francisco to unify the WBO and IBF welterweight titles and move a step closer to an",
+     "publicado": "2026-12-20T06:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3463ddac08",
+   "titular_en": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-20T04:07+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
+     "titulo": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
+     "resumen": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
+     "publicado": "2026-12-20T04:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c5609b5053",
+   "titular_en": "Bear roaming Thousand Oaks captured and released into national forest",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T03:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/environment/story/2026-12-19/bear-roaming-thousand-oaks-captured-released-into-national-forest",
+     "titulo": "Bear roaming Thousand Oaks captured and released into national forest",
+     "resumen": "Officials began receiving reports of bear sightings in Ventura County earlier this month but the suspect's GPS collar had malfunctioned in November, making tracking difficult.",
+     "publicado": "2026-12-20T03:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6c515bc887",
+   "titular_en": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-20T03:37+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
+     "titulo": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
+     "resumen": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
+     "publicado": "2026-12-20T03:37+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7ed273394f",
+   "titular_en": "A win for UC faculty on clean energy as judge orders Trump admin to reinstate $1.25 billion",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-20T02:13+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/environment/story/2026-12-19/judge-orders-trump-admin-to-reinstate-1-25-billion-in-canceled-california-clean-energy-funds",
+     "titulo": "A win for UC faculty on clean energy as judge orders Trump admin to reinstate $1.25 billion",
+     "resumen": "The ruling comes after University of California researchers challenged the administration's targeting of blue states for 284 project cancelations in 2025.",
+     "publicado": "2026-12-20T02:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "204bacd946",
+   "titular_en": "WATCH: DOT expects busiest holiday air travel season in 20 years",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T01:51+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139061427/",
+     "titulo": "WATCH: DOT expects busiest holiday air travel season in 20 years",
+     "resumen": "Travelers should be prepared to deal with messy winter weather, which can lead to delays or cancelations.",
+     "publicado": "2026-12-20T01:51+00:00"
+    }
+   ]
+  },
+  {
    "id": "68ef272366",
    "titular_en": "WATCH: Toys you can still order in time for Christmas",
    "categoria": "Noticias de los estados",
@@ -7706,6 +7992,25 @@
      "titulo": "WATCH: Toys you can still order in time for Christmas",
      "resumen": "Lifestyle and parenting expert Amanda Mushro shares some great toys you can still order in time for Christmas.",
      "publicado": "2026-12-20T01:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f0a8f8285d",
+   "titular_en": "WATCH: Texas military dad surprises daughter",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-20T01:43+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139059635/",
+     "titulo": "WATCH: Texas military dad surprises daughter",
+     "resumen": "David Aylor, a soldier stationed at a military base in Washington state, surprised his 6-year-old daughter, Leilani, at her school library after they had not seen each other since last Christmas.",
+     "publicado": "2026-12-20T01:43+00:00"
     }
    ]
   },
@@ -7805,25 +8110,6 @@
    ]
   },
   {
-   "id": "b5986139a1",
-   "titular_en": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T23:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/nightly-news/video/thousands-protest-in-israel-s-biggest-demonstration-yet-since-eisenkot-took-office-275600965963",
-     "titulo": "Thousands protest in Israel’s biggest demonstration yet since Eisenkot took office",
-     "resumen": "Thousands of anti-government protesters were gathered in Israel on Saturday night for the largest rally yet since new Prime Minister Gadi Eisenkot took office earlier this month. NBC News’ Matt Bradley reports from Tel Aviv.",
-     "publicado": "2026-12-19T23:39+00:00"
-    }
-   ]
-  },
-  {
    "id": "80d4ea5c25",
    "titular_en": "Plane reported missing in NH found in Canada, pilot may be in Russia",
    "categoria": "Noticias de los estados",
@@ -7858,6 +8144,25 @@
      "titulo": "Snow, high tides headed to Southern California during Christmas week. Expect travel disruptions",
      "resumen": "Strong storms, 70 mph winds, mountain snow and extreme king tides threaten Southern California travel over Christmas week, with Amtrak service suspended.",
      "publicado": "2026-12-19T23:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "10f3a7869a",
+   "titular_en": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-19T23:04+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Health/wireStory/ohio-supreme-court-upholds-state-ban-hormone-therapy-139066064",
+     "titulo": "Ohio Supreme Court upholds ban on hormone therapy, puberty blockers for trans youth",
+     "resumen": "A lower-court ruling had found the ban unconstitutional.",
+     "publicado": "2026-12-19T23:04+00:00"
     }
    ]
   },
@@ -8166,44 +8471,6 @@
    ]
   },
   {
-   "id": "d8339accf1",
-   "titular_en": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T18:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/romanian-president-blames-russia-drone-attacks-3-ships-139059914",
-     "titulo": "Romanian president blames Russia for drone attacks on 3 ships in Black Sea",
-     "resumen": "There were drone attacks on three commercial vessels in the Black Sea.",
-     "publicado": "2026-12-19T18:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "11b80da7a2",
-   "titular_en": "4 arrests made in deadly campsite shooting",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-19T17:47+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/carey-vinson-florida-campsite-shooting-arrests/",
-     "titulo": "4 arrests made in deadly campsite shooting",
-     "resumen": "Four people have been arrested in connection with the fatal shooting​ of a 19-year-old college student last month at a campsite in the Florida Panhandle, sheriff's officials said.",
-     "publicado": "2026-12-19T17:47+00:00"
-    }
-   ]
-  },
-  {
    "id": "4f6883beeb",
    "titular_en": "Woman diagnosed with rare, painful condition after \"weird\" rash",
    "categoria": "Noticias de los estados",
@@ -8394,25 +8661,6 @@
    ]
   },
   {
-   "id": "204bacd946",
-   "titular_en": "WATCH: DOT expects busiest holiday air travel season in 20 years",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T16:32+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139061427/",
-     "titulo": "WATCH: DOT expects busiest holiday air travel season in 20 years",
-     "resumen": "Travelers should be prepared to deal with messy winter weather, which can lead to delays or cancelations.",
-     "publicado": "2026-12-19T16:32+00:00"
-    }
-   ]
-  },
-  {
    "id": "066865fa47",
    "titular_en": "NYC's iconic Plaza Hotel prepares to close for yearslong renovations",
    "categoria": "Noticias de los estados",
@@ -8546,25 +8794,6 @@
    ]
   },
   {
-   "id": "5d2bd92854",
-   "titular_en": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T15:32+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/football/2026/dec/19/vancouver-whitecaps-mls-cup-new-england-revolution-mathias-laborda",
-     "titulo": "As MLS champions, the Vancouver Whitecaps proved to be a juggernaut of depth",
-     "resumen": "To win a league built around the star power, Vancouver’s key moment came from two unexpected substitutes Throughout the week of MLS Cup, the rain in Vancouver has refused to relent. It hasn’t been notable for any ferocity – locals would rightly bristle at accusations of this varying from the region’s seasonal custom. Instead, the clouds have focused their efforts for a marathon rather than a sprint. That’s just how i",
-     "publicado": "2026-12-19T15:32+00:00"
-    }
-   ]
-  },
-  {
    "id": "81d006a116",
    "titular_en": "One of two girls allegedly fatally shot by Ohio mother was running away, prosecutors say",
    "categoria": "Seguridad y justicia",
@@ -8641,6 +8870,25 @@
    ]
   },
   {
+   "id": "25f0e21051",
+   "titular_en": "Trump's border wall threatens cacti of spiritual importance for Native American tribe",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-19T14:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/trumps-border-wall-threatens-cacti-spiritual-importance-native-139058017",
+     "titulo": "Trump's border wall threatens cacti of spiritual importance for Native American tribe",
+     "resumen": "Federal officials plan to dig up hundreds of saguaro cacti to make way for President Donald Trump’s border wall",
+     "publicado": "2026-12-19T14:02+00:00"
+    }
+   ]
+  },
+  {
    "id": "68857e274d",
    "titular_en": "12/19: CBS Saturday Morning",
    "categoria": "Seguridad y justicia",
@@ -8713,25 +8961,6 @@
      "titulo": "Trump administration paves way to deport more than 4,000 Somali refugees",
      "resumen": "The State Department did not elaborate on an exact timeframe for the move or how it would be carried out.",
      "publicado": "2026-12-19T13:57+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3463ddac08",
-   "titular_en": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-19T13:31+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/19/us/politics/supreme-court-memo-dobbs-leak-doj.html",
-     "titulo": "Supreme Court Memo on Dobbs Leak Inquiry Shows Battle With Justice Dept.",
-     "resumen": "Concern at the court is so great that it pushed prosecutors to limit questions — and hired its own outside lawyer.",
-     "publicado": "2026-12-19T13:31+00:00"
     }
    ]
   },
@@ -9154,25 +9383,6 @@
    ]
   },
   {
-   "id": "b3b171f528",
-   "titular_en": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T10:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/news-quiz/epstein-files-news-quiz-rcna615228",
-     "titulo": "A massive rebuke to Trump, and MacKenzie Scott’s mega donation: The news quiz",
-     "resumen": "Oklahoma officers resign en masse, Britain’s prime minister announces a radical plan, and runners compete in an unusual marathon.",
-     "publicado": "2026-12-19T10:15+00:00"
-    }
-   ]
-  },
-  {
    "id": "4dfd1da961",
    "titular_en": "‘Dunesday’ Brings Marvel and Dune Fans to Sold-Out Screenings",
    "categoria": "Economía, ayudas e impuestos",
@@ -9268,25 +9478,6 @@
    ]
   },
   {
-   "id": "36d6d4a689",
-   "titular_en": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/",
-     "titulo": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
-     "resumen": "For the president, who has built a political brand centered on winning, the growing losses since the midterms could prove difficult.",
-     "publicado": "2026-12-19T10:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "1fe0a14a73",
    "titular_en": "How Jensen Huang worked his way into Trump’s inner circle",
    "categoria": "Trump y la Casa Blanca",
@@ -9301,6 +9492,25 @@
      "url": "https://www.washingtonpost.com/politics/2026/12/19/how-trump-relationship-with-jensen-huang-bloomed/",
      "titulo": "How Jensen Huang worked his way into Trump’s inner circle",
      "resumen": "A mutually beneficial relationship blossomed, then became a major liability for the president.",
+     "publicado": "2026-12-19T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36d6d4a689",
+   "titular_en": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-19T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/19/trumps-political-grip-wanes-gop-defies-him-foreign-leaders-look-past-him/",
+     "titulo": "Trump’s political grip wanes as GOP defies him, foreign leaders look past him",
+     "resumen": "For the president, who has built a political brand centered on winning, the growing losses since the midterms could prove difficult.",
      "publicado": "2026-12-19T10:00+00:00"
     }
    ]
@@ -9439,21 +9649,21 @@
    ]
   },
   {
-   "id": "5362c2de5d",
-   "titular_en": "Is it still affordable to study in Bristol?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-19T07:20+00:00",
+   "id": "01cc2e428d",
+   "titular_en": "National wildlife refuge 'decimated' by border wall construction, protesters say",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-19T07:52+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "BBC News",
-     "grupo": "bbc",
+     "medio": "Border Report",
+     "grupo": "borderreport",
      "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c62emdly9vqo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Is it still affordable to study in Bristol?",
-     "resumen": "Students explain how they cope with life one of the UK's least affordable places to rent.",
-     "publicado": "2026-12-19T07:20+00:00"
+     "url": "https://www.borderreport.com/border-report-tour/the-border-wall/national-wildlife-refuge-decimated-by-border-wall-construction-protesters-say/",
+     "titulo": "National wildlife refuge 'decimated' by border wall construction, protesters say",
+     "resumen": "Protesters from over a dozen nonprofit organizations, plus residents and some local leaders held a rally on the northern edge of Santa Ana National Wildlife Refuge on Friday, while federal border wall contractors put up new steel bollards through the other end of the refuge.",
+     "publicado": "2026-12-19T07:52+00:00"
     }
    ]
   },
@@ -9511,25 +9721,6 @@
      "titulo": "2 Mexican nationals with past criminal records arrested, face immigration charges",
      "resumen": "EL PASO, Texas (KTSM) -- Two Mexican nationals with criminal records and multiple prior removals from the United States have been arrested, according to the U.S. Attorney's Office for the Western District of Texas. Eduardo Rodriguez-Bautista was arrested on Dec. 13 near the Paso Del Norte Portof Entry in El Paso. Rodriguez-Bautista, an undocumented immigrant [...]",
      "publicado": "2026-12-19T07:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3d0677e5a9",
-   "titular_en": "Flat owners complain about 'unfair' service charges",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-19T07:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c3qj5nvq1dnxo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Flat owners complain about 'unfair' service charges",
-     "resumen": "Emma Green, 33, says she has been given a backdated bill of more than £4,000.",
-     "publicado": "2026-12-19T07:12+00:00"
     }
    ]
   },
@@ -9895,25 +10086,6 @@
    ]
   },
   {
-   "id": "842ac550c6",
-   "titular_en": "2 Michigan deputies shot, critically wounded while making welfare check at home",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-19T01:04+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/2-michigan-deputies-shot-critically-wounded-making-welfare-139050473",
-     "titulo": "2 Michigan deputies shot, critically wounded while making welfare check at home",
-     "resumen": "Authorities in Michigan say two sheriff's deputies were shot and critically wounded while making a welfare check at a home",
-     "publicado": "2026-12-19T01:04+00:00"
-    }
-   ]
-  },
-  {
    "id": "aedd05a08b",
    "titular_en": "Hundreds in Gambia mark International Migrants Day",
    "categoria": "Historias de migrantes",
@@ -10176,44 +10348,6 @@
      "titulo": "Luigi Mangione went off script in court and said ‘evil line of reasoning’ led him to kill insurance exec",
      "resumen": "Luigi Mangione scrapped a prepared statement during his sentencing Friday for the fatal shooting of a health insurance executive and told the court he gunned down Brian Thompson because he believed the industry had grown too powerful.",
      "publicado": "2026-12-18T23:44+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8ca9a038d8",
-   "titular_en": "Judge Bars Trump’s Use of Guantánamo to Hold Immigration Detainees",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-18T23:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/guantanamo-immigration-jail.html",
-     "titulo": "Judge Bars Trump’s Use of Guantánamo to Hold Immigration Detainees",
-     "resumen": "Fewer than 1,000 migrants were held there over nearly two years, many in a prison built for wartime detainees. The administration had recently emptied it.",
-     "publicado": "2026-12-18T23:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6c515bc887",
-   "titular_en": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T23:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/us/politics/jensen-huang-trump-biden-china.html",
-     "titulo": "Trump Isn’t the Only President That Jensen Huang Pushed on China",
-     "resumen": "New accounts of the Nvidia chief’s campaign against export controls during the Biden administration show how aggressive he has been in pushing back on national security concerns about chip sales abroad.",
-     "publicado": "2026-12-18T23:41+00:00"
     }
    ]
   },
@@ -10617,25 +10751,6 @@
    ]
   },
   {
-   "id": "e226308d3e",
-   "titular_en": "Customer data in 2 state health exchanges 'exposed' after cyberattack hit tech vendor",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T21:49+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/customer-data-2-state-health-exchanges-exposed-after-139046846",
-     "titulo": "Customer data in 2 state health exchanges 'exposed' after cyberattack hit tech vendor",
-     "resumen": "Customer data was “exposed” in Illinois and Nevada in cyberattacks that hit state health exchange marketplaces, a vendor says",
-     "publicado": "2026-12-18T21:49+00:00"
-    }
-   ]
-  },
-  {
    "id": "214328fda3",
    "titular_en": "Federal judge bars US from holding immigrants awaiting deportation at Guantanamo",
    "categoria": "ICE y deportaciones",
@@ -10917,139 +11032,6 @@
      "titulo": "House Democratic Leader Jeffries unveils agenda for first 100 hours of new Congress",
      "resumen": "House Democratic Leader Jeffries unveils agenda for the first 100 hours of the new Congress",
      "publicado": "2026-12-18T20:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ecfd49a2dd",
-   "titular_en": "AI-fueled cyberattacks are overwhelming the experts who stop them",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T20:27+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/ai-cyberattacks-cybersecurity-experts-overwhelmed/",
-     "titulo": "AI-fueled cyberattacks are overwhelming the experts who stop them",
-     "resumen": "Cybersecurity pros are overwhelmed by the rising volume of cyberattacks as AI enables hackers to work at machine speed.",
-     "publicado": "2026-12-18T20:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0dde0c7861",
-   "titular_en": "Mike Johnson \"not sure\" if he'll depart before end of next term",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-18T20:23+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/house-speaker-mike-johnson-future/",
-     "titulo": "Mike Johnson \"not sure\" if he'll depart before end of next term",
-     "resumen": "\"I don't rule anything out,\" House Speaker Mike Johnson told CBS News' Robert Costa about his future.",
-     "publicado": "2026-12-18T20:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c1076d3da9",
-   "titular_en": "4 states sue AI companies to halt \"high-risk AI models\"",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T20:22+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/states-sue-ai-companies-high-risk-ai-openai-anthropic-google/",
-     "titulo": "4 states sue AI companies to halt \"high-risk AI models\"",
-     "resumen": "The state attorneys general allege that the artificial intelligence labs are \"playing Russian roulette\" with the lives of their residents.",
-     "publicado": "2026-12-18T20:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2a8d7af21c",
-   "titular_en": "Air traffic controller alleges FAA's AI rollout endangers flyers",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-18T20:17+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/faa-whistleblower-ai-air-traffic-system-safety/",
-     "titulo": "Air traffic controller alleges FAA's AI rollout endangers flyers",
-     "resumen": "The system, rolled out nationwide in November, is meant to reduce flight delays. The FAA says it thoroughly investigates all safety reports.",
-     "publicado": "2026-12-18T20:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "21104845c5",
-   "titular_en": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T20:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/house-speaker-mike-johnson-epstein-files-vote-interview/",
-     "titulo": "Mike Johnson says he doubts there's a smoking gun in Epstein files",
-     "resumen": "In an interview with CBS News' Bob Costa, House Speaker Mike Johnson also said Trump isn't upset with House Republicans, who voted to override his veto of the bill to release the remaining Epstein files.",
-     "publicado": "2026-12-18T20:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fc063e7b7e",
-   "titular_en": "9 Ways Science Is Under Siege",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-18T20:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/18/science/science-under-siege-takeaways-trump.html",
-     "titulo": "9 Ways Science Is Under Siege",
-     "resumen": "President Trump has shaken the American research engine to its core.",
-     "publicado": "2026-12-18T20:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2a7e4ee450",
-   "titular_en": "Why your emergency fund doesn't belong in your checking account",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-18T20:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/18/why-your-emergency-fund-doesnt-belong-your-checking-account/",
-     "titulo": "Why your emergency fund doesn't belong in your checking account",
-     "resumen": "Emergency savings should be accessible when you need it, but not so accessible that it is used for everyday expenses.",
-     "publicado": "2026-12-18T20:00+00:00"
     }
    ]
   }
