@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-15T02:16+00:00",
+ "generado": "2026-12-21T15:51+00:00",
  "urls": {
   "https://egov.uscis.gov/": {
    "id": "guia:uscis-estado-caso",
@@ -136,10 +136,10 @@
   },
   "http://braceroarchive.org/": {
    "id": "contexto:bracero",
-   "ok": false,
-   "codigo": 503,
-   "error": "HTTPError: HTTP Error 503: Service Unavailable",
-   "verificada_200": false
+   "ok": true,
+   "codigo": 200,
+   "error": null,
+   "verificada_200": true
   },
   "https://www.nps.gov/elis/learn/historyculture/index.htm": {
    "id": "contexto:ellis-island",
