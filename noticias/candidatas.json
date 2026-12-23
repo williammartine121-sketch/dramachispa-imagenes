@@ -1,10 +1,103 @@
 {
- "generado": "2026-12-23T01:17+00:00",
+ "generado": "2026-12-23T07:49+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
  "verificadas": 348,
  "noticias": [
+  {
+   "id": "21a4923733",
+   "titular_en": "Former Oakland mayor Sheng Thao found guilty of bribery",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-23T01:07+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
+     "titulo": "Former Oakland mayor Sheng Thao found guilty of bribery",
+     "resumen": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East Bay family that began during her 2022 campaign for office. The verdict came after 12 days of jury deliberation. Continue reading...",
+     "publicado": "2026-12-23T01:07+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/22/us/oakland-mayor-sheng-thao-guilty.html",
+     "titulo": "Former Oakland Mayor Sheng Thao Is Found Guilty of Corruption",
+     "resumen": "Ms. Thao was accused of making a corrupt deal with a recycling company to help her win the mayoral election in 2022. She faces a maximum sentence of 95 years in prison.",
+     "publicado": "2026-12-23T03:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eedd150c5f",
+   "titular_en": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-23T00:47+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
+     "titulo": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
+     "resumen": "David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.",
+     "publicado": "2026-12-23T00:47+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/ice-officer-involved-maine-shooting-terminated/story?id=139138703",
+     "titulo": "ICE officer involved in Maine shooting terminated",
+     "resumen": "The Immigration and Customs Enforcement officer who shot and killed a Colombian man in Maine in July was terminated.",
+     "publicado": "2026-12-23T04:02+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/",
+     "titulo": "ICE fires recruit who told family he was involved in fatal Maine shooting",
+     "resumen": "David Brouillette was hired in 2025 and told others he shot an immigrant over the summer. He was fired for improper use of an official database, a DHS official said.",
+     "publicado": "2026-12-23T04:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "97ecfe973c",
+   "titular_en": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-22T23:55+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html",
+     "titulo": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
+     "resumen": "Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.",
+     "publicado": "2026-12-22T23:55+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/elections/former-kansas-mayor-joe-ceballos-pardoned-governor-laura-kelly-rcna616072",
+     "titulo": "Kansas governor pardons former mayor who voted as a noncitizen",
+     "resumen": "Joe Ceballos, a legal U.S. permanent resident, had pleaded guilty after saying he voted without knowing it was illegal.",
+     "publicado": "2026-12-23T01:26+00:00"
+    }
+   ]
+  },
   {
    "id": "22bb1a1657",
    "titular_en": "Pulitzer-winning novelist William Kennedy, master of Albany tales, dies at 98",
@@ -67,26 +160,35 @@
      "titulo": "Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot",
      "resumen": "US president welcomes new Israeli prime minister to Mar-a-Lago, with private discussions also addressing US aid US politics: live updates Donald Trump has welcomed the Israeli prime minister, Gadi Eisenkot , to Mar-a-Lago for the first meeting since former leader Benjamin Netanyahu was ousted in an election defeat that could signal a shift on Israeli policy on Iran, Gaza and violence in the West Bank. In remarks to t",
      "publicado": "2026-12-23T00:57+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
+     "titulo": "Trump says 'no immediate' plans for action against Iran",
+     "resumen": "This will be the first in-person meeting between the leaders.",
+     "publicado": "2026-12-23T05:18+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/23/nx-s1-6089887/trump-eisenkot",
+     "titulo": "Trump says he and Israel's Eisenkot have 'no immediate plan' for new military action against Iran",
+     "resumen": "Trump offered the comments after meeting with Israeli Prime Minister Gadi Eisenkot. The president asserted that Iran is on its heels militarily and economically and that new action was not needed.",
+     "publicado": "2026-12-23T06:11+00:00"
     }
    ]
   },
   {
-   "id": "dab993817e",
-   "titular_en": "Watch: SpaceX scores its first double catch of Starship",
+   "id": "7ea072646d",
+   "titular_en": "SpaceX makes historic double catch of Starship rocket",
    "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T20:03+00:00",
+   "primera_publicacion": "2026-12-22T20:13+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/video/watch-spacex-scores-its-first-double-catch-of-starship-275740741685",
-     "titulo": "Watch: SpaceX scores its first double catch of Starship",
-     "resumen": "SpaceX’s Starship returned from orbit into the embrace of its steel launch pad arms, adding another first for Elon Musk’s rocket repertoire: full reusability. The dramatic grab came 22 hours after the first-stage booster accomplished the same feat, flying back to the Texas pad at nearly the speed of sound following liftoff.",
-     "publicado": "2026-12-22T20:03+00:00"
-    },
     {
      "medio": "BBC News",
      "grupo": "bbc",
@@ -104,6 +206,15 @@
      "titulo": "SpaceX recovers Starship rocket, completing a 'double catch' for the first time – video",
      "resumen": "SpaceX’s Starship returned from orbit on Tuesday and both parts of the rocket were caught in the grip of the steel launch pad arms simultaneously for the first time. The unprecedented double catch represents the first time that every major part of an orbital launch system has been recovered, a huge step in Musk’s quest to increase launches while lowering costs. Continue reading...",
      "publicado": "2026-12-22T23:26+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/spacex-makes-historic-rocket-catch-275755589572",
+     "titulo": "SpaceX makes historic rocket catch",
+     "resumen": "It was a double catch today for Elon Musk’s SpaceX when the Starship rocket was caught by steel launch pad arms just a day after the rocket’s booster was also caught. The double catch is considered a major step forward for spaceship reusability. NBC News’ Tom Costello reports on what the feat means for the future of space travel.",
+     "publicado": "2026-12-22T23:41+00:00"
     },
     {
      "medio": "CBS News",
@@ -293,48 +404,39 @@
    ]
   },
   {
-   "id": "58cb8b1bc2",
-   "titular_en": "Trump gears up for high-stakes meeting with new Israeli prime minister",
+   "id": "5cdcba8301",
+   "titular_en": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
    "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T13:57+00:00",
+   "primera_publicacion": "2026-12-22T14:26+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
     {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/trump-gears-up-for-high-stakes-meeting-with-new-israeli-prime-minister/",
-     "titulo": "Trump gears up for high-stakes meeting with new Israeli prime minister",
-     "resumen": "President Trump is gearing up for a high-stakes meeting at his Mar-a-Lago property in Florida on Tuesday with Israel's new prime minister, Gadi Eisenkot. Jonah Kaplan reports.",
-     "publicado": "2026-12-22T13:57+00:00"
-    },
-    {
      "medio": "ABC News",
      "grupo": "abc",
      "tipo": "medio",
-     "url": "https://abcnews.com/Politics/trump-face-face-meeting-new-israeli-pm-eisenkot/story?id=139093403",
-     "titulo": "Trump has first face-to-face meeting with new Israeli PM Eisenkot",
-     "resumen": "This will be the first in-person meeting between the leaders.",
-     "publicado": "2026-12-22T22:38+00:00"
+     "url": "https://abcnews.com/US/wireStory/trump-israels-eisenkot-discuss-iran-gaza-syria-face-139113145",
+     "titulo": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
+     "resumen": "President Donald Trump is set to meet face to face for the first time with new Israeli Prime Minister Gadi Eisenkot",
+     "publicado": "2026-12-22T14:26+00:00"
     },
     {
-     "medio": "NBC News",
-     "grupo": "nbc",
+     "medio": "CBS News",
+     "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864",
-     "titulo": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
-     "resumen": "President Trump told reporters that he and newly elected Israeli Prime Minister Gadi Eisenkot spoke about Iran, Hamas and Hezbollah during their meeting at Mar-a-Lago in Palm Beach, Florida.",
-     "publicado": "2026-12-22T23:47+00:00"
+     "url": "https://www.cbsnews.com/news/gadi-eisenkot-president-trump-iran-regime-change-funding-first-meeting/",
+     "titulo": "Eisenkot holds first face-to-face meeting with Trump",
+     "resumen": "In a joint news briefing, President Trump indicated that both Eisenkot and his predecessor, former Israeli Prime Minister Benjamin Netanyahu, understood that the U.S. was halting military aid to Israel.",
+     "publicado": "2026-12-23T01:14+00:00"
     },
     {
-     "medio": "The Guardian",
-     "grupo": "guardian",
+     "medio": "The New York Times",
+     "grupo": "nyt",
      "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/live/2026/dec/22/ai-chip-export-controls-china-trump-eisenkot-meeting-israel-red-cross-latest-news-updates",
-     "titulo": "Trump says ‘no immediate’ Iran plan after private meeting with Israel’s new prime minister Gadi Eisenkot – as it happened",
-     "resumen": "This live blog is now closed. Trump says ‘no immediate plan’ for Iran action after first meeting with Eisenkot Sign up for the Breaking News US email Another incoming committee chair, Jamie Raskin , has written to Donald Trump requesting information from the White House on whether the G20 summit , which Trump hosted at his Doral resort in Florida, violated the emoluments clause of the US Constitution, Punchbowl News ",
-     "publicado": "2026-12-23T00:59+00:00"
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
+     "titulo": "Trump, After Meeting With Israel’s Eisenkot, Warns Iran to ‘Behave’",
+     "resumen": "President Trump and Prime Minister Gadi Eisenkot of Israel projected a united front after their first meeting, with the president warning that Tehran would face consequences if it did not “behave.”",
+     "publicado": "2026-12-23T06:16+00:00"
     }
    ]
   },
@@ -527,6 +629,34 @@
    ]
   },
   {
+   "id": "7f3de79bee",
+   "titular_en": "Parenting advice YouTuber Ruby Franke, convicted of child abuse, not granted parole",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-22T05:22+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/parenting-advice-youtuber-ruby-franke-convicted-child-abuse-139105999",
+     "titulo": "Parenting advice YouTuber Ruby Franke, convicted of child abuse, not granted parole",
+     "resumen": "A former Utah parenting YouTuber convicted of abusing her children has been denied parole",
+     "publicado": "2026-12-22T05:22+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/",
+     "titulo": "YouTuber Ruby Franke, convicted of abusing her children, denied parole",
+     "resumen": "The mother who ran a parenting-advice channel will spend at least five more years in prison.",
+     "publicado": "2026-12-22T14:53+00:00"
+    }
+   ]
+  },
+  {
    "id": "a789a98807",
    "titular_en": "Trump administration signs deal to sell Red Cross headquarters to president’s library foundation",
    "categoria": "Trump y la Casa Blanca",
@@ -679,43 +809,6 @@
      "titulo": "Elon Musk and SpaceX Donate $20 Billion to Trump Accounts for Children",
      "resumen": "Elon Musk, the world’s richest man, is making his largest charitable donation by contributing shares in his company to Trump accounts for children.",
      "publicado": "2026-12-22T14:40+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8393ba694c",
-   "titular_en": "Ruby Franke, YouTuber convicted of child abuse, denied parole",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T00:38+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/ruby-franke-denied-parole-utah-2032/",
-     "titulo": "Ruby Franke, YouTuber convicted of child abuse, denied parole",
-     "resumen": "Ruby Franke and her codefendant Jodi Hildebrandt will next have an opportunity to make their cases for parole at hearings in April 2032.",
-     "publicado": "2026-12-22T00:38+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/parenting-advice-youtuber-ruby-franke-convicted-child-abuse-139105999",
-     "titulo": "Parenting advice YouTuber Ruby Franke, convicted of child abuse, not granted parole",
-     "resumen": "A former Utah parenting YouTuber convicted of abusing her children has been denied parole",
-     "publicado": "2026-12-22T05:22+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/22/utah-parole-board-denies-ruby-franke-parole/",
-     "titulo": "YouTuber Ruby Franke, convicted of abusing her children, denied parole",
-     "resumen": "The mother who ran a parenting-advice channel will spend at least five more years in prison.",
-     "publicado": "2026-12-22T14:53+00:00"
     }
    ]
   },
@@ -1053,6 +1146,15 @@
      "titulo": "Holiday travel chaos ramps up amid storm threats",
      "resumen": "Winter storms are leading to some major pre-Christmas travel delays across the U.S. Rob Marciano reports.",
      "publicado": "2026-12-22T14:33+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/major-storm-threatens-holiday-travel-coast-to-coast-275754053976",
+     "titulo": "Major storm threatens holiday travel coast-to-coast",
+     "resumen": "Winter weather is already disrupting travel for millions of Americans headed home for the holidays, with snow snarling roads in California and flight delays lingering in Seattle. NBC News’ Jesse Kirsch reports.",
+     "publicado": "2026-12-23T00:11+00:00"
     }
    ]
   },
@@ -1338,34 +1440,6 @@
    ]
   },
   {
-   "id": "1837154844",
-   "titular_en": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-21T04:50+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c5yx1gxdvy1o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Frankie Valli: The Four Seasons falsetto star who rose to the top",
-     "resumen": "Four Seasons star also enjoyed a successful solo career with hits such as Grease and My Eyes Adored You.",
-     "publicado": "2026-12-21T04:50+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/obituaries/2026/12/21/frankie-valli-four-seasons-frontman-with-mighty-falsetto-dies-92/",
-     "titulo": "Frankie Valli, Four Seasons front man with mighty falsetto, dies at 92",
-     "resumen": "His voice transformed the Four Seasons from a New Jersey lounge act to a chart-topping 1960s pop band whose many hits were revived in the Broadway musical “Jersey Boys.\"",
-     "publicado": "2026-12-21T05:02+00:00"
-    }
-   ]
-  },
-  {
    "id": "885c736402",
    "titular_en": "Presidential Message on the Seventh Birthday of the United States Space Force",
    "categoria": "Política de EE. UU.",
@@ -1427,7 +1501,7 @@
      "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
      "titulo": "Cross-country storm threatens holiday travel ahead of Christmas",
      "resumen": "Forecasters are warning travelers to monitor the potential impact in the coming days, as a massive storm system slamming the West could bring rain and snow to most of the country.",
-     "publicado": "2026-12-23T00:35+00:00"
+     "publicado": "2026-12-23T03:15+00:00"
     }
    ]
   },
@@ -1586,34 +1660,6 @@
      "titulo": "Congress clears AI chip export bill, sending it to Trump’s desk",
      "resumen": "The House of Representatives approved a sweeping package of export controls on Monday, sending it on to President Donald Trump’s desk to be signed into law.",
      "publicado": "2026-12-21T21:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "caacafdd2a",
-   "titular_en": "Vance heckled at Turning Point USA conference as he urges conservatives to ‘keep the faith’",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-19T21:24+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/jd-vance/vance-urges-conservatives-keep-faith-facing-boos-phoenix-speech-rcna615506",
-     "titulo": "Vance heckled at Turning Point USA conference as he urges conservatives to ‘keep the faith’",
-     "resumen": "Vice President JD Vance encountered jeers while addressing conservative activists Saturday — a confrontational moment at an event hosted by an organization that has signaled an eagerness to help him run for president.",
-     "publicado": "2026-12-19T21:24+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/jd-vance-turning-point-usa-americafest/",
-     "titulo": "Republicans divided on Vance at Turning Point USA's AmericaFest",
-     "resumen": "Vice President JD Vance was greeted by a vocal contingent of critics who booed and shouted as he conceded the midterms went poorly​ for Republicans.",
-     "publicado": "2026-12-21T15:13+00:00"
     }
    ]
   },
@@ -2049,34 +2095,6 @@
      "titulo": "CDC Announces Expansion Updates to Traveler-based Genomic Surveillance Program",
      "resumen": "Learn about CDC's expanded airport genomic surveillance and how it detects travel-linked threats.",
      "publicado": "2026-12-18T10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "60356271c6",
-   "titular_en": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-18T07:20+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/latest-us-military-strike-boat-accused-smuggling-drugs-139027286",
-     "titulo": "Latest US military strike on a boat accused of smuggling drugs in the Caribbean kills 3 people",
-     "resumen": "The U.S. military says it killed three people Thursday in a lethal strike on a small boat in the Caribbean Sea, the latest attack in the Trump administration’s ongoing campaign against alleged drug traffickers in Latin America",
-     "publicado": "2026-12-18T07:20+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
-     "titulo": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-     "resumen": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the Pentagon said.",
-     "publicado": "2026-12-20T04:47+00:00"
     }
    ]
   },
@@ -8346,6 +8364,310 @@
    ]
   },
   {
+   "id": "f0070f6cb3",
+   "titular_en": "Clint Eastwood dies at 96",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-23T06:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/news/clint-eastwood-dies-at-96/",
+     "titulo": "Clint Eastwood dies at 96",
+     "resumen": "Eastwood's death was announced by Susie Arons, a family spokesperson, on Tuesday evening in a statement. It said the actor died on his ranch in Carmel, California, the seaside town where he once served as mayor.",
+     "publicado": "2026-12-23T06:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "576c49b70c",
+   "titular_en": "Cost of living squeeze hitting foodbank donations",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-23T06:09+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c6x2257dvnl8o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Cost of living squeeze hitting foodbank donations",
+     "resumen": "Foodbank bosses in Worthing and Uckfield say they have seen fewer donations and higher demand.",
+     "publicado": "2026-12-23T06:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ecfa7acd8",
+   "titular_en": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-23T04:34+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
+     "titulo": "U.S. ramps up military activity near Cuba amid tensions with Havana",
+     "resumen": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
+     "publicado": "2026-12-23T04:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c85ef123d0",
+   "titular_en": "Clint Eastwood's complicated, colorful political history in California",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-23T04:17+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-22/clint-eastwoods-complicated-colorful-political-history-in-california",
+     "titulo": "Clint Eastwood's complicated, colorful political history in California",
+     "resumen": "In an industry dominated by Democrats, legendary actor Clint Eastwood, who died Tuesday, pirouetted across party lines.",
+     "publicado": "2026-12-23T04:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f30bc503cf",
+   "titular_en": "Trump raises backing off Red Cross plan as Democrats call for probes",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-23T03:26+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
+     "titulo": "Trump raises backing off Red Cross plan as Democrats call for probes",
+     "resumen": "“We will not let it stand,” House Minority Leader Hakeem Jeffries said, calling the $25M arrangement “the classic definition of corrupt self-dealing.”",
+     "publicado": "2026-12-23T03:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a5346f6853",
+   "titular_en": "Recycler built a 'wall of trash' on private Antelope Valley land, prosecutor says",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-23T03:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-22/recycler-built-wall-of-trash-on-private-antelope-valley-land-prosecutor-says",
+     "titulo": "Recycler built a 'wall of trash' on private Antelope Valley land, prosecutor says",
+     "resumen": "The site contains 'tens of thousands of cubic yards of illegally dumped debris,' with trash dozens of feet high, the district attorney's office said.",
+     "publicado": "2026-12-23T03:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "95347ceb0f",
+   "titular_en": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-23T03:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/22/us/clint-eastwood-carmel-mayor.html",
+     "titulo": "Clint Eastwood Ran for Carmel Mayor to Make Ice Cream Great Again",
+     "resumen": "Clint Eastwood, fed up with his seaside village’s red tape on businesses, ran for mayor of Carmel, Calif., and made it easier for shops to sell to tourists.",
+     "publicado": "2026-12-23T03:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c4ca5cdcef",
+   "titular_en": "Clint Eastwood – a life in pictures",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-23T02:31+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/film/gallery/2026/dec/23/clint-eastwood-photos-gallery-life-in-pictures",
+     "titulo": "Clint Eastwood – a life in pictures",
+     "resumen": "The actor and director had a vast and varied career spanning eight decades, from classic westerns to knockabout comedy and noir thrillers. Here, we look back at his life and work ‘The poncho. The cigar. The squint’: Arnold Schwarzenegger leads tributes to Clint Eastwood Clint Eastwood, colossus of American cinema over eight decades, dies aged 96 Clint Eastwood – a monumental figure in movie-making Continue reading...",
+     "publicado": "2026-12-23T02:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "978fd530ad",
+   "titular_en": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-23T02:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cle0xl2xxx7o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Clint Eastwood: The Man With No Name who became a giant of American cinema",
+     "resumen": "Eastwood led the revival of the western genre and proved himself just as successful behind the camera.",
+     "publicado": "2026-12-23T02:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5af5fc276e",
+   "titular_en": "LIVE: ABC News Live",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-23T02:14+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/41463246/",
+     "titulo": "LIVE: ABC News Live",
+     "resumen": "24/7 coverage of breaking news and live events",
+     "publicado": "2026-12-23T02:14+00:00"
+    }
+   ]
+  },
+  {
+   "id": "72c3128044",
+   "titular_en": "Pokémon cards worth tens of thousands swiped overnight. 'All the crooks are going' for them",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-23T02:11+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-22/pokemon-cards-worth-tens-of-thousands-swiped-in-socal-break-ins",
+     "titulo": "Pokémon cards worth tens of thousands swiped overnight. 'All the crooks are going' for them",
+     "resumen": "Tens of thousands of dollars' worth of Pokémon cards were stolen in a pair of overnight break-ins at Southern California collectible shops.",
+     "publicado": "2026-12-23T02:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d0955977e7",
+   "titular_en": "Taxpayer-funded housing promised these veterans stability. They got hardship instead, lawsuit says",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-23T02:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-22/veterans-housing-lawsuit",
+     "titulo": "Taxpayer-funded housing promised these veterans stability. They got hardship instead, lawsuit says",
+     "resumen": "Veterans in a housing complex near Exposition Park claim in a lawsuit their building has fallen into disrepair with no relief in sight.",
+     "publicado": "2026-12-23T02:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "94c3672738",
+   "titular_en": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-23T01:36+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
+     "titulo": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
+     "resumen": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
+     "publicado": "2026-12-23T01:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3e37a4a107",
+   "titular_en": "Chihuahua recovers remains of at least 15 people in narco graves near New Mexico border",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-23T01:32+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/border-report-tour/border-crime/chihuahua-recovers-remains-of-at-least-15-people-in-narco-graves-near-new-mexico-border/",
+     "titulo": "Chihuahua recovers remains of at least 15 people in narco graves near New Mexico border",
+     "resumen": "Forensic teams recovered two more sets of human remains Monday, the sixth day of a state-led search at La Salada, in the municipality of Ascensión near the New Mexico-Mexico border.",
+     "publicado": "2026-12-23T01:32+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c868fa9c52",
+   "titular_en": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-23T01:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
+     "titulo": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
+     "resumen": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
+     "publicado": "2026-12-23T01:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5e9508159c",
+   "titular_en": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-23T01:22+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
+     "titulo": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
+     "resumen": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
+     "publicado": "2026-12-23T01:22+00:00"
+    }
+   ]
+  },
+  {
    "id": "4a9e247bdc",
    "titular_en": "Chip Export Bills Could Reorder Trade and Risk Retaliation",
    "categoria": "Política de EE. UU.",
@@ -8365,44 +8687,6 @@
    ]
   },
   {
-   "id": "21a4923733",
-   "titular_en": "Former Oakland mayor Sheng Thao found guilty of bribery",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-23T01:07+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/22/former-oakland-mayor-sheng-thao-bribery-verdict",
-     "titulo": "Former Oakland mayor Sheng Thao found guilty of bribery",
-     "resumen": "Ex-mayor was on trial for alleged pay-to-play scheme involving prominent East Bay family and political mailers The former Oakland mayor Sheng Thao has been convicted on several bribery charges for a quid pro quo deal with a prominent East Bay family that began during her 2022 campaign for office. The verdict came after 12 days of jury deliberation. Continue reading...",
-     "publicado": "2026-12-23T01:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f30bc503cf",
-   "titular_en": "Trump raises backing off Red Cross plan as Democrats call for probes",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-23T00:59+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-vow-block-trump-foundations-25m-deal-red-cross-headquarters/",
-     "titulo": "Trump raises backing off Red Cross plan as Democrats call for probes",
-     "resumen": "“We will not let it stand,” House Minority Leader Hakeem Jeffries said, calling the $25M arrangement “the classic definition of corrupt self-dealing.”",
-     "publicado": "2026-12-23T00:59+00:00"
-    }
-   ]
-  },
-  {
    "id": "fa77109590",
    "titular_en": "US homeland security orders Somali refugees to leave country or be deported",
    "categoria": "ICE y deportaciones",
@@ -8418,25 +8702,6 @@
      "titulo": "US homeland security orders Somali refugees to leave country or be deported",
      "resumen": "Department, led by Markwayne Mullin, said Somali nationals had until 15 February to leave The Department of Homeland Security has ordered Somali refugees to leave the country by 15 February, or face deportation. Markwayne Mullin, homeland security secretary, said in a social media post on Tuesday: “Somali nationals ​with refugee status have until February 15th to self-deport, collect $3,000 and a free flight home, or",
      "publicado": "2026-12-23T00:55+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eedd150c5f",
-   "titular_en": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-23T00:47+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/22/us/ice-david-brouillette-maine-shooting.html",
-     "titulo": "ICE Fires Rookie Officer Who Fatally Shot Colombian Motorist in Maine",
-     "resumen": "David Brouillette had come under intense scrutiny amid revelations of his troubling work history and past complaints of domestic violence and abuse.",
-     "publicado": "2026-12-23T00:47+00:00"
     }
    ]
   },
@@ -8517,40 +8782,21 @@
    ]
   },
   {
-   "id": "94c3672738",
-   "titular_en": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-23T00:43+00:00",
+   "id": "0b8c78a666",
+   "titular_en": "Air Force veteran wages new battle for healthcare coverage",
+   "categoria": "Empleo",
+   "primera_publicacion": "2026-12-23T00:36+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "CBS News",
-     "grupo": "cbs",
+     "medio": "NBC News",
+     "grupo": "nbc",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/us-deportations-central-african-republic/",
-     "titulo": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
-     "resumen": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
-     "publicado": "2026-12-23T00:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3f03a4b3f6",
-   "titular_en": "ICE fires recruit who told family he was involved in fatal Maine shooting",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-23T00:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/immigration/2026/12/22/ice-fires-recruit-who-told-family-he-was-involved-fatal-maine-shooting/",
-     "titulo": "ICE fires recruit who told family he was involved in fatal Maine shooting",
-     "resumen": "David Brouillette was hired in 2025 and told others he fatally shot an immigrant in Maine. He was fired for improper use of an official database, a U.S. Department of Homeland Security official said.",
-     "publicado": "2026-12-23T00:39+00:00"
+     "url": "https://www.nbcnews.com/nightly-news/video/air-force-veteran-wages-new-battle-for-healthcare-coverage-275756613661",
+     "titulo": "Air Force veteran wages new battle for healthcare coverage",
+     "resumen": "NBC News’ Erin McLaughlin reports for the series “The Cost of Denial” on the Pentagon’s healthcare program for military service members, veterans, and their families, Tricare. John Milan of Louisiana served for more than two decades but then found himself stuck with tens of thousands of dollars of bills with little explanation why.",
+     "publicado": "2026-12-23T00:36+00:00"
     }
    ]
   },
@@ -8764,40 +9010,21 @@
    ]
   },
   {
-   "id": "4e6afa02fa",
-   "titular_en": "'We'll see': Trump noncommittal on signing chip export control bill",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T23:59+00:00",
+   "id": "4e6318173b",
+   "titular_en": "29 migrants, 2 alleged smugglers pulled from boat off California coast",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-22T23:57+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "ABC News",
-     "grupo": "abc",
+     "medio": "Border Report",
+     "grupo": "borderreport",
      "tipo": "medio",
-     "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
-     "titulo": "'We'll see': Trump noncommittal on signing chip export control bill",
-     "resumen": "The bill will create two tiers of chips based on metrics established by Congress",
-     "publicado": "2026-12-22T23:59+00:00"
-    }
-   ]
-  },
-  {
-   "id": "97ecfe973c",
-   "titular_en": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-22T23:55+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/22/us/former-kansas-mayor-pardon.html",
-     "titulo": "Kansas Governor Pardons Mexican-Born Mayor Who Voted as a Noncitizen",
-     "resumen": "Joe Ceballos had pleaded guilty to disorderly election conduct and was given no jail time, but then was detained by ICE. His immigration case is pending.",
-     "publicado": "2026-12-22T23:55+00:00"
+     "url": "https://www.borderreport.com/border-report-tour/border-crime/29-migrants-2-alleged-smugglers-pulled-from-boat-off-california-coast/",
+     "titulo": "29 migrants, 2 alleged smugglers pulled from boat off California coast",
+     "resumen": "Continuous surveillance led officials to a boat suspected of smuggling migrants off the California coast earlier this month.",
+     "publicado": "2026-12-22T23:57+00:00"
     }
    ]
   },
@@ -8817,6 +9044,25 @@
      "titulo": "Flock will continue letting Texas law enforcement agencies use cameras for free",
      "resumen": "The surveillance company is extending the amount of time departments won’t be charged after outgoing Gov. Greg Abbott paused state grants.",
      "publicado": "2026-12-22T23:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dcfd156a63",
+   "titular_en": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-22T23:47+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/now/video/eisenkot-calls-trump-the-best-friend-of-israel-at-mar-a-lago-meeting-275754565864",
+     "titulo": "Eisenkot calls Trump 'the best friend of Israel' at Mar-a-Lago meeting",
+     "resumen": "President Trump told reporters that he and newly elected Israeli Prime Minister Gadi Eisenkot spoke about Iran, Hamas and Hezbollah during their meeting at Mar-a-Lago in Palm Beach, Florida.",
+     "publicado": "2026-12-22T23:47+00:00"
     }
    ]
   },
@@ -8897,6 +9143,63 @@
    ]
   },
   {
+   "id": "13667b7f28",
+   "titular_en": "12/22: CBS Evening News",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-22T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122226-cbs-evening-news/",
+     "titulo": "12/22: CBS Evening News",
+     "resumen": "A massive snowstorm strands drivers; SpaceX makes history with a double-catch.",
+     "publicado": "2026-12-22T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "13667b7f28",
+   "titular_en": "12/22: CBS Evening News",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-22T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122226-cbs-evening-news/",
+     "titulo": "12/22: CBS Evening News",
+     "resumen": "A massive snowstorm strands drivers; SpaceX makes history with a double-catch.",
+     "publicado": "2026-12-22T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "13667b7f28",
+   "titular_en": "12/22: CBS Evening News",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-22T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122226-cbs-evening-news/",
+     "titulo": "12/22: CBS Evening News",
+     "resumen": "A massive snowstorm strands drivers; SpaceX makes history with a double-catch.",
+     "publicado": "2026-12-22T23:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "1edb4d42d5",
    "titular_en": "Is Everyone You Know Getting Sick? This Might Be Why.",
    "categoria": "Noticias de los estados",
@@ -8969,25 +9272,6 @@
      "titulo": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
      "resumen": "As the band’s manager, he negotiated unusual, artist-friendly deals that helped turn the stadium-rattling group into a global enterprise.",
      "publicado": "2026-12-22T23:14+00:00"
-    }
-   ]
-  },
-  {
-   "id": "04178d33b7",
-   "titular_en": "Chinese doctors warn of MERS reemergence",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T23:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/what-to-know-about-the-mers-virus/",
-     "titulo": "Chinese doctors warn of MERS reemergence",
-     "resumen": "Chinese officials say three people have been infected with Middle East Respiratory Syndrome, also known as MERS, and one person has died. Dr. Janette Nesheiwat, a board certified M.D., joins CBS News to discuss.",
-     "publicado": "2026-12-22T23:12+00:00"
     }
    ]
   },
@@ -9083,25 +9367,6 @@
      "titulo": "Don’t fall into this holiday gift trap",
      "resumen": "Don't waste a gift. Know this policy first.",
      "publicado": "2026-12-22T22:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e0f9063e79",
-   "titular_en": "Trump Hosts Eisenkot at Mar-a-Lago, With Iran and U.S. Military Aid on the Agenda",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T22:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-eisenkot-meeting-israel.html",
-     "titulo": "Trump Hosts Eisenkot at Mar-a-Lago, With Iran and U.S. Military Aid on the Agenda",
-     "resumen": "The meeting in Florida is taking place as Democrats who will control Congress in January have signaled that they want to curtail U.S. military aid to Israel.",
-     "publicado": "2026-12-22T22:41+00:00"
     }
    ]
   },
@@ -9315,25 +9580,6 @@
    ]
   },
   {
-   "id": "c868fa9c52",
-   "titular_en": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T21:33+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/us-cuba-strike-planning.html",
-     "titulo": "U.S. Ramps Up Planning for Possible Strikes on Cuba",
-     "resumen": "The Pentagon is sending forces to the naval base at Guantánamo Bay for exercises and stepping up surveillance flights as officials weigh attacks on targets like Cuba’s drone fleet.",
-     "publicado": "2026-12-22T21:33+00:00"
-    }
-   ]
-  },
-  {
    "id": "70cd142d79",
    "titular_en": "Santa’s Wonderland: What It Takes for Texas to Build a Christmas Theme Park",
    "categoria": "Noticias de los estados",
@@ -9501,25 +9747,6 @@
      "titulo": "Patriots eyeing playoffs, taking renewed confidence out of last-second win over the Chiefs",
      "resumen": "Tommy DeVito led the New England Patriots to the win they needed",
      "publicado": "2026-12-22T20:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5e9508159c",
-   "titular_en": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T20:44+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/corey-lewandowski-homeland-security-video-noem.html",
-     "titulo": "Corey Lewandowski Under Scrutiny for Showing D.H.S. Badge at Hotel After Leaving Government",
-     "resumen": "Mr. Lewandowski displayed the badge in an effort to access a D.C. hotel room where Kristi Noem, the former secretary of homeland security, was staying, according to people with knowledge of an internal investigation.",
-     "publicado": "2026-12-22T20:44+00:00"
     }
    ]
   },
@@ -9752,25 +9979,6 @@
    ]
   },
   {
-   "id": "ab23df89db",
-   "titular_en": "What did everyone buy in 2026? These 20 products topped our list",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T18:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/select/shopping/bestselling-products-2026-rcna615979",
-     "titulo": "What did everyone buy in 2026? These 20 products topped our list",
-     "resumen": "From teeth whitening strips to everyday sneakers and cleaners, these are the products NBC Selected readers clicked on and bought most in 2026.",
-     "publicado": "2026-12-22T18:15+00:00"
-    }
-   ]
-  },
-  {
    "id": "75ba1eb0d5",
    "titular_en": "Inside a Minnesota Prosecutor’s Push to Charge Jesus Ochoa With Murder of Alex Pretti",
    "categoria": "Leyes y reformas migratorias",
@@ -9803,7 +10011,7 @@
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-22/metro-bus-crashes-into-train-near-usc-campus-causing-minor-injuries",
      "titulo": "Metro bus crashes into train near USC campus, causing minor injuries",
-     "resumen": "An L.A. County Metro bus crashed into a Metro E line train near the USC campus Tuesday morning. Three people suffered minor injuries.",
+     "resumen": "An L.A. County Metro bus crashed into a Metro E Line train near the USC campus Tuesday morning. Three people suffered minor injuries.",
      "publicado": "2026-12-22T18:08+00:00"
     }
    ]
@@ -9824,6 +10032,25 @@
      "titulo": "Surfing in the mountains? Storms set up a contest on Lake Tahoe.",
      "resumen": "With a strong El Niño poised to supercharge California’s storms, Ollie Fralick and his friends planned a competition.",
      "publicado": "2026-12-22T18:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "af700279eb",
+   "titular_en": "Democratic Sen. Jack Reed calls Hegseth to testify on Iran war",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-22T18:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/democratic-sen-jack-reed-incoming-armed-services-chairman/story?id=139121433",
+     "titulo": "Democratic Sen. Jack Reed calls Hegseth to testify on Iran war",
+     "resumen": "Reed is planning a series of hearings on the war in the new year.",
+     "publicado": "2026-12-22T18:00+00:00"
     }
    ]
   },
@@ -9976,25 +10203,6 @@
      "titulo": "Minnesota family finds 3.82-carat diamond at Crater of Diamonds State Park",
      "resumen": "The family found the diamond just minutes after beginning their search.",
      "publicado": "2026-12-22T16:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "43031ce45b",
-   "titular_en": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T16:46+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Border Report",
-     "grupo": "borderreport",
-     "tipo": "medio",
-     "url": "https://www.borderreport.com/news/trump-reorganizes-park-service-and-fish-and-wildlife-moves-coal-mine-regulator-hq-out-of-dc/",
-     "titulo": "Trump reorganizes Park Service and Fish and Wildlife, moves coal mine regulator HQ out of DC",
-     "resumen": "The Interior Department is reorganizing several agencies, including the National Park Service (NPS). In addition to NPS, it is also restructuring the Fish and Wildlife Service (FWS), Bureau of Land Management (BLM) and Office of Surface Mining Reclamation and Enforcement (OSMRE), according to a pair of secretarial orders from Interior Secretary Doug Burgum on Monday. [...]",
-     "publicado": "2026-12-22T16:46+00:00"
     }
    ]
   },
@@ -10303,44 +10511,6 @@
    ]
   },
   {
-   "id": "5cdcba8301",
-   "titular_en": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T14:26+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/trump-israels-eisenkot-discuss-iran-gaza-syria-face-139113145",
-     "titulo": "Trump and Israel's Eisenkot to discuss Iran, Gaza, and Syria in their first face-to-face talks",
-     "resumen": "President Donald Trump is set to meet face to face for the first time with new Israeli Prime Minister Gadi Eisenkot",
-     "publicado": "2026-12-22T14:26+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1ecfa7acd8",
-   "titular_en": "U.S. ramps up military activity near Cuba amid tensions with Havana",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T14:22+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/united-states-cuba-military-activity-havana/",
-     "titulo": "U.S. ramps up military activity near Cuba amid tensions with Havana",
-     "resumen": "Military sources told CBS News that U.S. forces are conducting a series of \"training events\" near Guantanamo Bay.",
-     "publicado": "2026-12-22T14:22+00:00"
-    }
-   ]
-  },
-  {
    "id": "2093bed7a6",
    "titular_en": "Behind the scenes of holiday gift returns",
    "categoria": "Economía, ayudas e impuestos",
@@ -10455,21 +10625,21 @@
    ]
   },
   {
-   "id": "5ac937323c",
-   "titular_en": "Storms threaten to delay travelers heading home for the holiday",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T13:54+00:00",
+   "id": "58cb8b1bc2",
+   "titular_en": "Trump gears up for high-stakes meeting with new Israeli prime minister",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-22T13:57+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "NBC News",
-     "grupo": "nbc",
+     "medio": "CBS News",
+     "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://www.today.com/video/storms-threaten-to-delay-travelers-heading-home-for-the-holiday-275716165890",
-     "titulo": "Storms threaten to delay travelers heading home for the holiday",
-     "resumen": "Tens of millions of Americans are bracing for a blast of holiday weather, coinciding with what the FAA expects to be the busiest day to fly. It comes as the Pacific Northwest digs out from a massive winter storm on Sunday that forced the cancellation of hundreds of flights. NBC’s Jesse Kirsch reports and TODAY’s Dylan Dreyer tracks the forecast.",
-     "publicado": "2026-12-22T13:54+00:00"
+     "url": "https://www.cbsnews.com/video/trump-gears-up-for-high-stakes-meeting-with-new-israeli-prime-minister/",
+     "titulo": "Trump gears up for high-stakes meeting with new Israeli prime minister",
+     "resumen": "President Trump is gearing up for a high-stakes meeting at his Mar-a-Lago property in Florida on Tuesday with Israel's new prime minister, Gadi Eisenkot. Jonah Kaplan reports.",
+     "publicado": "2026-12-22T13:57+00:00"
     }
    ]
   },
@@ -10622,6 +10792,25 @@
      "titulo": "How California actually changed under Gavin Newsom’s policies — in 11 big numbers",
      "resumen": "Many Californians were impacted by Gavin Newsom's policies. We explain what has changed in several key areas since 2019.",
      "publicado": "2026-12-22T13:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a542d1f2e2",
+   "titular_en": "4 girls charged in fatal beating of fellow student in bullying case",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-22T13:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/girls-charged-murder-fatal-beating-indonesia-bullying-case/",
+     "titulo": "4 girls charged in fatal beating of fellow student in bullying case",
+     "resumen": "Indonesian authorities charged four teenagers with premeditated murder over the death of a fellow schoolgirl, a lawyer for the victim's family said.",
+     "publicado": "2026-12-22T13:02+00:00"
     }
    ]
   },
@@ -10793,25 +10982,6 @@
      "titulo": "How a tough-on-crime LA prosecutor changed his mind about the death penalty",
      "resumen": "Gil Garcetti led the Los Angeles County District Attorney’s Office during the 1990s, overseeing prosecutions of O.J. Simpson and the Menendez brothers.",
      "publicado": "2026-12-22T12:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e0ddc5a543",
-   "titular_en": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T12:48+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/iran-iraq-tehran-security-chief-painful-revenge-hasty-assassinations/",
-     "titulo": "Iran warns of \"painful revenge\" after attacks in Iraq and Tehran",
-     "resumen": "Iran's top security official has vowed \"painful revenge\" on Tehran's \"enemies\" after attacks in Iraq and Tehran killed several Iranians.",
-     "publicado": "2026-12-22T12:48+00:00"
     }
    ]
   },
@@ -11077,158 +11247,6 @@
      "url": "https://www.latimes.com/california/story/2026-12-22/2-violent-daytime-attacks-within-hours-in-west-hollywood-spur-outcry",
      "titulo": "2 violent daytime attacks within hours in West Hollywood spur outcry, call for more patrols",
      "resumen": "The L.A. County Sheriff's Department received reports of two apparently unprovoked attacks in West Hollywood on Friday. Esther Haltom said she suffered a concussion.",
-     "publicado": "2026-12-22T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "41a62329d7",
-   "titular_en": "Senate adjourns leaving vacancy on federal bench in Texas for new Democratic majority",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-22T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Texas Tribune",
-     "grupo": "texastribune",
-     "tipo": "medio",
-     "url": "https://feeds.texastribune.org/link/16799/17574984/texas-federal-judge-john-cornyn-wesley-hunt-congress-democrats",
-     "titulo": "Senate adjourns leaving vacancy on federal bench in Texas for new Democratic majority",
-     "resumen": "The Senate also did not confirm Rep. Wesley Hunt’s nomination to be ambassador of Saudi Arabia. Democrats will take control of both chambers in the new year.",
-     "publicado": "2026-12-22T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "bd49876709",
-   "titular_en": "Permian Basin oil and gas producers pitch their wastewater to thirsty data centers",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Texas Tribune",
-     "grupo": "texastribune",
-     "tipo": "medio",
-     "url": "https://feeds.texastribune.org/link/16799/17574985/texas-water-data-centers-permian-basin-waste-water",
-     "titulo": "Permian Basin oil and gas producers pitch their wastewater to thirsty data centers",
-     "resumen": "Permian Basin’s natural gas producers have to dispose of their wastewater. They say data centers can use the byproduct to ease their reliance on local freshwater sources.",
-     "publicado": "2026-12-22T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3800d4c725",
-   "titular_en": "What happened after 53 Brown University students admitted to using AI to cheat",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/education/2026/12/22/after-dozens-ivy-leaguers-used-ai-cheat-some-confessed-apologized/",
-     "titulo": "What happened after 53 Brown University students admitted to using AI to cheat",
-     "resumen": "Some of the students in the economics class apologized, their professor said.",
-     "publicado": "2026-12-22T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dcf1e19051",
-   "titular_en": "You drive half as much as you used to. So why isn’t your car insurance cheaper?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-22T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/22/how-lower-your-auto-insurance-when-you-lower-your-mileage/",
-     "titulo": "You drive half as much as you used to. So why isn’t your car insurance cheaper?",
-     "resumen": "When you lower your mileage, you might be able to cut your auto insurance premiums. Here's how.",
-     "publicado": "2026-12-22T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "30bba5a56b",
-   "titular_en": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-22T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/resisting-ai-holiday-technology",
-     "titulo": "How I’m gently resisting AI this holiday season | Margaret Sullivan",
-     "resumen": "I’m no Luddite. But as the technology encroaches further on our lives, I’m turning to handwritten cards and family recipes In handwritten notes, made-from-scratch recipes and snail-mail packages, I’m finding a way to gently but firmly push back against a culture that has become – at least for my taste – all too impersonal and all too obsessed with artificial intelligence. In fact, all too soulless. Continue reading..",
-     "publicado": "2026-12-22T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "be82086b4e",
-   "titular_en": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-22T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/22/anthropic-biology-research-ai",
-     "titulo": "Anthropic’s offer to fund biology research turns humans into tools of AI | Bruce Schneier and Barath Raghavan",
-     "resumen": "The company’s plan to seek support for its models’ conjectures undermines what scientific research is and how we benefit from it AI is coming for biology. Last week, Anthropic announced new possible breakthroughs in biology research, ones that might have been under our noses all along. By trawling through decades of research papers, genomic databases and other public sources, their AI models found hints of surprising",
-     "publicado": "2026-12-22T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f4f87b9e1a",
-   "titular_en": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/media/2026/dec/22/rachel-maddow-ms-now-blue-wave-interview",
-     "titulo": "Rachel Maddow on fan Q&As, a bad back and optimism for 2027: ‘I remain fundamentally bored by Trump’",
-     "resumen": "Veteran broadcaster said Trump’s lame duck period will be a critical time for the country and for her work on MS Now Is Rachel Maddow feeling optimistic about the future of the country after November’s “blue wave” elections handed control of Congress – and many state legislative houses – to Democrats ? “I don’t have the words to adequately convey the size of my ‘yes’,” the 53-year-old cable news host, prolific book a",
-     "publicado": "2026-12-22T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "811cc6af8c",
-   "titular_en": "25 books NBC News staffers couldn’t stop talking about this year",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-22T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/pop-culture/books/25-books-nbc-news-staffers-couldnt-stop-talking-year-rcna612819",
-     "titulo": "25 books NBC News staffers couldn’t stop talking about this year",
-     "resumen": "The most memorable books don’t always deliver in predictable ways.",
      "publicado": "2026-12-22T11:00+00:00"
     }
    ]
