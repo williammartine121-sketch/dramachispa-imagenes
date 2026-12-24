@@ -1,15 +1,34 @@
 {
- "generado": "2026-12-24T16:25+00:00",
+ "generado": "2026-12-24T21:29+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 352,
+ "verificadas": 355,
  "noticias": [
   {
-   "id": "179410e30d",
-   "titular_en": "Deadly holiday storm hits East Coast after pummeling Midwest",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T13:06+00:00",
+   "id": "4ce5dc42b6",
+   "titular_en": "Presidential Message on Christmas",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-24T19:34+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "Casa Blanca",
+     "grupo": "casa",
+     "tipo": "oficial",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-christmas-6995/",
+     "titulo": "Presidential Message on Christmas",
+     "resumen": "Over 2,000 years ago, our Lord and Savior, Jesus Christ, was born in a humble manger in the city of Bethlehem. Two millennia later, this holy and joyous miracle remains the most precious and wonderous gift to mankind. This Christmas, we join our brothers and sisters in Christ to celebrate the birth of the Son […] The post Presidential Message on Christmas appeared first on The White House .",
+     "publicado": "2026-12-24T19:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ff22f2f3f1",
+   "titular_en": "Trump will sign sweeping export controls bill despite reservations",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T17:38+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
@@ -17,39 +36,123 @@
      "medio": "NBC News",
      "grupo": "nbc",
      "tipo": "medio",
-     "url": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892",
-     "titulo": "Deadly holiday storm hits East Coast after pummeling Midwest",
-     "resumen": "A powerful storm system brought a wild mix of winter weather from intense snowstorms in Minneapolis to tornadoes in Texas. That system is now taking aim at a massive chunk of the East Coast. NBC’s Sam Brock reports for TODAY.",
-     "publicado": "2026-12-24T13:06+00:00"
+     "url": "https://www.nbcnews.com/business/economy/trump-sign-export-controls-bill-reservations-rcna616312",
+     "titulo": "Trump will sign sweeping export controls bill despite reservations",
+     "resumen": "President Donald Trump told NBC News that despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+     "publicado": "2026-12-24T17:38+00:00"
     },
     {
-     "medio": "ABC News",
-     "grupo": "abc",
+     "medio": "CBS News",
+     "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
-     "titulo": "Christmas Eve storm brings flood threat to East Coast, blizzard conditions in Midwest",
-     "resumen": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
-     "publicado": "2026-12-24T13:37+00:00"
+     "url": "https://www.cbsnews.com/news/trump-says-he-will-sign-export-controls-bill-into-law/",
+     "titulo": "Trump says he will sign export controls bill into law",
+     "resumen": "President Trump told NBC News that he would sign the export controls bill into law \"soon, as it gets sent to me.\"",
+     "publicado": "2026-12-24T18:32+00:00"
     }
    ]
   },
   {
-   "id": "21c777d349",
-   "titular_en": "Singapore to Bring Criminal Charges Against Megaspeed",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-24T11:17+00:00",
+   "id": "e184a25c4b",
+   "titular_en": "WATCH: Astronauts conduct Christmas Eve spacewalk",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T17:32+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
     {
-     "medio": "The New York Times",
-     "grupo": "nyt",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
-     "titulo": "Singapore to Bring Criminal Charges Against Megaspeed",
-     "resumen": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
-     "publicado": "2026-12-24T11:17+00:00"
+     "url": "https://abcnews.com/video/139170557/",
+     "titulo": "WATCH: Astronauts conduct Christmas Eve spacewalk",
+     "resumen": "Two astronauts are spending the holidays in space and for an important reason. Former astronaut Susan Kilrain explains the details behind the holiday mission.",
+     "publicado": "2026-12-24T17:32+00:00"
     },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
+     "titulo": "Urgent Christmas Eve spacewalk begins space station repair",
+     "resumen": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
+     "publicado": "2026-12-24T20:00+00:00"
+    },
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c6999rjzyrnlo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Christmas Eve spacewalk disrupted by 'finicky' connector on International Space Station",
+     "resumen": "Two astronauts floated outside for the urgent mission but could not disconnect one of four ammonia lines on the failing coolant pump.",
+     "publicado": "2026-12-24T20:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a4a8ae400c",
+   "titular_en": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+   "categoria": "Empleo",
+   "primera_publicacion": "2026-12-24T17:30+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "Casa Blanca",
+     "grupo": "casa",
+     "tipo": "oficial",
+     "url": "https://www.whitehouse.gov/presidential-actions/2026/12/protecting-american-workers-from-the-corporate-offshoring-of-white-collar-jobs/",
+     "titulo": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
+     "resumen": "MEMORANDUM FOR THE SECRETARY OF COMMERCE THE SECRETARY OF LABOR THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET THE ASSISTANT TO THE PRESIDENT FOR DOMESTIC POLICY THE ASSISTANT TO THE PRESIDENT FOR ECONOMIC POLICY THE CHAIRMAN OF THE COUNCIL OF ECONOMIC ADVISERS SUBJECT: Protecting American Workers from the Corporate Offshoring of White-Collar Jobs By the […] The post Protecting American Workers from the Corporat",
+     "publicado": "2026-12-24T17:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "64bed616f4",
+   "titular_en": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-24T16:30+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932",
+     "titulo": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
+     "resumen": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
+     "publicado": "2026-12-24T16:30+00:00"
+    },
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/videos/cmd99ngq5yz0o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Where's Santa? Follow his sleigh with US military's annual tracker",
+     "resumen": "The tradition began 71 years ago when a child accidentally called a military hotline after seeing a misprinted department store ad for Santa.",
+     "publicado": "2026-12-24T18:08+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
+     "titulo": "NORAD tracks Santa on his trip around the globe",
+     "resumen": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
+     "publicado": "2026-12-24T20:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "091647c642",
+   "titular_en": "Megaspeed is facing criminal charges in Singapore",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T12:40+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
     {
      "medio": "NBC News",
      "grupo": "nbc",
@@ -58,6 +161,24 @@
      "titulo": "Megaspeed is facing criminal charges in Singapore",
      "resumen": "Prosecutors in Singapore are preparing to present criminal charges against Megaspeed International on Monday, the company at the center of the scandal involving Nvidia CEO Jensen Huang and his affair with a woman suspected of being a Chinese intelligence asset.",
      "publicado": "2026-12-24T12:40+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/24/business/singapore-megaspeed-nvidia.html",
+     "titulo": "Singapore to Bring Criminal Charges Against Megaspeed",
+     "resumen": "The data center company at the heart of a scandal involving Nvidia is also under investigation by American authorities over suspected chip smuggling.",
+     "publicado": "2026-12-24T16:45+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/megaspeed-to-face-charges-in-singapore/",
+     "titulo": "Megaspeed to face charges in Singapore",
+     "resumen": "Authorities in Singapore plan to charge former Nvidia partner Megaspeed with money laundering, according to court documents.",
+     "publicado": "2026-12-24T18:46+00:00"
     }
    ]
   },
@@ -112,8 +233,54 @@
      "tipo": "medio",
      "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
      "titulo": "Christmas storm brings snow and rain and threatens US holiday travelers",
-     "resumen": "Thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year. Continue reading...",
-     "publicado": "2026-12-24T14:32+00:00"
+     "resumen": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US woke up to a stormy Christmas Eve a day after flight delays piled up nationwide. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest travel seasons of the year. Continue reading...",
+     "publicado": "2026-12-24T16:56+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "titulo": "Cross-country storm threatens holiday travel with snow, heavy rain",
+     "resumen": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+     "publicado": "2026-12-24T19:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ec2f998110",
+   "titular_en": "Diesel falls below $5 a gallon for the first time in months",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-24T08:43+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
+     "titulo": "Diesel falls below $5 a gallon for the first time in months",
+     "resumen": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
+     "publicado": "2026-12-24T08:43+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/24/business/diesel-prices-5-dollars.html",
+     "titulo": "Diesel Prices Dip Below $5 for First Time in Months",
+     "resumen": "Warmer than usual weather and increased refinery production are suppressing the price, but it is still 33 percent higher than at the start of the Iran war.",
+     "publicado": "2026-12-24T19:15+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/diesel-prices-below-5-us-aaa-inflation/",
+     "titulo": "Diesel prices dip below $5 for the first time since July",
+     "resumen": "Diesel costs across the U.S. are easing after soaring to a record high of $6.53 a gallon in September.",
+     "publicado": "2026-12-24T20:46+00:00"
     }
    ]
   },
@@ -174,6 +341,34 @@
    ]
   },
   {
+   "id": "6d755befa1",
+   "titular_en": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-24T02:26+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/officer-shocked-70-year-woman-taser-training-fully-139158052",
+     "titulo": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
+     "resumen": "An officer who used a Taser a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency",
+     "publicado": "2026-12-24T02:26+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/oklahoma-officer-taser-woman-not-certified/",
+     "titulo": "Officer who used Taser on 70-year-old woman wasn't fully certified",
+     "resumen": "An officer who used a Taser on a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency.",
+     "publicado": "2026-12-24T18:32+00:00"
+    }
+   ]
+  },
+  {
    "id": "85f9f76a34",
    "titular_en": "SpaceX offers new details on why it restricted Starlink in Ukraine",
    "categoria": "Trump y la Casa Blanca",
@@ -213,7 +408,7 @@
   {
    "id": "feb6e7ff86",
    "titular_en": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
-   "categoria": "Noticias de los estados",
+   "categoria": "Política de EE. UU.",
    "primera_publicacion": "2026-12-24T00:26+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -235,43 +430,34 @@
      "titulo": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
      "resumen": "Russia and Ukraine have accused each other of violating a two-day Christmas ceasefire. It is the first of three 48-hour holiday pauses planned, with others set for New Year's and Orthodox Christmas.",
      "publicado": "2026-12-24T14:40+00:00"
-    },
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/video/ukraine-and-russia-both-claim-violations-to-christmas-ceasefire-275841093648",
-     "titulo": "Ukraine and Russia both claim violations to Christmas ceasefire",
-     "resumen": "A two-day Christmas ceasefire has gone into effect between the Russian and Ukrainian militaries, but both sides are already accusing the other of violating the agreement. NBC News’ Raf Sanchez reports on what Ukraine’s President Zelenskyy is saying and the likelihood of the ceasefire holding.",
-     "publicado": "2026-12-24T15:29+00:00"
     }
    ]
   },
   {
-   "id": "276917e72b",
-   "titular_en": "Snow and heavy rains are making a mess of Christmas holiday travel",
+   "id": "4ac62d3c9c",
+   "titular_en": "Texas warehouse collapses with construction team still inside, killing at least 3",
    "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T23:54+00:00",
+   "primera_publicacion": "2026-12-24T00:23+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
     {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056",
-     "titulo": "Snow and heavy rains are making a mess of Christmas holiday travel",
-     "resumen": "Blizzard conditions have hit parts of the Midwest, disrupting Christmas holiday travel",
-     "publicado": "2026-12-23T23:54+00:00"
-    },
-    {
      "medio": "CBS News",
      "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-     "titulo": "Cross-country storm threatens holiday travel with snow, heavy rain",
-     "resumen": "Forecasters are warning travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
-     "publicado": "2026-12-24T14:46+00:00"
+     "url": "https://www.cbsnews.com/video/texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3/",
+     "titulo": "Texas warehouse collapses with construction team still inside, killing at least 3",
+     "resumen": "A Texas warehouse collapsed in just seconds with a team of construction workers still inside, killing at least three people and injuring others. Lilia Luciano has the details.",
+     "publicado": "2026-12-24T00:23+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888",
+     "titulo": "3 killed, 3 injured in Texas after warehouse under construction collapses",
+     "resumen": "Authorities say a warehouse under construction in Texas has collapsed, killing three people and injuring three others",
+     "publicado": "2026-12-24T06:58+00:00"
     }
    ]
   },
@@ -310,52 +496,6 @@
      "titulo": "Congressional Bill H.R. 11270 Signed into Law",
      "resumen": "On Wednesday, December 23, 2026, the President signed into law: H.R. 11270, the “Farm, Food, and National Security Act of 2026,” which further modifies the Department of Agriculture programs and extends the smaller agriculture programs that were not included in Working Families Tax Cut Act through Fiscal Year 2031, including SNAP, farm payments, crop insurance, […] The post Congressional Bill H.R. 11270 Signed into L",
      "publicado": "2026-12-23T22:37+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5feccc1edc",
-   "titular_en": "Watch: Texas warehouse collapses with workers inside",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T22:26+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/video/watch-texas-warehouse-collapses-with-workers-inside-275812421589",
-     "titulo": "Watch: Texas warehouse collapses with workers inside",
-     "resumen": "Video captures the moment a warehouse collapsed in seconds in Laredo, Texas. Several are dead and the injured have been taken to hospital. The cause of the collapse is unknown.",
-     "publicado": "2026-12-23T22:26+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/texas-warehouse-collapses-construction-team-still-inside-killing-at-least-3/",
-     "titulo": "Texas warehouse collapses with construction team still inside, killing at least 3",
-     "resumen": "A Texas warehouse collapsed in just seconds with a team of construction workers still inside, killing at least three people and injuring others. Lilia Luciano has the details.",
-     "publicado": "2026-12-24T00:23+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html",
-     "titulo": "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas",
-     "resumen": "Three other workers were injured and taken to hospitals. They were part of a crew building a concrete warehouse outside Laredo when the walls came down, the authorities said.",
-     "publicado": "2026-12-24T01:33+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/3-killed-3-injured-texas-after-warehouse-construction-139156888",
-     "titulo": "3 killed, 3 injured in Texas after warehouse under construction collapses",
-     "resumen": "Authorities say a warehouse under construction in Texas has collapsed, killing three people and injuring three others",
-     "publicado": "2026-12-24T06:58+00:00"
     }
    ]
   },
@@ -433,15 +573,6 @@
      "publicado": "2026-12-23T22:06+00:00"
     },
     {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/23/us-china-extend-trade-truce",
-     "titulo": "US and China agree to extend trade truce for another six months",
-     "resumen": "Busan agreement, which keeps tariff rate low and eases export restrictions, now to expire in July 2027 The United States and China have agreed to extend a trade truce for another six months, the Trump administration announced on Wednesday, weeks before it had been due to expire. The Busan agreement, first struck in October 2025 following a bilateral meeting between Donald Trump and Xi Jinping in South Korea, saw Wash",
-     "publicado": "2026-12-23T22:48+00:00"
-    },
-    {
      "medio": "NPR",
      "grupo": "npr",
      "tipo": "medio",
@@ -449,15 +580,6 @@
      "titulo": "U.S. and China agree to extend their trade truce for 6 months",
      "resumen": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
      "publicado": "2026-12-24T06:33+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
-     "titulo": "U.S. and China Extend Trade Truce to July",
-     "resumen": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
-     "publicado": "2026-12-24T06:37+00:00"
     },
     {
      "medio": "ABC News",
@@ -476,6 +598,15 @@
      "titulo": "US-China trade truce extended by six months",
      "resumen": "The move comes as Trump considers tighter US chip restrictions, a move criticised by Beijing.",
      "publicado": "2026-12-24T14:25+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/23/business/economy/us-china-trade-truce-extended.html",
+     "titulo": "U.S. and China Extend Trade Truce to July",
+     "resumen": "Both countries agreed to add six months, easing fears of potential Chinese retaliation against new U.S. curbs on chips.",
+     "publicado": "2026-12-24T19:32+00:00"
     }
    ]
   },
@@ -652,34 +783,6 @@
      "titulo": "UAE investors pull stake in Trump family crypto company",
      "resumen": "UAE-affiliated investors donated their ownership interest in World Liberty Financial to an independent trust.",
      "publicado": "2026-12-23T19:49+00:00"
-    }
-   ]
-  },
-  {
-   "id": "117a36c866",
-   "titular_en": "Missing man found dead in creek near Brooklyn nightclub at site linked to earlier disappearances",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-23T17:51+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/us-news/missing-man-found-dead-creek-brooklyn-nightclub-rcna616129",
-     "titulo": "Missing man found dead in creek near Brooklyn nightclub at site linked to earlier disappearances",
-     "resumen": "A man who went missing after visiting a Brooklyn nightclub last week was found dead in a nearby creek Tuesday, police said Wednesday.",
-     "publicado": "2026-12-23T17:51+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/23/nypd-says-no-indication-pattern-after-missing-man-found-dead-creek/",
-     "titulo": "NYPD says no indication of pattern after missing man found dead in creek",
-     "resumen": "Days after disappearing during a night out in Brooklyn, 35-year-old Keith Nakanishi was found dead Tuesday in nearby Newtown Creek. It marked the fourth time since 2023 that a clubgoer was found dead in the waterway.",
-     "publicado": "2026-12-23T21:45+00:00"
     }
    ]
   },
@@ -876,6 +979,15 @@
      "titulo": "ICE fires officer who fatally shot man in Maine",
      "resumen": "ICE has fired the deportation officer who fatally shot a Colombian immigrant in Maine this summer, citing other alleged violations, two Department of Homeland Security officials tell CBS News.",
      "publicado": "2026-12-24T05:37+00:00"
+    },
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/border-report-tour/immigration/dhs-fires-ice-officer-who-shot-and-killed-man-in-maine/",
+     "titulo": "DHS fires ICE officer who shot and killed man in Maine",
+     "resumen": "The Department of Homeland Security has fired the Immigration and Customs Enforcement officer who fatally shot a Colombian man in Maine in July, according to a senior department official.",
+     "publicado": "2026-12-24T18:38+00:00"
     }
    ]
   },
@@ -941,15 +1053,6 @@
      "titulo": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
      "resumen": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.",
      "publicado": "2026-12-22T23:13+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/jarrod-agen-appointed-white-house-communications-director/story?id=139129096",
-     "titulo": "Jarrod Agen appointed White House communications director",
-     "resumen": "Agen is the executive director of Trump’s National Energy Dominance Council.",
-     "publicado": "2026-12-23T07:58+00:00"
     },
     {
      "medio": "The Washington Post",
@@ -1098,34 +1201,6 @@
      "titulo": "Groups raise concerns about Trump's plan to sell Red Cross building to his foundation",
      "resumen": "The General Services Administration has agreed to sell the Washington, D.C., Red Cross headquarters complex to the Trump Library Foundation, raising a number of potentially thorny legal questions.",
      "publicado": "2026-12-23T11:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "faf07277d5",
-   "titular_en": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T15:54+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/22/business/ai-chips-export-us-china-eu-japan.html",
-     "titulo": "U.S. Restrictions on A.I. Chips Draws Backlash From China, Europe and Japan",
-     "resumen": "Legislation awaiting President Trump’s approval would make it harder for countries to buy advanced American technology.",
-     "publicado": "2026-12-22T15:54+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/national-security/2026/12/22/china-europe-japan-hit-back-us-over-broad-chip-restrictions/",
-     "titulo": "China, Europe, Japan hit back at U.S. over broad chip restrictions",
-     "resumen": "The legislation, approved unanimously, would require U.S. allies to align their export controls with Washington’s.",
-     "publicado": "2026-12-22T18:02+00:00"
     }
    ]
   },
@@ -1348,7 +1423,7 @@
      "grupo": "calmatters",
      "tipo": "medio",
      "url": "https://calmatters.org/environment/2026/12/kelp-forest-san-diego-die-off/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "Kelp forests off San Diego coast perish in seas warmed by El Niño: “It’s as if you clear cut a rainforest.”",
+     "titulo": "Kelp forests off San Diego coast perish in seas warmed by El Niño: ‘It’s as if you clear cut a rainforest’",
      "resumen": "Kelp forests have died off, along with sea urchins, seastars and abalone, in a “generational disaster” for marine life off the San Diego coast.",
      "publicado": "2026-12-24T13:00+00:00"
     }
@@ -1793,34 +1868,6 @@
      "titulo": "Senators Ban Sexual Relationships With Their Employees",
      "resumen": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
      "publicado": "2026-12-20T17:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0cadfebf17",
-   "titular_en": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-20T04:47+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
-     "titulo": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-     "resumen": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the Pentagon said.",
-     "publicado": "2026-12-20T04:47+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-139138444",
-     "titulo": "US military kills 2 in strike on alleged drug boat in Caribbean",
-     "resumen": "The U.S. military says it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America",
-     "publicado": "2026-12-23T09:27+00:00"
     }
    ]
   },
@@ -2378,6 +2425,25 @@
      "titulo": "Texas farmers and ranchers relieved after Congress passes new farm bill",
      "resumen": "Key issues the bill addresses include how SNAP benefits are funded and increased financial security for farmers.",
      "publicado": "2026-12-18T20:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d3028e0bf",
+   "titular_en": "Presidential Message on Wright Brothers Day",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-17T17:00+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "Casa Blanca",
+     "grupo": "casa",
+     "tipo": "oficial",
+     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/presidential-message-on-wright-brothers-day-cae2/",
+     "titulo": "Presidential Message on Wright Brothers Day",
+     "resumen": "On December 17, 1903, on the sands near Kitty Hawk, North Carolina, the Wright brothers achieved what generations had once considered impossible—the first powered, controlled flight of an airplane. This Wright Brothers Day, we honor the legacies of Orville and Wilbur Wright, two great American pioneers, whose courage, ingenuity, and relentless determination forever changed the […] The post Presidential Message on Wri",
+     "publicado": "2026-12-17T17:00+00:00"
     }
    ]
   },
@@ -2985,6 +3051,34 @@
      "titulo": "Defend Our Nation, Protect our Troops, and Secure Our Homeland: The Time to Reauthorize FISA Section 702 Is Now",
      "resumen": "FISA Section 702 is a vital national security tool that has helped thwart terrorist plots, dismantle fentanyl trafficking, and protect American troops overseas. It has unequivocally saved thousands of lives and remains an indispensable tool to identify and disrupt threats before they reach our homeland or put our troops in harm’s way. Congress cannot allow this critical authority to […] The post Defend Our Nation, Pr",
      "publicado": "2026-12-15T23:17+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b1aec12d2e",
+   "titular_en": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-15T20:13+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/15/business/united-healthcare-medicare-billing-lawsuit.html",
+     "titulo": "Judge Dismisses Medicare Fraud Lawsuit Against UnitedHealth",
+     "resumen": "The giant insurance company had been accused of overbilling the U.S. government by billions of dollars for payments to its private Medicare Advantage plans.",
+     "publicado": "2026-12-15T20:13+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/judge-throws-lawsuit-challenging-donald-trumps-planned-presidential-139170429",
+     "titulo": "Judge tosses lawsuit challenging Trump’s planned presidential library tower in Miami",
+     "resumen": "A federal judge has turned away the latest attempt to block Donald Trump’s future presidential library in Miami, ruling that a group of local residents doesn’t have standing to sue over the planned 47-story monument to the Republican’s legacy",
+     "publicado": "2026-12-24T17:50+00:00"
     }
    ]
   },
@@ -8403,29 +8497,67 @@
    ]
   },
   {
-   "id": "716f07b29a",
-   "titular_en": "Gas Prices Plunge Ahead of Thanksgiving — Just as President Trump Predicted",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-11-24T17:18+00:00",
-   "nivel": "oficial",
-   "verificada": true,
+   "id": "ca9990da45",
+   "titular_en": "NYC-area airports experiencing massive delays due to Christmas Eve storm winds",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T21:20+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
    "fuentes": [
     {
-     "medio": "Casa Blanca",
-     "grupo": "casa",
-     "tipo": "oficial",
-     "url": "https://www.whitehouse.gov/releases/2026/11/gas-prices-plunge-ahead-of-thanksgiving-just-as-president-trump-predicted/",
-     "titulo": "Gas Prices Plunge Ahead of Thanksgiving — Just as President Trump Predicted",
-     "resumen": "Just as President Donald J. Trump predicted, gas prices are tumbling down — and American families are feeling the relief just in time for Thanksgiving. From coast to coast, prices at the pump are falling fast, with the national average falling to its lowest price in eight months after the biggest three-week dive since 2008. […] The post Gas Prices Plunge Ahead of Thanksgiving — Just as President Trump Predicted appea",
-     "publicado": "2026-11-24T17:18+00:00"
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+     "titulo": "NYC-area airports experiencing massive delays due to Christmas Eve storm winds",
+     "resumen": "A powerful storm system is bringing heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+     "publicado": "2026-12-24T21:20+00:00"
     }
    ]
   },
   {
-   "id": "7fe471690d",
-   "titular_en": "Urgent Christmas Eve spacewalk begins space station repair",
+   "id": "9e27e922fa",
+   "titular_en": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M; alleges she ignored warning signs",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-24T21:09+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/family-girl-wounded-oregon-school-shooting-sues-suspects-mother-rcna616341",
+     "titulo": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M; alleges she ignored warning signs",
+     "resumen": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the 12-gauge shotgun used to kill three students and a teacher.",
+     "publicado": "2026-12-24T21:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2aa2b8022b",
+   "titular_en": "Wildlife officials were left in the dark when Trump upended an endangered species law",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T21:08+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/us-wildlife-officials-left-dark-trump-upended-endangered-139173612",
+     "titulo": "Wildlife officials were left in the dark when Trump upended an endangered species law",
+     "resumen": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
+     "publicado": "2026-12-24T21:08+00:00"
+    }
+   ]
+  },
+  {
+   "id": "486bd8dfcb",
+   "titular_en": "In Nazareth, Christmas and a new Israeli government bring some hope",
    "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T16:23+00:00",
+   "primera_publicacion": "2026-12-24T21:03+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
@@ -8433,10 +8565,675 @@
      "medio": "CBS News",
      "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/spacewalk-christmas-eve-space-station-repair/",
-     "titulo": "Urgent Christmas Eve spacewalk begins space station repair",
-     "resumen": "The work to replace a failed ammonia coolant pump on the International Space Station will take two or possibly three spacewalks to complete.",
-     "publicado": "2026-12-24T16:23+00:00"
+     "url": "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
+     "titulo": "In Nazareth, Christmas and a new Israeli government bring some hope",
+     "resumen": "Nazareth, where Jesus is believed to have grown up, hosts a traditional Christmas market where the local Arab Christian community, along with their Muslim and Jewish neighbors, gathers with their families to enjoy the holiday spirit.",
+     "publicado": "2026-12-24T21:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d11ad8e9cf",
+   "titular_en": "Tourist who hurled rock at endangered monk seal pleads guilty to federal charges",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T21:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/tourist-hurled-rock-endangered-monk-seal-pleads-guilty/story?id=139172580",
+     "titulo": "Tourist who hurled rock at endangered monk seal pleads guilty to federal charges",
+     "resumen": "A Washington man caught on camera in May hurling a large rock at the head of an endangered Hawaiian monk seal in Maui has pleaded guilty to federal charges.",
+     "publicado": "2026-12-24T21:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d947ba9601",
+   "titular_en": "Police officer shot responding to an emergency at a home in Davidson, North Carolina",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-24T21:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/police-officer-shot-responding-emergency-home-davidson-north-139173380",
+     "titulo": "Police officer shot responding to an emergency at a home in Davidson, North Carolina",
+     "resumen": "Authorities say a police officer responding to a report of shots fired at a home in Davidson, North Carolina, was shot but is doing well after being taken to a hospital",
+     "publicado": "2026-12-24T21:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ea616a69a1",
+   "titular_en": "Having trouble cutting spending? Do this math before you buy.",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-24T21:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2026/12/24/having-trouble-cutting-spending-do-this-math-before-you-buy/",
+     "titulo": "Having trouble cutting spending? Do this math before you buy.",
+     "resumen": "This easy technique can keep you from spending more than you probably should.",
+     "publicado": "2026-12-24T21:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7c0f4dc7ec",
+   "titular_en": "Cuban U.N. ambassador on potential U.S. operation: \"Cuba is ready\"",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T20:47+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/cuban-un-ambassador-on-potential-us-operation-in-cuba/",
+     "titulo": "Cuban U.N. ambassador on potential U.S. operation: \"Cuba is ready\"",
+     "resumen": "Cuba's ambassador to the U.N., Ernesto Soberón Guzmán, speaks with CBS News' Matt Gutman about the increasing U.S. military activity around his nation and a potential U.S. operation on Cuban soil.",
+     "publicado": "2026-12-24T20:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9f85e4f1f0",
+   "titular_en": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-24T20:41+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/judge-rules-man-arrested-ice-seattle-tacoma-airport-139173139",
+     "titulo": "Judge rules man arrested by ICE at Seattle-Tacoma airport had rights violated when detained",
+     "resumen": "A federal judge has ruled that immigration agents who arrested a man and his daughter at the Seattle-Tacoma International Airport last month violated his rights by detaining him without a hearing",
+     "publicado": "2026-12-24T20:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8fc5aff69f",
+   "titular_en": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-24T20:41+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "ap",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/us-military-support-immigration-enforcement-planes-national-guard-139173124",
+     "titulo": "US military will support immigration enforcement with planes and National Guard troops, memos say",
+     "resumen": "Documents obtained by The Associated Press show that the U.S. military has agreed this week to provide planes to support the Trump administration’s deportation efforts",
+     "publicado": "2026-12-24T20:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e47277763b",
+   "titular_en": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T20:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-ai-chips-exports-bill.html",
+     "titulo": "Trump Says He Plans to Sign AI Chip Exports Control Bill",
+     "resumen": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told NBC News on Thursday that it could “cause lots of problems” but that he would sign it.",
+     "publicado": "2026-12-24T20:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ef95853291",
+   "titular_en": "NORAD tracking Santa's flight for 71st straight year",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T20:23+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/norad-tracking-santas-flight-for-71st-straight-year/",
+     "titulo": "NORAD tracking Santa's flight for 71st straight year",
+     "resumen": "NORAD's Christmas Eve Santa tracker is back online for its 71st consecutive year. Lt. Col. Drew Hummel joined CBS News to discuss the tracker and how it works.",
+     "publicado": "2026-12-24T20:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2d89b9abbb",
+   "titular_en": "‘#NotDeadYet’: Ben Sasse responds to Trump’s graveyard post",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T20:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/24/notdeadyet-ben-sasse-responds-trumps-graveyard-post/",
+     "titulo": "‘#NotDeadYet’: Ben Sasse responds to Trump’s graveyard post",
+     "resumen": "The former Republican senator from Nebraska said he was “sorry to disappoint.”",
+     "publicado": "2026-12-24T20:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c43f26b147",
+   "titular_en": "Legal groups sue over new immigration court deadlines they say are putting lives at risk",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-24T19:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Texas Tribune",
+     "grupo": "texastribune",
+     "tipo": "medio",
+     "url": "https://feeds.texastribune.org/link/16799/17576587/immigration-court-timeline-doj-lawsuit-texas-deadlines",
+     "titulo": "Legal groups sue over new immigration court deadlines they say are putting lives at risk",
+     "resumen": "The 10-day deadlines are making it “almost impossible” for immigration attorneys to prepare a full defense for their clients, according to the groups behind the suit.",
+     "publicado": "2026-12-24T19:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "28dd55839f",
+   "titular_en": "Astronauts conduct urgent spacewalks to repair cooling system on International Space Station",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T19:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/astronauts-conduct-urgent-spacewalks-to-repair-cooling-system-on-international-space-station/",
+     "titulo": "Astronauts conduct urgent spacewalks to repair cooling system on International Space Station",
+     "resumen": "Two astronauts floated outside the International Space Station Thursday for an urgent Christmas Eve spacewalk to replace a failed coolant pump. CBS News' Jason Allen has more.",
+     "publicado": "2026-12-24T19:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4f5b1bf321",
+   "titular_en": "Bethlehem celebrates Christmas with hopes of brighter post-war future",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T19:50+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/bethlehem-celebrates-christmas-with-hopes-of-brighter-post-war-future/",
+     "titulo": "Bethlehem celebrates Christmas with hopes of brighter post-war future",
+     "resumen": "Thousands have gathered in Bethlehem for Christmas Eve celebrations. CBS News senior reporter Dov Lieber has more.",
+     "publicado": "2026-12-24T19:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4f23e5cb54",
+   "titular_en": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T19:39+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
+     "titulo": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+     "resumen": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
+     "publicado": "2026-12-24T19:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c693795ce3",
+   "titular_en": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T19:36+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html",
+     "titulo": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
+     "resumen": "He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.",
+     "publicado": "2026-12-24T19:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c0c10bd989",
+   "titular_en": "Pope Leo to deliver Christmas Midnight Mass at Vatican",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T19:34+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/pope-leo-to-deliver-christmas-midnight-mass-at-vatican/",
+     "titulo": "Pope Leo to deliver Christmas Midnight Mass at Vatican",
+     "resumen": "Preparations are underway at the Vatican where Pope Leo is set to preside over Christmas Midnight Mass. CBS News papal contributor Candida Moss has more.",
+     "publicado": "2026-12-24T19:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "96578fe10c",
+   "titular_en": "Democratic senators demand records on Red Cross headquarters sale",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-24T19:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/24/democratic-senators-demand-records-red-cross-headquarters-sale/",
+     "titulo": "Democratic senators demand records on Red Cross headquarters sale",
+     "resumen": "Sens. Richard Blumenthal (D-Connecticut) and Adam Schiff (D-California) questioned the “sudden, secretive, and unprecedented nature” of the transaction.",
+     "publicado": "2026-12-24T19:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bbba9be21a",
+   "titular_en": "Investors feel holiday cheer, but how long will the good times last?",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T19:20+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/2027-stock-market-forecast-ai-risks/",
+     "titulo": "Investors feel holiday cheer, but how long will the good times last?",
+     "resumen": "Stocks are gaining ground heading into 2027 after months of turbulence. Yet a range of risks could dampen investor sentiment next year, according to Wall Street analysts.",
+     "publicado": "2026-12-24T19:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0906188ab5",
+   "titular_en": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T19:16+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cm5yyxqy7nrwo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Canadian banks seek to ease cash shortage concerns after cyber-attack warning",
+     "resumen": "Some Canadians have reported problems withdrawing cash after Ottawa advised residents to keep some on hand in case a cyber-attack or digital outage disrupted online banking.",
+     "publicado": "2026-12-24T19:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bd16170de4",
+   "titular_en": "The Supreme Court’s Mixed Record on Respecting Precedent",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-24T19:13+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/the-docket-precedents.html",
+     "titulo": "The Supreme Court’s Mixed Record on Respecting Precedent",
+     "resumen": "The current court overturns relatively few rulings. When it does, though, it veers right.",
+     "publicado": "2026-12-24T19:13+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c60e22c320",
+   "titular_en": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-24T18:55+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/technology/2026/dec/24/openai-sam-altman-ai",
+     "titulo": "‘This is an urgent moment’: OpenAI chief Sam Altman calls for greater AI oversight",
+     "resumen": "Altman says US would benefit from ‘clear direction from the federal government’ as AI development intensifies OpenAI CEO Sam Altman continues to call for more comprehensive federal oversight of the artificial intelligence industry, writing in a social media post that the technology can now outperform humans in some key areas. His latest appeal for stronger government oversight comes at a fraught moment for the indust",
+     "publicado": "2026-12-24T18:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b6b73b6c7c",
+   "titular_en": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-24T18:49+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+     "titulo": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+     "resumen": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
+     "publicado": "2026-12-24T18:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9bc8c4cc46",
+   "titular_en": "Trump tells NBC News he won't veto chip export controls bill",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T18:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/now/video/trump-tells-nbc-news-he-won-t-veto-chip-export-controls-bill-275849797917",
+     "titulo": "Trump tells NBC News he won't veto chip export controls bill",
+     "resumen": "President Donald Trump told NBC News that, despite his misgivings, he will sign sweeping new export controls into law that Congress unanimously passed this week.",
+     "publicado": "2026-12-24T18:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "95e39dfe3d",
+   "titular_en": "Woman charged after powder attacks on pregnant Netflix star, subway rider",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-24T18:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/woman-charged-powder-attacks-pregnant-netflix-star-subway-rider-rcna616309",
+     "titulo": "Woman charged after powder attacks on pregnant Netflix star, subway rider",
+     "resumen": "A woman has been arrested after allegedly assaulting two women with a powder, including a pregnant reality TV star, in separate incidents in New York City just days before Christmas.",
+     "publicado": "2026-12-24T18:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7d4c30fa87",
+   "titular_en": "Wicked winter weather freezes some holiday plans",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T18:38+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/wicked-winter-weather-freezes-some-holiday-plans/",
+     "titulo": "Wicked winter weather freezes some holiday plans",
+     "resumen": "Many Americans are bracing for travel difficulties this Christmas Eve amid a widespread storm system. CBS News' Lilia Luciano reports, plus meteorologist Tony Sadiku has the forecast.",
+     "publicado": "2026-12-24T18:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6d871a5899",
+   "titular_en": "Experts are begging you to stop lifting weights in running sneakers — try these options instead",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T18:22+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/select/shopping/best-training-shoes-rcna616299",
+     "titulo": "Experts are begging you to stop lifting weights in running sneakers — try these options instead",
+     "resumen": "Don’t wear your running sneakers to lift weights. Experts share why training shoes are best for strength training, HIIT and more, plus shop tester-approved options.",
+     "publicado": "2026-12-24T18:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "480ded69de",
+   "titular_en": "$100 Million Lawsuit Filed Against Mother of Bend School Shooter",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T18:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/24/us/bend-school-shooting-100-million-lawsuit-mother.html",
+     "titulo": "$100 Million Lawsuit Filed Against Mother of Bend School Shooter",
+     "resumen": "The suit is the first of what are likely to be several by surviving families, some of which are expected to target gun manufacturers and social media platforms.",
+     "publicado": "2026-12-24T18:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6cdc0ed9bb",
+   "titular_en": "WATCH: Victory Challenge raises $7.6 million for pediatric cancer research",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-24T17:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139167404/",
+     "titulo": "WATCH: Victory Challenge raises $7.6 million for pediatric cancer research",
+     "resumen": "The Arthur M. Blank Family Foundation donates $600,000 to ESPN as the friendly fundraising competition with \"GMA\" continues.",
+     "publicado": "2026-12-24T17:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "affe0f44d1",
+   "titular_en": "WATCH: National Geographic reveals top travel destinations for 2027",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T17:46+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139167266/",
+     "titulo": "WATCH: National Geographic reveals top travel destinations for 2027",
+     "resumen": "ABC News' Sam Champion highlights picks from National Geographic's annual \"Best of the World\" list, featuring scenic nature escapes to vibrant cities.",
+     "publicado": "2026-12-24T17:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a64bb18deb",
+   "titular_en": "Price Increases Kept Pressure on U.S. Consumers in November",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-24T17:34+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
+     "titulo": "Price Increases Kept Pressure on U.S. Consumers in November",
+     "resumen": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
+     "publicado": "2026-12-24T17:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "65153e5329",
+   "titular_en": "WATCH: NORAD gearing up to track Santa",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T17:26+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139165895/",
+     "titulo": "WATCH: NORAD gearing up to track Santa",
+     "resumen": "Gen. Gregory Guillot from the North American Aerospace Defense Command discusses how his team is getting prepared to track Santa's journey around the world.",
+     "publicado": "2026-12-24T17:26+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5fa3e0b58d",
+   "titular_en": "Storm disrupts holiday travel, canceling hundreds of flights and delaying thousands",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T17:23+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2026/12/24/storm-disrupts-holiday-travel-canceling-hundreds-flights-delaying-thousands/",
+     "titulo": "Storm disrupts holiday travel, canceling hundreds of flights and delaying thousands",
+     "resumen": "The severe weather system brought torrential rain and wind to the East Coast.",
+     "publicado": "2026-12-24T17:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "46ed043bbe",
+   "titular_en": "How Medicaid cuts are impacting disabled Americans and straining state budgets",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T17:10+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/video/how-medicaid-cuts-are-impacting-disabled-americans-and-straining-state-budgets-275847749667",
+     "titulo": "How Medicaid cuts are impacting disabled Americans and straining state budgets",
+     "resumen": "Democratic lawmakers are pledging to reverse major budget cuts made under the Trump administration as they prepare to take control of Congress in the new year. As part of the \"Disabled and Denied\" series, NBC News' Mike Hixenbaugh details how major Medicaid cuts are impacting disabled Americans and their caregivers.",
+     "publicado": "2026-12-24T17:10+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b860e2d42f",
+   "titular_en": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T16:49+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
+     "titulo": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
+     "resumen": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for his presidential library foundation has been branded “patently illegal” by watchdogs – and brought his son Eric Trump into focus. The proposed $25m sale of the Washington buildings, ",
+     "publicado": "2026-12-24T16:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca3a7513d2",
+   "titular_en": "50+ eye patches later, these are the ones we think are the very best",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T16:46+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/select/shopping/best-under-eye-patches-rcna616301",
+     "titulo": "50+ eye patches later, these are the ones we think are the very best",
+     "resumen": "The best under-eye patches for dark circles, fine lines, dryness and more — shop editor-approved options from Topicals, Grace & Stella, Medicube and more.",
+     "publicado": "2026-12-24T16:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d915091996",
+   "titular_en": "Sale of Meta smart glasses banned in Netherlands",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-24T16:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Sale of Meta smart glasses banned in Netherlands",
+     "resumen": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
+     "publicado": "2026-12-24T16:40+00:00"
     }
    ]
   },
@@ -8499,7 +9296,7 @@
   },
   {
    "id": "e7544d92d7",
-   "titular_en": "Utah woman, headed home for Christmas, fatally shot by police in Oregon parking lot",
+   "titular_en": "Utah woman, headed home for Christmas, fatally shot by police in an Oregon store parking lot",
    "categoria": "Historias de migrantes",
    "primera_publicacion": "2026-12-24T15:39+00:00",
    "nivel": "1_fuente",
@@ -8510,8 +9307,8 @@
      "grupo": "nbc",
      "tipo": "medio",
      "url": "https://www.nbcnews.com/news/us-news/utah-woman-headed-home-christmas-fatally-shot-police-rcna616293",
-     "titulo": "Utah woman, headed home for Christmas, fatally shot by police in Oregon parking lot",
-     "resumen": "A woman heading home to spend Christmas with her family in Utah was shot and killed by police in the parking lot of a general store in rural southeastern Oregon, authorities said Wednesday.",
+     "titulo": "Utah woman, headed home for Christmas, fatally shot by police in an Oregon store parking lot",
+     "resumen": "A 26-year-old woman heading home to spend Christmas with her family in Utah was shot and killed by police in the parking lot of a general store in rural southeastern Oregon, authorities said Wednesday.",
      "publicado": "2026-12-24T15:39+00:00"
     }
    ]
@@ -8555,25 +9352,6 @@
    ]
   },
   {
-   "id": "6cdc0ed9bb",
-   "titular_en": "WATCH: Victory Challenge raises $7.6 million for pediatric cancer research",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-24T15:29+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139167404/",
-     "titulo": "WATCH: Victory Challenge raises $7.6 million for pediatric cancer research",
-     "resumen": "The Arthur M. Blank Family Foundation donates $600,000 to ESPN as the friendly fundraising competition with \"GMA\" continues.",
-     "publicado": "2026-12-24T15:29+00:00"
-    }
-   ]
-  },
-  {
    "id": "acb23f855a",
    "titular_en": "Tobacco giant Imperial Brands set to leave UK stock market in £30bn takeover",
    "categoria": "Economía, ayudas e impuestos",
@@ -8593,25 +9371,6 @@
    ]
   },
   {
-   "id": "affe0f44d1",
-   "titular_en": "WATCH: National Geographic reveals top travel destinations for 2027",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T15:26+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139167266/",
-     "titulo": "WATCH: National Geographic reveals top travel destinations for 2027",
-     "resumen": "ABC News' Sam Champion highlights picks from National Geographic's annual \"Best of the World\" list, featuring scenic nature escapes to vibrant cities.",
-     "publicado": "2026-12-24T15:26+00:00"
-    }
-   ]
-  },
-  {
    "id": "94c3672738",
    "titular_en": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
    "categoria": "ICE y deportaciones",
@@ -8627,25 +9386,6 @@
      "titulo": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
      "resumen": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
      "publicado": "2026-12-24T15:25+00:00"
-    }
-   ]
-  },
-  {
-   "id": "65153e5329",
-   "titular_en": "WATCH: NORAD gearing up to track Santa",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T15:17+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139165895/",
-     "titulo": "WATCH: NORAD gearing up to track Santa",
-     "resumen": "Gen. Gregory Guillot from the North American Aerospace Defense Command discusses how his team is getting prepared to track Santa's journey around the world.",
-     "publicado": "2026-12-24T15:17+00:00"
     }
    ]
   },
@@ -8783,25 +9523,6 @@
    ]
   },
   {
-   "id": "d76b77f0a9",
-   "titular_en": "This 55-inch Hisense smart TV is under $200",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T14:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/select/shopping/hisense-4k-smart-tv-deal-of-the-day-2026-rcna616291",
-     "titulo": "This 55-inch Hisense smart TV is under $200",
-     "resumen": "This 55-inch Hisense 4K smart Roku TV is 50% off at Best Buy, bringing the price to under $200. It’s great for streaming movies, shows and sports, plus it has a designated mode for gaming.",
-     "publicado": "2026-12-24T14:30+00:00"
-    }
-   ]
-  },
-  {
    "id": "6524d5361d",
    "titular_en": "Italian authorities say U.S. farm bill allows food identity theft",
    "categoria": "Política de EE. UU.",
@@ -8874,25 +9595,6 @@
      "titulo": "Ukraine, Russia both allege Christmas ceasefire violations as truce begins",
      "resumen": "Both Ukraine and Russia alleged ceasefire violations during the first of three 48-hour holiday truces on Thursday, with the agreement broadly appearing to be holding.",
      "publicado": "2026-12-24T14:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5ca1dddab6",
-   "titular_en": "NORAD tracks Santa on his trip around the globe",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T13:58+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
-     "titulo": "NORAD tracks Santa on his trip around the globe",
-     "resumen": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-     "publicado": "2026-12-24T13:58+00:00"
     }
    ]
   },
@@ -8975,7 +9677,7 @@
   {
    "id": "b50843756c",
    "titular_en": "Thoughtful Ways to Give Back This Holiday Season",
-   "categoria": "Economía, ayudas e impuestos",
+   "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-24T13:16+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -9024,8 +9726,46 @@
      "tipo": "medio",
      "url": "https://www.theguardian.com/business/2026/dec/24/santa-rally-ftse-100-stock-markets",
      "titulo": "What is a Santa rally and why does it happen?",
-     "resumen": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve Business live – latest updates A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last trading day before Christmas. The FTSE 100 share index – which tracks the biggest listed companies in the UK – rose by more than 0.3% on Thursday to a two-week closing high and towards its record high of 11,",
+     "resumen": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last trading day before Christmas. The FTSE 100 share index – which tracks the biggest listed companies in the UK – rose by more than 0.3% on Thursday to a two-week closing high and towards its record high of 11,025 points set earlier this mon",
      "publicado": "2026-12-24T13:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b4a788d0c9",
+   "titular_en": "‘The Holiday’ Fans Still Flock to UK Town Where Movie Was Set",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T13:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.today.com/video/-the-holiday-fans-still-flock-to-uk-town-where-movie-was-set-275834437885",
+     "titulo": "‘The Holiday’ Fans Still Flock to UK Town Where Movie Was Set",
+     "resumen": "Twenty years after “The Holiday” was released, the English village of Shere always remains busy around Christmas time as fans flock to where the beloved rom-com was set. NBC’s Daniele Hamamdjian reports for TODAY on the quaint community that has become a hot holiday destination.",
+     "publicado": "2026-12-24T13:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "179410e30d",
+   "titular_en": "Deadly holiday storm hits East Coast after pummeling Midwest",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T13:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.today.com/video/deadly-holiday-storm-hits-east-coast-after-pummeling-midwest-275834437892",
+     "titulo": "Deadly holiday storm hits East Coast after pummeling Midwest",
+     "resumen": "A powerful storm system brought a wild mix of winter weather from intense snowstorms in Minneapolis to tornadoes in Texas. That system is now taking aim at a massive chunk of the East Coast. NBC’s Sam Brock reports for TODAY.",
+     "publicado": "2026-12-24T13:06+00:00"
     }
    ]
   },
@@ -9178,25 +9918,6 @@
      "titulo": "Day of service, public concert part of Hinojosa inauguration festivities",
      "resumen": "The incoming Texas governor is promising “a celebration as big as Texas.”",
      "publicado": "2026-12-24T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d915091996",
-   "titular_en": "Sale of Meta smart glasses banned in Netherlands",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-24T12:32+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cqdrrd642v36o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Sale of Meta smart glasses banned in Netherlands",
-     "resumen": "Meta said it would appeal, saying the decision was based on \"an incorrect assessment\" of its products and privacy protections.",
-     "publicado": "2026-12-24T12:32+00:00"
     }
    ]
   },
@@ -9391,8 +10112,27 @@
    ]
   },
   {
+   "id": "72147ca16f",
+   "titular_en": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
+     "titulo": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
+     "resumen": "\"In a world that no longer offers much certainty, Catholicism stands for something, positioning itself as our country at its best: diverse,\" writes Times columnist Gustavo Arellano. \"Caretakers of a legacy. Champion of outcasts.\"",
+     "publicado": "2026-12-24T11:00+00:00"
+    }
+   ]
+  },
+  {
    "id": "ee92753d5b",
-   "titular_en": "Veterinarian says Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
+   "titular_en": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
    "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-24T11:00+00:00",
    "nivel": "1_fuente",
@@ -9403,7 +10143,7 @@
      "grupo": "latimes",
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million",
-     "titulo": "Veterinarian says Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
+     "titulo": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
      "resumen": "K-9 Labrador Spike died in 2020 after being left in a hot patrol cruiser for hours with the windows rolled up, Yolanda Cassidy said in her defamation lawsuit filed in 2023.",
      "publicado": "2026-12-24T11:00+00:00"
     }
@@ -9423,26 +10163,7 @@
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-24/one-hiker-dies-as-he-friend-plummet-200-feet-on-socal-mountain",
      "titulo": "Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed",
-     "resumen": "In an advisory this week, the San Bernardino County Sheriff's Department said it recently conducted six emergency operations on or near Mt. San Gorgonio.",
-     "publicado": "2026-12-24T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "72147ca16f",
-   "titular_en": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-24/catholic-converts-rise",
-     "titulo": "Arellano: 'A legitimate revival.' Why so many young Southern Californians are converting to Catholicism",
-     "resumen": "\"In a world that no longer offers much certainty, Catholicism stands for something, positioning itself as our country at its best: diverse,\" writes Times columnist Gustavo Arellano. \"Caretakers of a legacy. Champion of outcasts.\"",
+     "resumen": "In an advisory this week, the San Bernardino County Sheriff's Department said it had recently conducted six emergency operations on or near Mt. San Gorgonio.",
      "publicado": "2026-12-24T11:00+00:00"
     }
    ]
@@ -9519,25 +10240,6 @@
      "url": "https://www.theguardian.com/commentisfree/2026/dec/24/baby-jesus-christmas-nativity",
      "titulo": "A mystery in my apartment building offered a twist on the Christmas story | Yahia Lababidi",
      "resumen": "When the baby Jesus went missing from our nativity scene, the ensuing explanations inspired some spiritual reflection A Christmas past, a rather curious crime was committed in the lobby of our apartment building in Florida: the theft of the infant Jesus. Whoever had made off with the little fellow had also helped themselves to a couple of Wise Men and some of the animals assembled to greet him. In a photograph of the",
-     "publicado": "2026-12-24T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b860e2d42f",
-   "titular_en": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-24T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
-     "titulo": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-     "resumen": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for his presidential library foundation has been branded “patently illegal” by watchdogs – and brought his son Eric Trump into focus. The proposed $25m sale of the Washington buildings, ",
      "publicado": "2026-12-24T11:00+00:00"
     }
    ]
@@ -9733,25 +10435,6 @@
    ]
   },
   {
-   "id": "31f5149c1b",
-   "titular_en": "College Republicans at Missouri boost focus on Christian nationalism",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-24T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/",
-     "titulo": "College Republicans at Missouri boost focus on Christian nationalism",
-     "resumen": "The changes by the University of Missouri chapter became a lightning rod in a broader debate about elections and who should feel welcome in the United States and in the GOP.",
-     "publicado": "2026-12-24T10:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "8de0ba3b37",
    "titular_en": "Experts raise alarm after FDA permits trial to treat cancer with bleach",
    "categoria": "Noticias de los estados",
@@ -9766,6 +10449,25 @@
      "url": "https://www.washingtonpost.com/health/2026/12/24/experts-raise-alarm-after-fda-permits-trial-treat-cancer-with-bleach/",
      "titulo": "Experts raise alarm after FDA permits trial to treat cancer with bleach",
      "resumen": "Beijing-based inventor Xuewu Liu applied in October for permission to administer chlorine dioxide as an investigational drug. He was authorized to do so in November.",
+     "publicado": "2026-12-24T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "31f5149c1b",
+   "titular_en": "GOP student group prompts firestorm by changing rules to promote Christian nationalism",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-24T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/education/2026/12/24/college-republicans-mizzou-boost-focus-christian-nationalism/",
+     "titulo": "GOP student group prompts firestorm by changing rules to promote Christian nationalism",
+     "resumen": "The changes by the University of Missouri chapter of College Republicans became a lightning rod in a broader debate about elections and who should feel welcome in the United States and in the GOP.",
      "publicado": "2026-12-24T10:00+00:00"
     }
    ]
@@ -9961,44 +10663,6 @@
    ]
   },
   {
-   "id": "1118ad55f0",
-   "titular_en": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T09:47+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6064016/a-deaf-santa-helps-deaf-children-feel-like-part-of-their-families-christmas-traditions",
-     "titulo": "A Deaf Santa helps Deaf children feel like part of their families' Christmas traditions",
-     "resumen": "Children who are deaf or hard of hearing are unlikely to go to a mall or any other place to meet Santa. But there are deaf professional Santas who make sure they get a dose of Christmas magic.",
-     "publicado": "2026-12-24T09:47+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ec2f998110",
-   "titular_en": "Diesel falls below $5 a gallon for the first time in months",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-24T08:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/24/nx-s1-6082839/diesel-price-below-5-dollars",
-     "titulo": "Diesel falls below $5 a gallon for the first time in months",
-     "resumen": "The price of diesel hit an all-time high in September, driven up by the wars in Iran and Ukraine. What's bringing the price down now?",
-     "publicado": "2026-12-24T08:43+00:00"
-    }
-   ]
-  },
-  {
    "id": "5371601402",
    "titular_en": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
    "categoria": "Economía, ayudas e impuestos",
@@ -10014,25 +10678,6 @@
      "titulo": "Western oil firms’ profits likely to top $200bn this year amid Iran war",
      "resumen": "Eight big companies expected to make more than double last year’s total after huge rises in oil and gas prices Western oil companies are expected to amass profits of more than $200bn (£155bn) this year as a result of soaring prices triggered by Donald Trump’s war on Iran. Eight listed oil companies – including Shell and the US giant ExxonMobil – are likely to report profits of $218bn for 2026, more than double the $1",
      "publicado": "2026-12-24T07:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5c595fb383",
-   "titular_en": "Prosecutors in Lindsay Clancy trial want to ban livestreaming, limit pink clothing",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-24T04:44+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/prosecutors-lindsay-clancy-trial-ban-livestreaming-limit-pink/story?id=139160817",
-     "titulo": "Prosecutors in Lindsay Clancy trial want to ban livestreaming, limit pink clothing",
-     "resumen": "They made the request in a series of newly filed motions regarding the logistics of the high-profile trial, including increasing security outside the court.",
-     "publicado": "2026-12-24T04:44+00:00"
     }
    ]
   },
@@ -10113,25 +10758,6 @@
    ]
   },
   {
-   "id": "6d755befa1",
-   "titular_en": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-24T02:26+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/officer-shocked-70-year-woman-taser-training-fully-139158052",
-     "titulo": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
-     "resumen": "An officer who used a Taser a 70-year-old woman during a traffic stop in Oklahoma was not certified by the state's police training agency",
-     "publicado": "2026-12-24T02:26+00:00"
-    }
-   ]
-  },
-  {
    "id": "c62cb2aa51",
    "titular_en": "L.A. influencer charged with hate crime over Scientology 'speed running' incident",
    "categoria": "Noticias de los estados",
@@ -10145,7 +10771,7 @@
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-23/influencer-scientology-speed-running-hate-crime-charges",
      "titulo": "L.A. influencer charged with hate crime over Scientology 'speed running' incident",
-     "resumen": "Derrek Miranda, known for documenting life in downtown Los Angeles on social media, has been charged with battery, vandalizing a religious property and a hate crime for his alleged role in \"speed running\" incidents at properties connected to the Church of Scientology earlier this year.",
+     "resumen": "Derrek Miranda, known for documenting life in downtown Los Angeles on social media, has been charged with battery, vandalizing a religious property and a hate crime for his alleged role in 'speed running' incidents at properties connected to the Church of Scientology earlier this year.",
      "publicado": "2026-12-24T02:10+00:00"
     }
    ]
@@ -10185,6 +10811,25 @@
      "titulo": "Hand recount of Texas House race finds Republican won by five votes",
      "resumen": "GOP Collin County Judge Chris Hill announced the results of the recount and declared “the election is over,” but another challenge looms.",
      "publicado": "2026-12-24T01:39+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5928219784",
+   "titular_en": "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T01:33+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/23/us/warehouse-collapse-laredo-texas.html",
+     "titulo": "3 Workers Killed at Warehouse Construction Site Near Laredo, Texas",
+     "resumen": "Three other workers were injured and taken to hospitals. They were part of a crew building a concrete warehouse outside Laredo when the walls came down, the authorities said.",
+     "publicado": "2026-12-24T01:33+00:00"
     }
    ]
   },
@@ -10261,25 +10906,6 @@
      "titulo": "Boy organizes toy donations for other children at his former adoption agency",
      "resumen": "Twelve-year-old Jayden Wagaman was adopted about 10 years ago, and now he's helping kids from the very same adoption agency that once helped him. Tony Dokoupil has more on his toy donation efforts.",
      "publicado": "2026-12-24T00:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c275690ff6",
-   "titular_en": "Trump announces extension of Chinese trade deal",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-24T00:40+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/nightly-news/video/trump-announces-extension-of-chinese-trade-deal-275819077937",
-     "titulo": "Trump announces extension of Chinese trade deal",
-     "resumen": "President Trump said the trade truce with China would extend another six months. The announcement coming on the heels of Congress passing a bill tightening export controls on chips. NBC News’ Julie Tsirken reports.",
-     "publicado": "2026-12-24T00:40+00:00"
     }
    ]
   },
@@ -10398,21 +11024,21 @@
    ]
   },
   {
-   "id": "c693795ce3",
-   "titular_en": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T00:12+00:00",
+   "id": "ae7ddc9ebf",
+   "titular_en": "Head Start providers launch legal challenge to halt Trump overhaul of early education program",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T00:18+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "The New York Times",
-     "grupo": "nyt",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html",
-     "titulo": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
-     "resumen": "He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.",
-     "publicado": "2026-12-24T00:12+00:00"
+     "url": "https://abcnews.com/US/wireStory/head-start-providers-launch-legal-challenge-halt-trump-139157207",
+     "titulo": "Head Start providers launch legal challenge to halt Trump overhaul of early education program",
+     "resumen": "A national coalition of parent advocacy groups and Head Start providers has launched a legal challenge against the Trump administration's planned overhaul of the federally funded preschool program",
+     "publicado": "2026-12-24T00:18+00:00"
     }
    ]
   },
@@ -10489,25 +11115,6 @@
      "titulo": "Trump signs farm bill, adding order aimed at food stamp fraud",
      "resumen": "The president signed an executive order as an addendum to the legislation, while saying he wants to negotiate with Democrats.",
      "publicado": "2026-12-23T23:33+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a9481c2516",
-   "titular_en": "12/23: CBS Evening News",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T23:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/122326-cbs-evening-news/",
-     "titulo": "12/23: CBS Evening News",
-     "resumen": "A deadly tornado rips through Texas and destroys homes; three people were killed in a South Texas warehouse collapse.",
-     "publicado": "2026-12-23T23:30+00:00"
     }
    ]
   },
@@ -10641,595 +11248,6 @@
      "titulo": "L.A. puts limits on police traffic 'pretext stops' blamed for racial discrimination",
      "resumen": "The Los Angeles Police Commission approved changes recommended by the City Council that will restrict the LAPD's use of so-called pretext stops, in which officers pull over motorists for minor offenses in order to investigate unrelated crimes.",
      "publicado": "2026-12-23T22:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "585c5ada4e",
-   "titular_en": "Sister details Christa Pike’s recovery after botched execution attempt",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-23T22:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/23/sister-details-christa-pikes-recovery-after-botched-execution-attempt/",
-     "titulo": "Sister details Christa Pike’s recovery after botched execution attempt",
-     "resumen": "Christa Pike, who was sentenced to death for her role in the 1995 killing of 19-year-old Colleen Slemmer, survived a botched execution in September.",
-     "publicado": "2026-12-23T22:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5657c58298",
-   "titular_en": "US confirms death of missing Afghan American businessman after DNA samples provided",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T22:18+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/us-confirms-death-missing-afghan-american-businessman-after-139147463",
-     "titulo": "US confirms death of missing Afghan American businessman after DNA samples provided",
-     "resumen": "The U.S. government says an Afghan American contractor who had been missing for more than four years is dead",
-     "publicado": "2026-12-23T22:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a3a9a2acb2",
-   "titular_en": "WATCH: Tips for sticking to your new year resolution",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T22:17+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139154855/",
-     "titulo": "WATCH: Tips for sticking to your new year resolution",
-     "resumen": "Motivational speaker Geo Derice shares how to set goals and stick to them and astrologer Kyle Thomas has more on what the stars are saying about 2027.",
-     "publicado": "2026-12-23T22:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "db522d87e9",
-   "titular_en": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-23T22:11+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/spokane-ice-protesters.html",
-     "titulo": "Another Prosecution of ICE Protesters Collapses, This Time in Spokane",
-     "resumen": "A federal judge tossed out the convictions of two demonstrators in Washington and ordered a new trial for a third, agreeing the prosecutions had violated the First Amendment.",
-     "publicado": "2026-12-23T22:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "35a460cf9a",
-   "titular_en": "US Rep. Grace Meng touts 'Get Home Safe' legislation in wake of NYC subway attack",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-23T22:10+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/us-rep-grace-meng-touts-home-safe-legislation-139154678",
-     "titulo": "US Rep. Grace Meng touts 'Get Home Safe' legislation in wake of NYC subway attack",
-     "resumen": "U.S. Rep. Grace Meng of New York has detailed public safety legislation she intends to make a priority in the wake of the fatal beating of a Chinese immigrant chef on a city subway",
-     "publicado": "2026-12-23T22:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3df23ba65d",
-   "titular_en": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T22:09+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/cuba-american-exiles-detained-havana-prison/",
-     "titulo": "American, Cuban exiles held in Havana amid U.S.-Cuba tension",
-     "resumen": "An American citizen and five legal U.S. residents attempted to land a speedboat on the coast of Cuba in February, Cuban authorities said. They have been detained since.",
-     "publicado": "2026-12-23T22:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5fa2895ea1",
-   "titular_en": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-23T22:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/23/nx-s1-6085763/what-to-know-about-the-affiliate-link-economy-behind-gift-guide-revenue-and-shop-slop",
-     "titulo": "What to know about the affiliate link economy behind gift guide revenue and shop slop",
-     "resumen": "If gift guides seem to be proliferating and getting more expensive, we'd like to introduce you to the affiliate link economy behind the rise of gift guide revenue and shop slop.",
-     "publicado": "2026-12-23T22:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "38ceda92fe",
-   "titular_en": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-23T21:56+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/rubio-vance-2028-donors.html",
-     "titulo": "Marco Rubio’s Donors See 2028 Opening as JD Vance Struggles",
-     "resumen": "Vice President JD Vance’s lukewarm reception recently among some Republicans has emboldened fund-raisers and donors to press Secretary of State Marco Rubio anew to run for president.",
-     "publicado": "2026-12-23T21:56+00:00"
-    }
-   ]
-  },
-  {
-   "id": "39fc2e6140",
-   "titular_en": "2 California nonprofits will benefit as Emirati investors exit Trump crypto venture",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-23T21:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/politics/story/2026-12-23/2-california-nonprofits-will-benefit-as-emirati-investors-exit-trump-crypto-venture",
-     "titulo": "2 California nonprofits will benefit as Emirati investors exit Trump crypto venture",
-     "resumen": "Two California nonprofits will receive proceeds derived from a 49% stake in a cryptocurrency company co-owned by President Trump, after an Emirati royal donated the stake to a U.S. trust.",
-     "publicado": "2026-12-23T21:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3062e43163",
-   "titular_en": "International Rescue Committee president warns about ‘new era of forever wars’",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-23T21:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/meet-the-press/video/international-rescue-committee-president-warns-about-new-era-of-forever-wars-275810885623",
-     "titulo": "International Rescue Committee president warns about ‘new era of forever wars’",
-     "resumen": "The International Rescue Committee warns about a new era of forever wars in its annual Emergency Watchlist report. IRC President & CEO David Miliband joins Meet the Press NOW to break down the report and his biggest concerns heading into 2027.",
-     "publicado": "2026-12-23T21:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "77b3bf335c",
-   "titular_en": "Texas environmental agency, employee retirement system restoring some services weeks after “cyber incidents”",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T21:20+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Texas Tribune",
-     "grupo": "texastribune",
-     "tipo": "medio",
-     "url": "https://feeds.texastribune.org/link/16799/17576150/texas-cybersecurity-attacks-disruptions-health-environment-benefits",
-     "titulo": "Texas environmental agency, employee retirement system restoring some services weeks after “cyber incidents”",
-     "resumen": "The two agencies have restored major online portals, while Texas’ health agency announces communication outage.",
-     "publicado": "2026-12-23T21:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2b1c1b4773",
-   "titular_en": "Trump raises ‘economic concerns’ about chips bill as Congress warns about national security impact",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-23T21:18+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/meet-the-press/video/trump-raises-economic-concerns-about-chips-bill-as-congress-warns-about-national-security-impact-275807813640",
-     "titulo": "Trump raises ‘economic concerns’ about chips bill as Congress warns about national security impact",
-     "resumen": "President Trump expresses uncertainty about signing the chip export bill that Congress unanimously passed. NBC News’ Julie Tsirkin, Brian Cheung and Jared Perlo discuss the national security and economic implications.",
-     "publicado": "2026-12-23T21:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c0351820be",
-   "titular_en": "Democrats question legality of Social Security email to retirees",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-23T21:10+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/social-security-email-bisignano-warren-hatch-act/",
-     "titulo": "Democrats question legality of Social Security email to retirees",
-     "resumen": "Democratic lawmakers said the email to Social Security recipients may violate a federal law that prevents partisan activity by federal employees.",
-     "publicado": "2026-12-23T21:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0dd2e28ea0",
-   "titular_en": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T21:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c3177l7el8peo?at_medium=RSS&at_campaign=rss",
-     "titulo": "How Hollywood gunslinger Clint Eastwood turned his sights on local politics",
-     "resumen": "Clint Eastwood spent two years as mayor of Carmel-by-the-Sea, California, in the late 1980's, reforming zoning laws in the small coastal city.",
-     "publicado": "2026-12-23T21:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8c947324c8",
-   "titular_en": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-23T21:07+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/business/tahnoon-uae-world-liberty-financial.html",
-     "titulo": "Emirati-Backed Firm Pulls Trump Crypto Investment Amid Prospect of Probes",
-     "resumen": "Sheikh Tahnoon, a member of the Emirati ruling family, divested from World Liberty Financial as the U.A.E. braces for heightened scrutiny from Congress next year.",
-     "publicado": "2026-12-23T21:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "38d8e8eeb9",
-   "titular_en": "International graduates in US face uncertain futures amid work permit delays",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T21:06+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cw23j3mplzm8o?at_medium=RSS&at_campaign=rss",
-     "titulo": "International graduates in US face uncertain futures amid work permit delays",
-     "resumen": "Many have spent half or more of the one-year work authorisation period waiting for their applications to be processed.",
-     "publicado": "2026-12-23T21:06+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3ede7d7621",
-   "titular_en": "Democrats seek to halt Trump's overhaul of agencies that oversee national parks, wildlife and energy",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-23T21:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/democrats-seek-halt-trumps-overhaul-agencies-oversee-national-139154404",
-     "titulo": "Democrats seek to halt Trump's overhaul of agencies that oversee national parks, wildlife and energy",
-     "resumen": "Democratic lawmakers are calling for the Trump administration to halt its reorganization of agencies that oversee national parks, wildlife conservation and energy extraction",
-     "publicado": "2026-12-23T21:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7171557b74",
-   "titular_en": "Arizona to host a rapid-response sterile fly facility for fight flesh-eating screwworm",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T21:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/arizona-host-rapid-response-sterile-fly-facility-fight-139154039",
-     "titulo": "Arizona to host a rapid-response sterile fly facility for fight flesh-eating screwworm",
-     "resumen": "Arizona will be home to the nation's second facility for dispersing sterile flies to combat the New World screwworm outbreak",
-     "publicado": "2026-12-23T21:03+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0a6079aadd",
-   "titular_en": "House Democrats tap high-powered lawyer on brink of Trump probes",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-23T21:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/23/house-democrats-tap-high-powered-lawyer-brink-trump-probes/",
-     "titulo": "House Democrats tap high-powered lawyer on brink of Trump probes",
-     "resumen": "David O’Neil will serve as general counsel next Congress, House Minority Leader Hakeem Jeffries (D-New York) announced.",
-     "publicado": "2026-12-23T21:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dcc47dc091",
-   "titular_en": "Man caught on video attacking woman inside SUV in downtown L.A.",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-23T20:58+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-23/man-caught-on-video-attacking-woman-inside-suv-in-downtown-la",
-     "titulo": "Man caught on video attacking woman inside SUV in downtown L.A.",
-     "resumen": "The Los Angeles Police Department received a call about the incident at 1:26 a.m. Saturday in the 200 block of East 3rd Street.",
-     "publicado": "2026-12-23T20:58+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0232696c28",
-   "titular_en": "Major storm coming to Southern California. Will it rain on the Rose Parade again?",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T20:55+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-23/major-storm-is-coming-to-socal-will-it-rain-on-rose-parade",
-     "titulo": "Major storm coming to Southern California. Will it rain on the Rose Parade again?",
-     "resumen": "Cold temperatures and high tides will continue to bring potential hazards across Southern California this week, but next week forecasters expect the region could get up to 6 inches of rain.",
-     "publicado": "2026-12-23T20:55+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a64bb18deb",
-   "titular_en": "Price Increases Kept Pressure on U.S. Consumers in November",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-23T20:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/business/economy/inflation-pce-interest-rates.html",
-     "titulo": "Price Increases Kept Pressure on U.S. Consumers in November",
-     "resumen": "The Personal Consumption Expenditures index, the Federal Reserve’s preferred inflation gauge, showed a 3.8 percent increase in consumer prices from a year earlier.",
-     "publicado": "2026-12-23T20:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "38aadec4e1",
-   "titular_en": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-23T20:23+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/business/media/clint-eastwood-hollywood-warner-bros.html",
-     "titulo": "Clint Eastwood’s 51-Year Parking Spot Said Everything About a Hollywood Era",
-     "resumen": "He was an auteur with an accountant’s temperament, a filmmaker Warner Bros. could afford to bet on over the long haul, giving him creative latitude.",
-     "publicado": "2026-12-23T20:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ee0318bf2f",
-   "titular_en": "Holiday hours extended for SENTRI lanes at El Paso border crossing",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-23T19:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Border Report",
-     "grupo": "borderreport",
-     "tipo": "medio",
-     "url": "https://www.borderreport.com/border-report-tour/border-culture/holiday-hours-extended-for-sentri-lanes-at-el-paso-border-crossing/",
-     "titulo": "Holiday hours extended for SENTRI lanes at El Paso border crossing",
-     "resumen": "An El Paso border crossing is extending hours of operation for travelers with expedited entry privileges.",
-     "publicado": "2026-12-23T19:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "26f67dd38b",
-   "titular_en": "State Farm extends living expense payments to Eaton and Palisades fire victims, county officials say",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T19:33+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/business/story/2026-12-23/state-farm-extends-living-expense-payments-to-eaton-palisades-fire-victims-county-officials-say",
-     "titulo": "State Farm extends living expense payments to Eaton and Palisades fire victims, county officials say",
-     "resumen": "Eaton and Palisades fire victims insured by State Farm will continue to receive living expense payments through Jan. 24 under an agreement the company struck with the Los Angeles County Counsel's Office, government officials said Wednesday.",
-     "publicado": "2026-12-23T19:33+00:00"
-    }
-   ]
-  },
-  {
-   "id": "52db26812c",
-   "titular_en": "WATCH: ABC News Live tech manager spreads Christmas cheer to New Jersey children",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T19:23+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139151402/",
-     "titulo": "WATCH: ABC News Live tech manager spreads Christmas cheer to New Jersey children",
-     "resumen": "ABC News Live tech manager Jerry Henderson, known as “Santa Jerry,” shares how he and his fraternity, Omega Psi Phi, bring Christmas cheer to children across New Jersey.",
-     "publicado": "2026-12-23T19:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "847d591c6d",
-   "titular_en": "Trump’s Hunt for Immigrant Voter Fraud Slows After Election",
-   "categoria": "Leyes y reformas migratorias",
-   "primera_publicacion": "2026-12-23T19:16+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/us/politics/trump-noncitizen-voter-fraud-election.html",
-     "titulo": "Trump’s Hunt for Immigrant Voter Fraud Slows After Election",
-     "resumen": "The Department of Justice has charged 12 people for voting fraud-related offenses since Nov. 3, compared to nearly 200 noncitizens in the nine weeks leading up to the midterm elections.",
-     "publicado": "2026-12-23T19:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a7f88aae4e",
-   "titular_en": "New pledge to help New York City residents ‘get home safe’ on trains, sidewalks",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T19:16+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/us-news/new-pledge-help-new-york-city-residents-get-home-safe-trains-sidewalks-rcna616138",
-     "titulo": "New pledge to help New York City residents ‘get home safe’ on trains, sidewalks",
-     "resumen": "New York City residents are being denied the basic human right of a safe passage to their own homes, officials said Wednesday, citing the recent high-profile slayings of a Brooklyn chef and Bronx teenager.",
-     "publicado": "2026-12-23T19:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9f87ac75fa",
-   "titular_en": "Republican senator says Congress would have to authorize military action against Cuba",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-23T19:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/Politics/republican-senator-congress-authorize-military-action-cuba-amid/story?id=139148685",
-     "titulo": "Republican senator says Congress would have to authorize military action against Cuba",
-     "resumen": "The U.S. is conducting exercises near the island as part of a pressure campaign.",
-     "publicado": "2026-12-23T19:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0992d021b3",
-   "titular_en": "Used Cybertruck prices jump as Tesla prepares to end production",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-23T19:14+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/used-cybertruck-prices-jump-tesla-production-end/",
-     "titulo": "Used Cybertruck prices jump as Tesla prepares to end production",
-     "resumen": "Buyers are anteing up for Cybertrucks now that Tesla is pulling the plug on the electric pickup in 2027.",
-     "publicado": "2026-12-23T19:14+00:00"
-    }
-   ]
-  },
-  {
-   "id": "63fe7ea465",
-   "titular_en": "Self-censorship is one of the most insidious issues of our time: please help us combat it",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T18:55+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/commentisfree/2026/dec/23/self-censorship-jounralism-politics",
-     "titulo": "Self-censorship is one of the most insidious issues of our time: please help us combat it",
-     "resumen": "If you want to shut someone up, there are plenty of ways to do so If you want to shut someone up, there are plenty of ways to do so. You can, most drastically, kill them. Over the last decade we have seen record numbers of journalists murdered, with six in seven of these murders going unpunished according to a recent Unesco report. Israeli forces are responsible for the majority of killings of media workers since 202",
-     "publicado": "2026-12-23T18:55+00:00"
     }
    ]
   }
