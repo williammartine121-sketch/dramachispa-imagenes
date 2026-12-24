@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-23T21:16+00:00",
+ "generado": "2026-12-24T01:51+00:00",
  "feeds": {
   "npr-news": {
    "ok": true,
@@ -113,7 +113,7 @@
   },
   "wapo-politica": {
    "ok": true,
-   "items": 18,
+   "items": 16,
    "error": null
   },
   "wapo-negocios": {
@@ -123,7 +123,7 @@
   },
   "nyt-us": {
    "ok": true,
-   "items": 21,
+   "items": 20,
    "error": null
   },
   "nyt-politica": {
@@ -143,7 +143,7 @@
   },
   "bbc-eeuu": {
    "ok": true,
-   "items": 21,
+   "items": 24,
    "error": null
   },
   "bbc-negocios": {
@@ -167,9 +167,9 @@
    "error": null
   },
   "latimes": {
-   "ok": true,
-   "items": 40,
-   "error": null
+   "ok": false,
+   "items": 0,
+   "error": "TimeoutError: The read operation timed out"
   },
   "bls": {
    "ok": true,
