@@ -1,10 +1,38 @@
 {
- "generado": "2026-12-25T16:30+00:00",
+ "generado": "2026-12-25T21:34+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 351,
+ "verificadas": 350,
  "noticias": [
+  {
+   "id": "1bdf49ffdf",
+   "titular_en": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T16:11+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
+     "titulo": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+     "resumen": "A stampede in southern Nigeria has killed at least 19 people",
+     "publicado": "2026-12-25T16:11+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/nigeria-stampede-christmas-charity-event-calabar/",
+     "titulo": "Stampede at Christmas charity event in Nigeria kills at least 19",
+     "resumen": "Another 12 people were injured at the event organized by a senator at the City Boy Movement secretariat in Calabar, Nigeria.",
+     "publicado": "2026-12-25T19:51+00:00"
+    }
+   ]
+  },
   {
    "id": "06109a78c6",
    "titular_en": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
@@ -77,6 +105,34 @@
      "titulo": "WATCH: Miami Heat dancer collapses during performance",
      "resumen": "A scary and disturbing scene as a dancer with the Miami Heat collapses during a performance at half-time. Faith Abubey reports.",
      "publicado": "2026-12-25T01:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "de84d63e6e",
+   "titular_en": "Bruce Willis' wife, Emma Heming Willis, calls for national dementia registry amid his ongoing fight",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-25T01:05+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-24/bruce-willis-die-hard-emma-heming-willis-calls-for-national-dementia-registry",
+     "titulo": "Bruce Willis' wife, Emma Heming Willis, calls for national dementia registry amid his ongoing fight",
+     "resumen": "Emma Heming Willis penned an opinion piece for USA Today asking Congress to create a registry to track frontotemporal dementia and other dementia diagnoses.",
+     "publicado": "2026-12-25T01:05+00:00"
+    },
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cm4ggpd407ljo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Bruce Willis' wife calls for US dementia registry",
+     "resumen": "Emma Heming Willis says it would increase research into the condition that has taken her husband's ability to say his famous movie line.",
+     "publicado": "2026-12-25T21:01+00:00"
     }
    ]
   },
@@ -333,34 +389,6 @@
    ]
   },
   {
-   "id": "05538aa250",
-   "titular_en": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T10:10+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/christmas-eve-travelers-expect-heavy-rain-snow-eastern-139162547",
-     "titulo": "Christmas Eve travelers can expect heavy rain and snow across the eastern US",
-     "resumen": "Holiday travelers in the central and eastern U.S. are bracing for a stormy Christmas Eve",
-     "publicado": "2026-12-24T10:10+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/christmas-storm-us",
-     "titulo": "Christmas storm brings snow and rain and threatens US holiday travelers",
-     "resumen": "Tens of thousands of flights delayed amid heavy rain in north-east and blizzard-like conditions in midwest Holiday travelers in the central and eastern US saw their plans snarled by a stormy Christmas Eve that delayed thousands of flights nationwide and caused hazardous road conditions. In the north-east, heavy rain starting overnight on Thursday could cause flooding from New York to Maine during one of the busiest t",
-     "publicado": "2026-12-24T22:30+00:00"
-    }
-   ]
-  },
-  {
    "id": "ec2f998110",
    "titular_en": "Diesel falls below $5 a gallon for the first time in months",
    "categoria": "Economía, ayudas e impuestos",
@@ -435,6 +463,34 @@
    ]
   },
   {
+   "id": "8da523da0e",
+   "titular_en": "Judge throws out challenge to Trump’s planned presidential library in Miami",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T03:40+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-wins-challenge-his-planned-presidential-library-miami/",
+     "titulo": "Judge throws out challenge to Trump’s planned presidential library in Miami",
+     "resumen": "The ruling, a win for the president, did not address whether a land transfer to his library foundation was legal.",
+     "publicado": "2026-12-24T03:40+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+     "titulo": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+     "resumen": "Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami for Donald Trump’s planned presidential library has been dismissed, with a federal judge writing that “just because you dislike something doesn’t mean you can sue”. The ruling hand’s Trump’s presidential library foundation a legal victory, c",
+     "publicado": "2026-12-24T15:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "6d755befa1",
    "titular_en": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
    "categoria": "Seguridad y justicia",
@@ -491,6 +547,34 @@
    ]
   },
   {
+   "id": "feb6e7ff86",
+   "titular_en": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-24T00:26+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/",
+     "titulo": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
+     "resumen": "Before the Christmas ceasefire between Russia and Ukraine began, a barrage of Russian drones and ballistic missiles killed several people across Ukraine, including a mother and her two daughters. Holly Williams reports.",
+     "publicado": "2026-12-24T00:26+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+     "titulo": "Russia-Ukraine Christmas truce ends despite requests for an extension",
+     "resumen": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
+     "publicado": "2026-12-25T11:20+00:00"
+    }
+   ]
+  },
+  {
    "id": "e042d7441c",
    "titular_en": "Justice Department will seek Texas voters’ personal information as it launches probe into registration failure",
    "categoria": "Economía, ayudas e impuestos",
@@ -513,7 +597,7 @@
      "tipo": "medio",
      "url": "https://www.washingtonpost.com/nation/2026/12/25/doj-wants-texas-voters-personal-information/",
      "titulo": "DOJ wants Texas voters’ personal information",
-     "resumen": "DOJ wants Texas voters’ personal information over timing of 500,000 registration applications sent just before the midterms.",
+     "resumen": "Attorneys are seeking the information as part of an inquiry into whether the state illegally disenfranchised voters.",
      "publicado": "2026-12-25T11:00+00:00"
     }
    ]
@@ -665,6 +749,15 @@
      "titulo": "U.S. and China agree to extend their trade truce for 6 months",
      "resumen": "The world's two largest economies agreed to keep tariff rates low and ease export restrictions, such as on China's rare earth elements that are essential to the manufacturing of products ranging from electric vehicles to fighter jets and missiles.",
      "publicado": "2026-12-24T06:33+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/trump-administration-us-china-agreed-extend-trade-truce-139154848",
+     "titulo": "US and China agree to extend their trade truce for 6 months",
+     "resumen": "China and the U.S. have extended their trade truce by six months, following a meeting between President Trump and Chinese leader Xi Jinping",
+     "publicado": "2026-12-24T10:58+00:00"
     },
     {
      "medio": "BBC News",
@@ -900,6 +993,15 @@
      "publicado": "2026-12-23T00:47+00:00"
     },
     {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/department-homeland-security-fired-ice-officer-fatally-shot-139150426",
+     "titulo": "The Department of Homeland Security has fired an ICE officer who fatally shot a man in Maine",
+     "resumen": "The Department of Homeland Security has fired the Immigration and Customs Enforcement officer who fatally shot a Colombian man in Maine in July",
+     "publicado": "2026-12-23T18:13+00:00"
+    },
+    {
      "medio": "CBS News",
      "grupo": "cbs",
      "tipo": "medio",
@@ -916,34 +1018,6 @@
      "titulo": "DHS fires ICE officer who shot and killed man in Maine",
      "resumen": "The Department of Homeland Security has fired the Immigration and Customs Enforcement officer who fatally shot a Colombian man in Maine in July, according to a senior department official.",
      "publicado": "2026-12-24T18:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "29bfff4b8c",
-   "titular_en": "Trump energy adviser Jarrod Agen named new White House communications director",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T20:59+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/white-house/jarrod-agen-named-new-white-house-communications-director-trump-adviso-rcna616036",
-     "titulo": "Trump energy adviser Jarrod Agen named new White House communications director",
-     "resumen": "Jarrod Agen, executive director of the White House National Energy Dominance Council, is set to serve as the next White House communications director.",
-     "publicado": "2026-12-22T20:59+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/22/us/politics/trump-jarrod-agen-white-house-communications-director.html",
-     "titulo": "Trump Chooses Jarrod Agen, an Energy Official, as Communications Director",
-     "resumen": "Mr. Agen was tapped for the role after a series of high-profile White House departures in recent months, including two press secretaries.",
-     "publicado": "2026-12-22T23:13+00:00"
     }
    ]
   },
@@ -1000,15 +1074,6 @@
      "titulo": "Georgia judge overturns victory of state House candidate after eligibility challenge",
      "resumen": "A Georgia judge has overturned the election of a Democratic state House candidate and declared the Republican incumbent the only qualified candidate",
      "publicado": "2026-12-22T18:58+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/23/georgia-judge-overturns-24-year-old-democrats-upset-victory/",
-     "titulo": "Georgia judge overturns 24-year-old Democrat’s upset victory",
-     "resumen": "David Dillie’s attorneys have filed a notice of appeal to the state Supreme Court.",
-     "publicado": "2026-12-23T18:30+00:00"
     }
    ]
   },
@@ -1194,9 +1259,9 @@
      "grupo": "bbc",
      "tipo": "medio",
      "url": "https://www.bbc.co.uk/news/articles/ck055pjm7gyno?at_medium=RSS&at_campaign=rss",
-     "titulo": "US storms leave over 200,000 without power and travel disrupted on Christmas Day",
-     "resumen": "The northeast has been hardest hit, and about 1,500 flights are delayed and 350 others cancelled so far.",
-     "publicado": "2026-12-25T16:19+00:00"
+     "titulo": "US storms leave thousands without power and travel disrupted on Christmas Day",
+     "resumen": "The northeast has been hardest hit, and more than 2,700 flights have been delayed and 400 cancelled so far.",
+     "publicado": "2026-12-25T21:15+00:00"
     }
    ]
   },
@@ -1430,15 +1495,6 @@
      "titulo": "Storm disrupts holiday travel, canceling hundreds of flights and delaying thousands",
      "resumen": "The severe weather system brought torrential rain and wind to the East Coast.",
      "publicado": "2026-12-24T17:23+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
-     "titulo": "Potent US storm knocks out power for hundreds of thousands",
-     "resumen": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 880 flights are delayed and 304 cancelled across the country, after a potent winter storm swept across the central and eastern US. In the aftermath of the storm, weather forecasters ",
-     "publicado": "2026-12-25T15:00+00:00"
     }
    ]
   },
@@ -1675,6 +1731,15 @@
      "titulo": "Major cross-country Christmas storm snarling holiday travel plans for millions",
      "resumen": "A massive cross-country storm has paralyzed holiday travel this Christmas Eve. Lilia Luciano, Ash-har Quraishi and Andrew Kozak have more.",
      "publicado": "2026-12-25T00:55+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/us-winter-storm-christmas",
+     "titulo": "Potent US Christmas storm knocks out power and disrupts travel",
+     "resumen": "Fights delayed or cancelled as forecasters warn of falling temperatures after intense rain in central and eastern US More than 230,000 homes and businesses were without power in the American north-east on Christmas morning, and more than 1,200 flights are delayed and 320 cancelled across the country, after a potent winter storm swept across the central and eastern US. In the aftermath of the storm, weather forecaster",
+     "publicado": "2026-12-25T15:00+00:00"
     }
    ]
   },
@@ -1703,34 +1768,6 @@
      "titulo": "Senators Ban Sexual Relationships With Their Employees",
      "resumen": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
      "publicado": "2026-12-20T17:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0cadfebf17",
-   "titular_en": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-20T04:47+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
-     "titulo": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-     "resumen": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the Pentagon said.",
-     "publicado": "2026-12-20T04:47+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-139138444",
-     "titulo": "US military kills 2 in strike on alleged drug boat in Caribbean",
-     "resumen": "The U.S. military says it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America",
-     "publicado": "2026-12-23T09:27+00:00"
     }
    ]
   },
@@ -8293,48 +8330,143 @@
    ]
   },
   {
-   "id": "7486b0f513",
-   "titular_en": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
+   "id": "f36cdfbe54",
+   "titular_en": "High Housing Costs Are Giving Rise to Multigenerational Living",
    "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-11-25T20:00+00:00",
-   "nivel": "oficial",
-   "verificada": true,
+   "primera_publicacion": "2026-12-25T21:05+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
    "fuentes": [
     {
-     "medio": "Reserva Federal",
-     "grupo": "fed",
-     "tipo": "oficial",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125a.htm",
-     "titulo": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-     "resumen": "Agencies announce dollar thresholds for smaller loan exemption from appraisal requirements for higher-priced mortgage loans",
-     "publicado": "2026-11-25T20:00+00:00"
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
+     "titulo": "High Housing Costs Are Giving Rise to Multigenerational Living",
+     "resumen": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
+     "publicado": "2026-12-25T21:05+00:00"
     }
    ]
   },
   {
-   "id": "f0784a636c",
-   "titular_en": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-11-25T20:00+00:00",
-   "nivel": "oficial",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "Reserva Federal",
-     "grupo": "fed",
-     "tipo": "oficial",
-     "url": "https://www.federalreserve.gov/newsevents/pressreleases/bcreg20261125b.htm",
-     "titulo": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-     "resumen": "Agencies announce dollar thresholds for applicability of truth in lending and consumer leasing rules for consumer credit and lease transactions",
-     "publicado": "2026-11-25T20:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1bdf49ffdf",
-   "titular_en": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
+   "id": "669e2e4f26",
+   "titular_en": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
    "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T16:11+00:00",
+   "primera_publicacion": "2026-12-25T20:43+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+     "titulo": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+     "resumen": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+     "publicado": "2026-12-25T20:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "463d4e323d",
+   "titular_en": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-25T20:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
+     "titulo": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
+     "resumen": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
+     "publicado": "2026-12-25T20:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ae7151846d",
+   "titular_en": "New York governor extends moratorium on datacenters until end of 2027",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-25T20:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/new-york-kathy-hochul-datacenters",
+     "titulo": "New York governor extends moratorium on datacenters until end of 2027",
+     "resumen": "Kathy Hochul hails ‘nation’s strongest safeguards’ against datacenters but critics say pause does not go far enough New York governor Kathy Hochul has extended the state’s moratorium on the development of new large datacenters to the end of 2027. In July, Hochul issued an executive order banning certain datacenters for a year. In addition to extending that timeline, the new bill adds a provision requiring that datace",
+     "publicado": "2026-12-25T20:12+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4ab2d4c723",
+   "titular_en": "New law on Epstein files sparks fight between Democrats and DOJ",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-25T19:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/congress/new-epstein-files-law-democrats-doj-robert-garcia-stanley-woodward-rcna616414",
+     "titulo": "New law on Epstein files sparks fight between Democrats and DOJ",
+     "resumen": "Rep. Robert Garcia accused the Trump administration of a “cover-up” after the Justice Department failed to provide requested documents on Jeffrey Epstein.",
+     "publicado": "2026-12-25T19:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5ffb855893",
+   "titular_en": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-25T19:21+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+     "titulo": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+     "resumen": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+     "publicado": "2026-12-25T19:21+00:00"
+    }
+   ]
+  },
+  {
+   "id": "23d777adce",
+   "titular_en": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-25T19:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/oregon-police-shooting",
+     "titulo": "‘Kept in the dark’: family of woman shot dead by Oregon police demand answers",
+     "resumen": "Relatives say police have not been forthcoming about why unnamed officer shot and killed Katie Timmerman, 26 The family of a 26-year-old woman who was shot and killed by Oregon police while traveling for Christmas are demanding answers from law enforcement officials, who they claim have provided few details in the week since the shooting took place. Katherine Timmerman, who went by Katie, was killed by a police offic",
+     "publicado": "2026-12-25T19:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ca9990da45",
+   "titular_en": "Hundreds of flights cancelled as storm batters the East Coast",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T19:11+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
@@ -8342,10 +8474,143 @@
      "medio": "ABC News",
      "grupo": "abc",
      "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/crush-christmas-charity-event-southern-nigeria-leaves-19-139180452",
-     "titulo": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
-     "resumen": "A stampede in southern Nigeria has killed at least 19 people",
-     "publicado": "2026-12-25T16:11+00:00"
+     "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
+     "titulo": "Hundreds of flights cancelled as storm batters the East Coast",
+     "resumen": "A powerful storm system brought heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
+     "publicado": "2026-12-25T19:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6b9ea48962",
+   "titular_en": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T18:50+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
+     "titulo": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+     "resumen": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
+     "publicado": "2026-12-25T18:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36f2f9d810",
+   "titular_en": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-25T18:31+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/donald-trump/president-posts-christmas-message-focused-crime-immigration-midterms-rcna616410",
+     "titulo": "Trump posts Christmas message focused on crime, immigration and midterm elections",
+     "resumen": "In a lengthy post pinned atop his Truth Social account, Trump maintained Republicans would not have suffered such heavy midterm losses if he had been on the ballot.",
+     "publicado": "2026-12-25T18:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "afef4eec94",
+   "titular_en": "Landslide shuts down Pacific Coast Highway near Malibu",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-25T17:57+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-25/landslide-shuts-down-pacific-coast-highway-near-malibu",
+     "titulo": "Landslide shuts down Pacific Coast Highway near Malibu",
+     "resumen": "The highway is 'fully closed to all public traffic' between Las Posas Road and Sycamore Canyon Road, near the border of Ventura and Los Angeles counties.",
+     "publicado": "2026-12-25T17:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "60bc9f5795",
+   "titular_en": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T17:33+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult",
+     "titulo": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+     "resumen": "New research uncovers spotted lanternflies' innovative solution to expelling its sticky waste.",
+     "publicado": "2026-12-25T17:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8204fcce3d",
+   "titular_en": "Virginia doctor shot in hospital parking lot by self-described ex-patient, police say",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-25T17:31+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/virginia-doctor-shot-hospital-parking-lot-self-described-ex-patient-rcna616403",
+     "titulo": "Virginia doctor shot in hospital parking lot by self-described ex-patient, police say",
+     "resumen": "Jonathan John Heiser blamed the doctor he is accused of ambushing at Reston Hospital Center for problems with his recovery from a back issue, police said.",
+     "publicado": "2026-12-25T17:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "efb422040b",
+   "titular_en": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T16:49+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/25/hegseth-pentagon-religious-affairs",
+     "titulo": "Hegseth names man who reportedly shared homophobic and racist posts to religious affairs role",
+     "resumen": "Pentagon chief accused of abuse of power as evangelical Christian Ryan Higgins appointed as director of new office Pete Hegseth, the secretary of defense, has named an evangelical Christian activist with a reported history of making homophobic and racist comments to head the Pentagon’s newly created office overseeing religious policy and “spiritual readiness” for US service members. In statement, the Pentagon named R",
+     "publicado": "2026-12-25T16:49+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e9d96056c1",
+   "titular_en": "King Charles says tech must not eclipse humanity, compassion",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T16:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/queen-camilla-british-royal-family-christmas-day-service-flu/",
+     "titulo": "King Charles says tech must not eclipse humanity, compassion",
+     "resumen": "It was King Charles' fifth holiday address since ascending to the throne after his mother, Queen Elizabeth II, died in September 2022.",
+     "publicado": "2026-12-25T16:40+00:00"
     }
    ]
   },
@@ -8388,25 +8653,6 @@
    ]
   },
   {
-   "id": "463d4e323d",
-   "titular_en": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-25T15:49+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/25/us/politics/chip-crackdown-congress-china.html",
-     "titulo": "U.S. Chip Crackdown Could Buy Time in the A.I. Race With China",
-     "resumen": "After the Nvidia scandal, new export controls and a check on smuggling should extend the U.S. lead by nearly two months, according to experts and a New York Times analysis.",
-     "publicado": "2026-12-25T15:49+00:00"
-    }
-   ]
-  },
-  {
    "id": "2863b18f35",
    "titular_en": "Chevy Chase recovering from \"a small heart issue,\" wife says",
    "categoria": "Noticias de los estados",
@@ -8441,25 +8687,6 @@
      "titulo": "Iranian Drones and U.S. Politics Test the Gulf’s A.I. Ambitions",
      "resumen": "The war is forcing the United Arab Emirates and others to defend their emerging A.I. infrastructure. Now the countries face a turn in the politics of access to U.S. tech.",
      "publicado": "2026-12-25T15:34+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f36cdfbe54",
-   "titular_en": "High Housing Costs Are Giving Rise to Multigenerational Living",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-25T15:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/25/business/multigenerational-houses-adu.html",
-     "titulo": "High Housing Costs Are Giving Rise to Multigenerational Living",
-     "resumen": "Whether it’s parents creating space for adult children, or adult children taking in aging parents, high housing costs are fueling multigenerational living.",
-     "publicado": "2026-12-25T15:24+00:00"
     }
    ]
   },
@@ -8597,21 +8824,21 @@
    ]
   },
   {
-   "id": "669e2e4f26",
-   "titular_en": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T14:17+00:00",
+   "id": "90aff02431",
+   "titular_en": "China warns of global economic chaos over US chip law",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-25T14:01+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "CBS News",
-     "grupo": "cbs",
+     "medio": "BBC News",
+     "grupo": "bbc",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-     "titulo": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-     "resumen": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-     "publicado": "2026-12-25T14:17+00:00"
+     "url": "https://www.bbc.co.uk/news/articles/c9x22ny8pjpno?at_medium=RSS&at_campaign=rss",
+     "titulo": "China warns of global economic chaos over US chip law",
+     "resumen": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
+     "publicado": "2026-12-25T14:01+00:00"
     }
    ]
   },
@@ -8650,25 +8877,6 @@
      "titulo": "Airlines Play Catch-Up After Christmas Eve Flight Chaos",
      "resumen": "More than 7,000 flights were delayed and hundreds of others canceled after high winds prompted ground stops at major airport hubs in the Northeast. Now with the weather improved, airlines are working to get back on track. NBC’s Sam Brock reports for TODAY.",
      "publicado": "2026-12-25T13:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5f2751ac15",
-   "titular_en": "Pope Leo XIV's 2026: A Look at His Year of Trials and Triumphs",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-25T12:21+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.today.com/video/pope-leo-xiv-s-2026-a-look-at-his-year-of-trials-and-triumphs-275884101827",
-     "titulo": "Pope Leo XIV's 2026: A Look at His Year of Trials and Triumphs",
-     "resumen": "In 2026, Pope Leo XIV visited 11 countries, was diagnosed with cancer, and preached against war that drew the ire of President Donald Trump. Reporting for TODAY, NBC’s Anne Thompson looks back at the pontiff’s remarkable year of challenges, milestones and triumphs.",
-     "publicado": "2026-12-25T12:21+00:00"
     }
    ]
   },
@@ -8730,21 +8938,21 @@
    ]
   },
   {
-   "id": "71887fd3d9",
-   "titular_en": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
+   "id": "b157f83b51",
+   "titular_en": "He used to write horror films. Then his ‘Hot Frosty’ idea flipped his scripts.",
    "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T11:20+00:00",
+   "primera_publicacion": "2026-12-25T11:00+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "NBC News",
-     "grupo": "nbc",
+     "medio": "The Washington Post",
+     "grupo": "wapo",
      "tipo": "medio",
-     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
-     "titulo": "Russia-Ukraine Christmas truce holds, but an extension is elusive",
-     "resumen": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
-     "publicado": "2026-12-25T11:20+00:00"
+     "url": "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/",
+     "titulo": "He used to write horror films. Then his ‘Hot Frosty’ idea flipped his scripts.",
+     "resumen": "Russell Hainline said the switch to writing holiday love stories, including his breakout hit “Hot Frosty,” changed his outlook on life.",
+     "publicado": "2026-12-25T11:00+00:00"
     }
    ]
   },
@@ -8763,25 +8971,6 @@
      "url": "https://www.washingtonpost.com/nation/2026/12/25/christmas-truce-when-western-front-broke-out-soccer/",
      "titulo": "The Christmas truce: When the Western Front broke out in soccer",
      "resumen": "For a few hours, British and German soldiers sang carols, exchanged tobacco and chocolate and allegedly enjoyed a kickabout.",
-     "publicado": "2026-12-25T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b157f83b51",
-   "titular_en": "He used to write horror films. Then his ‘Hot Frosty’ idea flipped his scripts.",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/24/how-hot-frosty-writer-went-horror-films-hallmark-holiday-movies/",
-     "titulo": "He used to write horror films. Then his ‘Hot Frosty’ idea flipped his scripts.",
-     "resumen": "Russell Hainline said the switch to writing holiday love stories, including his breakout hit “Hot Frosty,” changed his outlook on life.",
      "publicado": "2026-12-25T11:00+00:00"
     }
    ]
@@ -8859,25 +9048,6 @@
      "titulo": "Why every US presidential candidate rolls up their sleeves and writes a bland book",
      "resumen": "Campaign books are a bipartisan must-have. Gavin Newsom, Kamala Harris, Ted Cruz and Ron DeSantis have produced them – and there are many more to come This month, Crown Publishing Group announced that Abdul El-Sayed, the Michigan Democratic senator-elect widely expected to run for president in 2028, had signed to write a book. El-Sayed, the publisher said, will “draw on his experiences in medicine, public service, an",
      "publicado": "2026-12-25T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ca9990da45",
-   "titular_en": "Hundreds of flights cancelled as storm batters the East Coast",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T10:40+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/holiday-christmas-forecast-snow-northeast-midwest-rain/story?id=139142805",
-     "titulo": "Hundreds of flights cancelled as storm batters the East Coast",
-     "resumen": "A powerful storm system brought heavy rain, strong winds and the threat of dangerous flash flooding to parts of the East Coast on Christmas Eve.",
-     "publicado": "2026-12-25T10:40+00:00"
     }
    ]
   },
@@ -9320,7 +9490,7 @@
   },
   {
    "id": "9143fd18ae",
-   "titular_en": "Driver of Tesla that fatally struck CHP officer was drunk, prosecutors say",
+   "titular_en": "Prosecutors charge 2 motorists in death of CHP officer",
    "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-25T06:24+00:00",
    "nivel": "1_fuente",
@@ -9331,8 +9501,8 @@
      "grupo": "latimes",
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-24/tesla-driver-drunk-fatal-chp-officer-prosecutors-say",
-     "titulo": "Driver of Tesla that fatally struck CHP officer was drunk, prosecutors say",
-     "resumen": "Prosecutors say two drunk drivers are responsible in the tragic death of a 23-year-old state CHP officer",
+     "titulo": "Prosecutors charge 2 motorists in death of CHP officer",
+     "resumen": "Prosecutors say two drunk drivers are responsible for the death of a 23-year-old California Highway Patrol officer.",
      "publicado": "2026-12-25T06:24+00:00"
     }
    ]
@@ -9377,7 +9547,7 @@
   },
   {
    "id": "7b3b53ac82",
-   "titular_en": "Bird flu threat: L.A. county issues health order as new cases are tied to live poultry markets",
+   "titular_en": "Bird flu threat: L.A. County issues health order as new cases are tied to live poultry markets",
    "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-25T05:02+00:00",
    "nivel": "1_fuente",
@@ -9388,7 +9558,7 @@
      "grupo": "latimes",
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-24/bird-flu-threat-la-county-issues-health-order-as-new-cases-are-tied-to-live-poultry-markets",
-     "titulo": "Bird flu threat: L.A. county issues health order as new cases are tied to live poultry markets",
+     "titulo": "Bird flu threat: L.A. County issues health order as new cases are tied to live poultry markets",
      "resumen": "The L.A. County Department of Public Health is expanding protective measures for workers and customers at live bird markets following H5 bird flu detections.",
      "publicado": "2026-12-25T05:02+00:00"
     }
@@ -9452,44 +9622,6 @@
    ]
   },
   {
-   "id": "5cd3529529",
-   "titular_en": "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T02:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365",
-     "titulo": "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
-     "resumen": "Emma Heming Willis is calling for a national dementia registry modeled on those for other diseases, saying her husband Bruce Willis’ battle with frontotemporal dementia (FTD) has underscored the need for a federal resource.",
-     "publicado": "2026-12-25T02:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9b372a6194",
-   "titular_en": "Jake Paul’s boxing comeback ends in Christmas Day disaster in Dubai – in pictures",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T01:48+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/sport/gallery/2026/dec/24/jake-paul-cedric-doumbe-christmas-day-knockout-dubai-boxing-in-pictures",
-     "titulo": "Jake Paul’s boxing comeback ends in Christmas Day disaster in Dubai – in pictures",
-     "resumen": "France’s Cédric Doumbé knocked out Jake Paul in the sixth round of their cruiserweight fight in the small hours of Christmas Day in Dubai, where the YouTuber-turned-boxer’s second career was left at a crossroads Continue reading...",
-     "publicado": "2026-12-25T01:48+00:00"
-    }
-   ]
-  },
-  {
    "id": "df1258c422",
    "titular_en": "The North Koreans risking all on the perilous journey to reach South Korea",
    "categoria": "Mundo",
@@ -9524,25 +9656,6 @@
      "titulo": "Food banks struggling to keep up with spiking demand",
      "resumen": "Food banks have become a lifeline for more families struggling to get by, especially during the holidays. But with inflation up, and some government benefits down, food banks have also been forced to tighten their own belts to make ends meet. Jason Allen reports.",
      "publicado": "2026-12-25T01:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "de84d63e6e",
-   "titular_en": "Bruce Willis' wife, Emma Heming Willis, calls for national dementia registry amid his ongoing fight",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-25T01:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/entertainment-arts/story/2026-12-24/bruce-willis-die-hard-emma-heming-willis-calls-for-national-dementia-registry",
-     "titulo": "Bruce Willis' wife, Emma Heming Willis, calls for national dementia registry amid his ongoing fight",
-     "resumen": "Emma Heming Willis penned an opinion piece for USA Today asking Congress to create a registry to track frontotemporal dementia and other dementia diagnoses.",
-     "publicado": "2026-12-25T01:05+00:00"
     }
    ]
   },
@@ -9889,25 +10002,6 @@
    ]
   },
   {
-   "id": "4bb1c300b5",
-   "titular_en": "Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-24T22:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/watch-trump-talks-to-kids-about-santa-takes-questions-from-reporters-on-nvidia-ukraine-and-more/",
-     "titulo": "Watch: Trump talks to kids about Santa, takes questions from reporters on Cuba, Nvidia and more",
-     "resumen": "President Trump and first lady Melania Trump participated in Norad Santa calls with children to mark Christmas Eve. Following the calls, the president took questions from reporters on a number of topics.",
-     "publicado": "2026-12-24T22:41+00:00"
-    }
-   ]
-  },
-  {
    "id": "15996fdb08",
    "titular_en": "Paul McGuinness Has Died. He Made U2 a Rock Colossus.",
    "categoria": "Economía, ayudas e impuestos",
@@ -10022,25 +10116,6 @@
    ]
   },
   {
-   "id": "df4961c2ed",
-   "titular_en": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T21:27+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel",
-     "titulo": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
-     "resumen": "In Nairobi, holiday travel revolves around the organized chaos of Machakos Country Bus Station. There are no planes here, but the station is so busy that it is nicknamed the Machakos \"airport.\"",
-     "publicado": "2026-12-24T21:27+00:00"
-    }
-   ]
-  },
-  {
    "id": "f17d700002",
    "titular_en": "Border wall encroaching on Salineño Wildlife Preserve with feds intent on seizing lands",
    "categoria": "Frontera y Patrulla Fronteriza",
@@ -10060,25 +10135,6 @@
    ]
   },
   {
-   "id": "9e27e922fa",
-   "titular_en": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-24T21:09+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/us-news/family-girl-wounded-oregon-school-shooting-sues-suspects-mother-rcna616341",
-     "titulo": "Family of girl wounded in Oregon school shooting sues suspect’s mother for $100M",
-     "resumen": "The parents of a 7-year-old girl who survived an October school shooting have filed a $100 million lawsuit against the teenage suspect’s mother, alleging she was negligent when she bought her son the 12-gauge shotgun used to kill three students and a teacher.",
-     "publicado": "2026-12-24T21:09+00:00"
-    }
-   ]
-  },
-  {
    "id": "2aa2b8022b",
    "titular_en": "Wildlife officials were left in the dark when Trump upended an endangered species law",
    "categoria": "Trump y la Casa Blanca",
@@ -10094,25 +10150,6 @@
      "titulo": "Wildlife officials were left in the dark when Trump upended an endangered species law",
      "resumen": "Government documents show wildlife officials charged with overseeing the Endangered Species Act were surprised by a Trump administration proposal to drastically change how the landmark law is enforced",
      "publicado": "2026-12-24T21:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "486bd8dfcb",
-   "titular_en": "In Nazareth, Christmas and a new Israeli government bring some hope",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T21:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/nazareth-christmas-israel-new-government-hope/",
-     "titulo": "In Nazareth, Christmas and a new Israeli government bring some hope",
-     "resumen": "Nazareth, where Jesus is believed to have grown up, hosts a traditional Christmas market where the local Arab Christian community, along with their Muslim and Jewish neighbors, gathers with their families to enjoy the holiday spirit.",
-     "publicado": "2026-12-24T21:03+00:00"
     }
    ]
   },
@@ -10189,44 +10226,6 @@
      "titulo": "Legal groups sue over new immigration court deadlines they say are putting lives at risk",
      "resumen": "The 10-day deadlines are making it “almost impossible” for immigration attorneys to prepare a full defense for their clients, according to the groups behind the suit.",
      "publicado": "2026-12-24T19:59+00:00"
-    }
-   ]
-  },
-  {
-   "id": "4f23e5cb54",
-   "titular_en": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T19:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods",
-     "titulo": "Small fixes helping cities like New York recover faster from heavy rains and floods",
-     "resumen": "Expanding sewer capacity is costly and time consuming. But smaller fixes, like raised steps at subway entrances, sidewalk rain gardens and a rake in the right hands can make a difference.",
-     "publicado": "2026-12-24T19:39+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c693795ce3",
-   "titular_en": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T19:36+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/23/us/aron-kay-dead.html",
-     "titulo": "Aron Kay Has Died. He Took Aim at the Powerful — With Pies.",
-     "resumen": "He threw pies at Daniel Patrick Moynihan, Phyllis Schlafly and others as a form of political protest. He was 77.",
-     "publicado": "2026-12-24T19:36+00:00"
     }
    ]
   },
@@ -10497,25 +10496,6 @@
    ]
   },
   {
-   "id": "b860e2d42f",
-   "titular_en": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-24T16:49+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/donald-trump-american-red-cross-building",
-     "titulo": "Is Trump’s cut-price deal to snaffle a Washington landmark a grift too far?",
-     "resumen": "Democrats have vowed to investigate the sale of the American Red Cross building to the president’s library foundation, which already faces legal challenge Donald Trump’s plan to buy the historic headquarters of the American Red Cross for his presidential library foundation has been branded “patently illegal” by watchdogs – and brought his son Eric Trump into focus. The proposed $25m sale of the Washington buildings, ",
-     "publicado": "2026-12-24T16:49+00:00"
-    }
-   ]
-  },
-  {
    "id": "ca3a7513d2",
    "titular_en": "50+ eye patches later, these are the ones we think are the very best",
    "categoria": "Noticias de los estados",
@@ -10588,25 +10568,6 @@
      "titulo": "Pentagon Seeks Bigger Role for Industry in Military Cyber Operations",
      "resumen": "A new Pentagon strategy aims to more aggressively leverage digital weapons in war and develop deeper relationships with cyber contractors.",
      "publicado": "2026-12-24T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cca8067e56",
-   "titular_en": "The quaint California enclave where Clint Eastwood served as mayor",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T15:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/clint-eastwood-carmel-california-mayor",
-     "titulo": "The quaint California enclave where Clint Eastwood served as mayor",
-     "resumen": "Residents of bohemian Carmel-by-the-Sea remember ‘straight-up’ mayor who was common sight around town It was only fitting that the fairytale village of California’s central coast would have a Hollywood mayor. The actor and director Clint Eastwood died at his Carmel, California ranch on Tuesday night. Globally, Eastwood was a cinematic titan; locally, Eastwood was known as an owner of the historic Mission Ranch inn, a",
-     "publicado": "2026-12-24T15:30+00:00"
     }
    ]
   },
@@ -10782,6 +10743,25 @@
    ]
   },
   {
+   "id": "0b4ea1680b",
+   "titular_en": "What to know about the meeting between Trump and Israel's Eisenkot",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T13:14+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/meeting-trump-israels-eisenkot-139150830",
+     "titulo": "What to know about the meeting between Trump and Israel's Eisenkot",
+     "resumen": "Israeli Prime Minister Gadi Eisenkot’s first meeting with U.S. President Donald Trump appears to have been friendly",
+     "publicado": "2026-12-24T13:14+00:00"
+    }
+   ]
+  },
+  {
    "id": "83184e8ddc",
    "titular_en": "What is a Santa rally and why does it happen?",
    "categoria": "Noticias de los estados",
@@ -10910,25 +10890,6 @@
      "url": "https://calmatters.org/politics/2026/12/newsom-tribal-legacy-apology-vetoes/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
      "titulo": "How Newsom reshaped California’s relationship with tribes — and where he drew the line",
      "resumen": "Gov. Gavin Newsom apologized for the state's genocide of Native Americans and helped return land to tribes. But he vetoed bills that would have given tribes a say in state water and sacred-site decisions, and a promised truth and healing report remains unfinished.",
-     "publicado": "2026-12-24T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "fa4845bbad",
-   "titular_en": "They were promised student loan forgiveness. Then nothing happened",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/money/2026/dec/24/they-were-promised-student-loan-forgiveness-then-nothing-happened",
-     "titulo": "They were promised student loan forgiveness. Then nothing happened",
-     "resumen": "Despite qualifying for a government program, bureaucratic delays mean public service workers across the country must keep paying Teachers, nurses, social workers and other public service workers across the country who believed they qualified for student loan forgiveness say they are in limbo, forced to continue paying off their loans with no end in sight. Under the Public Service Loan Forgiveness (PSLF) program, publ",
      "publicado": "2026-12-24T13:00+00:00"
     }
    ]
@@ -11138,6 +11099,63 @@
      "url": "https://www.washingtonpost.com/politics/2026/12/24/why-dcs-top-lawyer-is-suing-stop-trumps-construction-projects/",
      "titulo": "Why D.C.’s top lawyer is suing to stop Trump’s construction projects",
      "resumen": "D.C. Attorney General Brian Schwalb has quickly become an obstacle in the president’s efforts to remake the nation’s capital.",
+     "publicado": "2026-12-24T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ee92753d5b",
+   "titular_en": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-24/veterinarian-claims-coverup-in-police-dog-death-is-awarded-6-million",
+     "titulo": "Veterinarian says L.A. County Sheriff's Department used her name in cover-up of K-9's death, wins $6 million",
+     "resumen": "K-9 Labrador Spike died in 2020 after being left in a hot patrol cruiser for hours with the windows rolled up, Yolanda Cassidy said in her defamation lawsuit filed in 2023.",
+     "publicado": "2026-12-24T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a5f50a6215",
+   "titular_en": "Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-24/one-hiker-dies-as-he-friend-plummet-200-feet-on-socal-mountain",
+     "titulo": "Pair of hikers plummet 200 feet on SoCal's highest mountain; 20-year-old is killed",
+     "resumen": "In an advisory this week, the San Bernardino County Sheriff's Department said it had recently conducted six emergency operations on or near Mt. San Gorgonio.",
+     "publicado": "2026-12-24T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "46d15a795f",
+   "titular_en": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/business/story/2026-12-24/california-fines-mortgage-firms-for-failing-to-report-on-wildfire-payouts",
+     "titulo": "California fines mortgage companies more than $15 million for failing to report on wildfire payouts",
+     "resumen": "California state agencies said mortgage lenders may be withholding insurance payout funds from victims of the January 2025 wildfires.",
      "publicado": "2026-12-24T11:00+00:00"
     }
    ]
