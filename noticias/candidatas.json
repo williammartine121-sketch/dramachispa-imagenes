@@ -1,38 +1,10 @@
 {
- "generado": "2026-12-26T01:44+00:00",
+ "generado": "2026-12-26T08:34+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 351,
+ "verificadas": 348,
  "noticias": [
-  {
-   "id": "fa76679556",
-   "titular_en": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T21:23+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/trinidad-tobago-pulls-diplomats-cuba-amid-fears-us-139181507",
-     "titulo": "Trinidad and Tobago pulls diplomats from Cuba amid fears of US military intervention",
-     "resumen": "Trinidad and Tobago is to withdraw diplomatic personnel from Havana amid concerns over a potential U.S. military intervention in Cuba",
-     "publicado": "2026-12-25T21:23+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
-     "titulo": "Trinidad and Tobago recalls its diplomats from Cuba",
-     "resumen": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
-     "publicado": "2026-12-25T23:17+00:00"
-    }
-   ]
-  },
   {
    "id": "1bdf49ffdf",
    "titular_en": "Stampede at Christmas charity event in Nigeria leaves at least 19 dead",
@@ -77,6 +49,34 @@
      "titulo": "Presidential Message on the 250th Anniversary of General George Washington’s Crossing of the Delaware",
      "resumen": "On this day 250 years ago, the cause of American Independence was gloriously rescued by General George Washington and 2,400 Patriots who braved the ice-choked Delaware River in the dead of night, shocked the world with Victory at Trenton, thereby saving the Revolution and setting the Continental Army on the path to ultimate triumph. Today, […] The post Presidential Message on the 250th Anniversary of General George W",
      "publicado": "2026-12-25T13:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "71887fd3d9",
+   "titular_en": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T11:20+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
+     "titulo": "Kyiv hit with new attacks as Russia-Ukraine ceasefire ends",
+     "resumen": "Russia attacked the Ukrainian capital of Kyiv after the first of three 48-hour Christmas ceasefires ended Friday, dashing hopes that the truce would be extended.",
+     "publicado": "2026-12-25T11:20+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
+     "titulo": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
+     "resumen": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
+     "publicado": "2026-12-26T07:46+00:00"
     }
    ]
   },
@@ -491,34 +491,6 @@
    ]
   },
   {
-   "id": "8da523da0e",
-   "titular_en": "Judge throws out challenge to Trump’s planned presidential library in Miami",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-24T03:40+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/23/trump-wins-challenge-his-planned-presidential-library-miami/",
-     "titulo": "Judge throws out challenge to Trump’s planned presidential library in Miami",
-     "resumen": "The ruling, a win for the president, did not address whether a land transfer to his library foundation was legal.",
-     "publicado": "2026-12-24T03:40+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
-     "titulo": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
-     "resumen": "Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami for Donald Trump’s planned presidential library has been dismissed, with a federal judge writing that “just because you dislike something doesn’t mean you can sue”. The ruling hand’s Trump’s presidential library foundation a legal victory, c",
-     "publicado": "2026-12-24T15:06+00:00"
-    }
-   ]
-  },
-  {
    "id": "6d755befa1",
    "titular_en": "Cop who shocked 70-year-old woman had Taser training, not fully certified: Records",
    "categoria": "Seguridad y justicia",
@@ -595,38 +567,10 @@
      "medio": "NBC News",
      "grupo": "nbc",
      "tipo": "medio",
-     "url": "https://www.nbcnews.com/world/ukraine/ukraine-russia-christmas-truce-holds-no-sign-extension-rcna616385",
-     "titulo": "Russia-Ukraine Christmas truce ends despite requests for an extension",
-     "resumen": "A Christmas ceasefire between Russia and Ukraine was largely holding ahead of its expiration on Friday evening although there were no indications of an extension.",
-     "publicado": "2026-12-25T11:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "276917e72b",
-   "titular_en": "Snow and heavy rains are making a mess of Christmas holiday travel",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-23T23:54+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/blizzard-conditions-snarl-midwest-holiday-travel-texas-tornado-139145056",
-     "titulo": "Snow and heavy rains are making a mess of Christmas holiday travel",
-     "resumen": "Blizzard conditions have hit parts of the Midwest, disrupting Christmas holiday travel",
-     "publicado": "2026-12-23T23:54+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
-     "titulo": "Cross-country storm disrupts holiday travel with snow, heavy rain",
-     "resumen": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
-     "publicado": "2026-12-25T05:56+00:00"
+     "url": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692",
+     "titulo": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
+     "resumen": "After a 48 hour respite from the war, Russia took just moments to launch a new assault on Kyiv. NBC News’ Raf Sanchez reports.",
+     "publicado": "2026-12-25T23:50+00:00"
     }
    ]
   },
@@ -1806,34 +1750,6 @@
      "titulo": "Senators Ban Sexual Relationships With Their Employees",
      "resumen": "The Senate, which had no provision to bar its members from relationships with staff members, unanimously approved the change after several harassment scandals in the House.",
      "publicado": "2026-12-20T17:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0cadfebf17",
-   "titular_en": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-20T04:47+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/4-killed-u-s-strike-alleged-drug-boat-caribbean-pentagon/",
-     "titulo": "4 more killed in latest U.S. strike on alleged drug boat in Caribbean",
-     "resumen": "Four people were killed Saturday in the third U.S. military strike in as many days on an alleged drug-smuggling boat in Latin American waters, the Pentagon said.",
-     "publicado": "2026-12-20T04:47+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/us-military-kills-2-strike-alleged-drug-boat-139138444",
-     "titulo": "US military kills 2 in strike on alleged drug boat in Caribbean",
-     "resumen": "The U.S. military says it killed two people in a strike Tuesday on a small boat in the Caribbean Sea, continuing the Trump administration’s campaign against alleged drug traffickers in Latin America",
-     "publicado": "2026-12-23T09:27+00:00"
     }
    ]
   },
@@ -8358,6 +8274,139 @@
    ]
   },
   {
+   "id": "052a2f3363",
+   "titular_en": "From AI crash to El Niño: five threats to the global economy in 2027",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-26T08:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
+     "titulo": "From AI crash to El Niño: five threats to the global economy in 2027",
+     "resumen": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...",
+     "publicado": "2026-12-26T08:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "66c3345ed5",
+   "titular_en": "Are influencers changing the way we see car boot sales?",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-26T07:11+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c6n9rnnzx3eeo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Are influencers changing the way we see car boot sales?",
+     "resumen": "Three car boot experts explain why younger shoppers may be turning to second-hand finds.",
+     "publicado": "2026-12-26T07:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "669e2e4f26",
+   "titular_en": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-26T05:07+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
+     "titulo": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
+     "resumen": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
+     "publicado": "2026-12-26T05:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e1f2bdef4a",
+   "titular_en": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-26T05:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
+     "titulo": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
+     "resumen": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
+     "publicado": "2026-12-26T05:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2407d3a7c6",
+   "titular_en": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-26T04:34+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
+     "titulo": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
+     "resumen": "Paul says he is in concussion protocol after defeat American suffered second straight knockout loss Longtime rival KSI challenges YouTuber in ring In pictures: Paul’s Christmas knockout nightmare It didn’t take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cédric Doumbé in their Christmas Eve fight. The day after Doumbé knocked him out with a left hook in the sixth round of t",
+     "publicado": "2026-12-26T04:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "291a473397",
+   "titular_en": "US warship spotted headed for Cuba",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-26T04:23+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+     "titulo": "US warship spotted headed for Cuba",
+     "resumen": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+     "publicado": "2026-12-26T04:23+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5ffb855893",
+   "titular_en": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T04:12+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
+     "titulo": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
+     "resumen": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
+     "publicado": "2026-12-26T04:12+00:00"
+    }
+   ]
+  },
+  {
    "id": "1237246028",
    "titular_en": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
    "categoria": "Noticias de los estados",
@@ -8377,46 +8426,8 @@
    ]
   },
   {
-   "id": "da36b7b3e7",
-   "titular_en": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T01:29+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
-     "titulo": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
-     "resumen": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-     "publicado": "2026-12-26T01:29+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5ffb855893",
-   "titular_en": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T01:21+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-     "titulo": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-     "resumen": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-     "publicado": "2026-12-26T01:21+00:00"
-    }
-   ]
-  },
-  {
    "id": "92417fa321",
-   "titular_en": "HBO and Skydance want to recapture the magic of Harry Potter. Did fans tune in?",
+   "titular_en": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
    "categoria": "Noticias de los estados",
    "primera_publicacion": "2026-12-26T01:09+00:00",
    "nivel": "1_fuente",
@@ -8427,7 +8438,7 @@
      "grupo": "nbc",
      "tipo": "medio",
      "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
-     "titulo": "HBO and Skydance want to recapture the magic of Harry Potter. Did fans tune in?",
+     "titulo": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
      "resumen": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
      "publicado": "2026-12-26T01:09+00:00"
     }
@@ -8510,25 +8521,6 @@
    ]
   },
   {
-   "id": "669e2e4f26",
-   "titular_en": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T00:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-     "titulo": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-     "resumen": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-     "publicado": "2026-12-26T00:43+00:00"
-    }
-   ]
-  },
-  {
    "id": "7ce43f656f",
    "titular_en": "Trump marks Christmas with holiday greetings and political grievances",
    "categoria": "Trump y la Casa Blanca",
@@ -8605,6 +8597,25 @@
    ]
   },
   {
+   "id": "3edef29969",
+   "titular_en": "Suspect arrested in high-speed semi-truck chase",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-26T00:17+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
+     "titulo": "Suspect arrested in high-speed semi-truck chase",
+     "resumen": "The chase saw speeds of more than 90 miles an hour and spanned across six counties in Tennessee. Now a suspect is in custody and facing multiple charges. NBC News’ Jesse Kirsch reports on the remarkable scenes captured on camera.",
+     "publicado": "2026-12-26T00:17+00:00"
+    }
+   ]
+  },
+  {
    "id": "cd38f1c2c5",
    "titular_en": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
    "categoria": "Economía, ayudas e impuestos",
@@ -8620,6 +8631,101 @@
      "titulo": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
      "resumen": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
      "publicado": "2026-12-26T00:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "35655acfe9",
+   "titular_en": "Severe flooding hits Northeast and South Georgia",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T23:36+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/severe-flooding-hits-northeast-and-south-georgia-275897925942",
+     "titulo": "Severe flooding hits Northeast and South Georgia",
+     "resumen": "A powerful holiday storm triggered major flooding across the country, leading to a state of emergency in Georgia and thousands of power outages in the Northeast. NBC News’ Sam Brock reports.",
+     "publicado": "2026-12-25T23:36+00:00"
+    }
+   ]
+  },
+  {
+   "id": "98734b8018",
+   "titular_en": "12/25: CBS Evening News",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122526-cbs-evening-news/",
+     "titulo": "12/25: CBS Evening News",
+     "resumen": "The world celebrates Christmas 2026; cross-country storm clears out, but Great Lakes and West Coast see new weather woes.",
+     "publicado": "2026-12-25T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "98734b8018",
+   "titular_en": "12/25: CBS Evening News",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122526-cbs-evening-news/",
+     "titulo": "12/25: CBS Evening News",
+     "resumen": "The world celebrates Christmas 2026; cross-country storm clears out, but Great Lakes and West Coast see new weather woes.",
+     "publicado": "2026-12-25T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "98734b8018",
+   "titular_en": "12/25: CBS Evening News",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-25T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122526-cbs-evening-news/",
+     "titulo": "12/25: CBS Evening News",
+     "resumen": "The world celebrates Christmas 2026; cross-country storm clears out, but Great Lakes and West Coast see new weather woes.",
+     "publicado": "2026-12-25T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "44bf938ad3",
+   "titular_en": "Trinidad and Tobago recalls its diplomats from Cuba",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T23:17+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/trinidad-tobago-recalls-diplomats-cuba/",
+     "titulo": "Trinidad and Tobago recalls its diplomats from Cuba",
+     "resumen": "Trinidad and Tobago's government said it would withdraw diplomatic personnel from Havana as concerns about a potential U.S. military intervention in Cuba grow.",
+     "publicado": "2026-12-25T23:17+00:00"
     }
    ]
   },
@@ -8947,6 +9053,25 @@
    ]
   },
   {
+   "id": "24ca8e4649",
+   "titular_en": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T16:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/flights-canceled-thousands-power-storms-christmas-day-rcna616400",
+     "titulo": "Hundreds of flights canceled and thousands without power as storm tears through U.S.",
+     "resumen": "A Christmas Eve storm that flooded parts of the East Coast and delayed flights stretched into Christmas Day, dumping heavy snow in western New York and leaving thousands of people without power.",
+     "publicado": "2026-12-25T16:06+00:00"
+    }
+   ]
+  },
+  {
    "id": "f5b5cd6ec3",
    "titular_en": "WATCH: The stories that made us smile this holiday season",
    "categoria": "Noticias de los estados",
@@ -9137,25 +9262,6 @@
    ]
   },
   {
-   "id": "4950458328",
-   "titular_en": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T14:19+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/pope-delivers-christmas-mass-warns-of-ais-risk-to-humanity/",
-     "titulo": "Pope delivers Christmas Mass, warns of AI's risk to humanity",
-     "resumen": "Pope Leo celebrated Christmas at the Vatican, delivering a Mass that stressed that technology must put humanity first.",
-     "publicado": "2026-12-25T14:19+00:00"
-    }
-   ]
-  },
-  {
    "id": "90aff02431",
    "titular_en": "China warns of global economic chaos over US chip law",
    "categoria": "Trump y la Casa Blanca",
@@ -9171,25 +9277,6 @@
      "titulo": "China warns of global economic chaos over US chip law",
      "resumen": "Trump has acknowledged that the legislation would \"likely cause a large-scale trade war, and worse\".",
      "publicado": "2026-12-25T14:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c16c31814c",
-   "titular_en": "Airlines Play Catch-Up After Christmas Eve Flight Chaos",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T13:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.today.com/video/airlines-play-catch-up-after-christmas-eve-flight-chaos-275885637708",
-     "titulo": "Airlines Play Catch-Up After Christmas Eve Flight Chaos",
-     "resumen": "More than 7,000 flights were delayed and hundreds of others canceled after high winds prompted ground stops at major airport hubs in the Northeast. Now with the weather improved, airlines are working to get back on track. NBC’s Sam Brock reports for TODAY.",
-     "publicado": "2026-12-25T13:08+00:00"
     }
    ]
   },
@@ -9745,25 +9832,6 @@
    ]
   },
   {
-   "id": "b8ef5aa604",
-   "titular_en": "Christmas shows 'our fears can be met with hope beyond measure'",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-25T07:52+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cqn447klkwgdo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Christmas shows 'our fears can be met with hope beyond measure'",
-     "resumen": "Isle of Man bishop Tricia Hillas says a message of hope for the future is at the heart of Christmas.",
-     "publicado": "2026-12-25T07:52+00:00"
-    }
-   ]
-  },
-  {
    "id": "0cd6c79358",
    "titular_en": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
    "categoria": "Trump y la Casa Blanca",
@@ -9802,25 +9870,6 @@
    ]
   },
   {
-   "id": "6c5fb6eb3d",
-   "titular_en": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T06:19+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/sport/2026/dec/25/houston-texans-philadelphia-eagles-marvin-harrison-jr-nfl-christmas-eve",
-     "titulo": "Marvin Harrison Jr’s late touchdown lifts Texans past Eagles in rain-soaked Philly",
-     "resumen": "Houston beat Philadelphia 17-13 on Christmas Eve Stroud finds Harrison for winner with 46 seconds left Eagles sink to fourth straight loss before sparse crowd A chance to win on the road in a dreary, sloppy game in front of not much more than a few thousand fans was there for the Texans. The team with eight one-score losses this season usually let these chances slip away. Continue reading...",
-     "publicado": "2026-12-25T06:19+00:00"
-    }
-   ]
-  },
-  {
    "id": "e1ab7434c1",
    "titular_en": "Alarm at US building new Jerusalem embassy on Palestinian land",
    "categoria": "Noticias de los estados",
@@ -9836,6 +9885,25 @@
      "titulo": "Alarm at US building new Jerusalem embassy on Palestinian land",
      "resumen": "Landowners’ families fear no change under Gadi Eisenkot after approval of 3,000 homes in occupied West Bank Israel has been engaged in the steady appropriation of land owned by Palestinians for decades as part of a pattern of annexation that goes back to 1948. There may be no greater illustration of the US’s endorsement of that policy than Washington now building its embassy in East Jerusalem on land that was taken f",
      "publicado": "2026-12-25T06:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3a13ab449a",
+   "titular_en": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T05:56+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/holiday-travel-maps-storm-latest-forecast/",
+     "titulo": "Cross-country storm disrupts holiday travel with snow, heavy rain",
+     "resumen": "Forecasters warned travelers to monitor weather hazards as a massive storm system brings rain and snow to much of the country.",
+     "publicado": "2026-12-25T05:56+00:00"
     }
    ]
   },
@@ -9893,6 +9961,25 @@
      "titulo": "Man accused of breaking into swank Laguna Beach hotels and racking up fraudulent charges",
      "resumen": "He's accused of breaking into swank resorts, squatting in rooms and racking up fraudulent charges in the name of other hotel guests.",
      "publicado": "2026-12-25T04:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5cd3529529",
+   "titular_en": "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-25T02:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/bruce-willis-dementia-battle-update-wife-op-ed-plea-rcna616365",
+     "titulo": "Bruce Willis can no longer say iconic ‘Die Hard’ line, wife says in dementia awareness appeal",
+     "resumen": "Emma Heming Willis is calling for a national dementia registry modeled on those for other diseases, saying her husband Bruce Willis’ battle with frontotemporal dementia (FTD) has underscored the need for a federal resource.",
+     "publicado": "2026-12-25T02:00+00:00"
     }
    ]
   },
@@ -9969,25 +10056,6 @@
      "titulo": "WATCH: How to save holiday leftovers and make last-minute sides",
      "resumen": "Jamila Robinson, editor-in-chief of Bon Appétit and Epicurious, shares tips for keeping holiday leftovers fresh, last-minute side dishes and holiday etiquette.",
      "publicado": "2026-12-25T00:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ee4a7c98b1",
-   "titular_en": "There’s good news tonight: Amazon delivery driver hides Christmas gift",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T00:10+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/nightly-news/video/there-s-good-news-tonight-amazon-delivery-driver-hides-christmas-gift-275872837965",
-     "titulo": "There’s good news tonight: Amazon delivery driver hides Christmas gift",
-     "resumen": "In a now viral video, a delivery driver in Massachusetts made sure one girl’s Christmas wish came true. NBC News’ Steve Patterson reports.",
-     "publicado": "2026-12-25T00:10+00:00"
     }
    ]
   },
@@ -10695,6 +10763,25 @@
    ]
   },
   {
+   "id": "ca3a7513d2",
+   "titular_en": "50+ eye patches later, these are the ones we think are the very best",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-24T16:46+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/select/shopping/best-under-eye-patches-rcna616301",
+     "titulo": "50+ eye patches later, these are the ones we think are the very best",
+     "resumen": "The best under-eye patches for dark circles, fine lines, dryness and more — shop editor-approved options from Topicals, Grace & Stella, Medicube and more.",
+     "publicado": "2026-12-24T16:46+00:00"
+    }
+   ]
+  },
+  {
    "id": "d915091996",
    "titular_en": "Sale of Meta smart glasses banned in Netherlands",
    "categoria": "Economía, ayudas e impuestos",
@@ -10786,6 +10873,25 @@
      "titulo": "\"Hopeless\" U.S. deportees stranded in dangerous African capital",
      "resumen": "The Trump administration has sent more than 200 deportees to the Central African Republic, according to internal U.S. government documents obtained by CBS News.",
      "publicado": "2026-12-24T15:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ed2545e5d7",
+   "titular_en": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T15:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/24/trump-presidential-library-miami",
+     "titulo": "Judge tosses legal challenge to Trump’s planned Miami presidential library",
+     "resumen": "Win for president as Trump appointee tells plaintiffs ‘just because you dislike something doesn’t mean you can sue’ A lawsuit challenging Florida’s gift of land in downtown Miami for Donald Trump’s planned presidential library has been dismissed, with a federal judge writing that “just because you dislike something doesn’t mean you can sue”. The ruling hand’s Trump’s presidential library foundation a legal victory, c",
+     "publicado": "2026-12-24T15:06+00:00"
     }
    ]
   },
@@ -10906,7 +11012,7 @@
   {
    "id": "b50843756c",
    "titular_en": "Thoughtful Ways to Give Back This Holiday Season",
-   "categoria": "Noticias de los estados",
+   "categoria": "Economía, ayudas e impuestos",
    "primera_publicacion": "2026-12-24T13:16+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -10919,6 +11025,25 @@
      "titulo": "Thoughtful Ways to Give Back This Holiday Season",
      "resumen": "Christmas is almost here and it’s not too late to spread a little holiday cheer. NBC’s Christine Romans joins TODAY to share ways to give back including some that don’t cost a thing.",
      "publicado": "2026-12-24T13:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b4ea1680b",
+   "titular_en": "What to know about the meeting between Trump and Israel's Eisenkot",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-24T13:14+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/meeting-trump-israels-eisenkot-139150830",
+     "titulo": "What to know about the meeting between Trump and Israel's Eisenkot",
+     "resumen": "Israeli Prime Minister Gadi Eisenkot’s first meeting with U.S. President Donald Trump appears to have been friendly",
+     "publicado": "2026-12-24T13:14+00:00"
     }
    ]
   },
@@ -10938,25 +11063,6 @@
      "titulo": "What is a Santa rally and why does it happen?",
      "resumen": "The lowdown on the effect that drove the FTSE 100 towards a record high on Christmas Eve A “Santa rally” drove the UK’s stock market towards a record high on Christmas Eve, the last trading day before Christmas. The FTSE 100 share index – which tracks the biggest listed companies in the UK – rose by more than 0.3% on Thursday to a two-week closing high and towards its record high of 11,025 points set earlier this mon",
      "publicado": "2026-12-24T13:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b4a788d0c9",
-   "titular_en": "‘The Holiday’ Fans Still Flock to UK Town Where Movie Was Set",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T13:06+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.today.com/video/-the-holiday-fans-still-flock-to-uk-town-where-movie-was-set-275834437885",
-     "titulo": "‘The Holiday’ Fans Still Flock to UK Town Where Movie Was Set",
-     "resumen": "Twenty years after “The Holiday” was released, the English village of Shere always remains busy around Christmas time as fans flock to where the beloved rom-com was set. NBC’s Daniele Hamamdjian reports for TODAY on the quaint community that has become a hot holiday destination.",
-     "publicado": "2026-12-24T13:06+00:00"
     }
    ]
   },
@@ -11052,139 +11158,6 @@
      "titulo": "How Newsom reshaped California’s relationship with tribes — and where he drew the line",
      "resumen": "Gov. Gavin Newsom apologized for the state's genocide of Native Americans and helped return land to tribes. But he vetoed bills that would have given tribes a say in state water and sacred-site decisions, and a promised truth and healing report remains unfinished.",
      "publicado": "2026-12-24T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "21629e4d89",
-   "titular_en": "California bans child marriage as new law takes effect, culminating decade-long push",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T12:50+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CalMatters",
-     "grupo": "calmatters",
-     "tipo": "medio",
-     "url": "https://calmatters.org/justice/2026/12/child-marriage-ban-new-law-2/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
-     "titulo": "California bans child marriage as new law takes effect, culminating decade-long push",
-     "resumen": "A new law makes California the 18th state to prohibit marriage for people younger than 18. The ACLU fought the proposal for years, arguing it infringed on the rights of young people.",
-     "publicado": "2026-12-24T12:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a69765ac93",
-   "titular_en": "Day of service, public concert part of Hinojosa inauguration festivities",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-24T12:45+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/23/day-service-public-concert-part-hinojosa-inauguration-festivities/",
-     "titulo": "Day of service, public concert part of Hinojosa inauguration festivities",
-     "resumen": "The incoming Texas governor is promising “a celebration as big as Texas.”",
-     "publicado": "2026-12-24T12:45+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1057c33907",
-   "titular_en": "WATCH: This boy runs his own Christmas tree farm",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T12:31+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139164234/",
-     "titulo": "WATCH: This boy runs his own Christmas tree farm",
-     "resumen": "For the past four years, a 12-year-old boy has been running his own Christmas tree business called Fairmount Farm, named after the street where his New Jersey home and storefront are located.",
-     "publicado": "2026-12-24T12:31+00:00"
-    }
-   ]
-  },
-  {
-   "id": "009ad596f9",
-   "titular_en": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-24T12:27+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/24/technology/nvidia-supermicro-chip-smuggling.html",
-     "titulo": "How Super Micro, Nvidia’s Oldest Ally, Became a Back Door For Chinese Chip Smuggling",
-     "resumen": "Super Micro has become a liability for Nvidia, pulling it deeper into investigations of $2.5 billion in sales of servers and restricted chips to Chinese buyers.",
-     "publicado": "2026-12-24T12:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "924f7d379a",
-   "titular_en": "SpaceX denied medical leave for employee working 80-hour weeks, lawsuit claims",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-24T12:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/24/spacex-denied-medical-leave-employee-working-80-hour-weeks-lawsuit-claims/",
-     "titulo": "SpaceX denied medical leave for employee working 80-hour weeks, lawsuit claims",
-     "resumen": "The mother of Elijah Barclay, who died in July, accused the firm of failing to accommodate his disability, which caused chronic back pain that left him unable to walk.",
-     "publicado": "2026-12-24T12:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7d6ddf29bc",
-   "titular_en": "Stop counting other people’s money in the new year",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-24T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/24/stop-counting-other-peoples-money-new-year/",
-     "titulo": "Stop counting other people’s money in the new year",
-     "resumen": "Quiet pocket-watching can breed resentment among friends.",
-     "publicado": "2026-12-24T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "022e6d36d3",
-   "titular_en": "How Indiana's failed redistricting push may have helped Democrats",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-24T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/indiana-redistricting-2026-midterm-elections/",
-     "titulo": "How Indiana's failed redistricting push may have helped Democrats",
-     "resumen": "As Democrats swept races across the country, they also made their first statewide gains in Indiana since 2012.",
-     "publicado": "2026-12-24T11:00+00:00"
     }
    ]
   }
