@@ -1,10 +1,66 @@
 {
- "generado": "2026-12-26T23:37+00:00",
+ "generado": "2026-12-27T05:33+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
  "verificadas": 344,
  "noticias": [
+  {
+   "id": "cde74bc327",
+   "titular_en": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T21:00+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
+     "titulo": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
+     "resumen": "The Trump administration asked that the case be steered away from U.S. District Judge Ana Reyes, who has previously clashed with Justice Department lawyers.",
+     "publicado": "2026-12-26T21:00+00:00"
+    },
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/trump-administration/doj-asks-new-judge-lawsuit-trumps-dc-pet-projects-rcna616530",
+     "titulo": "DOJ asks for new judge in lawsuit over Trump’s D.C. pet projects",
+     "resumen": "The Justice Department on Saturday asked that a new judge take over a case that will determine whether construction plans from President Donald Trump at several Washington, D.C., locations are approved before Democrats take over a majority in Congress.",
+     "publicado": "2026-12-26T23:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "151b67d0e9",
+   "titular_en": "Why are tensions high between the US and Cuba right now?",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T17:10+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
+     "titulo": "Why are tensions high between the US and Cuba right now?",
+     "resumen": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
+     "publicado": "2026-12-26T17:10+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/tensions-between-us-cuba-continue-to-rise/",
+     "titulo": "Tensions between U.S., Cuba continue to rise",
+     "resumen": "As President Trump weighs possible military action against Cuba, a U.S. Navy warship was spotted off Cuba's coast this week, stoking fears in the region. Olivia Rinaldi has the latest.",
+     "publicado": "2026-12-27T01:49+00:00"
+    }
+   ]
+  },
   {
    "id": "1a5bc3ad37",
    "titular_en": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
@@ -58,12 +114,21 @@
      "titulo": "US Navy warship spotted near Cuba",
      "resumen": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
      "publicado": "2026-12-26T23:01+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "titulo": "U.S. lawmakers warn Trump against military action in Cuba",
+     "resumen": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+     "publicado": "2026-12-27T03:04+00:00"
     }
    ]
   },
   {
    "id": "1713d57845",
-   "titular_en": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
+   "titular_en": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say",
    "categoria": "Historias de migrantes",
    "primera_publicacion": "2026-12-26T15:42+00:00",
    "nivel": "2_fuentes",
@@ -74,7 +139,7 @@
      "grupo": "nbc",
      "tipo": "medio",
      "url": "https://www.nbcnews.com/news/us-news/four-dead-florida-man-told-911-killed-family-stabbing-christmas-weeken-rcna616315",
-     "titulo": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing over Christmas weekend, police say",
+     "titulo": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say",
      "resumen": "Three children and a woman were stabbed to death at an apartment complex in St.",
      "publicado": "2026-12-26T15:42+00:00"
     },
@@ -86,6 +151,15 @@
      "titulo": "Four killed, including three children, in stabbing in Florida apartment",
      "resumen": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
      "publicado": "2026-12-26T22:10+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
+     "titulo": "Three children are among four killed in stabbing at apartment in Florida",
+     "resumen": "A man attempted to kill his family and himself on Saturday morning before calling 911, police said A man fatally stabbed a woman and three children in a Florida apartment Saturday morning and then tried to kill himself, police said. Two other children were seriously injured. Police identified the suspect as Jonathan Gilmore Haight, 38, who had self-inflicted stab wounds and was in intensive care in critical condition",
+     "publicado": "2026-12-27T00:11+00:00"
     }
    ]
   },
@@ -141,7 +215,7 @@
      "url": "https://www.cbsnews.com/news/russia-ukraine-christmas-ceasefire-ends-attacks/",
      "titulo": "Russia attacks Kyiv with missiles after ceasefire ends, mayor says",
      "resumen": "Russia launched a missile attack on the Ukrainian capital of Kyiv following the expiration of a brief two-day Christmas ceasefire, Kyiv's mayor reported.",
-     "publicado": "2026-12-26T15:53+00:00"
+     "publicado": "2026-12-27T02:05+00:00"
     }
    ]
   },
@@ -216,7 +290,7 @@
      "url": "https://www.bbc.co.uk/news/articles/cmn44xd9ndxzo?at_medium=RSS&at_campaign=rss",
      "titulo": "US ambassador says Cuba's regime is 'shaky' as military activity draws attention",
      "resumen": "UN ambassador Mike Waltz's remarks come as speculation grows that the US is considering taking military action against its Caribbean neighbour.",
-     "publicado": "2026-12-26T21:21+00:00"
+     "publicado": "2026-12-27T02:07+00:00"
     }
    ]
   },
@@ -320,15 +394,6 @@
      "titulo": "Trump Says He Will Sign AI Chip Exports Control Bill Despite His Reservations",
      "resumen": "President Trump, who has said that the bipartisan legislation could lead to a trade war, told reporters on Thursday that he would sign the measure.",
      "publicado": "2026-12-24T23:34+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/24/trump-says-hell-sign-chip-export-bill-suggests-hell-limit-it/",
-     "titulo": "Trump will sign chip export bill, but may seek to limit its reach",
-     "resumen": "President Donald Trump had sharply criticized the bill earlier in the week.",
-     "publicado": "2026-12-24T23:57+00:00"
     }
    ]
   },
@@ -348,34 +413,6 @@
      "titulo": "Protecting American Workers from the Corporate Offshoring of White-Collar Jobs",
      "resumen": "MEMORANDUM FOR THE SECRETARY OF COMMERCE THE SECRETARY OF LABOR THE DIRECTOR OF THE OFFICE OF MANAGEMENT AND BUDGET THE ASSISTANT TO THE PRESIDENT FOR DOMESTIC POLICY THE ASSISTANT TO THE PRESIDENT FOR ECONOMIC POLICY THE CHAIRMAN OF THE COUNCIL OF ECONOMIC ADVISERS SUBJECT: Protecting American Workers from the Corporate Offshoring of White-Collar Jobs By the […] The post Protecting American Workers from the Corporat",
      "publicado": "2026-12-24T17:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "64bed616f4",
-   "titular_en": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-24T16:30+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/video/santa-tracker-follow-the-sleigh-s-christmas-eve-journey-around-the-globe-275842117932",
-     "titulo": "Santa tracker: Follow the sleigh's Christmas Eve journey around the globe",
-     "resumen": "Watch live as Santa Claus treks around the globe with Rudolph and crew, courtesy of the North American Aerospace Defense Command (NORAD).",
-     "publicado": "2026-12-24T16:30+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/santa-tracker-2026/",
-     "titulo": "NORAD tracks Santa on his trip around the globe",
-     "resumen": "In a Christmas Eve tradition, NORAD's map is tracking Santa's journey from the North Pole to deliver gifts to children around the world.",
-     "publicado": "2026-12-24T23:00+00:00"
     }
    ]
   },
@@ -497,34 +534,6 @@
      "titulo": "SpaceX Says It Throttled Starlink in Ukraine Over Drone Use",
      "resumen": "Elon Musk’s rocket company acknowledged it set limits on Ukrainian use of its satellite internet after discovering the service was being used to deploy military drones.",
      "publicado": "2026-12-24T11:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "feb6e7ff86",
-   "titular_en": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-24T00:26+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/ukraine-russia-christmas-ceasefire-takes-effect-despite-deadly-parting-shot-russia/",
-     "titulo": "Ukraine-Russia Christmas ceasefire takes effect, despite deadly parting shot from Russia",
-     "resumen": "Before the Christmas ceasefire between Russia and Ukraine began, a barrage of Russian drones and ballistic missiles killed several people across Ukraine, including a mother and her two daughters. Holly Williams reports.",
-     "publicado": "2026-12-24T00:26+00:00"
-    },
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/nightly-news/video/russia-launches-new-attack-on-ukraine-as-christmas-ceasefire-expires-275898437692",
-     "titulo": "Russia launches new attack on Ukraine as Christmas ceasefire expires",
-     "resumen": "After a 48 hour respite from the war, Russia took just moments to launch a new assault on Kyiv. NBC News’ Raf Sanchez reports.",
-     "publicado": "2026-12-25T23:50+00:00"
     }
    ]
   },
@@ -8117,10 +8126,238 @@
    ]
   },
   {
+   "id": "e5da2df4c9",
+   "titular_en": "Bill Belichick spared five-gallon mayonnaise bath as Illinois rout UNC in Mayo Bowl",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2026-12-27T05:22+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/sport/2026/dec/27/bill-belichick-north-carolina-illinois-dukes-mayo-bowl-college-football",
+     "titulo": "Bill Belichick spared five-gallon mayonnaise bath as Illinois rout UNC in Mayo Bowl",
+     "resumen": "Illinois reel off 35 unanswered points in 35-14 win Belichick falls to 10-15 in two seasons at North Carolina Bielema and family share traditional post-game bath Illinois coach Bret Bielema thought he was prepared for having a five-gallon bucket of mayonnaise dumped over his head. He was wrong. Continue reading...",
+     "publicado": "2026-12-27T05:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "35f4f4ce33",
+   "titular_en": "Israel says it targeted Hezbollah's chief of staff in strike",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T04:50+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
+     "titulo": "Israel says it targeted Hezbollah's chief of staff in strike",
+     "resumen": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
+     "publicado": "2026-12-27T04:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9dbf3fa7f6",
+   "titular_en": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T04:25+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+     "titulo": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+     "resumen": "The demonstrations against Prime Minister Gadi Eisenkot's government have included strong anti-Arab sentiments as Netanyahu and his allies have sought to portray Israel's Palestinian citizens as a threat",
+     "publicado": "2026-12-27T04:25+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4d56da0634",
+   "titular_en": "Keeping the Porch Light on for Kiplyn | Post Mortem | \"48 Hours\" Podcast",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T04:24+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122226-48-hours-post-mortem-episode-10/",
+     "titulo": "Keeping the Porch Light on for Kiplyn | Post Mortem | \"48 Hours\" Podcast",
+     "resumen": "\"48 Hours\" correspondents Anne-Marie Green and Peter Van Sant discuss the disappearance of 15-year-old Kiplyn Davis, who went missing in Spanish Fork, Utah, more than 30 years ago. They share extended interviews with Kiplyn's family and friends who are still searching for her. Van Sant shares what it was like to visit the area where Kiplyn was likely attacked with her father, Richard, and what authorities learned fro",
+     "publicado": "2026-12-27T04:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e4c792dd4b",
+   "titular_en": "\"48 Hours\" show schedule",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T04:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/48-hours/episode-schedule/",
+     "titulo": "\"48 Hours\" show schedule",
+     "resumen": "\"48 Hours\" uncovers the narrative behind true crime cases with unmatched reporting and suspense.",
+     "publicado": "2026-12-27T04:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "dbb963a23e",
+   "titular_en": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T03:58+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/molly-bish-massachusetts-unsolved-murder-48-hours/",
+     "titulo": "Teen's sister looks to TikTok to help solve 25-year-old murder mystery",
+     "resumen": "With her posts and pleas on TikTok, Molly Bish's sister hopes she will generate new tips that will finally solve her sister's Massachusetts murder case and put an end to a painful decades-old mystery.",
+     "publicado": "2026-12-27T03:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8c9cade641",
+   "titular_en": "Suspect in custody following fatal shooting in Orange County",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-27T03:46+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-26/suspect-in-custody-following-fatal-shooting-in-orange-county",
+     "titulo": "Suspect in custody following fatal shooting in Orange County",
+     "resumen": "One person was killed and another arrested after a Friday night shooting in Westminster.",
+     "publicado": "2026-12-27T03:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fc66d70f34",
+   "titular_en": "North America's largest cathedral revives a cherished tradition",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T02:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/north-americas-largest-cathedral-revives-a-cherished-tradition/",
+     "titulo": "North America's largest cathedral revives a cherished tradition",
+     "resumen": "The Cathedral of St. John the Divine in New York City, the largest cathedral in North America, is bringing back its giant Nativity puppets for the first time since a fire destroyed the original puppets in 2019. Evyn Moon has the story.",
+     "publicado": "2026-12-27T02:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1f6234bf21",
+   "titular_en": "New York City's iconic Plaza Hotel to close for at least 4 years for repairs",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T02:18+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/new-york-citys-iconic-plaza-hotel-to-close-for-at-least-4-years-for-repairs/",
+     "titulo": "New York City's iconic Plaza Hotel to close for at least 4 years for repairs",
+     "resumen": "Starting in January, New York City's famous Plaza Hotel will close its doors to guests for at least four years to conduct exterior repairs. Anna Schecter has more.",
+     "publicado": "2026-12-27T02:18+00:00"
+    }
+   ]
+  },
+  {
+   "id": "90f5fa2cf8",
+   "titular_en": "Holiday sales up despite inflation worries",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-27T02:11+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/holiday-sales-up-despite-inflation-worries/",
+     "titulo": "Holiday sales up despite inflation worries",
+     "resumen": "As inflation pushes prices higher, Visa estimates holiday sales grew 5% compared to the same time last year. Akiko Fujita reports.",
+     "publicado": "2026-12-27T02:11+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5c40dffa0d",
+   "titular_en": "Health experts warn of \"tripledemic\" of flu, COVID-19 and RSV",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T02:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/health-experts-warn-of-tripledemic-of-flu-covid-19-and-rsv/",
+     "titulo": "Health experts warn of \"tripledemic\" of flu, COVID-19 and RSV",
+     "resumen": "The flu, a new variant of COVID-19 and the respiratory syncytial virus are all circulating simultaneously across the U.S. Katrina Kaufman has details.",
+     "publicado": "2026-12-27T02:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "869f80d93d",
+   "titular_en": "L.A.'s new speed cameras start fining motorists",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T02:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-26/l-a-s-new-speed-cameras-start-fining-motorists",
+     "titulo": "L.A.'s new speed cameras start fining motorists",
+     "resumen": "The first batch of 26 monitors located across Los Angeles began issuing fines Saturday, after a 60-day warning period expired.",
+     "publicado": "2026-12-27T02:02+00:00"
+    }
+   ]
+  },
+  {
    "id": "c56138b551",
    "titular_en": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
    "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T23:05+00:00",
+   "primera_publicacion": "2026-12-27T01:54+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
@@ -8131,7 +8368,178 @@
      "url": "https://abcnews.com/International/wireStory/dominican-republic-seizes-70000-gallons-diesel-ship-headed-139190524",
      "titulo": "Dominican Republic seizes 70,000 gallons of diesel from ship headed to Cuba",
      "resumen": "Authorities in the Dominican Republic have confiscated 70,000 gallons of diese from a ship headed to Cuba, as the Trump administration steps up a pressure campaign against the island’s communist government",
-     "publicado": "2026-12-26T23:05+00:00"
+     "publicado": "2026-12-27T01:54+00:00"
+    }
+   ]
+  },
+  {
+   "id": "cb7057b2d5",
+   "titular_en": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-27T01:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/video-evidence-fatal-police-shooting-utah-woman-police/story?id=139190720",
+     "titulo": "'There is video evidence' of fatal police shooting of Utah woman, police chief says",
+     "resumen": "Katherine \"Katie\" Timmerman was killed Dec. 15 in Burns, Oregon.",
+     "publicado": "2026-12-27T01:27+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e556384536",
+   "titular_en": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T00:57+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/26/us/mother-children-killed-murder-suicide-florida.html",
+     "titulo": "Mother and 3 Children Killed in Murder-Suicide Attempt in Florida",
+     "resumen": "The slayings, which occurred the day after Christmas, marked the second time in five weeks that three children were killed by an adult in a Florida residence.",
+     "publicado": "2026-12-27T00:57+00:00"
+    }
+   ]
+  },
+  {
+   "id": "36dde66eed",
+   "titular_en": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-27T00:43+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/26/science/xlabs-nsf-science-funding.html",
+     "titulo": "The Obscure Federal Program That May Shape the Future of U.S. Science",
+     "resumen": "X-Labs offers researchers jackpot awards for extremely ambitious ideas. Some scientists welcome an alternative to the status quo, despite the administration’s record.",
+     "publicado": "2026-12-27T00:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a2d3f143c3",
+   "titular_en": "Storms threaten post-holiday rush home",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T00:07+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/storms-threaten-post-holiday-rush-home-275915333636",
+     "titulo": "Storms threaten post-holiday rush home",
+     "resumen": "Dangerous weather conditions were threatening the post-Christmas rush home on Saturday with two storm systems, including a nor’easter, putting both coasts on alert. NBC News’ Jesse Kirsch reports.",
+     "publicado": "2026-12-27T00:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d6c4677ab9",
+   "titular_en": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-26T23:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/26/kwanzaa-60th-anniversary-celebration",
+     "titulo": "Millions of Americans celebrate beginning of 60th anniversary of Kwanzaa",
+     "resumen": "Although it is often a private celebration, more Americans are publicly honoring the Pan African festive holiday Millions of people across the US were gathering on Saturday to celebrate the beginning of Kwanzaa, marking the 60th anniversary of the Pan-African festive holiday. Celebrations of the holiday, created in the US in an effort to bridge the cultural disconnection experienced by African Americans, began in maj",
+     "publicado": "2026-12-26T23:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e93e55581b",
+   "titular_en": "12/26: CBS Weekend News",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+     "titulo": "12/26: CBS Weekend News",
+     "resumen": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+     "publicado": "2026-12-26T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e93e55581b",
+   "titular_en": "12/26: CBS Weekend News",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+     "titulo": "12/26: CBS Weekend News",
+     "resumen": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+     "publicado": "2026-12-26T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e93e55581b",
+   "titular_en": "12/26: CBS Weekend News",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+     "titulo": "12/26: CBS Weekend News",
+     "resumen": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+     "publicado": "2026-12-26T23:30+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e93e55581b",
+   "titular_en": "12/26: CBS Weekend News",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/122626-cbs-weekend-news/",
+     "titulo": "12/26: CBS Weekend News",
+     "resumen": "President Trump weighs the possibility of military action against Cuba; An intensifying system off the East Coast threatens millions with another round of dangerous weather.",
+     "publicado": "2026-12-26T23:30+00:00"
     }
    ]
   },
@@ -8193,25 +8601,6 @@
    ]
   },
   {
-   "id": "35f4f4ce33",
-   "titular_en": "Israel says it targeted Hezbollah's chief of staff in strike",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T22:32+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/israel-strike-targets-hezbollah-chief-bilal-abu-issa/",
-     "titulo": "Israel says it targeted Hezbollah's chief of staff in strike",
-     "resumen": "The Israeli army said Saturday that it targeted the head of the militant group Hezbollah's military wing in an airstrike south of the Lebanese capital Beirut.",
-     "publicado": "2026-12-26T22:32+00:00"
-    }
-   ]
-  },
-  {
    "id": "dc5696a5ca",
    "titular_en": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
    "categoria": "Noticias de los estados",
@@ -8227,25 +8616,6 @@
      "titulo": "In the cold dark after Christmas, runners honor 38 Dakota men executed in 1862",
      "resumen": "Dozens of runners are honoring the 38 Dakota men hanged in Mankato, Minnesota, in the largest single-day mass execution in U.S. history",
      "publicado": "2026-12-26T22:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "794670c0f3",
-   "titular_en": "Powerful storm heads towards the Northeast this weekend",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T22:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
-     "titulo": "Powerful storm heads towards the Northeast this weekend",
-     "resumen": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
-     "publicado": "2026-12-26T22:02+00:00"
     }
    ]
   },
@@ -8326,21 +8696,21 @@
    ]
   },
   {
-   "id": "cde74bc327",
-   "titular_en": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T21:00+00:00",
+   "id": "ebcaaf358d",
+   "titular_en": "WATCH: Countdown to 2027 begins in earnest",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-26T21:24+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
     {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/26/doj-asks-new-judge-legal-dispute-with-dc-over-trumps-projects/",
-     "titulo": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
-     "resumen": "The Trump administration asked that the case be steered away from U.S. District Judge Ana Reyes, who has previously clashed with Justice Department lawyers.",
-     "publicado": "2026-12-26T21:00+00:00"
+     "url": "https://abcnews.com/video/139184752/",
+     "titulo": "WATCH: Countdown to 2027 begins in earnest",
+     "resumen": "ABC News' Danny New provides updates on New Year's celebrations and a preview of “Dick Clark's New Year's Rockin' Eve.”",
+     "publicado": "2026-12-26T21:24+00:00"
     }
    ]
   },
@@ -8554,25 +8924,6 @@
    ]
   },
   {
-   "id": "a248729018",
-   "titular_en": "He secretly recorded a Louis Armstrong concert 70 years ago. He just released it.",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T17:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/he-secretly-recorded-a-louis-armstrong-concert-70-years-ago-he-just-released-it/",
-     "titulo": "He secretly recorded a Louis Armstrong concert 70 years ago. He just released it.",
-     "resumen": "When he was just 17, Highland Park High School band director Josh Chodoroff attended a 1957 Louis Armstrong concert, secretly recording the show for his personal enjoyment. Seventy years later, an employee with the Louis Armstrong House Museum helped the recording find new life as an album, \"One Night in Highland Park.\"",
-     "publicado": "2026-12-26T17:30+00:00"
-    }
-   ]
-  },
-  {
    "id": "e7f40e01b7",
    "titular_en": "Democrats ramp up pressure on DoJ to release additional Epstein documents",
    "categoria": "Trump y la Casa Blanca",
@@ -8687,44 +9038,6 @@
    ]
   },
   {
-   "id": "151b67d0e9",
-   "titular_en": "Why are tensions high between the US and Cuba right now?",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T17:10+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c6vggln8l99do?at_medium=RSS&at_campaign=rss",
-     "titulo": "Why are tensions high between the US and Cuba right now?",
-     "resumen": "A series of economic sanctions and Trump's escalating threats of military action have pushed tensions with Cuba to a new high.",
-     "publicado": "2026-12-26T17:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "db0c3cb385",
-   "titular_en": "Busy beavers protect a London tube station from floodwaters",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T17:03+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/busy-beavers-protect-a-london-tube-station-from-floodwaters/",
-     "titulo": "Busy beavers protect a London tube station from floodwaters",
-     "resumen": "The Ealing Beaver Project brought beavers to London to help solve a problem at a tube station. Upstream from areas prone to flooding, the busy urban mammals mitigate the deluge by doing what they do best -- building dams.",
-     "publicado": "2026-12-26T17:03+00:00"
-    }
-   ]
-  },
-  {
    "id": "40ae017fd9",
    "titular_en": "Broncos stay upbeat after 24-20 Christmas loss to Buffalo, but 2 streaks quietly vanish at home",
    "categoria": "Política de EE. UU.",
@@ -8763,44 +9076,6 @@
    ]
   },
   {
-   "id": "9df12b8bfb",
-   "titular_en": "Decadent holiday dishes with Chef Daniel Boulud",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T16:57+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/decadent-holiday-dishes-with-chef-daniel-boulud/",
-     "titulo": "Decadent holiday dishes with Chef Daniel Boulud",
-     "resumen": "Chef Daniel Boulud has won multiple James Beard Awards and runs several Michelin-starred restaurants. He shares his story over French favorites and nostalgic holiday treats at New York City's Brasserie Boulud.",
-     "publicado": "2026-12-26T16:57+00:00"
-    }
-   ]
-  },
-  {
-   "id": "06033e1cf0",
-   "titular_en": "Are flying cars ready to take off?",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T16:40+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/are-flying-cars-ready-to-take-off/",
-     "titulo": "Are flying cars ready to take off?",
-     "resumen": "Bay Area startup Alef wants to get flying cars up in the air. Itay Hod reports.",
-     "publicado": "2026-12-26T16:40+00:00"
-    }
-   ]
-  },
-  {
    "id": "548cc82d82",
    "titular_en": "Farmers seek new generation to pass on agriculture businesses",
    "categoria": "Noticias de los estados",
@@ -8816,25 +9091,6 @@
      "titulo": "Farmers seek new generation to pass on agriculture businesses",
      "resumen": "Land-link programs help experienced farmers and landowners find young farmers who want to take over or learn the agriculture business. Ian Lee reports.",
      "publicado": "2026-12-26T16:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8d3f07def2",
-   "titular_en": "Exclusive discounts from CBS Mornings Deals",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T16:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/cbs-mornings-deals-122626/",
-     "titulo": "Exclusive discounts from CBS Mornings Deals",
-     "resumen": "On this edition of CBS Deals, we show you items that could help improve your everyday lifestyle. Visit cbsdeals.com to take advantage of these exclusive deals today. CBS earns commissions on purchases made through cbsdeals.com.",
-     "publicado": "2026-12-26T16:24+00:00"
     }
    ]
   },
@@ -8892,25 +9148,6 @@
      "titulo": "The biggest headlines from 2026",
      "resumen": "Bradley Blackburn reflects on the biggest news stories that defined 2026.",
      "publicado": "2026-12-26T16:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d01128b43b",
-   "titular_en": "Russia resumes strikes on Ukraine as holiday truce ends",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T15:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/russia-resumes-strikes-on-ukraine-as-holiday-truce-ends/",
-     "titulo": "Russia resumes strikes on Ukraine as holiday truce ends",
-     "resumen": "Russia attacked Kyiv soon after a brief 48-hour holiday ceasefire came to an end, Ukrainian authorities said.",
-     "publicado": "2026-12-26T15:43+00:00"
     }
    ]
   },
@@ -9276,25 +9513,6 @@
    ]
   },
   {
-   "id": "2378a4a121",
-   "titular_en": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/rupert-murdoch-vance-trump",
-     "titulo": "The Murdoch primary: mogul’s attacks threaten Vance bid to succeed Trump",
-     "resumen": "Fox News and Wall Street Journal have ramped up attacks on vice-president – could that open the door to Marco Rubio? Danny Boyle’s new film Ink , a drama about Rupert Murdoch’s first year as owner of Britain’s Sun newspaper, includes a scene in which the Australian media entrepreneur tells his editor Larry Lamb: “Might need to move pieces around. As we expand; keep things fresh.” Fifty-seven years after acquiring the",
-     "publicado": "2026-12-26T12:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "2cda88aed0",
    "titular_en": "Flounce of the year? Keir – it’s our 2026 alternative politics awards | John Crace",
    "categoria": "Noticias de los estados",
@@ -9329,6 +9547,25 @@
      "titulo": "The Black people preparing for the end of the world",
      "resumen": "For these doomsday preppers, institutional racism and neglect frame self-reliance as a necessity more than a lifestyle choice In November, Americans lost access to bank and email accounts, flight information and Apple Pay over the span of six days. These outages would cause anyone to panic, but Tenesha Lewis and her partner, Jeremiah Tautges, remained calm. They had already shielded themselves from technological mish",
      "publicado": "2026-12-26T12:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "126f0cb43b",
+   "titular_en": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-26T11:17+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/world/ukraine/russia-strikes-ukraine-christmas-ceasefire-rcna616462",
+     "titulo": "Russian strikes pummel Ukraine as Christmas ceasefire expires",
+     "resumen": "Russian drones and missiles pummeled Ukraine after a 48-hour ceasefires ended late Friday, prompting urgent warnings across the country.",
+     "publicado": "2026-12-26T11:17+00:00"
     }
    ]
   },
@@ -9808,25 +10045,6 @@
    ]
   },
   {
-   "id": "2407d3a7c6",
-   "titular_en": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T04:34+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/sport/2026/dec/25/jake-paul-retirement-cedric-doumbe-knockout-ksi-boxing",
-     "titulo": "Jake Paul vows to fight on after ‘embarrassing’ knockout loss to Doumbé",
-     "resumen": "Paul says he is in concussion protocol after defeat American suffered second straight knockout loss Longtime rival KSI challenges YouTuber in ring In pictures: Paul’s Christmas knockout nightmare It didn’t take long for Jake Paul to walk back the promise he made to retire from boxing if he lost to Cédric Doumbé in their Christmas Eve fight. The day after Doumbé knocked him out with a left hook in the sixth round of t",
-     "publicado": "2026-12-26T04:34+00:00"
-    }
-   ]
-  },
-  {
    "id": "5ffb855893",
    "titular_en": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
    "categoria": "Trump y la Casa Blanca",
@@ -9994,25 +10212,6 @@
      "titulo": "Stolen tractor-trailer takes authorities on a high-speed multi-county chase in Tennessee",
      "resumen": "A man is in custody after allegedly stealing a tractor-trailer and leading authorities on a high-speed chase that spanned several Tennessee counties.",
      "publicado": "2026-12-26T00:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "3edef29969",
-   "titular_en": "Suspect arrested in high-speed semi-truck chase",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-26T00:17+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/nightly-news/video/suspect-arrested-in-high-speed-semi-truck-chase-275898949605",
-     "titulo": "Suspect arrested in high-speed semi-truck chase",
-     "resumen": "The chase saw speeds of more than 90 miles an hour and spanned across six counties in Tennessee. Now a suspect is in custody and facing multiple charges. NBC News’ Jesse Kirsch reports on the remarkable scenes captured on camera.",
-     "publicado": "2026-12-26T00:17+00:00"
     }
    ]
   },
@@ -10245,25 +10444,6 @@
    ]
   },
   {
-   "id": "6b9ea48962",
-   "titular_en": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T18:50+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp",
-     "titulo": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
-     "resumen": "Storms that forced hundreds of flight delays and cancellations and disrupted holiday travel plans for thousands of travelers are continuing into the long weekend.",
-     "publicado": "2026-12-25T18:50+00:00"
-    }
-   ]
-  },
-  {
    "id": "36f2f9d810",
    "titular_en": "Trump posts Christmas message focused on crime, immigration and midterm elections",
    "categoria": "Leyes y reformas migratorias",
@@ -10397,25 +10577,6 @@
    ]
   },
   {
-   "id": "595a6abce2",
-   "titular_en": "WATCH: Deck the screens: What to watch this Christmas weekend",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T16:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139178858/",
-     "titulo": "WATCH: Deck the screens: What to watch this Christmas weekend",
-     "resumen": "Chris Connelly provides recommendations for the best movies to get cozy with your loved ones this Christmas weekend.",
-     "publicado": "2026-12-25T16:02+00:00"
-    }
-   ]
-  },
-  {
    "id": "2863b18f35",
    "titular_en": "Chevy Chase recovering from \"a small heart issue,\" wife says",
    "categoria": "Noticias de los estados",
@@ -10469,25 +10630,6 @@
      "titulo": "Secret Santa delivers nearly $10,000 in cash to strangers in Baltimore",
      "resumen": "An anonymous wealthy businessman took on the role of Secret Santa, bringing about $10,000 to give out in Baltimore. Steve Hartman goes on the road for this story.",
      "publicado": "2026-12-25T14:42+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6bca8ec7cd",
-   "titular_en": "Giving bikes to kids in need",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T14:26+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/giving-bikes-to-kids-in-need/",
-     "titulo": "Giving bikes to kids in need",
-     "resumen": "Texan John Carona recently set a new Guinness World Record, giving 1,000 bicycles away in an hour to children in need.",
-     "publicado": "2026-12-25T14:26+00:00"
     }
    ]
   },
@@ -10944,139 +11086,6 @@
      "titulo": "Trump says he likes John McEntee but questions his position on Iran",
      "resumen": "President Donald Trump says he likes potential GOP 2028 hopeful John McEntee but strongly disagrees with his former aide on Iran policy",
      "publicado": "2026-12-25T09:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5a440bb8ae",
-   "titular_en": "Trump questions suspected Russian sabotage behind Serbia blasts",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-25T08:36+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/trump-questions-suspected-russian-sabotage-serbia-blasts-139176773",
-     "titulo": "Trump questions suspected Russian sabotage behind Serbia blasts",
-     "resumen": "President Donald Trump is questioning whether Russian sabotage was behind deadly blasts at an explosives plant in Serbia",
-     "publicado": "2026-12-25T08:36+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ef5dfdbfe8",
-   "titular_en": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-   "categoria": "Historias de migrantes",
-   "primera_publicacion": "2026-12-25T08:19+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cq2d96w5jrldo?at_medium=RSS&at_campaign=rss",
-     "titulo": "No turkey and a dip in the hot tub - living off-grid over the festive season",
-     "resumen": "Christmas Day for this family involves, pies, prawn rings and - weather permitting - tree lights.",
-     "publicado": "2026-12-25T08:19+00:00"
-    }
-   ]
-  },
-  {
-   "id": "32170e8694",
-   "titular_en": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-25T08:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/world/2026/dec/25/italy-exit-tax-super-rich-giorgia-meloni",
-     "titulo": "Could an exit tax end Italy’s position as a haven for the super-rich?",
-     "resumen": "Giorgia Meloni, who fights an election in 2027, is preparing a levy on wealthy individuals but has faced a backlash Calls to tax the rich have grown louder this year, and Europe in particular has led the charge. Hundreds of thousands of people across the continent have protested against the rising cost of living, calling on their governments to tax the richest in society to plug gaps in public services. Even Italy, w",
-     "publicado": "2026-12-25T08:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0cd6c79358",
-   "titular_en": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-25T07:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-year-political-cartoons-nigel-farage-rise-ai",
-     "titulo": "2026: a year in political cartoons – from a slithering Nigel Farage to the rise of AI | Martin Rowson, Ella Baron, Ben Jennings and Nicola Jennings",
-     "resumen": "Our cartoonists look back at a year of covering a new PM and emerging tech threats – along with old favourites Trump and Farage If it has been a tumultuous year for writers, Guardian cartoonists have also been obliged to draw on all their ingenuity and dexterity to keep up with an unceasing news agenda. Today four of our artists reveal their favourite creations of 2026. Continue reading...",
-     "publicado": "2026-12-25T07:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9143fd18ae",
-   "titular_en": "Prosecutors charge 2 motorists in death of CHP officer",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T06:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-24/tesla-driver-drunk-fatal-chp-officer-prosecutors-say",
-     "titulo": "Prosecutors charge 2 motorists in death of CHP officer",
-     "resumen": "Prosecutors say two drunk drivers are responsible for the death of a 23-year-old California Highway Patrol officer.",
-     "publicado": "2026-12-25T06:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7b3b53ac82",
-   "titular_en": "Bird flu threat: L.A. County issues health order as new cases are tied to live poultry markets",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-25T05:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-24/bird-flu-threat-la-county-issues-health-order-as-new-cases-are-tied-to-live-poultry-markets",
-     "titulo": "Bird flu threat: L.A. County issues health order as new cases are tied to live poultry markets",
-     "resumen": "The L.A. County Department of Public Health is expanding protective measures for workers and customers at live bird markets following H5 bird flu detections.",
-     "publicado": "2026-12-25T05:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8916ba3887",
-   "titular_en": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-25T05:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/25/2026-reckoning-hope-netanyahu-trump-viktor-orban-brazil-serbia",
-     "titulo": "So 2026 proved to be a year of reckoning after all – and contained more than a few seeds of hope | Jonathan Freedland",
-     "resumen": "Three unwise men – Netanyahu, Orbán and Trump – got their electoral deserts, while populists lost out in Brazil and Serbia. Amid the festive lights, let’s take the wins When it comes to following annual traditions, some years are easier than others. I am only partly referring to the festivities currently under way, to the eating and drinking and gift-giving from which, as you read this, you may be taking a brief and ",
-     "publicado": "2026-12-25T05:00+00:00"
     }
    ]
   }
