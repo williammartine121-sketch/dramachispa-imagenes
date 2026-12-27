@@ -1,35 +1,35 @@
 {
- "generado": "2026-12-27T18:00+00:00",
+ "generado": "2026-12-27T22:08+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 338,
+ "verificadas": 337,
  "noticias": [
   {
-   "id": "3ddec67688",
-   "titular_en": "Nor’easter to Put Millions at Risk Ahead of Holiday Travel Week",
+   "id": "b3570d5d3b",
+   "titular_en": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
    "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-27T14:24+00:00",
+   "primera_publicacion": "2026-12-27T18:42+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
    "fuentes": [
     {
-     "medio": "NBC News",
-     "grupo": "nbc",
+     "medio": "ABC News",
+     "grupo": "abc",
      "tipo": "medio",
-     "url": "https://www.today.com/video/nor-easter-to-bring-heavy-rains-winds-to-millions-of-travelers-275920965807",
-     "titulo": "Nor’easter to Put Millions at Risk Ahead of Holiday Travel Week",
-     "resumen": "A nor’easter is set to slam the East Coast Sunday, putting millions at risk ahead of a busy holiday travel week. The storm, which will bring continued rain showers and heavy winds, is expected to move out by Tuesday.",
-     "publicado": "2026-12-27T14:24+00:00"
+     "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
+     "titulo": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "resumen": "There have been 7,066 deaths since the outbreak was declared in May.",
+     "publicado": "2026-12-27T18:42+00:00"
     },
     {
-     "medio": "CBS News",
-     "grupo": "cbs",
+     "medio": "NPR",
+     "grupo": "npr",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
-     "titulo": "Potential nor'easter could cause another holiday travel headache",
-     "resumen": "The West Coast is also looking at more rain and snow at the beginning of the week.",
-     "publicado": "2026-12-27T16:17+00:00"
+     "url": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says",
+     "titulo": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+     "resumen": "On Sunday, Congo's Health Ministry said 14,001 cases have been recorded since the outbreak was declared in May, including 7,066 deaths.",
+     "publicado": "2026-12-27T19:07+00:00"
     }
    ]
   },
@@ -62,6 +62,61 @@
    ]
   },
   {
+   "id": "2b62dcb125",
+   "titular_en": "U.S. warship spotted near Cuba as Trump weighs military action",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T23:41+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/nightly-news/video/u-s-warship-spotted-near-cuba-as-trump-weighs-military-action-275915845607",
+     "titulo": "U.S. warship spotted near Cuba as Trump weighs military action",
+     "resumen": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area. Video showing the USS Hershel “Woody” Williams was captured on Thursday and uploaded to social media Friday by a passenger on a nearby cruise ship. NBC News’ Julie Tsirkin reports.",
+     "publicado": "2026-12-26T23:41+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
+     "titulo": "U.S. lawmakers warn Trump against military action in Cuba",
+     "resumen": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
+     "publicado": "2026-12-27T17:52+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
+     "titulo": "US Navy warship spotted near Cuba",
+     "resumen": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
+     "publicado": "2026-12-27T20:33+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle",
+     "titulo": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+     "resumen": "The U.S. military is conducting exercises near Cuba, and Cuban President Miguel Díaz-Canel insists his country won't surrender. Relations between the U.S. and Cuba have deteriorated due to increased U.S. sanctions and severe energy restrictions that have limited Cuban oil imports.",
+     "publicado": "2026-12-27T21:12+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/27/us/politics/congress-cuba-war.html",
+     "titulo": "Lawmakers Warn Trump Against Military Action in Cuba",
+     "resumen": "As the United States toils to find a way out of its war with Iran, Democrats and some Republicans say Cuba poses no immediate threat.",
+     "publicado": "2026-12-27T21:29+00:00"
+    }
+   ]
+  },
+  {
    "id": "cde74bc327",
    "titular_en": "DOJ asks for new judge in legal dispute with D.C. over Trump’s projects",
    "categoria": "Trump y la Casa Blanca",
@@ -90,71 +145,6 @@
    ]
   },
   {
-   "id": "1a5bc3ad37",
-   "titular_en": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T16:53+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/weather/storms/post-christmas-travel-and-weather-rcna616486",
-     "titulo": "Nor’easter threatens post-Christmas travel as 62 million face flood alerts",
-     "resumen": "Millions of Americans heading home from Christmas celebrations could face another round of travel headaches as a powerful nor’easter threatens the East Coast and a separate storm brings heavy rain and mountain snow to the West.",
-     "publicado": "2026-12-26T16:53+00:00"
-    },
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
-     "titulo": "Nor'easter could disrupt travel as millions head home after Christmas",
-     "resumen": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
-     "publicado": "2026-12-26T23:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "05e5414523",
-   "titular_en": "U.S. warship spotted near Cuba as Trump weighs military action",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T16:37+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/world/cuba/us-warship-spotted-cuba-trump-weighs-military-action-rcna616469",
-     "titulo": "U.S. warship spotted near Cuba as Trump weighs military action",
-     "resumen": "Video of a U.S. warship off the coast of Cuba has emerged as the military conducted a series of maritime and amphibious drills in the area.",
-     "publicado": "2026-12-26T16:37+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/us-warship-spotted-headed-cuba/story?id=139182986",
-     "titulo": "US Navy warship spotted near Cuba",
-     "resumen": "The Pentagon said the U.S. is conducting \"training events\" in the area.",
-     "publicado": "2026-12-27T17:02+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/lawmakers-warn-trump-cuba-military-operation/",
-     "titulo": "U.S. lawmakers warn Trump against military action in Cuba",
-     "resumen": "Lawmakers from both parties are cautioning the Trump administration against conducting a potential military operation targeting Cuba, arguing that doing so without approval from Congress could be unconstitutional.",
-     "publicado": "2026-12-27T17:52+00:00"
-    }
-   ]
-  },
-  {
    "id": "1713d57845",
    "titular_en": "Four dead after Florida man told 911 he ‘killed his family’ in stabbing, police say",
    "categoria": "Historias de migrantes",
@@ -179,15 +169,6 @@
      "titulo": "Four killed, including three children, in stabbing in Florida apartment",
      "resumen": "Four people, including three children, were stabbed to death in a Florida apartment after a man attempted to kill his family and himself Saturday morning, police said",
      "publicado": "2026-12-26T22:10+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/26/florida-stabbing-deaths-three-children",
-     "titulo": "Three children are among four killed in stabbing at apartment in Florida",
-     "resumen": "A man attempted to kill his family and himself on Saturday morning before calling 911, police said A man fatally stabbed a woman and three children in a Florida apartment Saturday morning and then tried to kill himself, police said. Two other children were seriously injured. Police identified the suspect as Jonathan Gilmore Haight, 38, who had self-inflicted stab wounds and was in intensive care in critical condition",
-     "publicado": "2026-12-27T00:11+00:00"
     },
     {
      "medio": "CBS News",
@@ -7925,7 +7906,7 @@
    "id": "c1affd856d",
    "titular_en": "US northeast braces for another powerful winter storm",
    "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-27T17:48+00:00",
+   "primera_publicacion": "2026-12-27T22:04+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
@@ -7936,7 +7917,482 @@
      "url": "https://www.bbc.co.uk/news/articles/c3x22jev7rpqo?at_medium=RSS&at_campaign=rss",
      "titulo": "US northeast braces for another powerful winter storm",
      "resumen": "Major cities including New York, Philadelphia and Washington are under flood watches ahead of a powerful nor'easter forecast to sweep through the region.",
-     "publicado": "2026-12-27T17:48+00:00"
+     "publicado": "2026-12-27T22:04+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2c4c8652c1",
+   "titular_en": "What are the Trump administration's goals with Cuba?",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-27T22:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/27/nx-s1-6091271/what-are-the-trump-administrations-goals-with-cuba",
+     "titulo": "What are the Trump administration's goals with Cuba?",
+     "resumen": "Niall Stanage, White House columnist for The Hill, and Joe Miller of the Financial Times review what to know about the debate intensifying in Washington over potential US intervention in Cuba.",
+     "publicado": "2026-12-27T22:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b6b73b6c7c",
+   "titular_en": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-27T22:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/24/us/politics/trump-somali-immigrants-nationalities.html",
+     "titulo": "Trump Push to Expel Somali Immigrants Shows How He Targets Nationalities",
+     "resumen": "President Trump’s attempt to deport thousands of Somali refugees reflects how he has sought to wall off entire communities from the United States as part of his aggressive immigration overhaul.",
+     "publicado": "2026-12-27T22:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8d9bc10fc6",
+   "titular_en": "Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2026-12-27T21:50+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/27/us/court-blocks-construction-of-border-wall.html",
+     "titulo": "Appeals Court Temporarily Blocks Border Wall in Fight Over Tribal Rights",
+     "resumen": "An appellate panel temporarily halted the building of the barrier, which was scheduled to begin on Sunday. A binational tribe has refused to allow access to its roads for the wall’s construction.",
+     "publicado": "2026-12-27T21:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9fce2e3392",
+   "titular_en": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-27T21:47+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/world/2026/dec/27/caribbean-countries-mediate-talks-cuba-us",
+     "titulo": "‘We have a chance to free Cuba,’ Trump says amid warnings from US lawmakers",
+     "resumen": "Trump is reportedly angry after alleging Cuba is building more drones and missiles, according to call with Fox Donald Trump reportedly cast Cuba ’s drones and missiles as a direct threat to the United States during a phone call with a Fox News correspondent on Sunday, during which the president also said: “We have a chance to free Cuba.” Reporting from Tel Aviv, Trey Yingst, the Fox correspondent, said that the US pr",
+     "publicado": "2026-12-27T21:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3117a41baf",
+   "titular_en": "Trump says he plans to ban US cash transfers to Somalia",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-27T21:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/cqm223kp3py8o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Trump says he plans to ban US cash transfers to Somalia",
+     "resumen": "The US president said on Sunday he will be signing an executive order to ban US remittances to Somalia. The country receives an estimated $2bn a year in overseas funds from its diaspora.",
+     "publicado": "2026-12-27T21:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "27d4a36a7e",
+   "titular_en": "Small plane makes emergency landing near Long Beach pier; no injuries reported",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T21:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-27/small-plane-makes-emergency-landing-in-long-beach-near-belmont-pier",
+     "titulo": "Small plane makes emergency landing near Long Beach pier; no injuries reported",
+     "resumen": "A single-engine aircraft made a safe emergency landing on soft sand near Coronado Avenue and Belmont Veterans Memorial Pier on Sunday morning.",
+     "publicado": "2026-12-27T21:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "91b66bad2c",
+   "titular_en": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t controlled",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T21:38+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/godfather-ai-warns-world-risks-bleak-future-ai/story?id=139072111",
+     "titulo": "‘Godfather of AI’ warns world risks a ‘very bleak future’ if AI isn’t controlled",
+     "resumen": "Nobel laureate Geoffrey Hinton, Sen. Bernie Sanders and consumer advocate Erin Brockovich appear on a special edition of \"This Week,\" AI: The Promise & the Peril.",
+     "publicado": "2026-12-27T21:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f59fb2ed07",
+   "titular_en": "Running game begins to find its stride as Bengals continue drive toward a playoff berth",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-27T20:58+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/running-game-begins-find-stride-bengals-continue-drive-139198232",
+     "titulo": "Running game begins to find its stride as Bengals continue drive toward a playoff berth",
+     "resumen": "The Cincinnati Bengals have finally discovered their running game as they aim for the playoffs",
+     "publicado": "2026-12-27T20:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bbbedf5730",
+   "titular_en": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T20:55+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/noreaster-storm-busy-holiday-travel-season",
+     "titulo": "Powerful storm poised to hit US east coast amid busy holiday travel season",
+     "resumen": "Ferocious nor’easter projected to strike 14-state region with heavy rain and strong winds on the last week of the year A ferocious US east coast storm was poised to disrupt travelers returning from a holiday weekend on Monday or commuting in the year’s final week, marking another milestone in a month that spilled heavy rain on to many coastal communities in the nation’s eastern and western perimeters. The nor’easter,",
+     "publicado": "2026-12-27T20:55+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0c9ee58552",
+   "titular_en": "At least 21 dead in stampede ahead of French rapper's concert",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T20:43+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/ngoa-ekelle-military-stadium-stampede-tiakola-concert/",
+     "titulo": "At least 21 dead in stampede ahead of French rapper's concert",
+     "resumen": "A stampede in Cameroon's capital late Saturday ahead of a concert by French rapper Tiakola left at least 21 people dead, authorities said Sunday.",
+     "publicado": "2026-12-27T20:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c6024def24",
+   "titular_en": "Driver arrested after South L.A. hit-and-run crash left two dead, a third injured",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-27T20:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-27/driver-arrested-in-south-los-angeles-hit-and-run-crash",
+     "titulo": "Driver arrested after South L.A. hit-and-run crash left two dead, a third injured",
+     "resumen": "The deadly crash at 39th and Broadway was the third in L.A. over the holiday weekend in which one or more pedestrians were struck by a vehicle.",
+     "publicado": "2026-12-27T20:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1df7d8a0eb",
+   "titular_en": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-27T20:34+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/donald-trump-jr-republican-party",
+     "titulo": "Trump Jr says campaigning for the Republican party has become ‘harder’",
+     "resumen": "Donald Trump Jr on a podcast says he is ‘not a fan’ of the Iran war and speaks on Republican losses in the midterms Donald Trump’ s son and namesake has acknowledged that campaigning for his father’s Republican party has become “harder” – admitting that he fears sacrificing his own credibility while suggesting the power of the president’s political endorsement no longer carries the weight it once did. Speaking with p",
+     "publicado": "2026-12-27T20:34+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2fd82fef52",
+   "titular_en": "Nancy Guthrie’s daughter and son-in-law speak out for the first time since her abduction",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T20:22+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/nancy-guthrie-new-york-times-interview-rcna616603",
+     "titulo": "Nancy Guthrie’s daughter and son-in-law speak out for the first time since her abduction",
+     "resumen": "Ten months after Nancy Guthrie was abducted from her Arizona home, her eldest daughter and son-in-law say public scrutiny, speculation and harassment have compounded the pain of her disappearance.",
+     "publicado": "2026-12-27T20:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "67cf665507",
+   "titular_en": "Potential nor'easter could cause another holiday travel headache",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T19:58+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/potential-noreaster-holiday-travel-atmospheric-river-storms/",
+     "titulo": "Potential nor'easter could cause another holiday travel headache",
+     "resumen": "The West Coast is also looking at more rain and snow at the beginning of the week.",
+     "publicado": "2026-12-27T19:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "61c02dfa6e",
+   "titular_en": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-27T19:29+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/minnesota-road-rage-arrest-fatal-shooting",
+     "titulo": "Minnesota man arrested in suspected road-rage shooting that killed 19-year-old",
+     "resumen": "Richard Earl Leary faces second-degree murder charge while mother is accused of illicitly helping him avoid police Minnesota police arrested a 32-year-old man on Saturday accused of fatally shooting a 19-year-old man during a road rage confrontation days before Christmas – along with the suspect’s mother, who is accused of illicitly helping him avoid authorities for a time. Richard Earl Leary faces a count of second-",
+     "publicado": "2026-12-27T19:29+00:00"
+    }
+   ]
+  },
+  {
+   "id": "53810ddbff",
+   "titular_en": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-27T19:20+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
+     "titulo": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
+     "resumen": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
+     "publicado": "2026-12-27T19:20+00:00"
+    }
+   ]
+  },
+  {
+   "id": "16889f5f0d",
+   "titular_en": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-27T19:16+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
+     "resumen": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
+     "publicado": "2026-12-27T19:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e811e0c8f9",
+   "titular_en": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2026-12-27T19:07+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/27/business/elizabeth-holmes-legal-team.html",
+     "titulo": "Elizabeth Holmes’s Longtime Lawyers Will No Longer Represent Her",
+     "resumen": "The legal team withdrew counsel for the Theranos founder days before a scheduled hearing over her claim that the government hid evidence in her fraud conviction.",
+     "publicado": "2026-12-27T19:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "e81690e167",
+   "titular_en": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-27T18:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/22/business/immigrants-health-insurance-trump.html",
+     "titulo": "Thousands of Legal Immigrants Are Being Cast Off Medicare and Medicaid",
+     "resumen": "The Trump administration and the Republican-controlled Congress narrowed eligibility rules for Medicare and Medicaid, leaving longtime beneficiaries without access to care.",
+     "publicado": "2026-12-27T18:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7587f58a4d",
+   "titular_en": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2026-12-27T18:46+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
+     "titulo": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
+     "resumen": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to authorities. William Lewis was arrested in the slaying of Marilee Burt, 15, after his DNA purportedly matched evidence r",
+     "publicado": "2026-12-27T18:46+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2389d41c6b",
+   "titular_en": "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T18:41+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/teen-allegedly-killed-father-cellphone-dispute-rcna616599",
+     "titulo": "16-year-old girl allegedly killed father, stabbed mother and sister in Christmas Day dispute over a cellphone",
+     "resumen": "A teenage girl is accused of fatally stabbing her father and injuring her mother and younger sister during a Christmas Day argument over her cellphone.",
+     "publicado": "2026-12-27T18:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "80d2d2d664",
+   "titular_en": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T18:24+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/cbs-news-correspondents-share-the-biggest-stories-of-2026-and-whats-ahead-for-2027/",
+     "titulo": "CBS News correspondents share the biggest stories of 2026 and what's ahead for 2027",
+     "resumen": "Nancy Cordes, Weijia Jiang, Caitlin Huey-Burns, Nikole Killion and Jan Crawford join \"Face the Nation with Margaret Brennan\" to discuss the biggest stories of 2026 and what's ahead in 2027. Editor's note: This segment was filmed on Dec. 17, 2026.",
+     "publicado": "2026-12-27T18:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5e1a385511",
+   "titular_en": "Delta flight returns to LAX after 'smoky odor' reported",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T18:24+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2026-12-27/delta-flight-from-lax-to-nashville-turns-back-after-smoky-odor",
+     "titulo": "Delta flight returns to LAX after 'smoky odor' reported",
+     "resumen": "A Delta flight bound for Nashville returned to Los Angeles International Airport on Sunday morning after smoke was detected in the cockpit.",
+     "publicado": "2026-12-27T18:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f599f3e1b2",
+   "titular_en": "Colts coach not changing the plan for final 2 weeks, intends to stick with QB Anthony Richardson",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2026-12-27T18:09+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/colts-coach-changing-plan-final-2-weeks-intends-139196577",
+     "titulo": "Colts coach not changing the plan for final 2 weeks, intends to stick with QB Anthony Richardson",
+     "resumen": "Indianapolis Colts coach Shane Steichen has every intention of letting quarterback Anthony Richardson finish the final two weeks as his starter",
+     "publicado": "2026-12-27T18:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3155d91939",
+   "titular_en": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds Monday",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T18:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/weather/storms/noreaster-christmas-new-years-holiday-travel-rcna616595",
+     "titulo": "Powerful nor’easter threatens millions with flooding, heavy snow and damaging winds Monday",
+     "resumen": "A powerful nor’easter is expected to rapidly intensify off the East Coast on Sunday night and bring heavy rain, strong winds, coastal flooding and significant snowfall to parts of the mid-Atlantic and Northeast through Tuesday.",
+     "publicado": "2026-12-27T18:02+00:00"
     }
    ]
   },
@@ -7956,25 +8412,6 @@
      "titulo": "Secret Report Found Air Force Was Unprepared for Iran War",
      "resumen": "The study, commissioned by the Air Force itself, identified failures that plagued the first weeks of the conflict and warned that if not fixed would leave the U.S. vulnerable in any war with China.",
      "publicado": "2026-12-27T17:48+00:00"
-    }
-   ]
-  },
-  {
-   "id": "794670c0f3",
-   "titular_en": "Powerful storms set to slam East and West coasts, making travel challenging",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-27T17:37+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/powerful-northeast-storm-expected-impact-travel/story?id=139188676",
-     "titulo": "Powerful storms set to slam East and West coasts, making travel challenging",
-     "resumen": "A new system is forecast to develop over the Southeast this weekend before moving up the East Coast and greatly impacting travel later Sunday into Monday.",
-     "publicado": "2026-12-27T17:37+00:00"
     }
    ]
   },
@@ -8036,25 +8473,6 @@
    ]
   },
   {
-   "id": "7587f58a4d",
-   "titular_en": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-27T16:38+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/27/colorado-arrest-murder-cold-case",
-     "titulo": "Colorado authorities arrest 75-year-old man over 1970 murder of teen girl",
-     "resumen": "William Lewis charged with murder of Marilee Burt, 15, after his DNA swab matched evidence recovered from her body Colorado authorities investigating the 1970 killing and sexual assault of a teen cheerleader jailed a 75-year-old man as the suspect in the case two days before Christmas, according to authorities. William Lewis was arrested in the slaying of Marilee Burt, 15, after his DNA purportedly matched evidence r",
-     "publicado": "2026-12-27T16:38+00:00"
-    }
-   ]
-  },
-  {
    "id": "14b066e093",
    "titular_en": "Open: This is \"Face the Nation with Margaret Brennan,\" Dec. 27, 2026",
    "categoria": "Noticias de los estados",
@@ -8112,6 +8530,25 @@
    ]
   },
   {
+   "id": "d68b9b5216",
+   "titular_en": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-27T16:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/nations-largest-malls-gets-scare-gunfire-sends-visitors-139195317",
+     "titulo": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover",
+     "resumen": "Visitors to one of the nation’s largest malls got a scare when the sound of gunfire over the weekend prompted a massive police response",
+     "publicado": "2026-12-27T16:02+00:00"
+    }
+   ]
+  },
+  {
    "id": "56ee6fe1db",
    "titular_en": "Crumbling mansions, piers destroyed: how super El Niño changed the US west",
    "categoria": "Noticias de los estados",
@@ -8146,44 +8583,6 @@
      "titulo": "Russian attacks kill 10 in Ukraine",
      "resumen": "Ukrainian President Volodymyr Zelenskyy said Sunday that Russia had launched​ more than 1,750 attack drones and nearly 1,000 guided aerial bombs over the past week.",
      "publicado": "2026-12-27T15:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b3570d5d3b",
-   "titular_en": "Ebola in Congo tops 14,000 confirmed cases",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-27T15:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/ebola-congo-tops-14000-confirmed-cases-139195713",
-     "titulo": "Ebola in Congo tops 14,000 confirmed cases",
-     "resumen": "There have been 7,066 deaths since the outbreak was declared in May.",
-     "publicado": "2026-12-27T15:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d68b9b5216",
-   "titular_en": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-27T15:38+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/nations-largest-malls-gets-scare-gunfire-sends-visitors-139195317",
-     "titulo": "One of nation's largest malls gets a scare when gunfire sends visitors scurrying for cover",
-     "resumen": "Visitors to one of the nation’s largest malls got a scare when the sound of gunfire over the weekend prompted a massive police response",
-     "publicado": "2026-12-27T15:38+00:00"
     }
    ]
   },
@@ -8416,6 +8815,25 @@
    ]
   },
   {
+   "id": "9f31f3939d",
+   "titular_en": "The year in review: 2026's most popular movies, music, and more",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T14:46+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/the-year-in-review-2026-most-popular-movies-music-and-more/",
+     "titulo": "The year in review: 2026's most popular movies, music, and more",
+     "resumen": "\"Sunday Morning\" looks back at the tops in pop culture from the past year.",
+     "publicado": "2026-12-27T14:46+00:00"
+    }
+   ]
+  },
+  {
    "id": "601a4c16f7",
    "titular_en": "Israel’s new leader escalates abroad amid turmoil at home",
    "categoria": "Noticias de los estados",
@@ -8469,25 +8887,6 @@
      "titulo": "How more public lands are being unlocked for development",
      "resumen": "\"This land is your land,\" as the song goes. But the Trump administration is changing the ground rules for the use of public lands while also limiting public input, from proposed data centers on federal land owned by the public, to efforts at repealing the \"Roadless Rule\" governing America's most pristine forests. Jonathan Vigliotti reports.",
      "publicado": "2026-12-27T14:32+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eb0486088e",
-   "titular_en": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-27T14:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/27/oregon-police-fatally-shot-woman-video",
-     "titulo": "Oregon police confirm there is video of officer shooting woman dead in parking lot",
-     "resumen": "Authorities say the police officer who fatally shot Katie Timmerman in a grocery store parking lot was put on leave Oregon authorities have said there is video of the recent deadly police shooting that killed a 26-year-old woman in the parking lot of a grocery store – and that the officer who killed the woman is on leave. Both developments were in a statement from Burns police department chief Robby Tiller on Saturda",
-     "publicado": "2026-12-27T14:30+00:00"
     }
    ]
   },
@@ -8663,25 +9062,6 @@
    ]
   },
   {
-   "id": "16889f5f0d",
-   "titular_en": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-27T14:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c3qjjvvqk0zqo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Rail passengers in parts of UK urged not to travel due to disruption and 'extremely busy' services",
-     "resumen": "Rail authorities have warned of \"severe disruption\" on popular routes in northern England and into Scotland.",
-     "publicado": "2026-12-27T14:00+00:00"
-    }
-   ]
-  },
-  {
    "id": "fb371b6086",
    "titular_en": "New England Braces for Heavy Rainstorm After Damaging Floods",
    "categoria": "Noticias de los estados",
@@ -8773,25 +9153,6 @@
      "titulo": "Rep. Jim Himes discusses the possibility of a U.S. invasion of Cuba",
      "resumen": "NPR's Tamara Keith asks Rep. Jim Himes, D-Conn., about U.S. military exercises near Cuba and the possibility of a U.S. invasion.",
      "publicado": "2026-12-27T13:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "75d46f104c",
-   "titular_en": "Natural return: New Yorkers can now choose to be composted after death",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-27T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/28/green-wood-composting-death-new-york",
-     "titulo": "Natural return: New Yorkers can now choose to be composted after death",
-     "resumen": "With 150 daily deaths in the city, limited burial space and cremations polluting, some are choosing a unique path About 150 people die in New York City each day, 55,000 a year, and this spring some may have the opportunity to be composted, a term that is more attractively termed by Green-Wood Cemetery as “natural return”. Four years after the practice was legalized by the state of New York, the majestic, neo-gothic, ",
-     "publicado": "2026-12-27T13:00+00:00"
     }
    ]
   },
@@ -9019,25 +9380,6 @@
      "url": "https://www.latimes.com/california/story/2026-12-27/how-do-we-protect-ourselves-from-ai-pause-it-claude-says",
      "titulo": "Chabria: How do we protect ourselves from AI? Claude says we should pause it",
      "resumen": "With AI advances happening quickly, new laws will likely not go in effect fast enough to prevent significant safety risks.",
-     "publicado": "2026-12-27T11:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7e3d34e1cb",
-   "titular_en": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-27T11:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/27/ron-desantis-maga-heir",
-     "titulo": "Ron DeSantis pushed the extremes of the Republican agenda. Is he the true heir of the Maga movement?",
-     "resumen": "The outgoing Florida governor may not run for president in 2028, but experts say he views himself as a beacon to the extremities of the Republican party One man not even on the ballot during the Republican party’s shellacking in last month’s US midterm elections has emerged as an effective flag-bearer for the ultra-conservative movement voters so soundly rejected. Ron DeSantis, the Florida governor who went from “ De",
      "publicado": "2026-12-27T11:00+00:00"
     }
    ]
@@ -9385,6 +9727,25 @@
    ]
   },
   {
+   "id": "f9d25ede87",
+   "titular_en": "Notable deaths in 2026",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-27T07:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/pictures/notable-deaths-in-2026/",
+     "titulo": "Notable deaths in 2026",
+     "resumen": "A look back at the esteemed personalities who've left us this year, who'd touched us with their innovation, creativity and humanity.",
+     "publicado": "2026-12-27T07:02+00:00"
+    }
+   ]
+  },
+  {
    "id": "1fefefc8fd",
    "titular_en": "Deadlock, denial and disowning war: how international law was undermined in 2026",
    "categoria": "Noticias de los estados",
@@ -9613,6 +9974,25 @@
    ]
   },
   {
+   "id": "b04daa3f6b",
+   "titular_en": "Nor'easter could disrupt travel as millions head home after Christmas",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-26T23:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+     "titulo": "Nor'easter could disrupt travel as millions head home after Christmas",
+     "resumen": "A powerful nor'easter will \"explosively intensify,\" bringing heavy rain and inland snow to parts of the Mid-Atlantic and the Northeast regions, according to the National Weather Service.",
+     "publicado": "2026-12-26T23:30+00:00"
+    }
+   ]
+  },
+  {
    "id": "0195ebd534",
    "titular_en": "Three people die in ICE custody in December, marking grim record",
    "categoria": "ICE y deportaciones",
@@ -9685,25 +10065,6 @@
      "titulo": "In a season of close losses, the Texans finally close one out against the Eagles",
      "resumen": "With little more than pride to play for, the Houston Texans finally found a way to finish a close game",
      "publicado": "2026-12-26T21:57+00:00"
-    }
-   ]
-  },
-  {
-   "id": "530c3eb548",
-   "titular_en": "EPA sensors may have missed Iowa lead azide plume, scientists say",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T21:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/scientists-question-epa-sensor-placement-iowa-lead-azide-detonation/",
-     "titulo": "EPA sensors may have missed Iowa lead azide plume, scientists say",
-     "resumen": "The U.S. Army and EPA say the Iowa detonation was not a \"'lead deposition event.\" Former federal government scientists believe EPA sensors may have missed a possible plume, and are conducting independent testing.",
-     "publicado": "2026-12-26T21:39+00:00"
     }
    ]
   },
@@ -9949,7 +10310,7 @@
      "tipo": "medio",
      "url": "https://www.cbsnews.com/video/he-secretly-recorded-a-louis-armstrong-concert-70-years-ago-he-just-released-it/",
      "titulo": "He secretly recorded a Louis Armstrong concert 70 years ago. He just released it.",
-     "resumen": "It should say this: When he was just 17, Joel Goldstein, a student stage manager at Highland Park High School, secretly recorded a 1957 Louis Armstrong concert for his personal enjoyment. Seventy years later, an employee with the Louis Armstrong House Museum helped the recording find new life as an album, \"One Night in Highland Park.\"",
+     "resumen": "When he was just 17, Joel Goldstein, a student stage manager at Highland Park High School, secretly recorded a 1957 Louis Armstrong concert for his personal enjoyment. Seventy years later, an employee with the Louis Armstrong House Museum helped the recording find new life as an album, \"One Night in Highland Park.\"",
      "publicado": "2026-12-26T17:30+00:00"
     }
    ]
@@ -10046,25 +10407,6 @@
      "titulo": "Hit-and-run Westlake crash sends 3 to hospital; another pedestrian killed on Christmas",
      "resumen": "Three people were rushed to trauma centers Saturday with serious injuries after they were struck by a vehicle in Westlake. In a separate incident that occurred on Christmas, a 60-year-old man was fatally struck by a vehicle in Sun Valley.",
      "publicado": "2026-12-26T17:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": "996780c196",
-   "titular_en": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T17:13+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
-     "titulo": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
-     "resumen": "Health officials say Israeli fire has killed at least four people in Gaza. Meanwhile, strikes in Yemen have killed at least six people. And Hezbollah in Lebanon has resumed protests in Beirut.",
-     "publicado": "2026-12-26T17:13+00:00"
     }
    ]
   },
@@ -10198,25 +10540,6 @@
      "titulo": "An A.I. Agent Did My Holiday Shopping. It (Mostly) Saved Christmas.",
      "resumen": "From creative gift ideas to perfectly timed deliveries, it got many things right. But even the agent, from the start-up Instinct, recommends keeping credit card details to yourself.",
      "publicado": "2026-12-26T15:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1963134254",
-   "titular_en": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T15:10+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/26/g-s1-158451/photos-photography-global-ebola-nuns",
-     "titulo": "From flying docs to studious shepherds: 12 of our favorite Global South photos",
-     "resumen": "In this age of video, the still photograph still exerts tremendous power. Here are highlights of our 2026 photo coverage from our global health and development team.",
-     "publicado": "2026-12-26T15:10+00:00"
     }
    ]
   },
@@ -10368,6 +10691,25 @@
      "url": "https://www.npr.org/2026/12/26/nx-s1-6088738/week-in-politics-congress-passes-chips-export-bill-pelosi-and-mcconnell-retire",
      "titulo": "Week in Politics:Congress passes chips export bill; Pelosi and McConnell retire",
      "resumen": "The 119th Congress ends with a unanimous passage of a chips export bill and marks the close for the notable legislative careers of Rep. Nancy Pelosi (D-Calif.) and Sen. Mitch McConnell (R-Ky.).",
+     "publicado": "2026-12-26T12:38+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eedd97e5e8",
+   "titular_en": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-26T12:38+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2026/12/26/nx-s1-6081328/post-midterms-jd-vance-shows-slivers-of-daylight-with-trump-ahead-of-2028",
+     "titulo": "Post-midterms, JD Vance shows slivers of daylight with Trump ahead of 2028",
+     "resumen": "",
      "publicado": "2026-12-26T12:38+00:00"
     }
    ]
@@ -10654,348 +10996,6 @@
      "titulo": "People Share DNA for Genealogy. The F.B.I. Uses It to Solve Crime.",
      "resumen": "The F.B.I. is using consumer genealogy databases to solve murders, including the killing of four Idaho college students. But privacy concerns are unresolved.",
      "publicado": "2026-12-26T10:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5e005bd659",
-   "titular_en": "Ahead of 2028, Vance navigates the VP trap",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/26/nx-s1-6090358/ahead-of-2028-vance-navigates-the-vp-trap",
-     "titulo": "Ahead of 2028, Vance navigates the VP trap",
-     "resumen": "It has become clear that serving as President Trump's No. 2 has in no way cleared a 2028 path for Vance.",
-     "publicado": "2026-12-26T10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "64f7a46a7c",
-   "titular_en": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-26T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/technology/2026/12/22/elon-musk-is-ready-transform-trucking-will-it-work/",
-     "titulo": "Truckers have been waiting for electric semis. Now Tesla’s are ready to roll.",
-     "resumen": "After years of breathless previews, ambitious corporate pronouncements and frustrating delays, Tesla is aiming to transform trucking. Will it work?",
-     "publicado": "2026-12-26T10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "139646cba9",
-   "titular_en": "Women earn less than men — but can overcome that with smart financial planning",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-26T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/23/women-earn-less-than-men-can-overcome-that-with-smart-financial-planning/",
-     "titulo": "Women earn less than men — but can overcome that with smart financial planning",
-     "resumen": "There are ways to overcome the persistent gender pay gap and ensure that you're building up savings over time.",
-     "publicado": "2026-12-26T10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "53810ddbff",
-   "titular_en": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-26T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/26/business/stick-shift-end-days-holdouts.html",
-     "titulo": "A Father, a Son and the Stick Shift That Thawed Their Icy Relationship",
-     "resumen": "The devotion of stick-shift holdouts takes many forms in a country where a tiny fraction of new cars sold have manual transmissions — so few that they are not-so-jokingly called anti-theft devices.",
-     "publicado": "2026-12-26T10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "93fae5f642",
-   "titular_en": "Tejano Star Shelly Lares Sings for Hospice Patients in San Antonio",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T10:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/26/us/shelly-lares-texas-hospice-singer.html",
-     "titulo": "Tejano Star Shelly Lares Sings for Hospice Patients in San Antonio",
-     "resumen": "Shelly Lares was about to start nursing school when her cousin called with a different way to care for patients in San Antonio.",
-     "publicado": "2026-12-26T10:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "c177107cb5",
-   "titular_en": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-26T09:50+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c35y19vlx8vpo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Keep the labels and sell it straight away - how to make money from unwanted Christmas presents",
-     "resumen": "From keeping labels intact to avoiding online scammers, experts share their tips.",
-     "publicado": "2026-12-26T09:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6795f32abb",
-   "titular_en": "Western public opinion towards AI defined by distrust, survey finds",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-26T08:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/technology/2026/dec/26/western-public-opinion-towards-ai-defined-by-distrust-survey-finds",
-     "titulo": "Western public opinion towards AI defined by distrust, survey finds",
-     "resumen": "Transatlantic poll reveals high demand for regulation amid pessimistic attitude towards the technology Western Europeans and Americans are overwhelmingly sceptical of artificial intelligence, deeply distrustful of the companies building it and united in demanding tighter restrictions and slower development, according to an international survey. The YouGov poll, conducted in December across Denmark, France, Germany, I",
-     "publicado": "2026-12-26T08:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "052a2f3363",
-   "titular_en": "From AI crash to El Niño: five threats to the global economy in 2027",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-26T08:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/business/2026/dec/26/ai-crash-el-nino-threats-global-economy-2027",
-     "titulo": "From AI crash to El Niño: five threats to the global economy in 2027",
-     "resumen": "The world showed more resilience than expected in 2026, but a range of forces could upset its stability The global economy weathered a tumultuous 2026 better than feared, buoyed up by the AI investment boom. Here, we look at some of the key questions that will determine whether that resilience can continue into the new year. Continue reading...",
-     "publicado": "2026-12-26T08:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "669e2e4f26",
-   "titular_en": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T05:07+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/winter-storm-damage-flooding-holiday-travel/",
-     "titulo": "Winter storm leaves damage, floods and a \"bumpy ride\" for travelers",
-     "resumen": "The storm​ that snarled holiday travel plans for millions of Americans left behind a mess of snow-covered or flooded roadways, downed trees and power outages across the U.S.",
-     "publicado": "2026-12-26T05:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e1f2bdef4a",
-   "titular_en": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-26T05:01+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/26/world/europe/france-tabac-bar-closures.html",
-     "titulo": "Many French Village Bars Are Saying, ‘Last Call.’ Can This One Reopen?",
-     "resumen": "Nearly 20,000 bars, or “tabacs,” closed in France from 2002 to 2022, depriving communities of social glue. A village in western France is trying to reverse the trend.",
-     "publicado": "2026-12-26T05:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5ffb855893",
-   "titular_en": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T04:12+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/25/us/politics/trump-mar-a-lago-christmas-florida.html",
-     "titulo": "Inside Trump’s Mar-a-Lago, a World Outside Washington’s Reality",
-     "resumen": "President Trump has turned his Christmas working vacation into a Florida-based Festivus, airing grievances about the praise he feels he is owed and signaling that he will spend the next two years fighting.",
-     "publicado": "2026-12-26T04:12+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1237246028",
-   "titular_en": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-26T01:38+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/24/us/politics/colom-mississippi-voting-affidavit-ballots.html",
-     "titulo": "How Scott Colom’s Victory Spotlighted Voting Difficulties in Mississippi",
-     "resumen": "Black voting surged in Mississippi last month, and so did the number of provisional ballots. More than a quarter of those ballots were never counted.",
-     "publicado": "2026-12-26T01:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "92417fa321",
-   "titular_en": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T01:09+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/harry-potter-tv-series-hbo-fan-reactions-early-reviews-rcna614626",
-     "titulo": "‘Harry Potter’ returns to Hogwarts: Here’s what fans are saying about the HBO show",
-     "resumen": "HBO released the first two episodes of its new “Harry Potter” series on Christmas. Here’s how fans reacted.",
-     "publicado": "2026-12-26T01:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7ce43f656f",
-   "titular_en": "Trump marks Christmas with holiday greetings and political grievances",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-26T00:40+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/trump-marks-christmas-with-holiday-greetings-and-political-grievances/",
-     "titulo": "Trump marks Christmas with holiday greetings and political grievances",
-     "resumen": "In a 372 -word post, President Trump sent out warm holiday wishes while also venting political grievances and blasting criminals. Jonah Kaplan reports.",
-     "publicado": "2026-12-26T00:40+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e016f6df7c",
-   "titular_en": "Stolen tractor-trailer takes police on a high-speed chase in Tennessee",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-26T00:28+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/news/us-news/stolen-tractor-trailer-high-speed-chase-tennessee-rcna616420",
-     "titulo": "Stolen tractor-trailer takes police on a high-speed chase in Tennessee",
-     "resumen": "A man is in custody after allegedly stealing a tractor-trailer and leading authorities on a high-speed chase that spanned several Tennessee counties.",
-     "publicado": "2026-12-26T00:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cd38f1c2c5",
-   "titular_en": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-26T00:01+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/25/nx-s1-6080333/crashes-on-a-louisiana-road-have-grown-by-3-000-since-meta-data-center-construction",
-     "titulo": "Crashes on a Louisiana road have grown by 3,000% since Meta data center construction",
-     "resumen": "Since tech company Meta started building its $50 billion dollar data center in north Louisiana two years ago, the area has seen a surge in crashes on the surrounding roads.",
-     "publicado": "2026-12-26T00:01+00:00"
-    }
-   ]
-  },
-  {
-   "id": "954e4afa7d",
-   "titular_en": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-26T00:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cw0k66dg5dn3o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Canada's bet to make Niagara Falls the Las Vegas of the north faces long odds",
-     "resumen": "The Canadian province of Ontario wants to double the number of tourists to Niagara Falls with luxury casinos, but can the destination draw in gamblers?",
-     "publicado": "2026-12-26T00:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "98734b8018",
-   "titular_en": "12/25: CBS Evening News",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-25T23:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/122526-cbs-evening-news/",
-     "titulo": "12/25: CBS Evening News",
-     "resumen": "The world celebrates Christmas 2026; cross-country storm clears out, but Great Lakes and West Coast see new weather woes.",
-     "publicado": "2026-12-25T23:30+00:00"
     }
    ]
   }
