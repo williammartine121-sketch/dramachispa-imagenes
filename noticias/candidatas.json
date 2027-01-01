@@ -1,10 +1,122 @@
 {
- "generado": "2027-01-01T09:40+00:00",
+ "generado": "2027-01-01T18:08+00:00",
  "ventana_dias": 30,
  "feeds_ok": 44,
  "feeds_total": 48,
- "verificadas": 373,
+ "verificadas": 367,
  "noticias": [
+  {
+   "id": "af10e99527",
+   "titular_en": "Three hospitalized after truck explodes in New York City, sources say",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T17:32+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/news/us-news/three-hospitalized-truck-explodes-new-york-city-rcna617370",
+     "titulo": "Three hospitalized after truck explodes in New York City, sources say",
+     "resumen": "Three people were rushed to a New York City hospital after a box truck exploded in downtown Manhattan on Friday, fire department sources told NBC New York.",
+     "publicado": "2027-01-01T17:32+00:00"
+    },
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/5-injured-after-box-truck-explodes-new-york/story?id=139299385",
+     "titulo": "5 injured after box truck explodes in New York City's East Village: Police",
+     "resumen": "There was a large debris field, police said.",
+     "publicado": "2027-01-01T18:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f264839c93",
+   "titular_en": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T14:10+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/new-year-starts-california-drenching-rains-blizzard-conditions-139296188",
+     "titulo": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
+     "resumen": "Another powerful winter storm battered California on New Year’s Day, with downpours that flooded streets and caused mudslides across southern areas",
+     "publicado": "2027-01-01T14:10+00:00"
+    },
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california",
+     "titulo": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
+     "resumen": "Downpours flooded streets and caused mudslides across southern California. Meanwhile, so much blinding snow fell in the mountains that it was being measured by the feet rather than inches.",
+     "publicado": "2027-01-01T17:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c69a1d531a",
+   "titular_en": "Pope urges peace and salvation for world dominated by 'worship of power'",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T11:50+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message",
+     "titulo": "Pope urges peace and salvation for world dominated by 'worship of power'",
+     "resumen": "Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the \"worship of power\" and thirst for technological progress.",
+     "publicado": "2027-01-01T11:50+00:00"
+    },
+    {
+     "medio": "Border Report",
+     "grupo": "ap",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/news/top-stories/pope-in-new-years-message-urges-peace-and-salvation-for-world-dominated-by-worship-of-power/",
+     "titulo": "Pope in New Year's message urges peace and salvation for world dominated by 'worship of power'",
+     "resumen": "ROME (AP) — Pope Leo XIV opened the new year on Friday by calling for peace and salvation for a world dominated by the “worship of power,” as he recalled forgotten wars and expressed shock at a recent slaughter of Christians in Mozambique. Leo presided over Mass in St. Peter’s Basilica to mark what the [...]",
+     "publicado": "2027-01-01T15:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "44a0fe27db",
+   "titular_en": "John Connolly Jr., the ex-FBI agent convicted of tipping off 'Whitey' Bulger, dies",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2027-01-01T06:10+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/john-connolly-jr-fbi-agent-convicted-tipping-off-139288474",
+     "titulo": "John Connolly Jr., the ex-FBI agent convicted of tipping off 'Whitey' Bulger, dies",
+     "resumen": "The former FBI agent who was convicted of tipping off notorious Boston gangster James “Whitey” Bulger about an impending indictment has died",
+     "publicado": "2027-01-01T06:10+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html",
+     "titulo": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86",
+     "resumen": "John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.",
+     "publicado": "2027-01-01T15:05+00:00"
+    }
+   ]
+  },
   {
    "id": "20d2588db0",
    "titular_en": "California Supreme Court rejects Newsom’s request to commute all death sentences",
@@ -28,7 +140,7 @@
      "tipo": "medio",
      "url": "https://www.latimes.com/california/story/2026-12-31/california-supreme-court-newsom-death-penalty-commutations-ruling",
      "titulo": "California Supreme Court rejects Newsom's request to commute hundreds of death sentences",
-     "resumen": "The state's high court issued a contentious decision denying that Gov. Gavin Newsom, who leaves office on Monday, has the authority to commute the sentences of hundreds of prisoners from death to life without parole.",
+     "resumen": "The state's high court issued a contentious decision denying that Gov. Gavin Newsom, who leaves office Monday, has the authority to commute the sentences of hundreds of prisoners from death to life without parole.",
      "publicado": "2027-01-01T03:07+00:00"
     },
     {
@@ -39,15 +151,6 @@
      "titulo": "California high court rejects Newsom's request on death row commutations",
      "resumen": "The decision deals a blow to Gov. Gavin Newsom, who wants to grant clemency to all 548 people on California's death row before he leaves office in January.",
      "publicado": "2027-01-01T03:50+00:00"
-    },
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
-     "titulo": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
-     "resumen": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
-     "publicado": "2027-01-01T03:58+00:00"
     },
     {
      "medio": "NPR",
@@ -66,6 +169,33 @@
      "titulo": "California high court rejects governor's request to commute hundreds of death row sentences",
      "resumen": "The California Supreme Court has rejected Gov. Gavin Newsom’s request to commute hundreds of prisoners’ death sentences to life in prison without the possibility of parole",
      "publicado": "2027-01-01T05:50+00:00"
+    },
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/news/california-supreme-court-rejects-gov-newsoms-request-to-commute-states-death-row-sentences/",
+     "titulo": "California Supreme Court rejects Gov. Newsom's request to commute state's death row sentences",
+     "resumen": "Newsom had been seeking to commute the sentences of all 548 people on California's death row, including those for prisoners with two or more felony convictions.",
+     "publicado": "2027-01-01T15:38+00:00"
+    },
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2027/01/01/california-supreme-court-rejects-newsoms-plans-empty-death-row/",
+     "titulo": "California Supreme Court rejects Newsom’s plans to empty death row",
+     "resumen": "The court’s ruling affects around 70 percent of prisoners on death row. Gov. Gavin Newsom said he would still commute some convictions to life in prison.",
+     "publicado": "2027-01-01T16:12+00:00"
+    },
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/31/us/california-supreme-court-newsom-commutations.html",
+     "titulo": "California Supreme Court Rejects Newsom’s Request to Clear Death Row",
+     "resumen": "The ruling means about 70 percent of the 547 prisoners on California’s death row will remain sentenced to death. The governor’s request had set off an unusual legal drama.",
+     "publicado": "2027-01-01T17:19+00:00"
     }
    ]
   },
@@ -92,7 +222,7 @@
      "tipo": "medio",
      "url": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027",
      "titulo": "The year ahead: What the world can expect in 2027",
-     "resumen": "2026 began with a dramatic U.S. military operation in Venezuela, ending Nicolás Maduro's presidency. It closed with another U.S. military intervention in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
+     "resumen": "2026 began with a U.S. military operation in Venezuela. It closed with another one in Latin America, this time targeting Cuba. As a new year begins, what's next for the world?",
      "publicado": "2027-01-01T05:00+00:00"
     },
     {
@@ -103,34 +233,6 @@
      "titulo": "New Year's celebrations ring in 2027 around the world. See the photos.",
      "resumen": "Auckland's fireworks showcased its iconic Sky Tower and thousands came out to watch the ball drop in New York City's Times Square amid heightened security.",
      "publicado": "2027-01-01T08:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "21662af07e",
-   "titular_en": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T23:38+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/31/us/john-j-connolly-dead.html",
-     "titulo": "Boston F.B.I. Agent Convicted in Whitey Bulger Saga Is Dead at 86",
-     "resumen": "John J. Connolly Jr. was a friend of Mr. Bulger, the notorious Boston gangster, and their close relationship continued during his F.B.I. career.",
-     "publicado": "2026-12-31T23:38+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/john-connolly-jr-fbi-agent-convicted-tipping-off-139288474",
-     "titulo": "John Connolly Jr., the ex-FBI agent convicted of tipping off 'Whitey' Bulger, dies",
-     "resumen": "The former FBI agent who was convicted of tipping off notorious Boston gangster James “Whitey” Bulger about an impending indictment has died",
-     "publicado": "2027-01-01T06:10+00:00"
     }
    ]
   },
@@ -159,6 +261,34 @@
      "titulo": "Chief Justice Warns of ‘Inappropriate Political Influence’ Over Supreme Court",
      "resumen": "In his annual year-end report, Chief Justice Roberts drew on history to insist that the judiciary deserves respect from the other branches.",
      "publicado": "2026-12-31T23:09+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3face7e18e",
+   "titular_en": "Rose Bowl Parade to take place on Jan. 2, one day late, organizers say",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-31T22:16+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/",
+     "titulo": "Rose Bowl Parade to take place on Jan. 2, one day late, organizers say",
+     "resumen": "The Tournament of Roses parade in Pasadena, California, has been held on New Year’s Day for more than a century. Not this year.",
+     "publicado": "2026-12-31T22:16+00:00"
+    },
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/",
+     "titulo": "Postponed Rose Parade will take place Saturday, officials say",
+     "resumen": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said.",
+     "publicado": "2027-01-01T01:24+00:00"
     }
    ]
   },
@@ -206,15 +336,6 @@
      "titulo": "Trump names Lee Zeldin acting United Nations ambassador",
      "resumen": "Mike Waltz served as United Nations ambassador, but he is scheduled to begin his new job as press secretary in the new year.",
      "publicado": "2026-12-31T22:38+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-lee-zeldin-united-nations",
-     "titulo": "Trump names EPA chief Lee Zeldin as acting US ambassador to UN",
-     "resumen": "Republican ally to replace Mike Waltz, who is leaving UN envoy role to become White House press secretary Donald Trump has announced that Lee Zeldin, the administrator of the Environmental Protection Agency (EPA), will also serve as acting US ambassador to the United Nations. The announcement comes after Trump appointed Mike Waltz , the outgoing UN ambassador, to become the next White House Press secretary. Waltz is ",
-     "publicado": "2026-12-31T22:48+00:00"
     },
     {
      "medio": "CBS News",
@@ -277,7 +398,7 @@
      "tipo": "medio",
      "url": "https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts",
      "titulo": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war",
-     "resumen": "However, the White House fell short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a ",
+     "resumen": "Move falls short of the president’s previous threat to double tariffs on Canadian auto imports ⁠ Donald Trump has raised tariffs on Canadian passenger vehicles and automotive parts to 35% from 25%, the White House said on Thursday, reigniting a simmering trade war with Canada , but stopping short of the ⁠doubling of tariffs he ⁠had previously threatened. Canadian core ​automobile parts will face a 35% ad valorem tari",
      "publicado": "2026-12-31T23:20+00:00"
     },
     {
@@ -288,15 +409,6 @@
      "titulo": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent",
      "resumen": "The new duties conclude a tumultuous year of trade policy between the United States and Canada.",
      "publicado": "2027-01-01T00:19+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
-     "titulo": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
-     "resumen": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
-     "publicado": "2027-01-01T02:35+00:00"
     },
     {
      "medio": "The New York Times",
@@ -315,34 +427,15 @@
      "titulo": "Trump raises US auto tariffs on Canada in trade war escalation",
      "resumen": "Experts say the levies could disrupt North America's automotive sector - the second-largest in the world behind China.",
      "publicado": "2027-01-01T04:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8dd571177b",
-   "titular_en": "Trump says US working to get stranded Americans out of Cuba",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T20:27+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
-     "titulo": "Trump says US working to get stranded Americans out of Cuba",
-     "resumen": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US c",
-     "publicado": "2026-12-31T20:27+00:00"
     },
     {
-     "medio": "BBC News",
-     "grupo": "bbc",
+     "medio": "CBS News",
+     "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Trump says US working to get stranded Americans out of Cuba",
-     "resumen": "The US president said he had been briefed on Israeli intelligence that Cuba could target his Florida estate - though Israel's former prime minister has denied knowledge of this.",
-     "publicado": "2027-01-01T07:43+00:00"
+     "url": "https://www.cbsnews.com/news/trump-canada-auto-steel-tariffs-jan-1/",
+     "titulo": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35%",
+     "resumen": "President Trump said the steeper tariffs are aimed at countering Canadian levies on the American car industry.",
+     "publicado": "2027-01-01T13:59+00:00"
     }
    ]
   },
@@ -362,6 +455,34 @@
      "titulo": "Democrats Defend Communist Cuba — a State Sponsor of Terrorism 90 Miles from Our Shores",
      "resumen": "Democrats are siding with a communist regime and state sponsor of terrorism that jails dissidents, harbors terrorists, and gives our adversaries a foothold 90 miles from the American homeland. After President Donald J. Trump took decisive action to safeguard national security and neutralize Cuba’s drone program, Democrats rushed to defend a ruthless dictatorship over the […] The post Democrats Defend Communist Cuba —",
      "publicado": "2026-12-31T20:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1540da7798",
+   "titular_en": "Virginia is 5th state to declare emergency over cyberattacks",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-31T19:36+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
+     "titulo": "Virginia is 5th state to declare emergency over cyberattacks",
+     "resumen": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
+     "publicado": "2026-12-31T19:36+00:00"
+    },
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/virginia-state-of-emergency-cyber-threats",
+     "titulo": "Virginia governor declares state of emergency to tackle cyber threats",
+     "resumen": "Abigail Spanberger makes Virginia fifth state to move to combat AI-powered attacks on agencies in past month Virginia’s governor, Abigail Spanberger, has declared a state of emergency in response to “escalating cyber threats”, making it the fifth state in the US to combat AI-powered attacks on government agencies in the past month. The Democrat issued the declaration on 31 December, and stated in a press release that",
+     "publicado": "2027-01-01T17:41+00:00"
     }
    ]
   },
@@ -422,62 +543,6 @@
    ]
   },
   {
-   "id": "400479450d",
-   "titular_en": "How NYPD is preparing for New Year's Eve celebrations in Times Square",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T14:07+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/how-nypd-is-preparing-for-new-years-eve-celebrations-in-times-square/",
-     "titulo": "How NYPD is preparing for New Year's Eve celebrations in Times Square",
-     "resumen": "At least 1 million people are expected to pack Times Square on Thursday to watch the ball drop. Anna Schecter reports on how NYPD officers are preparing for this year's celebrations and speaks with CBS News law enforcement contributor Rodney Harrison, who spent five years coordinating New Year's Eve security.",
-     "publicado": "2026-12-31T14:07+00:00"
-    },
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139280385/",
-     "titulo": "WATCH: A closer look at the ball set to drop at midnight in Times Square",
-     "resumen": "ABC News' Sophie Flay shares a closer look at the constellation ball made up of more that 5,000 Waterford crystals.",
-     "publicado": "2026-12-31T15:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eec91baf90",
-   "titular_en": "Trump Reportedly Weighing New Strikes Against Iran",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T12:43+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.today.com/video/trump-reportedly-weighing-new-strikes-against-iran-276136005819",
-     "titulo": "Trump Reportedly Weighing New Strikes Against Iran",
-     "resumen": "The New York Times reports that top Trump administration met Wednesday at Mar-a-Lago to discuss a range of national security issues and that President Donald Trump is seriously weighing a return to major military strikes in Iran, citing U.S. and Israeli officials.",
-     "publicado": "2026-12-31T12:43+00:00"
-    },
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/business/2026/dec/31/oil-price-donald-trump-weighing-up-fresh-strikes-iran",
-     "titulo": "Oil price jumps after Trump said to be weighing up fresh strikes on Iran",
-     "resumen": "Brent crude on track to close year 45% higher than at start of 2026 after reports president met national security aides Donald Trump has caused a jump in global oil prices after reportedly meeting with US security officials to discuss the possibility of a large-scale assault on Iran in the strait of Hormuz. The price of Brent crude, the international oil benchmark, rose by more than 6% on Thursday to about $90 a barr",
-     "publicado": "2026-12-31T17:05+00:00"
-    }
-   ]
-  },
-  {
    "id": "6784e15ab9",
    "titular_en": "Appellate Court Upholds Federal Management Rule for Mexican Gray Wolves",
    "categoria": "Seguridad y justicia",
@@ -518,8 +583,8 @@
      "grupo": "npr",
      "tipo": "medio",
      "url": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval",
-     "titulo": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
-     "resumen": "A Trump-friendly planning commission approved his D.C. golf course plans in a 7 to 4 New Year's Eve vote. But the controversial project is still blocked by a federal judge.",
+     "titulo": "Federal panel approves Trump's D.C. golf course plans and advances other pet projects",
+     "resumen": "A Trump-friendly planning commission approved his D.C. golf course and advanced other projects in a rare New Year's Eve session. But some of the controversial projects are still blocked by a judge.",
      "publicado": "2026-12-31T23:16+00:00"
     },
     {
@@ -532,13 +597,31 @@
      "publicado": "2027-01-01T00:23+00:00"
     },
     {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
+     "titulo": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
+     "resumen": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.",
+     "publicado": "2027-01-01T10:07+00:00"
+    },
+    {
      "medio": "ABC News",
      "grupo": "abc",
      "tipo": "medio",
      "url": "https://abcnews.com/Politics/wireStory/planning-commission-approves-trumps-dc-golf-project-despite-139291120",
      "titulo": "Planning commission approves Trump's DC golf course project despite public opposition",
      "resumen": "The National Capital Planning Commission has approved the plans pushed by President Donald Trump to convert a historic public park and golf courses into a championship-level golf course despite overwhelming public comment opposing the project",
-     "publicado": "2027-01-01T06:58+00:00"
+     "publicado": "2027-01-01T14:10+00:00"
+    },
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
+     "titulo": "Board approves four of Trump's controversial DC renovation projects",
+     "resumen": "Many Washingtonians had opposed the projects in the nation's capital and sued to halt construction.",
+     "publicado": "2027-01-01T15:02+00:00"
     }
    ]
   },
@@ -756,15 +839,6 @@
      "publicado": "2026-12-31T00:11+00:00"
     },
     {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/powerful-storm-forces-unprecedented-postponement-californias-rose-parade-139271361",
-     "titulo": "Powerful storm forces unprecedented postponement of California’s Rose Parade",
-     "resumen": "Organizers have postponed the New Year’s Day Rose Parade due to a storm expected to bring heavy rain and dangerous winds to Southern California",
-     "publicado": "2026-12-31T04:10+00:00"
-    },
-    {
      "medio": "BBC News",
      "grupo": "bbc",
      "tipo": "medio",
@@ -774,22 +848,13 @@
      "publicado": "2026-12-31T19:11+00:00"
     },
     {
-     "medio": "The New York Times",
-     "grupo": "nyt",
+     "medio": "NBC News",
+     "grupo": "nbc",
      "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
-     "titulo": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
-     "resumen": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.",
-     "publicado": "2027-01-01T01:02+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/postponed-rose-parade-saturday-jan-2-tournament-of-roses/",
-     "titulo": "Postponed Rose Parade will take place Saturday, officials say",
-     "resumen": "\"On Saturday, January 2nd at 8 a.m., we will welcome the world to Pasadena and welcome Pasadena to the world,\" Terry Madigan, Tournament of Roses President, said.",
-     "publicado": "2027-01-01T01:24+00:00"
+     "url": "https://www.today.com/video/rose-parade-set-for-saturday-after-storms-force-postponement-276170821659",
+     "titulo": "Rose Parade Set for Saturday After Storms Force Postponement",
+     "resumen": "A massive winter storm on the West Coast unleashed torrential rain, white-out blizzard conditions and life-threatening floods, forcing the organizers of the Tournament of Roses Parade to postpone the iconic event for the first time in its 137-year history. NBC’s Steve Patterson reports for TODAY from Pasadena.",
+     "publicado": "2027-01-01T14:18+00:00"
     }
    ]
   },
@@ -839,15 +904,6 @@
      "publicado": "2026-12-30T22:44+00:00"
     },
     {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/staff-epsteins-new-mexico-ranch-young-women-red-139269726",
-     "titulo": "New Mexico report faults 'societal failures' for not investigating abuse at Epstein’s Zorro Ranch",
-     "resumen": "A panel of New Mexico lawmakers has released a final report on whether local authorities turned a blind eye to trafficking and sexual abuse at Jeffrey Epstein’s sprawling Zorro Ranch",
-     "publicado": "2026-12-31T08:26+00:00"
-    },
-    {
      "medio": "The Washington Post",
      "grupo": "wapo",
      "tipo": "medio",
@@ -883,34 +939,6 @@
      "titulo": "Fed Officials Said Progress on Taming Inflation Had ‘Stalled’",
      "resumen": "Minutes from the Federal Reserve’s December meeting showed that some policymakers supported a half-point rate increase to help bring inflation closer to the central bank’s 2 percent target.",
      "publicado": "2026-12-31T03:30+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d52c126cfb",
-   "titular_en": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-30T21:04+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c8g441lqndleo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Judge rebuffs concerns about outside influence in Lindsay Clancy retrial",
-     "resumen": "Judge William Sullivan denied prosecutors' request to sequester the jury and limit what people can wear in court.",
-     "publicado": "2026-12-30T21:04+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/judge-rules-lindsay-clancy-wont-face-another-psychiatric-evaluation-ahead-of-retrial/",
-     "titulo": "Judge rules Lindsay Clancy won't face another psychiatric evaluation ahead of retrial",
-     "resumen": "A Massachusetts judge ruled Lindsay Clancy will not undergo another psychiatric evaluation ahead of her retrial. Meg Oliver reports.",
-     "publicado": "2026-12-31T14:25+00:00"
     }
    ]
   },
@@ -1271,9 +1299,9 @@
    ]
   },
   {
-   "id": "1ee1a37f8e",
-   "titular_en": "Evacuation orders lifted for brush fire on Hawaii's Big Island",
-   "categoria": "Noticias de los estados",
+   "id": "875d255242",
+   "titular_en": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+   "categoria": "ICE y deportaciones",
    "primera_publicacion": "2026-12-30T06:58+00:00",
    "nivel": "2_fuentes",
    "verificada": true,
@@ -1282,19 +1310,19 @@
      "medio": "ABC News",
      "grupo": "abc",
      "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/evacuation-orders-lifted-brush-fire-hawaiis-big-island-139234726",
-     "titulo": "Evacuation orders lifted for brush fire on Hawaii's Big Island",
-     "resumen": "A brush fire that grew to about 1,200 acres on Hawaii’s Big Island has threatened dozens of homes",
+     "url": "https://abcnews.com/US/wireStory/man-shot-ice-officer-san-antonio-recently-suffered-139248125",
+     "titulo": "Man shot by an ICE officer in San Antonio recently suffered a stroke, his attorney says",
+     "resumen": "An attorney for the Honduran man shot by a U.S. Immigration and Customs Enforcement officer in San Antonio says the man suffered a stroke last week",
      "publicado": "2026-12-30T06:58+00:00"
     },
     {
-     "medio": "The Guardian",
-     "grupo": "guardian",
+     "medio": "The Texas Tribune",
+     "grupo": "texastribune",
      "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/video/2026/dec/30/fast-moving-hawaii-brush-fire-forces-hundreds-of-evacuations-on-big-island-video",
-     "titulo": "Fast-moving Hawaii brush fire forces hundreds of evacuations on Big Island – video",
-     "resumen": "A large brush fire had consumed more than 1,000 acres (400 hectares) on Hawaii’s Big Island as of Tuesday, threatening dozens of homes and prompting mandatory evacuation orders. The fire began on Monday about 7 miles (11km) north of Kailua-Kona on the island’s west side, authorities said Brush fire on Hawaii’s Big Island threatens homes and forces evacuations Continue reading...",
-     "publicado": "2026-12-30T11:43+00:00"
+     "url": "https://feeds.texastribune.org/link/16799/17578891/san-antonio-ice-shooting-jose-marcos-izaguirre-stroke",
+     "titulo": "Man shot by ICE officer in San Antonio reportedly suffers stroke",
+     "resumen": "Attorneys for José Marcos Izaguirre say he suffered a stroke while recovering from an ICE shooting in San Antonio, raising concerns about his ability to participate in ongoing court proceedings.",
+     "publicado": "2026-12-30T17:08+00:00"
     }
    ]
   },
@@ -1314,71 +1342,6 @@
      "titulo": "Latin American Leaders Rally Behind President Trump’s Decisive Strike on Cuba",
      "resumen": "Tonight, President Donald J. Trump convened the leaders of the Shield of the Americas, where partners across the hemisphere voiced strong support for his decisive precision strikes that destroyed the Communist Cuban regime’s offensive drone and missile program just 90 miles from American shores. Leaders condemned the murderous dictatorship, demanded a free Cuba, and applauded […] The post Latin American Leaders Rally",
      "publicado": "2026-12-30T04:30+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/world-leaders-condemn-trumps-strike-on-cuba/",
-     "titulo": "World leaders condemn Trump's strike on Cuba",
-     "resumen": "President Trump claims Cuba's drone program posed a threat to the U.S., despite others saying there's no proof. Ed O'Keefe reports.",
-     "publicado": "2026-12-30T14:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "48a52cc355",
-   "titular_en": "Paid early access to Trump posts likely unconstitutional, judge says",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-30T01:01+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/trump-truth-social-wall-street-ruling/",
-     "titulo": "Paid early access to Trump posts likely unconstitutional, judge says",
-     "resumen": "A federal judge says President Trump is likely violating the Constitution by letting Wall Street firms pay $100,000 a month to receive market-moving posts on his Truth Social platform before the general public sees them.",
-     "publicado": "2026-12-30T01:01+00:00"
-    },
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/30/judge-rules-against-truth-social-selling-early-access-trump-posts/",
-     "titulo": "Paid early access to Trump’s posts may violate Constitution, judge rules",
-     "resumen": "The federal judge held off on an injunction but said giving paying customers quick access to the president’s Truth Social posts probably violates the First Amendment.",
-     "publicado": "2026-12-30T15:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "d0c38b642d",
-   "titular_en": "U.N. Ambassador Mike Waltz declines to say Cuba posed an imminent threat to the U.S.",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-29T23:33+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/trump-administration/mike-waltz-declines-say-cuba-posed-imminent-threat-us-rcna616970",
-     "titulo": "U.N. Ambassador Mike Waltz declines to say Cuba posed an imminent threat to the U.S.",
-     "resumen": "The U.S. ambassador to the U.N., who will be the new White House press secretary, said President Trump “wasn’t going to wait” for Cuba to take action against the U.S.",
-     "publicado": "2026-12-29T23:33+00:00"
-    },
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/waltz-goes-head-to-head-cubas-ambassador-un-meeting/",
-     "titulo": "Waltz goes head-to-head with Cuba's ambassador at U.N. meeting",
-     "resumen": "The United Nations held an emergency meeting on Tuesday at the request of Cuba, Russia and China. It was in response to the U.S. bombing of military targets in the Port of Havana. Ed O'Keefe has more details.",
-     "publicado": "2026-12-30T00:14+00:00"
     }
    ]
   },
@@ -1726,6 +1689,34 @@
      "titulo": "World leaders denounce U.S. strikes on Cuba, lawmakers from both parties demand answers",
      "resumen": "World leaders and members of Congress are sharing their thoughts on President Trump's decision to launch airstrikes against Cuba. CBS News' Taurean Small has more.",
      "publicado": "2026-12-29T19:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "18bee8af3a",
+   "titular_en": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-29T02:49+00:00",
+   "nivel": "oficial",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99q3lgje4o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Trump said Cuba's drones and weapons were a threat - what do analysts believe?",
+     "resumen": "Some experts have questioned whether Cuba's military has the technical capability to threaten the US mainland.",
+     "publicado": "2026-12-29T02:49+00:00"
+    },
+    {
+     "medio": "Casa Blanca",
+     "grupo": "casa",
+     "tipo": "oficial",
+     "url": "https://www.whitehouse.gov/releases/2027/01/icymi-new-poll-shows-overwhelming-support-for-president-trumps-strike-to-stop-communist-cubas-weapons-threat/",
+     "titulo": "ICYMI: New Poll Shows Overwhelming Support for President Trump’s Strike to Stop Communist Cuba’s Weapons Threat",
+     "resumen": "A new national poll finds broad bipartisan support for President Donald J. Trump’s efforts to stop the communist Cuban regime from developing offensive weapons that threaten the American homeland. The poll found: The findings underscore the importance of President Trump’s decisive leadership in confronting threats in our own hemisphere. The United States will not sit idly by […] The post ICYMI: New Poll Shows Overwhe",
+     "publicado": "2027-01-01T17:47+00:00"
     }
    ]
   },
@@ -2096,6 +2087,34 @@
    ]
   },
   {
+   "id": "c43f26b147",
+   "titular_en": "Legal groups sue over new immigration court deadlines they say are putting lives at risk",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2026-12-24T19:59+00:00",
+   "nivel": "2_fuentes",
+   "verificada": true,
+   "fuentes": [
+    {
+     "medio": "The Texas Tribune",
+     "grupo": "texastribune",
+     "tipo": "medio",
+     "url": "https://feeds.texastribune.org/link/16799/17576587/immigration-court-timeline-doj-lawsuit-texas-deadlines",
+     "titulo": "Legal groups sue over new immigration court deadlines they say are putting lives at risk",
+     "resumen": "The 10-day deadlines are making it “almost impossible” for immigration attorneys to prepare a full defense for their clients, according to the groups behind the suit.",
+     "publicado": "2026-12-24T19:59+00:00"
+    },
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/news/top-stories/legal-groups-sue-over-new-immigration-court-deadlines/",
+     "titulo": "Legal groups sue over new immigration court deadlines",
+     "resumen": "Immigration legal groups, including one in Texas, are suing the Trump administration over a policy change last month that they say threatens thousands of immigrants’ due process rights and makes it easier to deport them, putting lives at risk. On Nov. 23, the Executive Office for Immigration Review, an agency within the U.S. Justice Department [...]",
+     "publicado": "2026-12-29T19:19+00:00"
+    }
+   ]
+  },
+  {
    "id": "4ce5dc42b6",
    "titular_en": "Presidential Message on Christmas",
    "categoria": "Política de EE. UU.",
@@ -2328,34 +2347,6 @@
      "titulo": "Judge Frees Woman Arrested by ICE in Struggle at Seattle Airport",
      "resumen": "The woman, Sofia Larrondo Hernandez Mejia, had been held since she and her father were arrested on Nov. 21 as they headed to a baptism in California.",
      "publicado": "2026-12-22T23:07+00:00"
-    }
-   ]
-  },
-  {
-   "id": "87ecb98ce1",
-   "titular_en": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-22T16:43+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/trump-administration/trump-administration-sell-red-cross-headquarters-presidents-library-rcna615951",
-     "titulo": "Trump says his administration will sell the Red Cross headquarters in D.C. to his presidential library foundation",
-     "resumen": "President Donald Trump confirmed his administration has agreed to sell the Red Cross headquarters in Washington, D.C., to his presidential library foundation, saying the move would allow for more White House space.",
-     "publicado": "2026-12-22T16:43+00:00"
-    },
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/29/nx-s1-6093904/trump-presidential-library-foundation-donations-scrutiny",
-     "titulo": "Red Cross deal renews scrutiny over Trump's presidential library foundation donations",
-     "resumen": "Trump's presidential library foundation took in at least $132 million last year from lobbyists, companies and Trump appointees. Watchdogs and Democrats want to know if they got anything in return.",
-     "publicado": "2026-12-29T10:00+00:00"
     }
    ]
   },
@@ -8851,133 +8842,941 @@
    ]
   },
   {
-   "id": "68ba0e97fa",
-   "titular_en": "Nvidia’s top lawyer ‘absolutely’ contradicted Jensen Huang’s testimony, lawmakers say",
+   "id": "4d8ec43b46",
+   "titular_en": "U.S. intel officials reveal details about Cuba drone program",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T17:47+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/intelligence-officials-declassify-cuba-drone-program-details-congress/",
+     "titulo": "U.S. intel officials reveal details about Cuba drone program",
+     "resumen": "Top U.S. intelligence officials said Cuba has been \"moving forward rapidly\" to develop its drone capabilities.",
+     "publicado": "2027-01-01T17:47+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1ab1f15316",
+   "titular_en": "NWS places Los Angeles in highest risk category amid severe storm, mayor says",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T17:41+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/millions-extreme-flood-mudslide-threats-amid-west-coast/story?id=139296613",
+     "titulo": "NWS places Los Angeles in highest risk category amid severe storm, mayor says",
+     "resumen": "Los Angeles Mayor Nithya Raman said on Friday that the NWS has placed the city in its highest risk category as a major storm hits the West Coast.",
+     "publicado": "2027-01-01T17:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9ad111282d",
+   "titular_en": "7 injured in shooting outside Pittsburgh hookah lounge on New Year's Day: Police",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2027-01-01T17:35+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/7-people-injured-shooting-pittsburgh-hookah-lounge-new/story?id=139298945",
+     "titulo": "7 injured in shooting outside Pittsburgh hookah lounge on New Year's Day: Police",
+     "resumen": "The incident occurred at the Cloud 9 Hookah Lounge, where officers responded shortly before 2 a.m. Friday for \"several issues stemming from an event,\" police said.",
+     "publicado": "2027-01-01T17:35+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bdfe86888e",
+   "titular_en": "The nightmare after the storm: Water damage, mold, insurance. Here are the basics",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T17:28+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2027-01-01/nightmare-after-storm-water-damage-mold-insurance-heres-basics",
+     "titulo": "The nightmare after the storm: Water damage, mold, insurance. Here are the basics",
+     "resumen": "California storms left your home flooded? Here's what to know about water damage cleanup, preventing mold, and navigating issues with renters, home and flood insurance.",
+     "publicado": "2027-01-01T17:28+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d64d6e2446",
+   "titular_en": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
    "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-02T17:22+00:00",
-   "nivel": "2_fuentes",
-   "verificada": true,
+   "primera_publicacion": "2027-01-01T17:24+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/ai-cyberattacks-cyber-winter-security-experts-warn/",
+     "titulo": "\"Cyber winter\" is here, experts warn, as AI attacks surge worldwide",
+     "resumen": "Cybersecurity experts say AI has \"democratized\" hacking by driving down the cost and expertise required to carry out attacks. We're already paying the price.",
+     "publicado": "2027-01-01T17:24+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fde356e7e4",
+   "titular_en": "Mourners mark 1 year since deadly Swiss nightclub fire killed 41 people",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T17:22+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/swiss-nightclub-fire-one-year-crans-montana-investigation/",
+     "titulo": "Mourners mark 1 year since deadly Swiss nightclub fire killed 41 people",
+     "resumen": "Seventeen people are under investigation​ in the deadly inferno, but no charges have been filed.",
+     "publicado": "2027-01-01T17:22+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d4e3871966",
+   "titular_en": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T17:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/us-intel-agencies-brief-congress-provide-evidence-cuba-139298570",
+     "titulo": "US intel agencies brief Congress but provide no evidence Cuba was planning an imminent attack",
+     "resumen": "United States intelligence agencies have told Congress that Cuba has been developing drones with more urgency over the past year to protect against potential U.S. military action",
+     "publicado": "2027-01-01T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7398930f4a",
+   "titular_en": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2027-01-01T17:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/International/wireStory/number-migrants-arriving-uk-after-crossing-english-channel-139298471",
+     "titulo": "Number of migrants arriving in UK after crossing English Channel fell to 6-year low in 2026",
+     "resumen": "The number of migrants who arrived in the U.K. in 2026 after crossing the English Channel from France, often in small boats, fell to its lowest level in six years",
+     "publicado": "2027-01-01T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "5d896efd04",
+   "titular_en": "Multiple people killed, injured by gunfire during New Year's celebrations",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T17:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/US/wireStory/multiple-people-killed-injured-gunfire-new-years-celebrations-139298221",
+     "titulo": "Multiple people killed, injured by gunfire during New Year's celebrations",
+     "resumen": "New Year’s gunfire led to deaths and injuries across the nation Friday, as multiple people, including an 8-year-old, were struck in random incidents or at gatherings to ring in 2027",
+     "publicado": "2027-01-01T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "00adb78f70",
+   "titular_en": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T17:15+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/Politics/wireStory/ohio-rep-jim-jordan-prepares-lead-republican-minority-139297095",
+     "titulo": "Ohio Rep. Jim Jordan prepares to lead a Republican minority that's looking for a fighter",
+     "resumen": "Passing bills has never been Ohio congressman Jim Jordan’s thing",
+     "publicado": "2027-01-01T17:15+00:00"
+    }
+   ]
+  },
+  {
+   "id": "f16339c045",
+   "titular_en": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2027-01-01T17:03+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/us/politics/kennedy-center-trump.html",
+     "titulo": "The Role of Trump’s Trustees in the Kennedy Center Chaos",
+     "resumen": "By law, the Kennedy Center’s board of trustees maintains and protects the institution. Instead the performing arts center and its board are in shambles.",
+     "publicado": "2027-01-01T17:03+00:00"
+    }
+   ]
+  },
+  {
+   "id": "69d873f14f",
+   "titular_en": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T16:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/us/new-laws-taking-effect-january-2027.html",
+     "titulo": "Diet Pills, Pets and Jet Skis: New Laws Taking Effect on Jan. 1",
+     "resumen": "On Friday, the New Year ushered in hundreds of new laws that took effect around the country. Here are some of the laws to know.",
+     "publicado": "2027-01-01T16:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bec2e3917a",
+   "titular_en": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T16:45+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/india-avalanche-himalayas-kashmir-gurez-deaths-rescue-operation/",
+     "titulo": "Death toll in Kashmir avalanche rises to 72; second avalanche kills 13",
+     "resumen": "Winter storms have battered India's Himalayan Jammu and Kashmir region for a week, unleashing deadly avalanches.",
+     "publicado": "2027-01-01T16:45+00:00"
+    }
+   ]
+  },
+  {
+   "id": "af3e2daec7",
+   "titular_en": "How One Democrat Overcame Attacks on Transgender Issues",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T16:33+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/us/politics/sherrod-brown-transgender-issues-campaign.html",
+     "titulo": "How One Democrat Overcame Attacks on Transgender Issues",
+     "resumen": "In 2024, Sherrod Brown of Ohio lost his Senate seat amid a barrage of ads assailing his support for trans rights. In 2026, he found a new approach.",
+     "publicado": "2027-01-01T16:33+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4e2f5247ce",
+   "titular_en": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2027-01-01T16:06+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/world/asia/kashmir-avalanche-india-rescue.html",
+     "titulo": "Before Deadly Kashmir Avalanche, Villagers Warned of Danger Above Them",
+     "resumen": "Indian rescuers have found five survivors and more than 40 bodies so far. Some residents of the area said the local government had ignored pleas to build barriers on a nearby ridge.",
+     "publicado": "2027-01-01T16:06+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bd94465256",
+   "titular_en": "How the Democratic Socialists of America built a political powerhouse in Los Angeles",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T16:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/los-angeles-democratic-socialists-of-america",
+     "titulo": "How the Democratic Socialists of America built a political powerhouse in Los Angeles",
+     "resumen": "After a wave of election victories, including the mayor’s office, LA’s DSA chapter has emerged as a major political force, built on grassroots organizing Angela Gonzales-Torres was a barista at a Highland Park coffee shop when she got involved with the Los Angeles chapter of the Democratic Socialists of America (DSA) three years ago. In November, she was elected to Congress in a landslide after beating a five-term De",
+     "publicado": "2027-01-01T16:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "571eec72d6",
+   "titular_en": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2027-01-01T16:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/commentisfree/2027/jan/01/donald-trump-cuba-midterm-voters-world-stage",
+     "titulo": "Trump is more dangerous than ever. Cuba shows his presidency cannot simply be waited out | Steve Bloomfield",
+     "resumen": "Midterm voters have constrained Trump at home – so now he looks to shape his legacy through adventurism on the world stage. It’s time to confront him In the age of Donald Trump, western leaders have repeatedly talked of the importance of international law and the rules-based order. Careful not to criticise the leader of the world’s most powerful nation – a vengeful, narcissistic bully who is willing to threaten longs",
+     "publicado": "2027-01-01T16:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d604771f62",
+   "titular_en": "Michigan’s largest circuit court disrupted by cyberattack, jury trials postponed",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2027-01-01T15:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
    "fuentes": [
     {
      "medio": "NBC News",
      "grupo": "nbc",
      "tipo": "medio",
-     "url": "https://www.nbcnews.com/business/business-news/jensen-huang-gtc-tim-teter-house-testimony-rcna612374",
-     "titulo": "Nvidia’s top lawyer ‘absolutely’ contradicted Jensen Huang’s testimony, lawmakers say",
-     "resumen": "Jensen Huang made a surprise appearance Wednesday at Nvidia’s GTC conference as members of Congress interviewed the company’s top lawyer, Tim Teter.",
-     "publicado": "2026-12-02T17:22+00:00"
-    },
+     "url": "https://www.nbcnews.com/news/us-news/michigan-circuit-court-cyber-attack-jury-trials-rcna617353",
+     "titulo": "Michigan’s largest circuit court disrupted by cyberattack, jury trials postponed",
+     "resumen": "A cyberattack targeting Michigan’s Third Judicial Circuit Court has disrupted court operations in Wayne County, forcing officials to postpone scheduled jury trials until mid-January.",
+     "publicado": "2027-01-01T15:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "7469f331ea",
+   "titular_en": "Lawmakers urge incoming Texas governor to intervene to stop border wall at South Texas wildlife refuge",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2027-01-01T15:41+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Border Report",
+     "grupo": "borderreport",
+     "tipo": "medio",
+     "url": "https://www.borderreport.com/border-report-tour/the-border-wall/lawmakers-urge-incoming-texas-governor-to-intervene-to-stop-border-wall-at-south-texas-wildlife-refuge/",
+     "titulo": "Lawmakers urge incoming Texas governor to intervene to stop border wall at South Texas wildlife refuge",
+     "resumen": "Twenty-four Texas lawmakers have sent Gov.-elect Gina Hinojosa a letter urging her to help stop border wall construction at the Santa Ana National Wildlife Refuge in Alamo, Texas.",
+     "publicado": "2027-01-01T15:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "240e50f898",
+   "titular_en": "Trump officials say China, possibly Russia are helping Cuba with drones",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2027-01-01T15:31+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/politics/white-house/trump-officials-say-china-possibly-russia-are-helping-cuba-drones-rcna617352",
+     "titulo": "Trump officials say China, possibly Russia are helping Cuba with drones",
+     "resumen": "Cuba has been developing a drone program since at least 2019, and has been relying on China and possibly Russia for components and technical support, according to newly declassified intelligence sent by the Trump administration to Congressional intelligence committee leaders.",
+     "publicado": "2027-01-01T15:31+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0a9e2a8d53",
+   "titular_en": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+   "categoria": "Empleo",
+   "primera_publicacion": "2027-01-01T15:16+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
+     "titulo": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
+     "resumen": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
+     "publicado": "2027-01-01T15:16+00:00"
+    }
+   ]
+  },
+  {
+   "id": "62debec1db",
+   "titular_en": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T15:07+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
     {
      "medio": "CBS News",
      "grupo": "cbs",
      "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/nvidia-jensen-huang-senate-hearing-takeaways/",
-     "titulo": "5 major takeaways from Jensen Huang's Senate testimony",
-     "resumen": "Some lawmakers bluntly accused Jensen Huang of lying about Nvidia's chip sales in China, while others questioned his relationship with Alice Huang.",
-     "publicado": "2026-12-04T15:46+00:00"
+     "url": "https://www.cbsnews.com/news/lake-superior-state-university-banished-words-2027/",
+     "titulo": "2026 \"banished words\" list: \"Slopaganda,\" \"maxxing\" and \"low-key\" are out",
+     "resumen": "Oxford picked \"slopaganda\" and Dictionary.com picked \"maxxing\" as 2026's words of the year. Lake Superior State University's 51st Banished Words List takes both out, along with \"low-key,\" \"hits different\" and \"of course.\"",
+     "publicado": "2027-01-01T15:07+00:00"
     }
    ]
   },
   {
-   "id": "431a091bbc",
-   "titular_en": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
+   "id": "c5716a6c10",
+   "titular_en": "John Roberts warns of dangers of threats to judges in end-of-year message",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2027-01-01T15:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/john-roberts-us-supreme-court-threats",
+     "titulo": "John Roberts warns of dangers of threats to judges in end-of-year message",
+     "resumen": "Chief justice of US supreme court also warns of ‘inappropriate political influence’ in his year-end report The chief justice of the US supreme court has warned of the dangers of threats to judges on America’s highest legal body in an end-of-year message. Chief Justice John Roberts wrote that while “thoughtful criticisms” of the court “can provide a much-needed wake-up call if a profession or branch becomes complacent",
+     "publicado": "2027-01-01T15:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "ee6c2b81f9",
+   "titular_en": "New laws in 2027: Minimum wage hikes, social media rules and more",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T14:59+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/new-laws-2027-what-to-know/",
+     "titulo": "New laws in 2027: Minimum wage hikes, social media rules and more",
+     "resumen": "More than 1,500 new state laws​ are kicking in as 2027 begins. Here's what to expect in the new year.",
+     "publicado": "2027-01-01T14:59+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9def2f07ae",
+   "titular_en": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T14:51+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/",
+     "titulo": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
+     "resumen": "The company behind Gucci, Balenciaga and other high-end brands dumped millions of dollars' worth of products last year. Here's why.",
+     "publicado": "2027-01-01T14:51+00:00"
+    }
+   ]
+  },
+  {
+   "id": "acdf8c2b71",
+   "titular_en": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T14:44+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center",
+     "titulo": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
+     "resumen": "A year ago, the Kennedy Center was still hosting some performances. As the year closes out, the main building sits dark with no renovation date on the horizon.",
+     "publicado": "2027-01-01T14:44+00:00"
+    }
+   ]
+  },
+  {
+   "id": "9eafed9754",
+   "titular_en": "Pope in New Year's message condemns recent slaughter of Christians",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T14:07+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/pope-new-years-message-condemns-slaughter-christians/",
+     "titulo": "Pope in New Year's message condemns recent slaughter of Christians",
+     "resumen": "Dozens of people were beheaded in Mozambique after Islamic jihadists stormed a Catholic church in the northern part of the country last month.",
+     "publicado": "2027-01-01T14:07+00:00"
+    }
+   ]
+  },
+  {
+   "id": "4a9d88715a",
+   "titular_en": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T14:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/your-money/want-a-federal-tax-credit-you-can-donate-to-a-new-scholarship-group.html",
+     "titulo": "Want a Federal Tax Credit? You Can Donate to a New Scholarship Group.",
+     "resumen": "The groups are to distribute money to families to help pay for expenses like tuition and tutoring. But a lawsuit claims that private schools will benefit at the expense of public schools.",
+     "publicado": "2027-01-01T14:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "08fc30d672",
+   "titular_en": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T14:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/zohran-mamdani-first-year-mayor",
+     "titulo": "Mamdani’s first year: what the New York mayor delivered on – and where he stumbled",
+     "resumen": "The democratic socialist expanded free childcare and strengthened worker protections – but his first year in office was not without criticism Zohran Mamdani has been mayor of New York City for just one year. In that time, the 35-year-old Democratic socialist has become the “ everywhere mayor” – he’s appeared in countless videos, biked through neighborhoods, helped residents shovel snow, attended Knicks games and Worl",
+     "publicado": "2027-01-01T14:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fc57eb9dcb",
+   "titular_en": "Dangerous weather wrecks parts of California, tornadoes still possible in the West",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T13:50+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/dangerous-weather-wrecks-parts-of-california/",
+     "titulo": "Dangerous weather wrecks parts of California, tornadoes still possible in the West",
+     "resumen": "Tornado warnings are in effect for parts of California as some reel from weather damage. CBS News meteorologist John Elliott has the latest weather forecast.",
+     "publicado": "2027-01-01T13:50+00:00"
+    }
+   ]
+  },
+  {
+   "id": "679f0db2b1",
+   "titular_en": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T13:48+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/us/california-altadena-storm-tornado-trailer.html",
+     "titulo": "During California Storm, Altadena Tornado Flips a Trailer With Its Owner Still Inside",
+     "resumen": "The tornado, part of the powerful storm system that is drenching Southern California, lifted the trailer and left it in a broken heap 60 feet away.",
+     "publicado": "2027-01-01T13:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3b5642899e",
+   "titular_en": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T13:48+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/ckpdd4v6xzx8o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Louie Pérez, co-founder of La Bamba hitmakers Los Lobos, dies at 73",
+     "resumen": "His bandmates paid tribute, saying \"there are no words to express the depth of our loss.\"",
+     "publicado": "2027-01-01T13:48+00:00"
+    }
+   ]
+  },
+  {
+   "id": "73b1531c01",
+   "titular_en": "California starts new year drenched by powerful winter storm",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T13:40+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain",
+     "titulo": "California starts new year drenched by powerful winter storm",
+     "resumen": "Rain expected to last through much of Friday after brief respite following three days of thunderstorms Another powerful winter storm battered California on New Year’s Day with downpours flooding streets, unleashing mudslides across southern areas and releasing so much snow during a blizzard in the mountains that it was being measured in feet rather than inches. After a brief respite following three days of thundersto",
+     "publicado": "2027-01-01T13:40+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2cecdee0da",
+   "titular_en": "Bryan Kohberger was \"acting weird\" before arrest, his sister tells FBI",
+   "categoria": "ICE y deportaciones",
+   "primera_publicacion": "2027-01-01T13:19+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/bryan-kohberger-idaho-murders-behavior-before-arrest-sister-fbi/",
+     "titulo": "Bryan Kohberger was \"acting weird\" before arrest, his sister tells FBI",
+     "resumen": "Amanda Kohberger recalled the family's concerns when she spoke with FBI agents shortly after Kohberger was arrested on Dec. 30, 2022.",
+     "publicado": "2027-01-01T13:19+00:00"
+    }
+   ]
+  },
+  {
+   "id": "c6dc4ac872",
+   "titular_en": "Here’s what Californians should expect in 2027",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T13:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CalMatters",
+     "grupo": "calmatters",
+     "tipo": "medio",
+     "url": "https://calmatters.org/politics/2027/01/ca-2027-outlook/?utm_medium=rss&utm_source=base_feed&utm_campaign=public_feed",
+     "titulo": "Here’s what Californians should expect in 2027",
+     "resumen": "CalMatters' reporters weigh in on the economy, environment, housing and more for 2027.",
+     "publicado": "2027-01-01T13:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d9528136e8",
+   "titular_en": "The foundational principles of Medicare for All | Bernie Sanders",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T13:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/commentisfree/2027/jan/01/medicare-for-all-bernie-sanders",
+     "titulo": "The foundational principles of Medicare for All | Bernie Sanders",
+     "resumen": "Are we going to let the healthcare industry make billions off of Americans’ suffering, or will we create a system designed to meet their needs? 1 A modern healthcare system must guarantee healthcare to all as a human right – regardless of age, income or geographical location. In that regard, our current healthcare system is failing. Continue reading...",
+     "publicado": "2027-01-01T13:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "699c464c54",
+   "titular_en": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T12:52+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/world/united-kingdom/uk-smoking-ban-new-law-prohibits-cigarette-sales-rcna617336",
+     "titulo": "Turning 18 today? Britain bans cigarette sales for anyone born after 2008",
+     "resumen": "Britain has banned the sale of cigarettes to anyone born after 2008, effectively raising the legal smoking age every year in a bid to phase out smoking.",
+     "publicado": "2027-01-01T12:52+00:00"
+    }
+   ]
+  },
+  {
+   "id": "a723fdb6f9",
+   "titular_en": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
    "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-02T17:15+00:00",
-   "nivel": "oficial",
-   "verificada": true,
+   "primera_publicacion": "2027-01-01T12:30+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
    "fuentes": [
     {
-     "medio": "Casa Blanca",
-     "grupo": "casa",
-     "tipo": "oficial",
-     "url": "https://www.whitehouse.gov/briefings-statements/2026/12/first-lady-melania-trump-todays-acts-of-generosity-can-inspire-tomorrows-innovators/",
-     "titulo": "First Lady Melania Trump: Today’s Acts of Generosity Can Inspire Tomorrow’s Innovators",
-     "resumen": "First Lady Melania Trump emphasized the transformative power of generosity this Christmas, noting that a single act of kindness toward a child facing adversity can inspire a lifetime of imagination and innovation. “A simple toy in a child’s hands opens an entire world of possibility. It creates kindness, even when life has been difficult. And […] The post First Lady Melania Trump: Today’s Acts of Generosity Can Inspi",
-     "publicado": "2026-12-02T17:15+00:00"
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/iran-denies-sending-weapons-cuba/",
+     "titulo": "Iran denies sending weapons to Cuba: \"Absolutely a lie\"",
+     "resumen": "The White House also released a statement claiming Cuba had become a base for \"foreign adversaries.\"",
+     "publicado": "2027-01-01T12:30+00:00"
     }
    ]
   },
   {
-   "id": "658aef618a",
-   "titular_en": "Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-02T12:00+00:00",
-   "nivel": "oficial",
-   "verificada": true,
+   "id": "9780264c24",
+   "titular_en": "Ukraine accuses Russia of killing 6 people during New Year truce",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T12:26+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
    "fuentes": [
     {
-     "medio": "Departamento de Justicia",
-     "grupo": "doj",
-     "tipo": "oficial",
-     "url": "https://www.justice.gov/opa/pr/salem-man-pleads-guilty-firebombing-attack-tesla-dealership",
-     "titulo": "Salem Man Pleads Guilty in Firebombing Attack on Tesla Dealership",
-     "resumen": "A Salem man pleaded guilty today to an arson charge for carrying out a pre-dawn firebombing attack on a Tesla sales and service center in Salem, Oregon, last year using multiple Molotov cocktails, damaging seven vehicles, and causing at least $500,000 in losses.",
-     "publicado": "2026-12-02T12:00+00:00"
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/ukraine-russia-war-new-year-ceasefire-violations-deaths/",
+     "titulo": "Ukraine accuses Russia of killing 6 people during New Year truce",
+     "resumen": "Ukraine says Russian strikes kill at least 6 people during a New Year ceasefire, as both sides accuse each other of breaching the truce thousands of times.",
+     "publicado": "2027-01-01T12:26+00:00"
     }
    ]
   },
   {
-   "id": "6f66e540ed",
-   "titular_en": "Justice Department Opinion Reaffirms Parents’ Right to Know About Their Children’s Gender Identity and School Curriculum",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-02T12:00+00:00",
-   "nivel": "oficial",
-   "verificada": true,
+   "id": "672b8967dc",
+   "titular_en": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T11:33+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
    "fuentes": [
     {
-     "medio": "Departamento de Justicia",
-     "grupo": "doj",
-     "tipo": "oficial",
-     "url": "https://www.justice.gov/opa/pr/justice-department-opinion-reaffirms-parents-right-know-about-their-childrens-gender",
-     "titulo": "Justice Department Opinion Reaffirms Parents’ Right to Know About Their Children’s Gender Identity and School Curriculum",
-     "resumen": "",
-     "publicado": "2026-12-02T12:00+00:00"
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/football/2027/jan/01/steve-stacey-first-african-american-heritage-footballer-to-play-in-england-dies",
+     "titulo": "Steve Stacey, first footballer of African-American heritage to play in the UK, dies aged 82",
+     "resumen": "The son of a black GI soldier was born in Bristol Defender played 119 times for Wrexham in the 1960s Tributes have been paid to Steve Stacey, the first footballer of African-American heritage to play professionally in the UK, after he passed away at the age of 82. Stacey, the son of a black GI soldier, was born in Bristol and played for a number of clubs including Bristol City, Wrexham and Ipswich. The defender made ",
+     "publicado": "2027-01-01T11:33+00:00"
     }
    ]
   },
   {
-   "id": "58021a2f3a",
-   "titular_en": "Corrupt Guatemalan Mayor Sentenced for Drug Trafficking Conspiracy as Part of Homeland Security Task Force Initiative",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-02T12:00+00:00",
-   "nivel": "oficial",
-   "verificada": true,
+   "id": "c1b10a5985",
+   "titular_en": "Notable works entering the public domain in 2027",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
    "fuentes": [
     {
-     "medio": "Departamento de Justicia",
-     "grupo": "doj",
-     "tipo": "oficial",
-     "url": "https://www.justice.gov/opa/pr/corrupt-guatemalan-mayor-sentenced-drug-trafficking-conspiracy-part-homeland-security-task",
-     "titulo": "Corrupt Guatemalan Mayor Sentenced for Drug Trafficking Conspiracy as Part of Homeland Security Task Force Initiative",
-     "resumen": "A former Guatemalan mayor, Romeo Ramos Cruz, 58, was sentenced today to 80 months in prison for his role in a scheme to traffic more than 250 kilograms of cocaine into the United States. In July 2026, Ramos Cruz pleaded guilty to an indictment charging him with one count of conspiracy to import more than five kilograms of cocaine into the United States.",
-     "publicado": "2026-12-02T12:00+00:00"
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/notable-works-public-domain-list-2027/",
+     "titulo": "Notable works entering the public domain in 2027",
+     "resumen": "Popular works in the public domain include the 1931 movies \"Dracula\" and \"Frankenstein,\" along with Disney's \"The Moose Hunt,\" where Mickey Mouse's dog Pluto is named for the first time.",
+     "publicado": "2027-01-01T11:00+00:00"
     }
    ]
   },
   {
-   "id": "cccc6ba10c",
-   "titular_en": "Member of Vast International Alien Smuggling Organization Sentenced",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-02T12:00+00:00",
-   "nivel": "oficial",
-   "verificada": true,
+   "id": "22a6ed2275",
+   "titular_en": "You're Doing the Gym Wrong (with Dr. Shannon Ritchey) | Straight Up with Vlad and Kelly",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
    "fuentes": [
     {
-     "medio": "Departamento de Justicia",
-     "grupo": "doj",
-     "tipo": "oficial",
-     "url": "https://www.justice.gov/opa/pr/member-vast-international-alien-smuggling-organization-sentenced",
-     "titulo": "Member of Vast International Alien Smuggling Organization Sentenced",
-     "resumen": "Efrain Zuniga-Garcia, 38, of Mexico, was sentenced to 41 months in prison and three years of supervised release for conspiring to smuggle thousands of illegal aliens from multiple countries into the United States for financial gain.",
-     "publicado": "2026-12-02T12:00+00:00"
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/video/youre-doing-the-gym-wrong-with-dr-shannon-ritchey-straight-up-with-vlad-and-kelly/",
+     "titulo": "You're Doing the Gym Wrong (with Dr. Shannon Ritchey) | Straight Up with Vlad and Kelly",
+     "resumen": "Dr. Shannon Ritchey joins Vlad and Kelly to settle the questions we're all too polite to ask at the gym. Do you have to shower first? Can you flirt between sets? Is all that grunting really necessary? And who takes the treadmill right next to you when the rest are empty? The Evlo Fitness founder also shares why your workout doesn't need to wreck you.",
+     "publicado": "2027-01-01T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "06c30522b8",
+   "titular_en": "How Democratic governors split on the new voucher-style federal tax credit",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/education/2027/01/01/democratic-governors-sharply-split-federal-tax-credit-program-schools/",
+     "titulo": "How Democratic governors split on the new voucher-style federal tax credit",
+     "resumen": "The program provides a tax credit for donations to organizations that help pay for private school tuition or services for public school students.",
+     "publicado": "2027-01-01T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d8606a9393",
+   "titular_en": "What you’ll gain and lose under 2027 student loan rules",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/education/2027/01/01/what-youll-gain-lose-under-2027-student-loan-rules/",
+     "titulo": "What you’ll gain and lose under 2027 student loan rules",
+     "resumen": "Loan forbearance and rehabilitation benefits will change while garnishments are expected to restart.",
+     "publicado": "2027-01-01T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "6aa9b6317e",
+   "titular_en": "Amid lax federal oversight, California sued a slate of big companies in 2026",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2027-01-01/amid-lax-federal-oversight-california-sued-slew-of-firms-in-2026",
+     "titulo": "Amid lax federal oversight, California sued a slate of big companies in 2026",
+     "resumen": "Atty. Gen. Rob Bonta said some cases were brought out of a sense of urgency, others partly due to the lack of robust oversight by the Trump administration.",
+     "publicado": "2027-01-01T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "98b0e5a35e",
+   "titular_en": "Arellano: Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2027-01-01/2027-predictions-gustadramus",
+     "titulo": "Arellano: Spencer Pratt leaves L.A., AI unionizes and other can't-miss 2027 predictions",
+     "resumen": "I once again don my divination Stetson to become Gustradamus, whose predictions have as much chance of coming true as the 6th Street Bridge does of being graffiti-free.",
+     "publicado": "2027-01-01T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2553c31289",
+   "titular_en": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2027-01-01/why-grocery-prices-still-feel-high-tomatoes-beef-bread",
+     "titulo": "Tomatoes, beef, bread: High grocery prices turn staples into luxury food for many families",
+     "resumen": "The increase in grocery prices has slowed since 2022, but international conflicts, trade policy and a changing climate have ballooned costs on many staple items.",
+     "publicado": "2027-01-01T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "950b4e4def",
+   "titular_en": "Altadena resident who survived Eaton fire is swept up by tornado: 'You just deal with it'",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "Los Angeles Times",
+     "grupo": "latimes",
+     "tipo": "medio",
+     "url": "https://www.latimes.com/california/story/2027-01-01/altadena-resident-who-survived-eaton-fire-is-swept-up-by-tornado",
+     "titulo": "Altadena resident who survived Eaton fire is swept up by tornado: 'You just deal with it'",
+     "resumen": "Smith, a design project manager, was already the survivor of one disaster: the Eaton fire, which destroyed his home of 25 years. Now he had survived another natural catastrophe: a tornado.",
+     "publicado": "2027-01-01T11:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "728ad682ee",
+   "titular_en": "How Texas’ biggest policy battles could change under Democratic leadership in 2027",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2027-01-01T11:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Texas Tribune",
+     "grupo": "texastribune",
+     "tipo": "medio",
+     "url": "https://feeds.texastribune.org/link/16799/17580300/texas-education-data-centers-flock-politics-2026-2027",
+     "titulo": "How Texas’ biggest policy battles could change under Democratic leadership in 2027",
+     "resumen": "From school vouchers and immigration enforcement to data centers and water, here are 10 Texas policy fights to watch as Democrats take power in 2027.",
+     "publicado": "2027-01-01T11:00+00:00"
     }
    ]
   },
   {
    "id": "ade397af5f",
-   "titular_en": "Energy bills rise for millions as higher prices kick in",
+   "titular_en": "Energy bills rise for millions as price cap jumps by 26%",
    "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2027-01-01T09:24+00:00",
+   "primera_publicacion": "2027-01-01T10:43+00:00",
    "nivel": "1_fuente",
    "verificada": false,
    "fuentes": [
@@ -8986,9 +9785,313 @@
      "grupo": "bbc",
      "tipo": "medio",
      "url": "https://www.bbc.co.uk/news/articles/cmlyy8yv9z7yo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Energy bills rise for millions as higher prices kick in",
-     "resumen": "Costs are going up by 26% but more than 20 million households will receive a one-off £100 payment.",
-     "publicado": "2027-01-01T09:24+00:00"
+     "titulo": "Energy bills rise for millions as price cap jumps by 26%",
+     "resumen": "Gas and electricity costs rise as the weather turns colder but 20 million homes will get a £100 payment.",
+     "publicado": "2027-01-01T10:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3ccf670547",
+   "titular_en": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+   "categoria": "Historias de migrantes",
+   "primera_publicacion": "2027-01-01T10:41+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "BBC News",
+     "grupo": "bbc",
+     "tipo": "medio",
+     "url": "https://www.bbc.co.uk/news/articles/c6d99l5721g3o?at_medium=RSS&at_campaign=rss",
+     "titulo": "Raúl Castro says Cuba will 'overcome obstacles' as Trump says Castros could leave country",
+     "resumen": "President Trump says he expects the Castro family \"would be leaving\" Cuba and \"all options\" remain on the table.",
+     "publicado": "2027-01-01T10:41+00:00"
+    }
+   ]
+  },
+  {
+   "id": "51ff0d7ea3",
+   "titular_en": "Trump’s Ban on Payments to Somalia May Backfire",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2027-01-01T10:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/business/economy/somalia-trump-remittances-ban.html",
+     "titulo": "Trump’s Ban on Payments to Somalia May Backfire",
+     "resumen": "Squelching legal channels only drives money transfers underground, potentially strengthening terrorist groups rather than weakening them, aid experts say.",
+     "publicado": "2027-01-01T10:02+00:00"
+    }
+   ]
+  },
+  {
+   "id": "b404fcfc95",
+   "titular_en": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T10:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/us/texas-new-attorney-general-sees-a-fight-ahead-with-trump.html",
+     "titulo": "Texas Attorney General Nathan Johnson Takes Aim at GOP Policies",
+     "resumen": "Nathan Johnson, the first Democrat to hold the office in a generation, said he won’t enforce a classroom Ten Commandments mandate and move against restrictions on travel for abortions.",
+     "publicado": "2027-01-01T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "fa448ff88b",
+   "titular_en": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T10:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/us/republicans-majority-democrats.html",
+     "titulo": "A New Dilemma for Republicans in Congress: Cooperate or Capitulate",
+     "resumen": "G.O.P. lawmakers are in a difficult spot, caught between energized Democrats and a president who proposes cutting deals while threatening vetoes.",
+     "publicado": "2027-01-01T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "0b2626ee2b",
+   "titular_en": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T10:01+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/business/media/movie-ticket-sales-surge-2026.html",
+     "titulo": "Movie Ticket Sales Hit a 7-Year High. But the Celebration May Be Brief.",
+     "resumen": "Superhero sequels, breakout originals and demand for premium screenings lifted North American ticket sales 20 percent in 2026, to $10.6 billion.",
+     "publicado": "2027-01-01T10:01+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1d2c6a42c1",
+   "titular_en": "At Ellis Island, White Europeans enjoyed a virtual open door",
+   "categoria": "Frontera y Patrulla Fronteriza",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2027/01/01/ellis-island-white-europeans-enjoyed-virtual-open-door/",
+     "titulo": "At Ellis Island, White Europeans enjoyed a virtual open door",
+     "resumen": "The immigration center, which opened on New Year’s Day in 1892, was a response to two enduring questions: Who is welcomed across U.S. borders, and who gets to decide?",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "bfdebbcdd9",
+   "titular_en": "Nine things I wish I’d done when starting a GLP-1",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/health/2027/01/01/nine-things-i-wish-id-done-when-starting-glp-1/",
+     "titulo": "Nine things I wish I’d done when starting a GLP-1",
+     "resumen": "I learned these hard lessons when starting a GLP-1. They can help avoid many of the pitfalls of the drugs.",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "3415137ddd",
+   "titular_en": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+   "categoria": "Leyes y reformas migratorias",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/nation/2027/01/01/new-year-new-laws-jan-1-brings-lower-drug-costs-higher-minimum-wage-ai-regulations/",
+     "titulo": "New year, new laws: Jan. 1 brings lower drug costs, higher minimum wage, AI regulations",
+     "resumen": "Medicaid recipients face new work requirements and documented immigrants get less Affordable Care Act money.",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "82f8796520",
+   "titular_en": "Democrats have a strategy to make the most of investigating Trump",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2027/01/01/how-democrats-are-strategizing-make-most-investigating-trump/",
+     "titulo": "Democrats have a strategy to make the most of investigating Trump",
+     "resumen": "Dems say they must strike a balance while dividing the investigatory pie as they look to avoid duplicative efforts and keep legislation affordable.",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "8937471ef2",
+   "titular_en": "House lawmakers aiming for child-friendly rule changes in next Congress",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2026/11/29/house-lawmakers-aiming-child-friendly-changes-next-congress/",
+     "titulo": "House lawmakers aiming for child-friendly rule changes in next Congress",
+     "resumen": "The incoming freshman class includes what is probably a record number of working mothers of young children.",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "48622e955f",
+   "titular_en": "How the new GOP minority leaders plan to navigate the Democratic majority",
+   "categoria": "Política de EE. UU.",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/politics/2027/01/01/how-new-gop-minority-leaders-plan-navigate-new-democratic-majority/",
+     "titulo": "How the new GOP minority leaders plan to navigate the Democratic majority",
+     "resumen": "John Thune and Jim Jordan, the incoming Republican leaders in the Senate and House, are an odd couple with a shared goal.",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "1d421b786f",
+   "titular_en": "This 2027 move sounds extreme, but it could be just what your finances need",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Washington Post",
+     "grupo": "wapo",
+     "tipo": "medio",
+     "url": "https://www.washingtonpost.com/business/2027/01/01/try-no-spend-january-your-new-year-resolution/",
+     "titulo": "This 2027 move sounds extreme, but it could be just what your finances need",
+     "resumen": "This one move could be the financial reset you need for the coming year.",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb413aa5e3",
+   "titular_en": "One Suspect, 4 Sets of Bones and ‘Absolutely No Justice’",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/us/one-suspect-4-sets-of-bones-and-absolutely-no-justice.html",
+     "titulo": "One Suspect, 4 Sets of Bones and ‘Absolutely No Justice’",
+     "resumen": "Public records reveal a pattern of alarming behavior by a deceased Michigan man who investigators believe killed at least four women who vanished about a decade ago.",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "d73c0842a7",
+   "titular_en": "The Coming Collision Between Congress’s Wish List and Social Security",
+   "categoria": "Economía, ayudas e impuestos",
+   "primera_publicacion": "2027-01-01T10:00+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2027/01/01/business/congress-social-security-benefits.html",
+     "titulo": "The Coming Collision Between Congress’s Wish List and Social Security",
+     "resumen": "Incoming Democrats have lots of ambitious ideas for expanding health care. Enacting them will be tough without squeezing the elderly.",
+     "publicado": "2027-01-01T10:00+00:00"
+    }
+   ]
+  },
+  {
+   "id": "eb790b65cb",
+   "titular_en": "WATCH: New York rings in the New Year with ball drop and fireworks",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T09:58+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "ABC News",
+     "grupo": "abc",
+     "tipo": "medio",
+     "url": "https://abcnews.com/video/139295728/",
+     "titulo": "WATCH: New York rings in the New Year with ball drop and fireworks",
+     "resumen": "Crowds gathered in New York City's Times Square to celebrate the New Year with a ball drop and fireworks.",
+     "publicado": "2027-01-01T09:58+00:00"
+    }
+   ]
+  },
+  {
+   "id": "2d0089b740",
+   "titular_en": "New year, new chapter",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T09:17+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NPR",
+     "grupo": "npr",
+     "tipo": "medio",
+     "url": "https://www.npr.org/2027/01/01/nx-s1-6087782/new-year-new-chapter",
+     "titulo": "New year, new chapter",
+     "resumen": "On this New Year's Day, StoryCorps presents two stories about beginnings.",
+     "publicado": "2027-01-01T09:17+00:00"
     }
    ]
   },
@@ -9088,25 +10191,6 @@
    ]
   },
   {
-   "id": "f264839c93",
-   "titular_en": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2027-01-01T08:27+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/new-year-starts-california-drenching-rains-blizzard-conditions-139296188",
-     "titulo": "New Year starts in California with more drenching rains and blizzard conditions in the mountains",
-     "resumen": "Another powerful winter storm battered California on New Year’s Day, with downpours that flooded streets and caused mudslides across southern areas",
-     "publicado": "2027-01-01T08:27+00:00"
-    }
-   ]
-  },
-  {
    "id": "f149340187",
    "titular_en": "Panel advances Trump plan to build plaza at Lincoln Memorial, paint Eisenhower building",
    "categoria": "Trump y la Casa Blanca",
@@ -9141,25 +10225,6 @@
      "titulo": "From Kenya to South Korea to New York City, crowds ring in 2027",
      "resumen": "Crowds of people worldwide have been welcoming 2027 with spectacular fireworks, bell ringing and plenty of merriment and hopes for a more peaceful year",
      "publicado": "2027-01-01T06:18+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b5399e1dd5",
-   "titular_en": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2027-01-01T06:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/31/us/politics/trump-dc-construction-projects-planning-board.html",
-     "titulo": "Planning Board Approves Trump Golf Course and Advances Other Prized Projects",
-     "resumen": "A commission controlled by the president’s allies met on New Year’s Eve in a rush to advance several D.C. projects before Democrats take control of Congress on Sunday.",
-     "publicado": "2027-01-01T06:08+00:00"
     }
    ]
   },
@@ -9297,25 +10362,6 @@
    ]
   },
   {
-   "id": "819a3fcec3",
-   "titular_en": "Iran live updates: Trump says 'nothing imminent' on Iran",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2027-01-01T02:49+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/live-updates/iran-live-updates-bulk-carrier-hit-projectile-strait/?id=139085063",
-     "titulo": "Iran live updates: Trump says 'nothing imminent' on Iran",
-     "resumen": "\"Nothing imminent. But Iran is misbehaving,\" Trump said on New Year's Eve.",
-     "publicado": "2027-01-01T02:49+00:00"
-    }
-   ]
-  },
-  {
    "id": "fd0e580a44",
    "titular_en": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
    "categoria": "Trump y la Casa Blanca",
@@ -9331,44 +10377,6 @@
      "titulo": "As Trump Weighs Escalation Against Iran, Some Republicans Warn Him Not to",
      "resumen": "The war has divided the party and was seen as a major liability in the midterm elections. Tensions are rising anew amid uncertainty about the president’s next move.",
      "publicado": "2027-01-01T02:10+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ffdae419a2",
-   "titular_en": "Board approves Trump's plan to remake DC park into pro-level golf course",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2027-01-01T01:46+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c9p88knenvzeo?at_medium=RSS&at_campaign=rss",
-     "titulo": "Board approves Trump's plan to remake DC park into pro-level golf course",
-     "resumen": "Some Washingtonians have opposed overhauling the golf course and had sued to stop the meeting.",
-     "publicado": "2027-01-01T01:46+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0a9e2a8d53",
-   "titular_en": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-   "categoria": "Empleo",
-   "primera_publicacion": "2027-01-01T01:39+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/31/science/meta-ai-chief-apologizes.html",
-     "titulo": "Meta A.I. Chief Apologizes to Colleagues for Comments About A.I. and Human Workers",
-     "resumen": "At a private retreat this summer, Alexandr Wang had used unsparing terms and a slur in predicting that artificial intelligence would supplant human labor.",
-     "publicado": "2027-01-01T01:39+00:00"
     }
    ]
   },
@@ -9430,25 +10438,6 @@
    ]
   },
   {
-   "id": "949ead9b34",
-   "titular_en": "Andy Cohen reveals engagement to Kevin Sobieski hours before New Year's Eve show",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2027-01-01T01:09+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/GMA/Culture/andy-cohen-announces-engagement-kevin-sobieski/story?id=139287289",
-     "titulo": "Andy Cohen reveals engagement to Kevin Sobieski hours before New Year's Eve show",
-     "resumen": "The \"Watch What Happens Live\" host announced the news on New Year's Eve.",
-     "publicado": "2027-01-01T01:09+00:00"
-    }
-   ]
-  },
-  {
    "id": "2f489e71c9",
    "titular_en": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
    "categoria": "Política de EE. UU.",
@@ -9464,6 +10453,25 @@
      "titulo": "N.Y. Hospital Made Lucrative Deals to Give U.S. Organs to Overseas Patients",
      "resumen": "Montefiore Medical Center agreed to provide transplants to people from Abu Dhabi and negotiated other deals with Middle Eastern nations, a congressional report found.",
      "publicado": "2027-01-01T01:05+00:00"
+    }
+   ]
+  },
+  {
+   "id": "42609a749f",
+   "titular_en": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2027-01-01T01:02+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The New York Times",
+     "grupo": "nyt",
+     "tipo": "medio",
+     "url": "https://www.nytimes.com/2026/12/31/us/rose-bowl-parade.html",
+     "titulo": "Rose Parade, Postponed by California Storms, Will Proceed on Saturday",
+     "resumen": "The annual extravaganza was delayed for the first time in its history by forecasts of severe thunderstorms. The Rose Bowl football game will be played as scheduled on Friday.",
+     "publicado": "2027-01-01T01:02+00:00"
     }
    ]
   },
@@ -9658,25 +10666,6 @@
    ]
   },
   {
-   "id": "0d2ebbeef6",
-   "titular_en": "Monster storm hits West Coast",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2027-01-01T00:26+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/nightly-news/video/monster-storm-hits-west-coast-276160069799",
-     "titulo": "Monster storm hits West Coast",
-     "resumen": "A deluge of pounding rain is now slamming Southern California with treacherous travel conditions and flash flood concerns across the region. NBC News’ Steve Patterson reports.",
-     "publicado": "2027-01-01T00:26+00:00"
-    }
-   ]
-  },
-  {
    "id": "c75ee3e319",
    "titular_en": "Sinkhole opens up in Studio City; residents and pets rescued in Topanga amid strong storm",
    "categoria": "Frontera y Patrulla Fronteriza",
@@ -9768,25 +10757,6 @@
      "titulo": "Restraining orders and dog poop: How an ugly dispute between neighbors spiraled",
      "resumen": "After confronting a neighbor over dog waste, a Los Angeles woman said she faced threats and harassment. But getting a restraining order enforced and convincing authorities to take action was far more difficult than she anticipated.",
      "publicado": "2026-12-31T23:35+00:00"
-    }
-   ]
-  },
-  {
-   "id": "456ac6f915",
-   "titular_en": "12/31: CBS Evening News",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T23:30+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/123126-cbs-evening-news/",
-     "titulo": "12/31: CBS Evening News",
-     "resumen": "California storms bring record rain and heavy snow; high-stakes security efforts are in Times Square on New Year's Eve.",
-     "publicado": "2026-12-31T23:30+00:00"
     }
    ]
   },
@@ -9962,63 +10932,6 @@
    ]
   },
   {
-   "id": "3face7e18e",
-   "titular_en": "Rose Bowl Parade to take place on Jan. 2, one day late, organizers say",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T22:16+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/nation/2026/12/31/severe-weather-prompts-first-ever-postponement-rose-bowl-parade/",
-     "titulo": "Rose Bowl Parade to take place on Jan. 2, one day late, organizers say",
-     "resumen": "The Tournament of Roses parade in Pasadena, California, has been held on New Year’s Day for more than a century. Not this year.",
-     "publicado": "2026-12-31T22:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "72da891fe8",
-   "titular_en": "Where to travel in 2027 and how to make it more affordable",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-31T22:16+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/where-travel-2027-how-to-make-it-more-affordable/",
-     "titulo": "Where to travel in 2027 and how to make it more affordable",
-     "resumen": "Many Americans say they wanted to travel in 2026, but higher airfares, gas prices and inflation led to fewer or shorter trips, according to the U.S. Travel Association. Clint Henderson, managing editor for The Points Guy, joins CBS News and looks ahead to 2027.",
-     "publicado": "2026-12-31T22:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0571701c19",
-   "titular_en": "Wake Forest lost its coach. Can it still win a national title?",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-31T22:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/sports/college-football/wake-forest-lost-coach-can-still-win-national-title-rcna616840",
-     "titulo": "Wake Forest lost its coach. Can it still win a national title?",
-     "resumen": "LOS ANGELES — When Congress passed the Protect College Sports Act in the early hours of Dec.",
-     "publicado": "2026-12-31T22:08+00:00"
-    }
-   ]
-  },
-  {
    "id": "6b4845f1a9",
    "titular_en": "Trump to slap 35% tariff on Canadian cars and auto parts",
    "categoria": "Trump y la Casa Blanca",
@@ -10053,6 +10966,25 @@
      "titulo": "D.H.S. Extends T.P.S. for Over 100,000 Ukrainians",
      "resumen": "The Trump administration automatically renewed Temporary Protected Status for Ukrainians. But it also urged recipients to prepare to leave.",
      "publicado": "2026-12-31T21:43+00:00"
+    }
+   ]
+  },
+  {
+   "id": "92ae714436",
+   "titular_en": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
+   "categoria": "Seguridad y justicia",
+   "primera_publicacion": "2026-12-31T21:41+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "CBS News",
+     "grupo": "cbs",
+     "tipo": "medio",
+     "url": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/",
+     "titulo": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
+     "resumen": "The attorney was quietly fired from WilmerHale after federal authorities alerted the law firm of her suspected ties to Chinese intelligence.",
+     "publicado": "2026-12-31T21:41+00:00"
     }
    ]
   },
@@ -10095,28 +11027,9 @@
    ]
   },
   {
-   "id": "92ae714436",
-   "titular_en": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-31T21:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/justice-department-investigating-lawyer-targeted-us-diplomats/",
-     "titulo": "DOJ investigates lawyer who allegedly targeted U.S. diplomats for sex",
-     "resumen": "The attorney was quietly fired from WilmerHale after federal authorities alerted the law firm of her suspected ties to Chinese intelligence.",
-     "publicado": "2026-12-31T21:41+00:00"
-    }
-   ]
-  },
-  {
    "id": "5ff84d2bed",
    "titular_en": "‘90 Miles’: Presidents Have Invoked Cuba’s Closeness Since Kennedy",
-   "categoria": "Noticias de los estados",
+   "categoria": "Política de EE. UU.",
    "primera_publicacion": "2026-12-31T21:40+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -10190,44 +11103,6 @@
    ]
   },
   {
-   "id": "c6ce375fc1",
-   "titular_en": "Incoming House Armed Services chair ‘deeply ambivalent’ about impeaching Trump",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T21:33+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/meet-the-press/video/incoming-house-armed-services-chair-deeply-ambivalent-about-impeaching-trump-276155973584",
-     "titulo": "Incoming House Armed Services chair ‘deeply ambivalent’ about impeaching Trump",
-     "resumen": "Incoming House Armed Services Committee Chair Rep. Adam Smith (D-Wash.) joins Meet the Press NOW to discuss congressional oversight of President Trump’s military actions in Cuba, the threat of further escalation and the possibility of renewed strikes against Iran.",
-     "publicado": "2026-12-31T21:33+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8ff3263b88",
-   "titular_en": "How raising the federal minimum wage could work and what it could change",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-31T21:22+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/how-raising-federal-minimum-wage-could-work-what-it-could-change/",
-     "titulo": "How raising the federal minimum wage could work and what it could change",
-     "resumen": "Some Democrats heading into the new Congress want to raise the federal minimum wage, which has been stuck at $7.25 for 17 years. How would a raise work, and what impact could it have, if any? Kelly O'Grady explains.",
-     "publicado": "2026-12-31T21:22+00:00"
-    }
-   ]
-  },
-  {
    "id": "5c3caa5743",
    "titular_en": "A Pennsylvania butcher shop gets creative to deal with high costs",
    "categoria": "Historias de migrantes",
@@ -10285,6 +11160,25 @@
    ]
   },
   {
+   "id": "5793704d2c",
+   "titular_en": "33+ products in 2026 that shocked our editors with how good they are",
+   "categoria": "Noticias de los estados",
+   "primera_publicacion": "2026-12-31T21:11+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "NBC News",
+     "grupo": "nbc",
+     "tipo": "medio",
+     "url": "https://www.nbcnews.com/select/shopping/editors-unexpected-favorites-2026-rcna617254",
+     "titulo": "33+ products in 2026 that shocked our editors with how good they are",
+     "resumen": "Our editors rounded up the products that were shockingly good in 2026, including Topicals Dark Spot Patches, Skims PJs and HigherDose’s Red Light Hat.",
+     "publicado": "2026-12-31T21:11+00:00"
+    }
+   ]
+  },
+  {
    "id": "ff6bba2d19",
    "titular_en": "Macron says in farewell NYE address that 'history will judge' his 10 years in power",
    "categoria": "Seguridad y justicia",
@@ -10338,25 +11232,6 @@
      "titulo": "Jump in Oil Prices Serves as Reminder of Iran War’s Economic Toll",
      "resumen": "Reports that President Trump is considering a resumption of attacks have jolted oil traders.",
      "publicado": "2026-12-31T21:06+00:00"
-    }
-   ]
-  },
-  {
-   "id": "ec542fcb86",
-   "titular_en": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T20:53+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-golf-course-washington-dc-park-hearing",
-     "titulo": "Panel approves Trump’s Washington DC park renovation despite widespread local opposition",
-     "resumen": "The National Capital Planning Commission held vote days before it loses Republican members in the new year A key federal panel in Washington DC has approved a controversial plan pushed by Donald Trump to convert a historic public park and golf course into a championship-level golf course, despite the widespread objections of local residents. The 7-4 vote by the National Capital Planning Commission (NCPC) represents a",
-     "publicado": "2026-12-31T20:53+00:00"
     }
    ]
   },
@@ -10437,9 +11312,28 @@
    ]
   },
   {
+   "id": "8dd571177b",
+   "titular_en": "Trump says US working to get stranded Americans out of Cuba",
+   "categoria": "Trump y la Casa Blanca",
+   "primera_publicacion": "2026-12-31T20:27+00:00",
+   "nivel": "1_fuente",
+   "verificada": false,
+   "fuentes": [
+    {
+     "medio": "The Guardian",
+     "grupo": "guardian",
+     "tipo": "medio",
+     "url": "https://www.theguardian.com/us-news/2026/dec/31/trump-cuba-americans-stranded",
+     "titulo": "Trump says US working to get stranded Americans out of Cuba",
+     "resumen": "Commercial flights disrupted after US attack as state department says ‘no higher priority’ than Americans’ safety Donald Trump has said his administration is working to get Americans stranded in Cuba out of the country, after commercial flights to the island nation were disrupted following a US strike on a naval shipyard . “We’re working to get them out,” Trump told NBC News , following reports that thousands of US c",
+     "publicado": "2026-12-31T20:27+00:00"
+    }
+   ]
+  },
+  {
    "id": "fe419ee549",
    "titular_en": "In a Washington Suburb, an End to a War Over Décor",
-   "categoria": "Noticias de los estados",
+   "categoria": "Política de EE. UU.",
    "primera_publicacion": "2026-12-31T20:21+00:00",
    "nivel": "1_fuente",
    "verificada": false,
@@ -10471,918 +11365,6 @@
      "titulo": "White House lawyer seeks to rewrite panel rules to keep Trump’s projects moving",
      "resumen": "Under a proposed rules change, two Trump appointees would have the power to advance the president’s projects even if the rest of the panel is deadlocked.",
      "publicado": "2026-12-31T20:19+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eb0d24d76d",
-   "titular_en": "State Department fires official who appeared with John McEntee",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T19:57+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/31/state-department-fires-ali-motamedi-who-appeared-with-john-mcentee/",
-     "titulo": "State Department fires official who appeared with John McEntee",
-     "resumen": "The State Department fired a political appointee who appeared alongside former Trump White House official John McEntee at recent events.",
-     "publicado": "2026-12-31T19:57+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e409e62453",
-   "titular_en": "WATCH: 'The Year': Celebrating the champions of 2026",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T19:50+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139285166/",
-     "titulo": "WATCH: 'The Year': Celebrating the champions of 2026",
-     "resumen": "ABC News' Will Reeve shares a look at the annual primetime special hosted by Robin Roberts, highlighting inspiring stories of triumph against the odds.",
-     "publicado": "2026-12-31T19:50+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cfabb8d977",
-   "titular_en": "Cuba releases opposition activist detained after US strike but places him under house arrest",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-31T19:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/cuba-releases-opposition-activist-detained-after-us-strike-139286159",
-     "titulo": "Cuba releases opposition activist detained after US strike but places him under house arrest",
-     "resumen": "Cuban authorities have released opposition activist Manuel Cuesta Morúa from detention but have placed him under house arrest",
-     "publicado": "2026-12-31T19:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "1540da7798",
-   "titular_en": "Virginia is 5th state to declare emergency over cyberattacks",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T19:36+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/virginia-cyberattack-emergency-ai-unemployment-systems/",
-     "titulo": "Virginia is 5th state to declare emergency over cyberattacks",
-     "resumen": "Virginia, Maryland, Kansas, Wyoming and Missouri previously declared states of emergency following cyberattacks.",
-     "publicado": "2026-12-31T19:36+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cccae95028",
-   "titular_en": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-31T19:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/business/2026/12/31/markets-volatile-years-end-with-new-tariffs-fears-us-strikes-iran/",
-     "titulo": "Markets volatile at year’s end with new tariffs, fears of U.S. strikes on Iran",
-     "resumen": "Oil and copper prices surged, contributing to market turbulence on New Year’s Eve.",
-     "publicado": "2026-12-31T19:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": "6549993682",
-   "titular_en": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T19:11+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/politics/white-house/trump-briefed-cuban-drones-target-mar-lago-rcna617265",
-     "titulo": "Trump confirms he was briefed that Cuban drones could target Mar-a-Lago",
-     "resumen": "President Donald Trump told NBC News on Thursday he’d been briefed on Israeli intelligence that Cuban drones could target his Mar-a-Lago estate but downplayed any potential danger.",
-     "publicado": "2026-12-31T19:11+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8b8d5b2519",
-   "titular_en": "WATCH: Stars, sparkle & a Little Disney magic!",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T18:57+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139284913/",
-     "titulo": "WATCH: Stars, sparkle & a Little Disney magic!",
-     "resumen": "From New Year's Eve festivities to Lainey Wilson's latest performance, all the biggest pop culture moments. Plus, a holiday milestone for Taylor and Travis and new adventures coming to Disney World!",
-     "publicado": "2026-12-31T18:57+00:00"
-    }
-   ]
-  },
-  {
-   "id": "063c4b334f",
-   "titular_en": "Home security footage captures US strike on Cuba",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T18:46+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/International/wireStory/home-security-footage-captures-us-strike-cuba-139284825",
-     "titulo": "Home security footage captures US strike on Cuba",
-     "resumen": "Security cameras at a gym captured the explosions in Havana Bay",
-     "publicado": "2026-12-31T18:46+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2deaae832a",
-   "titular_en": "Drug kingpin vanishes after court error forces release from prison",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-31T18:41+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/drug-trafficker-on-the-run-court-blunder-prison-release-france/",
-     "titulo": "Drug kingpin vanishes after court error forces release from prison",
-     "resumen": "Mouez Kattoursi, 47, had been serving a 12-year prison sentence for drug trafficking.",
-     "publicado": "2026-12-31T18:41+00:00"
-    }
-   ]
-  },
-  {
-   "id": "62572db98b",
-   "titular_en": "Cuba releases dissident arrested shortly after US attack on Havana base",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-31T18:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/world/2026/dec/31/cuban-authorities-release-activist-manuel-cuesta-morua",
-     "titulo": "Cuba releases dissident arrested shortly after US attack on Havana base",
-     "resumen": "Detention of Manuel Cuesta Morúa, who is now under house arrest, had raised fears of crackdown on activists Authorities in Cuba have released a prominent political activist whose arrest earlier this week sparked fears of an intensified crackdown on dissidents. Manuel Cuesta Morúa, 64, was fined and released under house arrest, the Council for a Democratic Transition in Cuba (CDTC), an opposition group, said on Thursd",
-     "publicado": "2026-12-31T18:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0110145603",
-   "titular_en": "Texas man gets 7 years for smuggling migrants in sealed welder compartment",
-   "categoria": "Frontera y Patrulla Fronteriza",
-   "primera_publicacion": "2026-12-31T18:05+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Border Report",
-     "grupo": "borderreport",
-     "tipo": "medio",
-     "url": "https://www.borderreport.com/news/texas-man-gets-7-years-for-smuggling-migrants-in-sealed-welder-compartment/",
-     "titulo": "Texas man gets 7 years for smuggling migrants in sealed welder compartment",
-     "resumen": "EL PASO (Border Report) - A federal judge sentenced three people to prison Wednesday for their roles in a human smuggling operation that endangered the lives of migrants traveling from Eagle Pass to San Antonio. Salvador Fuentes-Castillo, 31, of Eagle Pass, received a seven-year prison sentence for conspiracy to transport migrants unlawfully, U.S. Attorney for [...]",
-     "publicado": "2026-12-31T18:05+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e16fa220ad",
-   "titular_en": "WATCH: How to build healthy habits in 2027",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T17:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139284294/",
-     "titulo": "WATCH: How to build healthy habits in 2027",
-     "resumen": "Author and clinical neuroscientist Dr. Caroline Leaf shares tips on how to get motivated to build a healthier you in the new year.",
-     "publicado": "2026-12-31T17:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": "35fdb2702e",
-   "titular_en": "2026 was the year that AI became impossible to ignore",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T17:31+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai",
-     "titulo": "2026 was the year that AI became impossible to ignore",
-     "resumen": "From AI agents going \"rogue\" to record-breaking mega-listings of AI companies on the stock market, AI demanded our attention and triggered concern.",
-     "publicado": "2026-12-31T17:31+00:00"
-    }
-   ]
-  },
-  {
-   "id": "8b8cd508a1",
-   "titular_en": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T17:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing",
-     "titulo": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-     "resumen": "The boat-building tradition goes back thousands of years in Greece, but has declined dramatically in recent years. A new generation of guardians is emerging and making an effort to revive the craft.",
-     "publicado": "2026-12-31T17:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": "917879f5e6",
-   "titular_en": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T17:09+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cj3vv9nvnk5go?at_medium=RSS&at_campaign=rss",
-     "titulo": "Actor sues over Grand Theft Auto 6 character's resemblance to him",
-     "resumen": "George Anthony Richardson says images of Boobie Ike are \"substantially\" similar to his own likeness.",
-     "publicado": "2026-12-31T17:09+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e132a0f8c3",
-   "titular_en": "WATCH: Biggest moments to watch in 2027 so far",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T17:08+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139282872/",
-     "titulo": "WATCH: Biggest moments to watch in 2027 so far",
-     "resumen": "Entertainment journalist and host Aunyea Lachelle breaks down what's to come in the new year for movies, live events and more.",
-     "publicado": "2026-12-31T17:08+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e81325356e",
-   "titular_en": "Tracking who Trump is appointing to fill key administration roles",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T16:51+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/interactive/2025/trump-appointee-tracker/",
-     "titulo": "Tracking who Trump is appointing to fill key administration roles",
-     "resumen": "Follow President Trump’s progress filling over 800 positions, among about 1,300 that require Senate confirmation, in this tracker from The Washington Post and the Partnership for Public Service.",
-     "publicado": "2026-12-31T16:51+00:00"
-    }
-   ]
-  },
-  {
-   "id": "33d13fe15a",
-   "titular_en": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T16:40+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "Los Angeles Times",
-     "grupo": "latimes",
-     "tipo": "medio",
-     "url": "https://www.latimes.com/california/story/2026-12-31/socal-new-years-storm",
-     "titulo": "El Niño-fueled superstorm tears up SoCal with mudslides, tornado",
-     "resumen": "A powerful atmospheric river storm that inundated the Bay Area this week has arrived in Southern California, triggering flash flood warnings and road closures amid rain, wind and accumulating snow.",
-     "publicado": "2026-12-31T16:40+00:00"
-    }
-   ]
-  },
-  {
-   "id": "a19faf0ddb",
-   "titular_en": "US State Department issues rare regional warning for Caribbean after Cuba attack",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T16:38+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/us-state-department-issues-rare-regional-warning-caribbean/story?id=139281803",
-     "titulo": "US State Department issues rare regional warning for Caribbean after Cuba attack",
-     "resumen": "The U.S. State Department issued a warning to Americans traveling to the Caribbean days after U.S. military action in Cuba.",
-     "publicado": "2026-12-31T16:38+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9def2f07ae",
-   "titular_en": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T16:37+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/gucci-owner-kering-discarded-157000-luxury-items/",
-     "titulo": "Gucci owner threw out 157,000 luxury items in 2025. Here's why.",
-     "resumen": "The company behind Gucci, Balenciaga and other high-end brands dumped millions of dollars' worth of products last year. Here's why.",
-     "publicado": "2026-12-31T16:37+00:00"
-    }
-   ]
-  },
-  {
-   "id": "30d2a7ddb8",
-   "titular_en": "Man found dead in canal after alligator attack caught on camera",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T16:28+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/louisiana-alligator-attack-camera-derrick-randle-cause-of-death/",
-     "titulo": "Man found dead in canal after alligator attack caught on camera",
-     "resumen": "Derrick Randle was reported missing two days after footage showed him walking along a Louisiana canal.",
-     "publicado": "2026-12-31T16:28+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f43aea41ae",
-   "titular_en": "WATCH: Happy New Year from Seoul, South Korea",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T16:27+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139282569/",
-     "titulo": "WATCH: Happy New Year from Seoul, South Korea",
-     "resumen": "Seoul rings in 2027 with fireworks, laser shows and media facade projections at Lotte World Tower, South Korea's tallest building.",
-     "publicado": "2026-12-31T16:27+00:00"
-    }
-   ]
-  },
-  {
-   "id": "465c3bcf0c",
-   "titular_en": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-31T16:19+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/cia-cuba-made-drones-us/",
-     "titulo": "CIA assessed Cuban-made drones couldn't reach U.S., officials say",
-     "resumen": "The CIA assessed that Cuban-made drones were not capable of reaching the United States, two U.S. officials confirmed to CBS News on Wednesday.",
-     "publicado": "2026-12-31T16:19+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e24a821e44",
-   "titular_en": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-31T16:06+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/30/business/economy/america-drug-factories-glp1.html",
-     "titulo": "A Boom in Weight Loss Drugs Has U.S. Factories Humming",
-     "resumen": "Blockbuster medications are driving a factory boom in states like North Carolina, even as widely used generics still come from overseas.",
-     "publicado": "2026-12-31T16:06+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e31888c0ff",
-   "titular_en": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-31T16:04+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/30/us/katie-timmerman-shooting-burns-oregon.html",
-     "titulo": "Tiny Oregon Town Reels Under the Spotlight After a Police Shooting",
-     "resumen": "The killing of Katherine Timmerman, a former valedictorian on her way to Utah for Christmas, has led to death threats and angry invective aimed at the town where she died.",
-     "publicado": "2026-12-31T16:04+00:00"
-    }
-   ]
-  },
-  {
-   "id": "87f2c1541e",
-   "titular_en": "Covid wrecked America’s mood. It still hasn’t recovered.",
-   "categoria": "Política de EE. UU.",
-   "primera_publicacion": "2026-12-31T16:02+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Washington Post",
-     "grupo": "wapo",
-     "tipo": "medio",
-     "url": "https://www.washingtonpost.com/politics/2026/12/31/covid-wrecked-americas-mood-it-still-hasnt-recovered/",
-     "titulo": "Covid wrecked America’s mood. It still hasn’t recovered.",
-     "resumen": "Plus: A rare poll of Cubans, and fewer Americans are following the news.",
-     "publicado": "2026-12-31T16:02+00:00"
-    }
-   ]
-  },
-  {
-   "id": "68a107f625",
-   "titular_en": "American Airlines resumes flights over most of Cuban airspace",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T15:31+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/american-airlines-resumes-flights-over-cuban-airspace/",
-     "titulo": "American Airlines resumes flights over most of Cuban airspace",
-     "resumen": "Although American Airlines is again flying over Cuba after U.S. military strikes in Havana, flights to and from the island nation remain suspended until Jan. 2, 2027.",
-     "publicado": "2026-12-31T15:31+00:00"
-    }
-   ]
-  },
-  {
-   "id": "7ae60e89b2",
-   "titular_en": "WATCH: NYPD's heightened plans to keep New Year's celebrations safe",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-31T15:22+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139279201/",
-     "titulo": "WATCH: NYPD's heightened plans to keep New Year's celebrations safe",
-     "resumen": "Barricades are up and street closures are in place in Times Square and around New York City as police and officials prepare to keep celebrations safe for New Year's.",
-     "publicado": "2026-12-31T15:22+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f4c2c28fa1",
-   "titular_en": "WATCH: The most anticipated movies of 2027",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T15:17+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/video/139281128/",
-     "titulo": "WATCH: The most anticipated movies of 2027",
-     "resumen": "Cameron Mathison takes a look at the most anticipated movies of 2027, a new 4DX feature coming to \"Avengers: Doomsday\" theater screenings and more in Pop News.",
-     "publicado": "2026-12-31T15:17+00:00"
-    }
-   ]
-  },
-  {
-   "id": "228565cdf8",
-   "titular_en": "Why has the US banned Chinese cars?",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T15:16+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/c6kgxrvmg0m7o?at_medium=RSS&at_campaign=rss",
-     "titulo": "Why has the US banned Chinese cars?",
-     "resumen": "Are Chinese cars more advanced than those made in the US or do state subsidies make them cheaper?",
-     "publicado": "2026-12-31T15:16+00:00"
-    }
-   ]
-  },
-  {
-   "id": "cd9d3b4b0d",
-   "titular_en": "‘The most important job you’ve never heard of’: the political outsider taking on California’s powerful insurance industry",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T15:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/california-insurance-commissioner-jane-kim",
-     "titulo": "‘The most important job you’ve never heard of’: the political outsider taking on California’s powerful insurance industry",
-     "resumen": "Jane Kim has a bold plan in a state where natural disasters and rising costs have residents outraged – can she pull it off? When Jane Kim was stumping to become California’s next insurance commissioner, she called it “the most important job you’ve never heard of”. She was a political outsider little known beyond San Francisco , her home town where she had served two terms on the county board of supervisors. As a civi",
-     "publicado": "2026-12-31T15:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "b4221301da",
-   "titular_en": "Conservationists optimistic Florida flamingos can flourish after long absence",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T14:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/flamingos-florida-breeding",
-     "titulo": "Conservationists optimistic Florida flamingos can flourish after long absence",
-     "resumen": "Wildlife groups hopeful that return of birds almost hunted to extinction will be followed by evidence of breeding Wildlife groups in Florida are increasingly hopeful that the return of a stable population of flamingos in the state – after an absence of many decades – will soon be followed by evidence that the birds are successfully breeding. Flamingos were hunted almost to extinction in Florida by the early part of t",
-     "publicado": "2026-12-31T14:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "e7d79369e0",
-   "titular_en": "Tips for taking control of your finances in 2027",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-31T14:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/tips-for-taking-control-of-your-finances-in-2027/",
-     "titulo": "Tips for taking control of your finances in 2027",
-     "resumen": "CBS News business analyst Jill Schlesinger shares tips for people looking to take control of their finances in 2027.",
-     "publicado": "2026-12-31T14:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "09e14608cb",
-   "titular_en": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T14:20+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "ABC News",
-     "grupo": "abc",
-     "tipo": "medio",
-     "url": "https://abcnews.com/US/wireStory/fabled-route-66-inspired-songs-road-trips-now-139269021",
-     "titulo": "Fabled Route 66 inspired songs and road trips. Now it's won designation as a national historic trail",
-     "resumen": "Route 66, which has inspired songs and road trips, now has notched another milepost: It has been designated a national historic trail",
-     "publicado": "2026-12-31T14:20+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f04099c2e1",
-   "titular_en": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T14:15+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/cia-concluded-cubas-drones-werent-capable-of-reaching-the-us-officials-tell-cbs-news/",
-     "titulo": "CIA concluded Cuba's drones weren't capable of reaching the U.S., officials tell CBS News",
-     "resumen": "The CIA assessed Cuba's drone capabilities and determined they were not a threat to the U.S., two officials told CBS News, disputing President Trump's claim that they were a direct threat. Ed O'Keefe reports.",
-     "publicado": "2026-12-31T14:15+00:00"
-    }
-   ]
-  },
-  {
-   "id": "db8ee75ab4",
-   "titular_en": "Black bears are everywhere in California. Can we all live together?",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T14:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/us-news/2026/dec/31/black-bear-california",
-     "titulo": "Black bears are everywhere in California. Can we all live together?",
-     "resumen": "There’s a surprising history behind how the bears arrived in southern California. Now human encounters are on the rise The bear delicately lifted the heavy cover and plunged his face into a Los Angeles-area hot tub almost as if he knew exactly what he was doing. Perhaps, he did. A tracking collar strapped snuggly around his neck, visible in the cellphone footage taken by a resident of the southern California suburb o",
-     "publicado": "2026-12-31T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "eee48bb95c",
-   "titular_en": "Follow the money | Betsy Reed",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T14:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/31/trump-money-journalism",
-     "titulo": "Follow the money | Betsy Reed",
-     "resumen": "You can follow the money – to our reporters, editors, audio and video teams and all the brilliant professionals who bring the Guardian to life On the hunt for a good story, journalists always say: follow the money. If you follow the money, you’ll find Trump flying around in a $400m luxury jet from Qatar. Continue reading...",
-     "publicado": "2026-12-31T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "0a2eb78b06",
-   "titular_en": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T14:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/commentisfree/2026/dec/31/justification-trump-cuba",
-     "titulo": "There is no justification for Trump’s attack on Cuba | Kenneth Roth",
-     "resumen": "Trump will now negotiate with the Cuban government under the barrel of a gun, the way he did with Venezuela’s after the seizure of Maduro Donald Trump has now attacked another country – Cuba . Yet none of his strained justifications – Cuba’s supposed military threat, the Cuban government’s repression, Trump’s quest for a “free Cuba” or an updated version of the Monroe doctrine – justify this criminal act of aggressio",
-     "publicado": "2026-12-31T14:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "2fca85c349",
-   "titular_en": "Californians brace for severe flooding heading into the new year",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T13:43+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/video/californians-brace-for-severe-flooding-heading-into-the-new-year/",
-     "titulo": "Californians brace for severe flooding heading into the new year",
-     "resumen": "Severe storms on the West Coast have triggered flash flood warnings across California and led to a postponement of the state's annual Rose Parade. Carter Evans reports.",
-     "publicado": "2026-12-31T13:43+00:00"
-    }
-   ]
-  },
-  {
-   "id": "85d848ac2d",
-   "titular_en": "Investors see opening in Cuba's cobalt, golf and hotel ventures",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T13:32+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/cuba-cobalt-golf-hotel-ventures/",
-     "titulo": "Investors see opening in Cuba's cobalt, golf and hotel ventures",
-     "resumen": "Firm looking to mine Cuba's rich supply of cobalt and nickel sees its stock price soar.",
-     "publicado": "2026-12-31T13:32+00:00"
-    }
-   ]
-  },
-  {
-   "id": "421e057399",
-   "titular_en": "Palestinian-American goes on hunger strike in Israeli detention",
-   "categoria": "ICE y deportaciones",
-   "primera_publicacion": "2026-12-31T13:24+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention",
-     "titulo": "Palestinian-American goes on hunger strike in Israeli detention",
-     "resumen": "Hatem Mohtaseb being held without charge in West Bank prison after visiting family in East Jerusalem A Palestinian-American citizen held without charge by Israeli authorities after visiting family in East Jerusalem is on hunger strike in protest at his detention and “very bad conditions” in prison, his lawyer has said. Hatem Mohtaseb, a Palestinian community leader and solar project manager from California, was retur",
-     "publicado": "2026-12-31T13:24+00:00"
-    }
-   ]
-  },
-  {
-   "id": "26a7628cbc",
-   "titular_en": "Stocks end year on four-month losing streak for first time since 1941",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T13:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NBC News",
-     "grupo": "nbc",
-     "tipo": "medio",
-     "url": "https://www.nbcnews.com/business/markets/trump-copper-tariffs-oil-iran-markets-rcna617217",
-     "titulo": "Stocks end year on four-month losing streak for first time since 1941",
-     "resumen": "Stocks fell while copper prices surged as President Donald Trump rolled out new tariffs. Oil jumped after reports said Trump was considering more Iran attacks.",
-     "publicado": "2026-12-31T13:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "54ef77b7b8",
-   "titular_en": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T12:23+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "NPR",
-     "grupo": "npr",
-     "tipo": "medio",
-     "url": "https://www.npr.org/2026/12/31/g-s1-161838/up-first-newsletter-ukraine-russia-california-storm-jeffrey-epstein-google-hacker",
-     "titulo": "California storm disrupts New Year's plans. And, missed chances to investigate Epstein",
-     "resumen": "A powerful storm is upending New Year's plans across California. And, a new report from New Mexico reveals how Jeffrey Epstein's abuse went unchecked for years.",
-     "publicado": "2026-12-31T12:23+00:00"
-    }
-   ]
-  },
-  {
-   "id": "75c49ff107",
-   "titular_en": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-   "categoria": "Seguridad y justicia",
-   "primera_publicacion": "2026-12-31T12:06+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "BBC News",
-     "grupo": "bbc",
-     "tipo": "medio",
-     "url": "https://www.bbc.co.uk/news/articles/cvj66889373do?at_medium=RSS&at_campaign=rss",
-     "titulo": "From Gucci to Lululemon: How a boss's blunder can hurt a business",
-     "resumen": "Company leaders' ill-judged remarks can provoke a backlash which takes time to undo.",
-     "publicado": "2026-12-31T12:06+00:00"
-    }
-   ]
-  },
-  {
-   "id": "dbbb33d283",
-   "titular_en": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The New York Times",
-     "grupo": "nyt",
-     "tipo": "medio",
-     "url": "https://www.nytimes.com/2026/12/31/us/tariffs-airplanes-brazil-trump.html",
-     "titulo": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets",
-     "resumen": "Several airlines and industry groups said the proposed 10 percent tariff on aircraft from Brazil could disrupt operations and lead to higher fares.",
-     "publicado": "2026-12-31T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "9899eb3f8a",
-   "titular_en": "How much worse can it get for Trump in 2027? | Politics Weekly America",
-   "categoria": "Trump y la Casa Blanca",
-   "primera_publicacion": "2026-12-31T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/politics/video/2026/dec/31/trump-2027-what-to-expect-politics-weekly-america",
-     "titulo": "How much worse can it get for Trump in 2027? | Politics Weekly America",
-     "resumen": "Jonathan Freedland speaks to the Guardian’s Washington bureau chief, David Smith, about what the president, Republicans, Democrats and the American public can expect from the next 12 months Continue reading...",
-     "publicado": "2026-12-31T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "5cfc569d35",
-   "titular_en": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-   "categoria": "Economía, ayudas e impuestos",
-   "primera_publicacion": "2026-12-31T12:00+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "The Guardian",
-     "grupo": "guardian",
-     "tipo": "medio",
-     "url": "https://www.theguardian.com/global-development/2026/dec/31/rewilded-patagonia-kris-tompkins-doug-national-parks-ai",
-     "titulo": "She spent 30 years rewilding Patagonia. Can Kris Tompkins save her legacy from a big tech invasion?",
-     "resumen": "The former CEO of Patagonia clothing and her late husband, Doug, spent millions creating 16 national parks in the South American region. But the age of AI and the rise of the far-right is changing the landscape The snow-white peaks of the Andes look close enough to touch, but the little bush plane heads straight for them. “How many times did we think it was our last breath?” says Rodrigo Noriega, the gaucho pilot wit",
-     "publicado": "2026-12-31T12:00+00:00"
-    }
-   ]
-  },
-  {
-   "id": "f77fd2f42f",
-   "titular_en": "Some flights will take off in 2027 and \"literally travel back in time\"",
-   "categoria": "Noticias de los estados",
-   "primera_publicacion": "2026-12-31T11:57+00:00",
-   "nivel": "1_fuente",
-   "verificada": false,
-   "fuentes": [
-    {
-     "medio": "CBS News",
-     "grupo": "cbs",
-     "tipo": "medio",
-     "url": "https://www.cbsnews.com/news/flights-taking-off-2027-landing-2026-literally-travel-back-in-time/",
-     "titulo": "Some flights will take off in 2027 and \"literally travel back in time\"",
-     "resumen": "At least 37 flights are scheduled to take off in 2027 and land in 2026, an annual quirk as the world rings in the New Year, according to AirNav Radar.",
-     "publicado": "2026-12-31T11:57+00:00"
     }
    ]
   }
